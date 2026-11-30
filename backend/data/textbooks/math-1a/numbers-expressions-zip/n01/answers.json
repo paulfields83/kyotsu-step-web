@@ -1,119 +1,84 @@
 {
   "unitId": "math-numbers-expressions-n01",
   "answers": {
-    "n01-01": {
+    "math-numbers-expressions-n01-word-p006-h01": {
       "validator": "exact",
       "answer": "-1",
       "acceptedAnswers": []
     },
-    "n01-bridge-r3-negative-coefficient": {
+    "math-numbers-expressions-n01-word-p008-h01": {
       "validator": "exact",
-      "answer": "-2",
+      "answer": "(-2,1)",
       "acceptedAnswers": []
     },
-    "n01-bridge-r3-negative-degree": {
+    "math-numbers-expressions-n01-word-p008-h02": {
       "validator": "exact",
-      "answer": "1",
+      "answer": "(1,2)",
       "acceptedAnswers": []
     },
-    "n01-bridge-r3-square-coefficient": {
+    "math-numbers-expressions-n01-word-p008-h03": {
       "validator": "exact",
-      "answer": "1",
+      "answer": "(-1,4)",
       "acceptedAnswers": []
     },
-    "n01-bridge-r3-square-degree": {
-      "validator": "exact",
-      "answer": "2",
-      "acceptedAnswers": []
-    },
-    "n01-bridge-r3-product-coefficient": {
-      "validator": "exact",
-      "answer": "-1",
-      "acceptedAnswers": []
-    },
-    "n01-bridge-r3-product-degree": {
-      "validator": "exact",
-      "answer": "4",
-      "acceptedAnswers": []
-    },
-    "n01-03": {
+    "math-numbers-expressions-n01-word-p012-h01": {
       "validator": "exact",
       "answer": "5y",
       "acceptedAnswers": []
     },
-    "n01-s4-y-coefficient": {
+    "math-numbers-expressions-n01-word-p014-h01": {
       "validator": "exact",
-      "answer": "5x^3",
+      "answer": "(5y,3)",
       "acceptedAnswers": []
     },
-    "n01-s4-y-degree": {
+    "math-numbers-expressions-n01-word-p014-h02": {
       "validator": "exact",
-      "answer": "1",
+      "answer": "(5x^3,1)",
       "acceptedAnswers": []
     },
-    "n01-s4-axy-x": {
+    "math-numbers-expressions-n01-word-p017-h01": {
       "validator": "exact",
       "answer": "ay",
       "acceptedAnswers": []
     },
-    "n01-s4-axy-y": {
+    "math-numbers-expressions-n01-word-p017-h02": {
       "validator": "exact",
       "answer": "ax",
       "acceptedAnswers": []
     },
-    "n01-06a": {
+    "math-numbers-expressions-n01-word-p024-h01": {
       "validator": "exact",
-      "answer": "3x^2-5x^2",
+      "answer": "(3-5)x^2,\\;(-5+2)x,\\;(6-3)",
       "acceptedAnswers": []
     },
-    "n01-s5-square-regroup": {
+    "math-numbers-expressions-n01-word-p026-h01": {
       "validator": "exact",
-      "answer": "3-5",
+      "answer": "-2x^2-3x+3",
       "acceptedAnswers": []
     },
-    "n01-s5-linear-regroup": {
-      "validator": "exact",
-      "answer": "-5+2",
-      "acceptedAnswers": []
-    },
-    "n01-r3-q07-const": {
-      "validator": "exact",
-      "answer": "3",
-      "acceptedAnswers": []
-    },
-    "n01-s4-like-degree": {
+    "math-numbers-expressions-n01-word-p028-h01": {
       "validator": "exact",
       "answer": "2",
       "acceptedAnswers": []
     },
-    "n01-s4-like-constant": {
+    "math-numbers-expressions-n01-word-p028-h02": {
       "validator": "exact",
       "answer": "3",
       "acceptedAnswers": []
     },
-    "n01-s5-example-linear-regroup": {
+    "math-numbers-expressions-n01-word-p032-h01": {
       "validator": "exact",
-      "answer": "1+3",
+      "answer": "-2x^2+4x-1",
       "acceptedAnswers": []
     },
-    "n01-s5-example-cubic-regroup": {
+    "math-numbers-expressions-n01-word-p033-h01": {
       "validator": "exact",
-      "answer": "1-1",
+      "answer": "2",
       "acceptedAnswers": []
     },
-    "n01-bridge-r3-reuse": {
+    "math-numbers-expressions-n01-word-p033-h02": {
       "validator": "exact",
-      "answer": "4x",
-      "acceptedAnswers": []
-    },
-    "n01-10a": {
-      "validator": "exact",
-      "answer": "2次式",
-      "acceptedAnswers": []
-    },
-    "n01-10b": {
-      "validator": "exact",
-      "answer": "3次の項が整理によって消えるから",
+      "answer": "x³の項が打ち消し合うため",
       "acceptedAnswers": []
     }
   }
