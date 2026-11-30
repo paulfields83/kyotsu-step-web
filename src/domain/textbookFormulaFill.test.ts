@@ -38,17 +38,4 @@ describe('textbook in-formula answer placement', () => {
     expect(fillResolvedMathHoles('x=\\square', ['one'], undefined)).toBe('x=\\square')
     expect(fillResolvedMathHoles('x=4', [], undefined)).toBe('x=4')
   })
-
-  it('reveals later source derivation rows only after their preceding hole is resolved', () => {
-    const input = '\\begin{aligned}(T+4)(T+6)&=T^2+\\square T+24\\\\&=(x^2+5x)^2+10(x^2+5x)+24\\\\&=\\square.\\end{aligned}'
-    const before = fillResolvedMathHoles(input, ['one', 'two'], undefined, true)
-    expect(before).not.toContain('10(x^2+5x)')
-    expect(() => katex.renderToString(before, { throwOnError: true })).not.toThrow()
-    const after = fillResolvedMathHoles(input, ['one', 'two'], {
-      one: { value: '10', resolved: true },
-    }, true)
-    expect(after).toContain('10(x^2+5x)')
-    expect(after).toContain('\\square')
-    expect(fillResolvedMathHoles(input, ['one', 'two'], undefined)).toBe(input)
-  })
 })

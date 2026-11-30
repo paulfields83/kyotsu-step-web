@@ -241,27 +241,20 @@ function renderPart(
   blockId?: string,
   unitId?: string,
 ): ReactNode {
-  if (part.type === 'text') {
-    const content = <KeyConceptText value={part.text} scope={scope} blockId={blockId} unitId={unitId} />
-    if (part.emphasis === 'em') return <em>{content}</em>
-    return part.emphasis === 'strong' ? <strong className="reading-emphasis">{content}</strong> : content
-  }
+  if (part.type === 'text') return <KeyConceptText value={part.text} scope={scope} blockId={blockId} unitId={unitId} />
   if (part.type === 'term') {
     const reviewed = isReviewedConceptTerm(part.text, scope, blockId, unitId)
     return <strong className={reviewed ? 'reading-term key-concept-emphasis key-concept-emphasis--concept' : 'reading-term'}>{part.text}</strong>
   }
   if (part.type === 'math') {
-    const emphasize = (latex: string) => part.emphasis === 'strong' ? `\\boldsymbol{${latex}}`
-      : part.emphasis === 'em' ? `\\mathit{${latex}}` : latex
     const holeIds = part.holeIds ?? []
-    if (!holeIds.length) return <ReadableMath latex={emphasize(part.latex)} />
-    const latexWithAnswers = fillResolvedMathHoles(part.latex, holeIds, progress?.answers,
-      isNumbersZipUnit(unitId ?? '') && Boolean(blockId?.startsWith('word-')))
+    if (!holeIds.length) return <ReadableMath latex={part.latex} />
+    const latexWithAnswers = fillResolvedMathHoles(part.latex, holeIds, progress?.answers)
     const pendingId = holeIds.find((itemId) => !progress?.answers[itemId]?.resolved)
     if (!pendingId) {
       return (
         <span className="reading-math-answered" data-testid={`textbook-math-filled-${holeIds[0]}`}>
-          <ReadableMath latex={emphasize(latexWithAnswers)} />
+          <ReadableMath latex={latexWithAnswers} />
         </span>
       )
     }
@@ -273,7 +266,7 @@ function renderPart(
         onClick={() => onOpen(pendingId)}
         aria-label={text('式の空欄を解答する', '回答公式中的空格')}
       >
-        <InlineMath math={emphasize(latexWithAnswers)} />
+        <InlineMath math={latexWithAnswers} />
         <span className="reading-math-blank-button__hint">{text('選択', '选择')}</span>
       </button>
     )
@@ -483,15 +476,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     if (block.type === 'dialogue') {
       const speaker = block.speaker === 'teacher' ? '先生' : block.speaker === 'hanako' ? '花子' : '太郎'
       return (
-        <div className={`reading-dialogue${numbersZip ? ' reading-dialogue--numbers' : ''}`} key={block.id}
-          data-speaker={block.speaker} data-testid={`textbook-dialogue-${block.id}`}>
+        <div className="reading-dialogue" key={block.id} data-testid={`textbook-dialogue-${block.id}`}>
           <span className="reading-dialogue__speaker">{speaker}</span>
           <p className="reading-dialogue__text">
-            {block.parts
-              ? block.parts.map((part, index) => (
-                <span key={index}>{renderPart(part, section, progress, setActiveItemId, text, emphasisScope, block.id, unit.unitId)}</span>
-              ))
-              : <KeyConceptText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} />}
+            <KeyConceptText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} />
           </p>
         </div>
       )
@@ -568,7 +556,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
 
     if (block.type === 'math-table') return <div className="numbers-zip-math-table" key={block.id}>
       <table><caption>{block.caption}</caption><thead><tr>{block.headers.map((header, index) =>
-        <th key={index} scope="col">{numbersZip ? <MathText value={header} /> : header}</th>)}</tr></thead><tbody>{block.rows.map((row, index) =>
+        <th key={index} scope="col">{header}</th>)}</tr></thead><tbody>{block.rows.map((row, index) =>
         <tr key={index}>{row.map((cell, column) => <td key={column}><ReadableMath latex={cell} /></td>)}</tr>)}</tbody></table>
     </div>
 
@@ -603,7 +591,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       (lastPart?.type === 'math' && lastPart.latex.startsWith('='))
     const delayedParts = firstUnansweredPart >= 0 && hasResultSuffix
       ? guidedDerivations.get(block.id) ?? 0 : 0
-    const visibleParts = numbersZip && !block.id.startsWith('word-')
+    const visibleParts = numbersZip
       ? block.parts.slice(0, Math.max(answerParts.length, block.parts.length - delayedParts))
       : answerParts
     const linkedAnswerId = blockItemIds(block)[0]
@@ -1260,7 +1248,7 @@ export function TextbookUnitPage() {
         max={targetSelected ? targetSummary.total : focusedSection ? sectionSummary.total : summary.total}
       />
 
-      {!targetSelected && !focusedSection && !isNumbersZipUnit(unit.unitId) && (
+      {!targetSelected && !focusedSection && (
         <section className="textbook-objectives">
           <strong>{text('この単元で確認すること', '本单元确认内容')}</strong>
           <ol>{unit.objectives.map((objective) => <li key={objective}>{objective}</li>)}</ol>

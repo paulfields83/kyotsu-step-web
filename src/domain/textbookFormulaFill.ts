@@ -34,21 +34,7 @@ export function fillResolvedMathHoles(
   latex: string,
   holeIds: readonly string[],
   answers: Record<string, AnswerRecord> | undefined,
-  revealRowsInOrder = false,
 ): string {
-  if (revealRowsInOrder) {
-    const aligned = latex.match(/^(\s*\\begin\{aligned\})([\s\S]*)(\\end\{aligned\}\s*)$/)
-    if (aligned) {
-      let offset = 0
-      const rows = aligned[2].split('\\\\')
-      const pendingRow = rows.findIndex(row => {
-        const ids = holeIds.slice(offset, offset + [...row.matchAll(mathHolePattern)].length)
-        offset += ids.length
-        return ids.some(id => !answers?.[id]?.resolved)
-      })
-      if (pendingRow >= 0) latex = aligned[1] + rows.slice(0, pendingRow + 1).join('\\\\') + aligned[3]
-    }
-  }
   let index = 0
   return latex.replace(mathHolePattern, marker => {
     const itemId = holeIds[index++]
