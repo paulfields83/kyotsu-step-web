@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n02",
-  "revision": 6,
+  "revision": 7,
   "status": "published",
   "subject": "math-1a",
   "title": "多項式の整理と加減",
@@ -201,7 +201,12 @@
             },
             {
               "type": "text",
-              "text": "の個数が3個、2個、1個、0個となる順に、符号を保って並べます。"
+              "text": "の個数が3個、2個、1個、0個となる順に、"
+            },
+            {
+              "type": "text",
+              "text": "符号を保って並べます。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -241,7 +246,12 @@
             },
             {
               "type": "text",
-              "text": "という。項の順序を変えても値は変わらない。"
+              "text": "という。"
+            },
+            {
+              "type": "text",
+              "text": "項の順序を変えても値は変わらない。",
+              "emphasis": "strong"
             },
             {
               "type": "math",
@@ -377,7 +387,12 @@
             },
             {
               "type": "text",
-              "text": "を含まない部分へ並べ替える。項の符号は変えない。"
+              "text": "を含まない部分へ並べ替える。"
+            },
+            {
+              "type": "text",
+              "text": "項の符号は変えない。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -401,7 +416,7 @@
         },
         {
           "id": "n02-bridge-detail-linear-coefficient-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -419,7 +434,9 @@
               "type": "text",
               "text": "を外へ出し、残った係数を一つの括弧に入れよう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$x$を含む一次項だけを取り出す。二つに共通する$x$を外へ出し、残った係数を一つの括弧に入れよう。"
         },
         {
           "id": "n02-s4-coefficient-factors",
@@ -792,7 +809,12 @@
             },
             {
               "type": "text",
-              "text": "の一次係数を0としてそろえたので、同じ次数の列を一つずつ足せる。三次、二次、一次、定数の計算は、それぞれ別の列の計算である。"
+              "text": "の一次係数を0としてそろえたので、同じ次数の列を一つずつ足せる。"
+            },
+            {
+              "type": "text",
+              "text": "三次、二次、一次、定数の計算は、それぞれ別の列の計算である。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -808,13 +830,15 @@
         },
         {
           "id": "n02-bridge-audit-sum-cube-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "三次項の係数だけを計算し、その文字の部分は残す。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "三次項の係数だけを計算し、その文字の部分は残す。"
         },
         {
           "id": "n02-bridge-audit-sum-cube-formula",
@@ -1291,7 +1315,7 @@
         },
         {
           "id": "paragraph-minus-add",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1305,7 +1329,9 @@
               "type": "text",
               "text": " に足して、同類項をまとめよう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "この結果を $A$ に足して、同類項をまとめよう。"
         },
         {
           "id": "n02-s4-diff-align",
@@ -1465,7 +1491,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "「全項の符号を変える」と「同類項をまとめる」を分けると、符号を落としにくい。"
+              "text": "「全項の符号を変える」と「同類項をまとめる」を分けると、符号を落としにくい。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1545,7 +1572,12 @@
             },
             {
               "type": "text",
-              "text": "の2は括弧全体に掛かる。まず、各項に掛けた形を作ろう。"
+              "text": "の2は括弧全体に掛かる。"
+            },
+            {
+              "type": "text",
+              "text": "まず、各項に掛けた形を作ろう。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1834,7 +1866,7 @@
         },
         {
           "id": "n02-bridge-minus-multiplier-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -1860,7 +1892,9 @@
               "type": "text",
               "text": "の何倍を足す式だろう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$2A−3B$は、$2A$に$B$の何倍を足す式だろう。"
         },
         {
           "id": "n02-bridge-minus-multiplier-formula",
@@ -2058,7 +2092,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "ここでは新しく展開しない。直前に求めた二式の中で文字と指数が一致する項を選び、その係数だけを足す。"
+              "text": "ここでは新しく展開しない。直前に求めた二式の中で"
+            },
+            {
+              "type": "text",
+              "text": "文字と指数が一致する項を選び、その係数だけを足す。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -2359,7 +2398,7 @@
         },
         {
           "id": "n02-bridge-outer-minus-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -2373,7 +2412,9 @@
               "type": "text",
               "text": "の前の負号を、二項それぞれへ配ろう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "まとまり$A−B$の前の負号を、二項それぞれへ配ろう。"
         },
         {
           "id": "n02-bridge-outer-minus-formula",
@@ -2661,7 +2702,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "注目文字を決める → 同じ次数をそろえる → 括弧全体を処理する → 既出の結果を使う。"
+              "text": "注目文字を決める → 同じ次数をそろえる → 括弧全体を処理する → 既出の結果を使う。",
+              "emphasis": "strong"
             },
             {
               "type": "text",

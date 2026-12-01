@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n11",
-  "revision": 11,
+  "revision": 12,
   "status": "published",
   "subject": "math-1a",
   "title": "大小関係を保つ変形を選ぶ",
@@ -234,7 +234,16 @@
             },
             {
               "type": "text",
-              "text": " です。操作した後も「右の式−左の式」の符号を調べれば、大小を判断できます。"
+              "text": " です。"
+            },
+            {
+              "type": "text",
+              "text": "操作した後も「右の式−左の式」の符号を調べれば、大小を判断できます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -732,7 +741,16 @@
             },
             {
               "type": "text",
-              "text": " と同じなので、正の数で割れば向きはそのまま、負の数で割れば向きが逆になります。"
+              "text": " と同じなので、"
+            },
+            {
+              "type": "text",
+              "text": "正の数で割れば向きはそのまま、負の数で割れば向きが逆になります",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -966,7 +984,16 @@
             },
             {
               "type": "text",
-              "text": " を求めることです。一つの値だけでなく、条件を満たす範囲全体を残します。まず左辺の定数 "
+              "text": " を求めることです。"
+            },
+            {
+              "type": "text",
+              "text": "一つの値だけでなく、条件を満たす範囲全体を残します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。まず左辺の定数 "
             },
             {
               "type": "math",
@@ -1320,7 +1347,7 @@
         },
         {
           "id": "n11-q07-substitution-before",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1342,7 +1369,9 @@
               "type": "text",
               "text": " へ代入して確かめます。先に左辺の値を計算します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "境界 $x=7/3$ が入るかは、元の $3x-2<5$ へ代入して確かめます。先に左辺の値を計算します。"
         },
         {
           "id": "n11-q07-substitution-interaction-0",
@@ -1662,13 +1691,20 @@
         },
         {
           "id": "n11-08-after",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "係数は負なので、割るときの向きを判断します。"
+              "text": "係数は負なので、割るときの向きを判断します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "係数は負なので、割るときの向きを判断します。"
         },
         {
           "id": "n11-p007-q09-direction-before",
@@ -1798,7 +1834,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "不等号の向きと右辺の符号を別々に確認できました。"
+              "text": "不等号の向きと右辺の符号を別々に確認できました",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1921,7 +1962,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "ここまでの二例を元図で比べます。○は端点を含まず、●は含みます。"
+              "text": "ここまでの二例を元図で比べます。"
+            },
+            {
+              "type": "text",
+              "text": "○は端点を含まず、●は含みます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -2397,7 +2447,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "式を解く過程の同値な条件は等号ではなく、段階ごとの不等式として並べます。"
+              "text": "式を解く過程の同値な条件は"
+            },
+            {
+              "type": "text",
+              "text": "等号ではなく、段階ごとの不等式として並べます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },

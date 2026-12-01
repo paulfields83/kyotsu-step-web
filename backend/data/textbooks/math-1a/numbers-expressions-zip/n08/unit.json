@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n08",
-  "revision": 7,
+  "revision": 8,
   "status": "published",
   "subject": "math-1a",
   "title": "向きと距離を分けて、絶対値を読む",
@@ -56,7 +56,7 @@
         },
         {
           "id": "n08-q01-right-before",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -76,9 +76,20 @@
             },
             {
               "type": "text",
-              "text": " です。右側の座標から左側の座標を引き、距離を求めます。"
+              "text": " です。"
+            },
+            {
+              "type": "text",
+              "text": "右側の座標から左側の座標を引き、距離を求めます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "図の右側にある $2.3$ の点を見ます。原点の座標は $0$ です。右側の座標から左側の座標を引き、距離を求めます。"
         },
         {
           "id": "n08-q01-right-after",
@@ -330,13 +341,22 @@
           "parts": [
             {
               "type": "text",
-              "text": "この記号が表すのは、座標の正負ではなく、原点からの距離です。次に、点の位置に応じてこの距離を式で表します。"
+              "text": "この記号が表すのは、"
+            },
+            {
+              "type": "text",
+              "text": "座標の正負ではなく、原点からの距離です",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。次に、点の位置に応じてこの距離を式で表します。"
             }
           ]
         },
         {
           "id": "n08-r5-q02-distance-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -358,7 +378,9 @@
               "type": "text",
               "text": "と原点の位置を確認します。距離は、右の座標から左の座標を引いて表します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "条件$a\\ge 0$を使い、点$a$と原点の位置を確認します。距離は、右の座標から左の座標を引いて表します。"
         },
         {
           "id": "n08-r5-q02-distance-assembly",
@@ -514,7 +536,7 @@
         },
         {
           "id": "n08-q03-order-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -532,7 +554,9 @@
               "type": "text",
               "text": "と原点の左右関係を確かめます。正のときと同じ距離の求め方を使います。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$a<0$の条件を使い、点$a$と原点の左右関係を確かめます。正のときと同じ距離の求め方を使います。"
         },
         {
           "id": "n08-q03-order-assembly",
@@ -659,7 +683,16 @@
             },
             {
               "type": "text",
-              "text": " という見た目だけで、値まで負と判断しないようにします。"
+              "text": " という見た目だけで、"
+            },
+            {
+              "type": "text",
+              "text": "値まで負と判断しないようにします",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -724,7 +757,7 @@
         },
         {
           "id": "n08-q04-substitute-before",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -752,9 +785,20 @@
             },
             {
               "type": "text",
-              "text": " を入れます。元からある負号と代入する負の数を区別するため、代入する数を括弧で囲みます。"
+              "text": " を入れます。"
+            },
+            {
+              "type": "text",
+              "text": "元からある負号と代入する負の数を区別するため、代入する数を括弧で囲みます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "いまの式 $-a$ の $a$ へ $-5$ を入れます。元からある負号と代入する負の数を区別するため、代入する数を括弧で囲みます。"
         },
         {
           "id": "n08-q04-substitute-interaction-0",
@@ -913,13 +957,20 @@
         },
         {
           "id": "n08-cases-case-conclusion",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "絶対値を外す前に、中の式全体がどちらの条件に当てはまるかを調べます。減号があるという理由だけでは決まりません。"
+              "text": "絶対値を外す前に、中の式全体がどちらの条件に当てはまるかを調べます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。減号があるという理由だけでは決まりません。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "絶対値を外す前に、中の式全体がどちらの条件に当てはまるかを調べます。減号があるという理由だけでは決まりません。"
         },
         {
           "id": "n08-cases-terminal-equation-0",
@@ -982,7 +1033,7 @@
         },
         {
           "id": "n08-q05-square-r5-before-0",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1012,7 +1063,9 @@
               "type": "text",
               "text": " を比べます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "求めたいのは $|\\sqrt5-3|$ を絶対値記号のない式で表すことです。まず中身の符号を決めるため、$\\sqrt5$ と $3$ を比べます。"
         },
         {
           "id": "n08-q05-square-r5-before-1",
@@ -1181,7 +1234,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "二つとも非負です。二乗した値の比較を、元の二つの数の比較へ戻します。"
+              "text": "二つとも非負です",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。二乗した値の比較を、元の二つの数の比較へ戻します。"
             }
           ]
         },
@@ -1270,7 +1328,7 @@
         },
         {
           "id": "n08-r5-q06-operation-before",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1290,9 +1348,20 @@
             },
             {
               "type": "text",
-              "text": " を、この中身と比べられる形に変えます。両辺から同じ数を引く式を作ります。"
+              "text": " を、この中身と比べられる形に変えます。"
+            },
+            {
+              "type": "text",
+              "text": "両辺から同じ数を引く式を作ります",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "元の絶対値の中身は $\\sqrt5-3$ です。先ほど得た $\\sqrt5<3$ を、この中身と比べられる形に変えます。両辺から同じ数を引く式を作ります。"
         },
         {
           "id": "n08-r5-q06-operation-interaction-0",
@@ -1587,13 +1656,24 @@
         },
         {
           "id": "n08-q07-distribute-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "まず、括弧の前の負号を数を掛ける操作で表します。次に分配法則で各項へ掛け、最後に二つの積を計算します。"
+              "text": "まず、括弧の前の負号を数を掛ける操作で表します。"
+            },
+            {
+              "type": "text",
+              "text": "次に分配法則で各項へ掛け、最後に二つの積を計算します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "まず、括弧の前の負号を数を掛ける操作で表します。次に分配法則で各項へ掛け、最後に二つの積を計算します。"
         },
         {
           "id": "n08-q07-distribute-r7-factor",
@@ -1750,7 +1830,7 @@
         },
         {
           "id": "n08-q08-order-r5-before-0",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1788,7 +1868,9 @@
               "type": "text",
               "text": " を比べます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "次は $|3-\\pi|$ を絶対値記号のない式で表します。与えられた $\\pi=3.14159\\ldots$ を使い、まず中身の符号を決めるために $3$ と $\\pi$ を比べます。"
         },
         {
           "id": "n08-q08-order-interaction",
@@ -1905,7 +1987,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "不等号の向きは前の行から保ち、右辺の同じ数の差を計算します。"
+              "text": "不等号の向きは前の行から保ち、右辺の同じ数の差を計算します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -2074,13 +2161,15 @@
         },
         {
           "id": "n08-q09-bracket-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "前の例で使った規則を、今回の中身へ当てはめます。負号を作用させる範囲を指定します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "前の例で使った規則を、今回の中身へ当てはめます。負号を作用させる範囲を指定します。"
         },
         {
           "id": "n08-q09-bracket-r7-scope",
@@ -2232,7 +2321,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "二つの例とも、大小→差の符号→場合の選択→括弧全体の反転という順序で処理しました。"
+              "text": "二つの例とも、"
+            },
+            {
+              "type": "text",
+              "text": "大小→差の符号→場合の選択→括弧全体の反転という順序で処理しました",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -2287,7 +2385,16 @@
             },
             {
               "type": "text",
-              "text": " の点と原点との距離が0という意味です。離れていない二点は同じ位置にあります。"
+              "text": " の点と原点との距離が0という意味です。"
+            },
+            {
+              "type": "text",
+              "text": "離れていない二点は同じ位置にあります",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -2337,7 +2444,7 @@
         },
         {
           "id": "n08-q10-reverse-before",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -2347,7 +2454,9 @@
               "type": "text",
               "text": " なら、点は最初から原点と一致します。このときの距離を求めて、逆向きの関係も確かめます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$a=0$ なら、点は最初から原点と一致します。このときの距離を求めて、逆向きの関係も確かめます。"
         },
         {
           "id": "n08-q10-reverse-interaction-0",
@@ -2492,7 +2601,7 @@
         },
         {
           "id": "n08-q11-positive-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -2518,7 +2627,9 @@
               "type": "text",
               "text": "と比べます。次に、その符号に合う絶対値の規則を使い、最後に計算します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$a>0$の場合に、反対の数$-a$を$0$と比べます。次に、その符号に合う絶対値の規則を使い、最後に計算します。"
         },
         {
           "id": "n08-q11-positive-r7-condition",
@@ -2745,7 +2856,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "正・負・0の三つを確認できました。どの場合にも同じ関係が成り立ちます。"
+              "text": "正・負・0の三つを確認できました",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。どの場合にも同じ関係が成り立ちます。"
             }
           ]
         },
@@ -2862,7 +2978,7 @@
         },
         {
           "id": "n08-q12-nonnegative-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -2880,7 +2996,9 @@
               "type": "text",
               "text": "です。二乗の意味を、同じ数二つの計算で表し、式を完成させます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$a\\ge 0$なので$|a|=a$です。二乗の意味を、同じ数二つの計算で表し、式を完成させます。"
         },
         {
           "id": "n08-q12-nonnegative-r7-square",
@@ -2952,7 +3070,16 @@
             },
             {
               "type": "text",
-              "text": "です。両辺を二乗した式を、同じ数を二つ掛ける形へ直してから計算します。"
+              "text": "です。"
+            },
+            {
+              "type": "text",
+              "text": "両辺を二乗した式を、同じ数を二つ掛ける形へ直してから計算します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },

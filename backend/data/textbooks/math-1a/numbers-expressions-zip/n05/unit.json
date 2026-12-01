@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n05",
-  "revision": 7,
+  "revision": 8,
   "status": "published",
   "subject": "math-1a",
   "title": "展開を逆にたどり、積の形を見つける",
@@ -54,7 +54,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "展開は積を和へ直す操作だった。ここでは和から共通する掛け算を探し、逆向きに積へ戻す。最初に式全体を展開する必要はない。"
+              "text": "展開は積を和へ直す操作だった。ここでは和から共通する掛け算を探し、逆向きに積へ戻す。"
+            },
+            {
+              "type": "text",
+              "text": "最初に式全体を展開する必要はない。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -194,7 +199,7 @@
         },
         {
           "id": "n05-bridge-factor-t-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -208,7 +213,9 @@
               "type": "text",
               "text": "の式のまま共通因数を外へ出す。元へ戻すのはその後にしよう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "先に$T$の式のまま共通因数を外へ出す。元へ戻すのはその後にしよう。"
         },
         {
           "id": "n05-bridge-detail-coefficient-factor-lead",
@@ -224,7 +231,12 @@
             },
             {
               "type": "text",
-              "text": "を外へ出すと、残るのは二項の係数である。足し算の形にそろえ、負号を係数に含めよう。"
+              "text": "を外へ出すと、残るのは二項の係数である。"
+            },
+            {
+              "type": "text",
+              "text": "足し算の形にそろえ、負号を係数に含めよう。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -338,7 +350,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "因数分解が正しいかどうかは逆の展開で確かめられる。四組の積へ戻そう。"
+              "text": "因数分解が正しいかどうかは逆の展開で確かめられる。",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "四組の積へ戻そう。"
             },
             {
               "type": "math",
@@ -514,7 +531,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "引き算の順を反対にすると、式全体にマイナスが掛かる。"
+              "text": "引き算の順を反対にすると、式全体にマイナスが掛かる。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -607,7 +625,7 @@
         },
         {
           "id": "n05-lead-06",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -617,7 +635,9 @@
               "type": "math",
               "latex": "16x^2+24xy+9y^2"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "次の式の両端の項は、それぞれ何の平方でしょうか。$16x^2+24xy+9y^2$"
         },
         {
           "id": "n05-bridge-audit-positive-root-16-lead",
@@ -733,7 +753,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "二つの平方が見つかっても、中央の項が合うまではまだ候補である。"
+              "text": "二つの平方が見つかっても、"
+            },
+            {
+              "type": "text",
+              "text": "中央の項が合うまではまだ候補である。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1055,7 +1080,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "和と積の二条件を同時に満たす必要がある。積から候補を列挙し、符号で絞り、それぞれの和を比べる順にすれば当てずっぽうにならない。"
+              "text": "和と積の二条件を同時に満たす必要がある。",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "積から候補を列挙し、符号で絞り、それぞれの和を比べる順にすれば当てずっぽうにならない。"
             }
           ]
         },
@@ -1424,7 +1454,7 @@
         },
         {
           "id": "n05-bridge-worked-n05-12-before-0-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1446,7 +1476,9 @@
               "type": "text",
               "text": "から二組を作る。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "前の$px$から二組、前の$q$から二組を作る。"
         },
         {
           "id": "n05-bridge-worked-n05-12-before-0-equation-0",
@@ -1614,7 +1646,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "両端の積だけが合っても、中央の係数が不一致なら因数分解にはならない。"
+              "text": "両端の積だけが合っても、"
+            },
+            {
+              "type": "text",
+              "text": "中央の係数が不一致なら因数分解にはならない。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1744,13 +1781,18 @@
           "parts": [
             {
               "type": "text",
-              "text": "たすき掛けでは両端の積が合うだけでは不十分である。一次項を作る交差積を二つずつ計算し、その和が元の一次係数7になる候補を選別する。"
+              "text": "たすき掛けでは両端の積が合うだけでは不十分である。",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "一次項を作る交差積を二つずつ計算し、その和が元の一次係数7になる候補を選別する。"
             }
           ]
         },
         {
           "id": "n05-bridge-cross-a-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1772,7 +1814,9 @@
               "type": "text",
               "text": "。斜めの積だけを先に足そう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "候補$A$は$(2x+1)(2x+3)$。斜めの積だけを先に足そう。"
         },
         {
           "id": "n05-bridge-cross-a-formula",
@@ -2130,7 +2174,7 @@
         },
         {
           "id": "n05-lead-17",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -2148,7 +2192,9 @@
               "type": "math",
               "latex": "rs=-3"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "直前に得た積の条件$rs=−3$から、二数の符号を判定しよう。判断には条件そのものを根拠として使う。$rs=-3$"
         },
         {
           "id": "n05-formula-17",
@@ -2982,7 +3028,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "共通因数を外に出す→括弧内の形を見る→さらに因数分解する、という順序が有効である。"
+              "text": "共通因数を外に出す→括弧内の形を見る→さらに因数分解する、という順序が有効である。",
+              "emphasis": "strong"
             }
           ]
         }

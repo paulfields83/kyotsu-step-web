@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n14",
-  "revision": 11,
+  "revision": 12,
   "status": "published",
   "subject": "math-1a",
   "title": "距離の上限と下限から、残す範囲を決める",
@@ -48,7 +48,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "絶対値の不等式を距離の条件として読む。「より近い」と「少なくともこれだけ遠い」では残す範囲が反対になる。"
+              "text": "絶対値の不等式を距離の条件として読む。"
+            },
+            {
+              "type": "text",
+              "text": "「より近い」と「少なくともこれだけ遠い」では残す範囲が反対になる",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -90,7 +99,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "境界になる位置を先に見つけ、そこからどちら側を残すか判断する。"
+              "text": "境界になる位置を先に見つけ、そこからどちら側を残すか判断する",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -148,13 +162,15 @@
         },
         {
           "id": "n14-w048-q03-region-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "距離が3未満となる領域を、二点の間と外側から選びましょう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "距離が3未満となる領域を、二点の間と外側から選びましょう。"
         },
         {
           "id": "n14-w048-q03-region-formula",
@@ -230,7 +246,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "二重不等式は左右両方の条件を同時に満たす数全体を表す。"
+              "text": "二重不等式は"
+            },
+            {
+              "type": "text",
+              "text": "左右両方の条件を同時に満たす数全体を表す",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -764,7 +789,16 @@
             },
             {
               "type": "text",
-              "text": "。どちらも元の条件を満たすので、両方向が成り立つ。"
+              "text": "。"
+            },
+            {
+              "type": "text",
+              "text": "どちらも元の条件を満たすので、両方向が成り立つ",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             },
             {
               "type": "math",
@@ -938,7 +972,7 @@
         },
         {
           "id": "n14-lead-08",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -948,7 +982,9 @@
               "type": "math",
               "latex": "|X|>a\\quad(a>0)"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "二つの場合のいずれかに入ればよい。左右に離れた範囲の結び方も考えて、絶対値のない条件を選ぼう。$|X|>a\\quad(a>0)$"
         },
         {
           "id": "n14-formula-08",
@@ -966,7 +1002,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "上限なら内側、下限なら外側。等号が付く場合は境界も含める。"
+              "text": "上限なら内側、下限なら外側。"
+            },
+            {
+              "type": "text",
+              "text": "等号が付く場合は境界も含める",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1069,7 +1114,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "絶対値を外した後も不等式は続く。二重不等式なら三辺すべてに同じ操作をし、外側の条件なら二枝をそれぞれ解く。"
+              "text": "絶対値を外した後も不等式は続く。"
+            },
+            {
+              "type": "text",
+              "text": "二重不等式なら三辺すべてに同じ操作をし、外側の条件なら二枝をそれぞれ解く",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1217,7 +1271,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "二重不等式では一部だけ移項すると同値な条件にならない。"
+              "text": "二重不等式では"
+            },
+            {
+              "type": "text",
+              "text": "一部だけ移項すると同値な条件にならない",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1311,7 +1374,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "前の問題で得た二つの条件は「または」で結ばれている。まず左側を一つずつ解こう。"
+              "text": "前の問題で得た"
+            },
+            {
+              "type": "text",
+              "text": "二つの条件は「または」で結ばれている",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。まず左側を一つずつ解こう。"
             },
             {
               "type": "math",
@@ -1427,7 +1499,7 @@
         },
         {
           "id": "n14-lead-12",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1437,7 +1509,9 @@
               "type": "math",
               "latex": "|x+3|\\ge2"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "左右の不等式をそれぞれ解いた。前問の「または」を保って、二つの範囲を合わせた最終解を選ぼう。$|x+3|\\ge2$"
         },
         {
           "id": "n14-formula-12",

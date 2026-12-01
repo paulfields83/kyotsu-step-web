@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n06",
-  "revision": 8,
+  "revision": 9,
   "status": "published",
   "subject": "math-1a",
   "title": "複雑な式を、既に知っている形へ戻す",
@@ -41,7 +41,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "見慣れない式が現れても、新しい公式を増やす必要はない。繰り返す式を一つの文字として扱い、知っている二次式へ戻す。"
+              "text": "見慣れない式が現れても、新しい公式を増やす必要はない。"
+            },
+            {
+              "type": "text",
+              "text": "繰り返す式を一つの文字として扱い、知っている二次式へ戻す。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -241,13 +246,20 @@
         },
         {
           "id": "n06-bridge-x-expand-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "置換後の二つの括弧を四組の積へ開く。最後の−4も残しておこう。"
+              "text": "置換後の二つの括弧を四組の積へ開く。"
+            },
+            {
+              "type": "text",
+              "text": "最後の−4も残しておこう。",
+              "emphasis": "strong"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "置換後の二つの括弧を四組の積へ開く。最後の−4も残しておこう。"
         },
         {
           "id": "n06-bridge-worked-n06-bridge-x-expand-before-0-lead",
@@ -535,7 +547,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "選んだ組が、係数から得た二条件を満たすことを代入で確認する。"
+              "text": "選んだ組が、係数から得た二条件を満たすことを代入で確認する。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -728,7 +741,7 @@
         },
         {
           "id": "n06-lead-05",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -738,7 +751,9 @@
               "type": "math",
               "latex": "x^4-5x^2+4"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "四次式を見て、一文字に置き換えると二次式として扱える部分を探そう。$x^4-5x^2+4$"
         },
         {
           "id": "n06-bridge-worked-n06-05-after-0-lead",
@@ -1004,7 +1019,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "元の文字へ戻す操作では、定数−1は変えない。二番目の因数も同じように戻す。"
+              "text": "元の文字へ戻す操作では、定数−1は変えない。",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "二番目の因数も同じように戻す。"
             }
           ]
         },
@@ -1246,7 +1266,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "置換を戻して終わりとは限らない。残る各因子も確認する。"
+              "text": "置換を戻して終わりとは限らない。残る各因子も確認する。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1675,17 +1696,24 @@
         },
         {
           "id": "n06-lead-11",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "整理した二つの項を見比べ、どの括弧が共通しているかを探そう。残る係数も確かめて、一つの積にまとめよう。"
+              "text": "整理した二つの項を見比べ、どの括弧が共通しているかを探そう。",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "残る係数も確かめて、一つの積にまとめよう。"
             },
             {
               "type": "math",
               "latex": "y(x^2+x-2)+x(x^2+x-2)"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "整理した二つの項を見比べ、どの括弧が共通しているかを探そう。残る係数も確かめて、一つの積にまとめよう。$y(x^2+x-2)+x(x^2+x-2)$"
         },
         {
           "id": "n06-bridge-worked-n06-11-after-0-lead",
@@ -2052,7 +2080,7 @@
         },
         {
           "id": "n06-bridge-worked-n06-13-before-0-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -2062,7 +2090,9 @@
               "type": "text",
               "text": "の一次項を一つに集め、それ以外を定数部分として残す。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$x$の一次項を一つに集め、それ以外を定数部分として残す。"
         },
         {
           "id": "n06-bridge-worked-n06-13-before-0-equation-0",
@@ -2222,7 +2252,12 @@
             },
             {
               "type": "text",
-              "text": "はここで決める整数です。候補を決めるのは、二条件を比べた後です。"
+              "text": "はここで決める整数です。"
+            },
+            {
+              "type": "text",
+              "text": "候補を決めるのは、二条件を比べた後です。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -2986,7 +3021,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "係数が数でも文字式でも、先頭・中央・定数のすべてを逆展開で照合する。"
+              "text": "係数が数でも文字式でも、先頭・中央・定数のすべてを逆展開で照合する。",
+              "emphasis": "strong"
             }
           ]
         }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n10",
-  "revision": 6,
+  "revision": 7,
   "status": "published",
   "subject": "math-1a",
   "title": "平方根の証明と有理化",
@@ -85,7 +85,16 @@
             },
             {
               "type": "text",
-              "text": "になるよう、まず平方を積に戻します。根号の積の公式はまだ使いません。"
+              "text": "になるよう、まず平方を積に戻します。"
+            },
+            {
+              "type": "text",
+              "text": "根号の積の公式はまだ使いません",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -452,7 +461,7 @@
         },
         {
           "id": "n10-02-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -474,7 +483,9 @@
               "type": "text",
               "text": "です。この候補を、正性と平方の値から確かめます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "求めた$t$を候補へ戻すと$5\\sqrt5$です。この候補を、正性と平方の値から確かめます。"
         },
         {
           "id": "n10-02-condition-0",
@@ -705,13 +716,15 @@
         },
         {
           "id": "n10-03-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "平方根の定義で各因子の平方を求めます。平方した値をまず確定し、候補が正であるかは次に別に確かめます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "平方根の定義で各因子の平方を求めます。平方した値をまず確定し、候補が正であるかは次に別に確かめます。"
         },
         {
           "id": "n10-03-condition-0",
@@ -766,7 +779,16 @@
             },
             {
               "type": "text",
-              "text": "です。平方の一致だけでは正負を決められないので候補の符号を調べます。"
+              "text": "です。"
+            },
+            {
+              "type": "text",
+              "text": "平方の一致だけでは正負を決められないので候補の符号を調べます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1014,7 +1036,7 @@
         },
         {
           "id": "n10-q05-denominator-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1044,7 +1066,9 @@
               "type": "text",
               "text": "は正です。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "商を証明する前に、割り算が定義できることを確認します。$a>0,b>0$のうち$b>0$から$\\sqrt{b}$は正です。"
         },
         {
           "id": "n10-q05-denominator-condition-0",
@@ -1094,7 +1118,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "分母が非零なので、商の平方を計算できます。"
+              "text": "分母が非零なので、商の平方を計算できます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1114,7 +1143,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "商を二回掛け、分子と分母をそれぞれ平方へまとめます。未証明の根号の商の公式を根拠にはしません。"
+              "text": "商を二回掛け、分子と分母をそれぞれ平方へまとめます。"
+            },
+            {
+              "type": "text",
+              "text": "未証明の根号の商の公式を根拠にはしません",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1557,7 +1595,7 @@
         },
         {
           "id": "n10-07-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1569,9 +1607,20 @@
             },
             {
               "type": "text",
-              "text": "を簡単にします。根号の外へ出せる平方因子を選びましょう。"
+              "text": "を簡単にします。"
+            },
+            {
+              "type": "text",
+              "text": "根号の外へ出せる平方因子を選びましょう",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "積を一つの根号にまとめた$\\sqrt{48}$を簡単にします。根号の外へ出せる平方因子を選びましょう。"
         },
         {
           "id": "n10-07-condition-0",
@@ -1874,7 +1923,7 @@
         },
         {
           "id": "n10-q09-left-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -1892,7 +1941,9 @@
               "type": "text",
               "text": "といいます。根号内を足して一つにはせず、各項を別々に変形します。まず左の項の平方因子を選びましょう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$\\sqrt{8}+\\sqrt{50}$は、二つの数を足した式です。このような式を和といいます。根号内を足して一つにはせず、各項を別々に変形します。まず左の項の平方因子を選びましょう。"
         },
         {
           "id": "n10-q09-left-condition-0",
@@ -2279,7 +2330,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "根号の中が同じ形なら係数をまとめられました。次は差の平方を展開します。"
+              "text": "根号の中が同じ形なら係数をまとめられました",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。次は差の平方を展開します。"
             }
           ]
         },
@@ -2537,13 +2593,24 @@
         },
         {
           "id": "n10-11-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "公式へ二つの根号を代入し、平方の項を左から求めます。中項の係数と負号を保ち、根号の積だけを次に残します。"
+              "text": "公式へ二つの根号を代入し、平方の項を左から求めます。"
+            },
+            {
+              "type": "text",
+              "text": "中項の係数と負号を保ち、根号の積だけを次に残します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "公式へ二つの根号を代入し、平方の項を左から求めます。中項の係数と負号を保ち、根号の積だけを次に残します。"
         },
         {
           "id": "n10-11-condition-0",
@@ -2930,13 +2997,15 @@
         },
         {
           "id": "n10-q13-identity-ux06-proposal-row-02-intro",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "積の順を入れ替えて同じ大きさと確かめ、交差項の和をまとめます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "積の順を入れ替えて同じ大きさと確かめ、交差項の和をまとめます。"
         },
         {
           "id": "n10-q13-identity-ux06-proposal-row-02",
@@ -3071,7 +3140,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "公式を適用した後の計算も進めます。左の平方、右の平方、その差の順に計算して元の積へ戻します。"
+              "text": "公式を適用した後の計算も進めます。"
+            },
+            {
+              "type": "text",
+              "text": "左の平方、右の平方、その差の順に計算して元の積へ戻します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -3164,7 +3242,7 @@
         },
         {
           "id": "n10-14-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -3190,7 +3268,9 @@
               "type": "text",
               "text": "を使い、元の値を保つ操作を判断します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$1/(2\\sqrt{3})$の分母の根号をなくしたいのですが、分母だけを変えると値が変わります。$c\\ne 0$なら$c/c=1$を使い、元の値を保つ操作を判断します。"
         },
         {
           "id": "n10-14-condition-0",
@@ -3256,7 +3336,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "同じ非零因子を上下に掛けるのは、元の分数へ値"
+              "text": "同じ非零因子を上下に掛ける",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "のは、元の分数へ値"
             },
             {
               "type": "math",
@@ -3615,7 +3700,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "元の分数と等しい値を保ったまま分母の根号をなくすことを、"
+              "text": "元の分数と等しい値を保ったまま分母の根号をなくす",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "ことを、"
             },
             {
               "type": "text",
@@ -3768,13 +3858,24 @@
         },
         {
           "id": "n10-q17-factor-conclusion",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "対応する差が決まりました。掛ける前に非零を確かめます。"
+              "text": "対応する差が決まりました。"
+            },
+            {
+              "type": "text",
+              "text": "掛ける前に非零を確かめます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "対応する差が決まりました。掛ける前に非零を確かめます。"
         },
         {
           "id": "n10-q17-nonzero-basis-n10-q17-factor-result-0",
@@ -4069,13 +4170,15 @@
         },
         {
           "id": "n10-18-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "分母から計算します。和と差の積を平方差へ直し、左右の平方とその差を順に求めます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "分母から計算します。和と差の積を平方差へ直し、左右の平方とその差を順に求めます。"
         },
         {
           "id": "n10-18-condition-0",
@@ -4159,7 +4262,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "分母は確定しました。次は分子の差全体へ分配法則を適用します。"
+              "text": "分母は確定しました。"
+            },
+            {
+              "type": "text",
+              "text": "次は分子の差全体へ分配法則を適用します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -4344,13 +4456,24 @@
         },
         {
           "id": "n10-q20-factor-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "この手順では正の因子を使い、分母の積を有理数にします。選んだ因子が0でないことも確かめましょう。"
+              "text": "この手順では正の因子を使い、分母の積を有理数にします。"
+            },
+            {
+              "type": "text",
+              "text": "選んだ因子が0でないことも確かめましょう",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "この手順では正の因子を使い、分母の積を有理数にします。選んだ因子が0でないことも確かめましょう。"
         },
         {
           "id": "n10-q20-factor-condition-0",
@@ -4871,13 +4994,24 @@
         },
         {
           "id": "n10-q21-expand-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "分子の差の平方を展開します。二つの平方は前段の確定値を使い、中項を符号込みで作りましょう。"
+              "text": "分子の差の平方を展開します。二つの平方は前段の確定値を使い、"
+            },
+            {
+              "type": "text",
+              "text": "中項を符号込みで作りましょう",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "分子の差の平方を展開します。二つの平方は前段の確定値を使い、中項を符号込みで作りましょう。"
         },
         {
           "id": "n10-q21-expand-condition-0",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n04",
-  "revision": 7,
+  "revision": 8,
   "status": "published",
   "subject": "math-1a",
   "title": "展開に現れる同じ形をまとめる",
@@ -68,12 +68,8 @@
         },
         {
           "id": "paragraph-n04-dialogue",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
-            {
-              "type": "text",
-              "text": "花子「"
-            },
             {
               "type": "math",
               "latex": "5x"
@@ -88,9 +84,11 @@
             },
             {
               "type": "text",
-              "text": " を別々に二乗するだけで、全部の掛け算を拾えるかな？」"
+              "text": " を別々に二乗するだけで、全部の掛け算を拾えるかな？"
             }
-          ]
+          ],
+          "speaker": "hanako",
+          "text": "$5x$ と $4y$ を別々に二乗するだけで、全部の掛け算を拾えるかな？"
         },
         {
           "id": "n04-s4-square-plan",
@@ -98,7 +96,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "四つの積を順に求めます。ここでは同類項をまとめず、得られた四項を並べます。"
+              "text": "四つの積を順に求めます。"
+            },
+            {
+              "type": "text",
+              "text": "ここでは同類項をまとめず、得られた四項を並べます。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -461,7 +464,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "交差項を一つだけ数えると中央が半分になってしまう。"
+              "text": "交差項を一つだけ数えると中央が半分になってしまう。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -644,13 +648,15 @@
         },
         {
           "id": "n04-bridge-worked-n04-04-before-1-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "残る二組も別に数える。交換法則を使ってまとめるのは、その後にする。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "残る二組も別に数える。交換法則を使ってまとめるのは、その後にする。"
         },
         {
           "id": "n04-bridge-worked-n04-04-before-1-equation-0",
@@ -954,7 +960,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "中央二項はどちらも負、最後の平方項は正になる。"
+              "text": "中央二項はどちらも負、最後の平方項は正になる。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1156,7 +1163,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "和と差の積は、交差項が相殺されて平方の差になる。"
+              "text": "和と差の積は、"
+            },
+            {
+              "type": "text",
+              "text": "交差項が相殺されて平方の差になる。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1223,19 +1235,26 @@
             },
             {
               "type": "text",
-              "text": "と5です。公式の各位置へ、まとまり全体を括弧ごと代入します。"
+              "text": "と5です。公式の各位置へ、"
+            },
+            {
+              "type": "text",
+              "text": "まとまり全体を括弧ごと代入します。",
+              "emphasis": "strong"
             }
           ]
         },
         {
           "id": "n04-bridge-formula-substitute-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "差の平方の公式へ、二つのまとまりを括弧ごと入れよう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "差の平方の公式へ、二つのまとまりを括弧ごと入れよう。"
         },
         {
           "id": "n04-bridge-formula-substitute-formula",
@@ -1382,7 +1401,7 @@
         },
         {
           "id": "n04-s4-product-problem",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1404,7 +1423,9 @@
               "type": "text",
               "text": "と2を使い、符号だけが反対です。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "今度は$(3x−2)(3x+2)$を展開します。二つの括弧は、同じ$3x$と2を使い、符号だけが反対です。"
         },
         {
           "id": "n04-s4-product-rule-formula",
@@ -1624,7 +1645,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "二次項は最初どうし、定数項は最後どうし、一次項は交差した二組から生まれる。"
+              "text": "二次項は最初どうし、定数項は最後どうし、"
+            },
+            {
+              "type": "text",
+              "text": "一次項は交差した二組から生まれる。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -2613,17 +2639,24 @@
         },
         {
           "id": "n04-lead-17",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "二つの括弧を項の順が揃うように並べる。共通する部分と符号だけが異なる部分を見つけよう。"
+              "text": "二つの括弧を項の順が揃うように並べる。"
+            },
+            {
+              "type": "text",
+              "text": "共通する部分と符号だけが異なる部分を見つけよう。",
+              "emphasis": "strong"
             },
             {
               "type": "math",
               "latex": "(x^2+x+1)(x^2-x+1)"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "二つの括弧を項の順が揃うように並べる。共通する部分と符号だけが異なる部分を見つけよう。$(x^2+x+1)(x^2-x+1)$"
         },
         {
           "id": "n04-bridge-worked-n04-17-after-0-lead",
@@ -3481,7 +3514,8 @@
           "parts": [
             {
               "type": "text",
-              "text": "置換した段階で計算を完結させ、最後に元の文字へ戻す。"
+              "text": "置換した段階で計算を完結させ、最後に元の文字へ戻す。",
+              "emphasis": "strong"
             }
           ]
         },

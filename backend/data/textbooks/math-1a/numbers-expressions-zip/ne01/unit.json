@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-ne01",
-  "revision": 6,
+  "revision": 7,
   "status": "published",
   "subject": "math-1a",
   "title": "3次の展開と因数分解",
@@ -40,7 +40,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "三乗は同じ因子を三つ掛けることを表す。まず二つを先に掛け、既習の平方の公式から計算を始める。"
+              "text": "三乗は同じ因子を三つ掛けることを表す。"
+            },
+            {
+              "type": "text",
+              "text": "まず二つを先に掛け、既習の平方の公式から計算を始める。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -76,13 +81,15 @@
         },
         {
           "id": "ne01-bridge-worked-ne01-01-before-0-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "同じ三因子のうち二つを平方として先に計算する。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "同じ三因子のうち二つを平方として先に計算する。"
         },
         {
           "id": "ne01-bridge-worked-ne01-01-before-0-equation-0",
@@ -148,7 +155,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "前の積で、一次式の各項を二次式のすべての項へ掛ける。六つの積を書いてから同類項をまとめる。"
+              "text": "前の積で、"
+            },
+            {
+              "type": "text",
+              "text": "一次式の各項を二次式のすべての項へ掛ける。",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "六つの積を書いてから同類項をまとめる。"
             }
           ]
         },
@@ -509,7 +525,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "aを掛けた三項とbを掛けた三項を順に書く。まだ同類項をまとめず、中央の係数がどこから生まれるか見える形にする。"
+              "text": "aを掛けた三項とbを掛けた三項を順に書く。"
+            },
+            {
+              "type": "text",
+              "text": "まだ同類項をまとめず、中央の係数がどこから生まれるか見える形にする。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -809,7 +830,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "今作った和の公式でbを−bへ置き換える。奇数乗と偶数乗の符号を分けて判断する。"
+              "text": "今作った和の公式でbを−bへ置き換える。"
+            },
+            {
+              "type": "text",
+              "text": "奇数乗と偶数乗の符号を分けて判断する。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -911,13 +937,15 @@
         },
         {
           "id": "ne01-bridge-odd-sign-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "もう一つ負の因子が掛かると、三乗の符号はどうなるだろう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "もう一つ負の因子が掛かると、三乗の符号はどうなるだろう。"
         },
         {
           "id": "ne01-bridge-detail-odd-coefficient-lead",
@@ -1098,13 +1126,15 @@
         },
         {
           "id": "ne01-bridge-concrete-substitute-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "差の3乗の公式へa=x、b=2を代入する。まだ数の掛け算は残そう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "差の3乗の公式へa=x、b=2を代入する。まだ数の掛け算は残そう。"
         },
         {
           "id": "ne01-bridge-concrete-substitute-formula",
@@ -1188,7 +1218,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "定数項では、2³を計算してから前のマイナスを付ける。"
+              "text": "定数項では、"
+            },
+            {
+              "type": "text",
+              "text": "2³を計算してから前のマイナスを付ける。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1297,7 +1332,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "既知の和の三乗から、余分な中央二項を両辺で引く。"
+              "text": "既知の和の三乗から、"
+            },
+            {
+              "type": "text",
+              "text": "余分な中央二項を両辺で引く。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1313,13 +1353,15 @@
         },
         {
           "id": "ne01-bridge-worked-ne01-08-before-1-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "引く二項をそれぞれ共通因数の積へ戻す。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "引く二項をそれぞれ共通因数の積へ戻す。"
         },
         {
           "id": "ne01-bridge-worked-ne01-08-before-1-equation-0",
@@ -1561,7 +1603,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "次は3乗の差a³−b³を因数分解します。3乗の和a³+b³の因数分解でbを−bへ置き換え、両方の因子に同じ置換を行います。"
+              "text": "次は3乗の差a³−b³を因数分解します。3乗の和a³+b³の因数分解でbを−bへ置き換え、"
+            },
+            {
+              "type": "text",
+              "text": "両方の因子に同じ置換を行います。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1694,7 +1741,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "a³−b³の公式でa=x、b=1とします。二つの因子の両方へ代入し、1を掛ける部分と1の平方を整理します。"
+              "text": "a³−b³の公式でa=x、b=1とします。"
+            },
+            {
+              "type": "text",
+              "text": "二つの因子の両方へ代入し、1を掛ける部分と1の平方を整理します。",
+              "emphasis": "strong"
             }
           ]
         },
@@ -1718,13 +1770,15 @@
         },
         {
           "id": "ne01-bridge-factor-difference-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "まず一問目だけを完成させる。a=x、b=1として差の公式を使おう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "まず一問目だけを完成させる。a=x、b=1として差の公式を使おう。"
         },
         {
           "id": "ne01-bridge-factor-difference-formula",
@@ -1903,13 +1957,15 @@
         },
         {
           "id": "ne01-bridge-factor-sum-substitute-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "二問目はa=2x、b=3y。和の公式に括弧ごと代入しよう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "二問目はa=2x、b=3y。和の公式に括弧ごと代入しよう。"
         },
         {
           "id": "ne01-s5-sum-linear-factor-formula",
@@ -2043,7 +2099,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "三つの結果4x²、6xy、9y²を、公式の二次の因子へ戻します。中央には元の公式のマイナスを残します。"
+              "text": "三つの結果4x²、6xy、9y²を、公式の二次の因子へ戻します。"
+            },
+            {
+              "type": "text",
+              "text": "中央には元の公式のマイナスを残します。",
+              "emphasis": "strong"
             }
           ]
         },

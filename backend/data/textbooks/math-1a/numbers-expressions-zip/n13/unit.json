@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n13",
-  "revision": 5,
+  "revision": 6,
   "status": "published",
   "subject": "math-1a",
   "title": "距離の条件を、二つの位置へ戻す",
@@ -54,7 +54,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "絶対値は数直線上の距離を表す。距離が正であれば原点の左右に同じ距離の点が一つずつある。「または」で二つの位置を表す。"
+              "text": "絶対値は数直線上の距離を表す。"
+            },
+            {
+              "type": "text",
+              "text": "距離が正であれば原点の左右に同じ距離の点が一つずつある",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。「または」で二つの位置を表す。"
             }
           ]
         },
@@ -92,7 +101,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "「または」はどちらか一方を満たせばよい条件で、両方を同時に満たす意味ではない。"
+              "text": "「または」はどちらか一方を満たせばよい条件で、両方を同時に満たす意味ではない",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -141,7 +155,12 @@
             },
             {
               "type": "text",
-              "text": "中身全体を一つの数として扱うため、"
+              "text": "中身全体を一つの数として扱う",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "ため、"
             },
             {
               "type": "math",
@@ -233,13 +252,15 @@
         },
         {
           "id": "n13-lead-04",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "絶対値を外して得た二つの方程式を、それぞれ解きます。両辺に同じ数を加える規則を使い、片方を解いた後も、もう片方の枝を残します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "絶対値を外して得た二つの方程式を、それぞれ解きます。両辺に同じ数を加える規則を使い、片方を解いた後も、もう片方の枝を残します。"
         },
         {
           "id": "n13-w048-q04-positive-lead",
@@ -377,7 +398,7 @@
         },
         {
           "id": "n13-lead-05",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -393,9 +414,20 @@
             },
             {
               "type": "text",
-              "text": " と点 1 の距離。数直線でどちらが右にあるかを先に見て、右の座標から左の座標を引こう。"
+              "text": " と点 1 の距離。"
+            },
+            {
+              "type": "text",
+              "text": "数直線でどちらが右にあるかを先に見て、右の座標から左の座標を引こう",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$|x-1|$ は点 $x$ と点 1 の距離。数直線でどちらが右にあるかを先に見て、右の座標から左の座標を引こう。"
         },
         {
           "id": "n13-wm023-q05-right",
@@ -480,7 +512,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "別の式でも距離の二分岐がそのまま使える。右辺が0や負のときは、距離として可能かどうかを先に確かめる。"
+              "text": "別の式でも距離の二分岐がそのまま使える。"
+            },
+            {
+              "type": "text",
+              "text": "右辺が0や負のときは、距離として可能かどうかを先に確かめる",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -532,13 +573,24 @@
         },
         {
           "id": "n13-lead-07",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "次の確認でも、二つの方程式を別々に解きます。前の例題より説明を減らし、符号を自分で確かめましょう。"
+              "text": "次の確認でも、"
+            },
+            {
+              "type": "text",
+              "text": "二つの方程式を別々に解きます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。前の例題より説明を減らし、符号を自分で確かめましょう。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "次の確認でも、二つの方程式を別々に解きます。前の例題より説明を減らし、符号を自分で確かめましょう。"
         },
         {
           "id": "n13-w048-q07-positive-lead",
@@ -766,19 +818,35 @@
           "parts": [
             {
               "type": "text",
-              "text": "距離が0の場合は一つの位置です。次は負の値を要求した条件を調べます。"
+              "text": "距離が0の場合は一つの位置です",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。次は負の値を要求した条件を調べます。"
             }
           ]
         },
         {
           "id": "n13-w048-q09-negative-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "次に、絶対値が負の数に等しくなる実数があるか判断しましょう。"
+              "text": "次に、"
+            },
+            {
+              "type": "text",
+              "text": "絶対値が負の数に等しくなる実数があるか判断しましょう",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "次に、絶対値が負の数に等しくなる実数があるか判断しましょう。"
         },
         {
           "id": "n13-w048-q09-negative-formula",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-numbers-expressions-n09",
-  "revision": 10,
+  "revision": 11,
   "status": "published",
   "subject": "math-1a",
   "title": "平方根の符号と数直線",
@@ -84,7 +84,16 @@
             },
             {
               "type": "text",
-              "text": "回掛ける手本で確かめます。次に負の候補も同じ方法で調べます。"
+              "text": "回掛ける手本で確かめます。"
+            },
+            {
+              "type": "text",
+              "text": "次に負の候補も同じ方法で調べます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -150,13 +159,24 @@
         },
         {
           "id": "n09-q01-negative-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "正の候補に続いて、負の候補も調べます。平方する対象が括弧のどこまでかに注意しましょう。"
+              "text": "正の候補に続いて、負の候補も調べます。"
+            },
+            {
+              "type": "text",
+              "text": "平方する対象が括弧のどこまでかに注意しましょう",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "正の候補に続いて、負の候補も調べます。平方する対象が括弧のどこまでかに注意しましょう。"
         },
         {
           "id": "n09-q01-negative-condition-0",
@@ -222,7 +242,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "正負の候補が条件に合うことは確かめられました。次は、ほかに解がないことまで示します。"
+              "text": "正負の候補が条件に合うことは確かめられました。次は、"
+            },
+            {
+              "type": "text",
+              "text": "ほかに解がないことまで示します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -533,7 +562,16 @@
             },
             {
               "type": "text",
-              "text": "そのものは、二つをまとめた記号ではなく非負の一つの数です。"
+              "text": "そのものは、"
+            },
+            {
+              "type": "text",
+              "text": "二つをまとめた記号ではなく非負の一つの数です",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -701,7 +739,7 @@
         },
         {
           "id": "n09-q02-root-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -715,7 +753,9 @@
               "type": "text",
               "text": "の平方根のうち、その条件に合う方を選びます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "根号は非負の方を表します。先ほど確かめた$16$の平方根のうち、その条件に合う方を選びます。"
         },
         {
           "id": "n09-q02-root-condition-0",
@@ -900,7 +940,12 @@
           "parts": [
             {
               "type": "text",
-              "text": "負号も含めて同じ数を二回掛けたので、結果は正になりました。根号自体の値と、負号を含む数の平方の値を区別して記録します。"
+              "text": "負号も含めて同じ数を二回掛けた",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "ので、結果は正になりました。根号自体の値と、負号を含む数の平方の値を区別して記録します。"
             }
           ]
         },
@@ -1009,7 +1054,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "この章は実数の範囲。負の数の平方根は実数には存在しない。"
+              "text": "この章は実数の範囲。"
+            },
+            {
+              "type": "text",
+              "text": "負の数の平方根は実数には存在しない",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1138,13 +1192,15 @@
         },
         {
           "id": "n09-q03-inside-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "確定済みの平方を使い、平方根を調べます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "確定済みの平方を使い、平方根を調べます。"
         },
         {
           "id": "n09-q03-inside-condition-0",
@@ -1211,7 +1267,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "内側の値が求まりました。次に、平方がその値で非負になる数を取り、根号の値を決めます。"
+              "text": "内側の値が求まりました。次に、"
+            },
+            {
+              "type": "text",
+              "text": "平方がその値で非負になる数を取り、根号の値を決めます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1434,7 +1499,7 @@
         },
         {
           "id": "n09-q04-negative-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1456,7 +1521,9 @@
               "type": "text",
               "text": "が条件に合うか、符号と平方の両方を調べます。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "次は$a<0$の場合です。根号は非負の値を表すので、符号を反対にした$-a$が条件に合うか、符号と平方の両方を調べます。"
         },
         {
           "id": "n09-q04-negative-condition-0",
@@ -1595,7 +1662,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "符号の場合によって表現が変わりました。条件を外して値だけを並べず、各結果を条件と対にして記録します。"
+              "text": "符号の場合によって表現が変わりました。"
+            },
+            {
+              "type": "text",
+              "text": "条件を外して値だけを並べず、各結果を条件と対にして記録します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -1906,7 +1982,7 @@
         },
         {
           "id": "n09-q06-order-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -1918,9 +1994,20 @@
             },
             {
               "type": "text",
-              "text": "です。二つが非負であることを使い、元の二数の大小へ戻します。"
+              "text": "です。"
+            },
+            {
+              "type": "text",
+              "text": "二つが非負であることを使い、元の二数の大小へ戻します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "平方した値を比べると$4<5$です。二つが非負であることを使い、元の二数の大小へ戻します。"
         },
         {
           "id": "n09-q06-order-condition-0",
@@ -3340,13 +3427,20 @@
         },
         {
           "id": "n09-09-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "計算済みの平方の大小を、元の正の数の大小へ戻します。"
+              "text": "計算済みの平方の大小を、元の正の数の大小へ戻します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "計算済みの平方の大小を、元の正の数の大小へ戻します。"
         },
         {
           "id": "n09-09-condition-0",
@@ -3600,13 +3694,22 @@
           "parts": [
             {
               "type": "text",
-              "text": "整数部分は、いま導いた区間の左端になる整数です。負の数でも桁を切り取るだけでよいか、次に元の小数で確かめます。"
+              "text": "整数部分は、いま導いた区間の左端になる整数です。"
+            },
+            {
+              "type": "text",
+              "text": "負の数でも桁を切り取るだけでよいか、次に元の小数で確かめます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
         {
           "id": "n09-parts-target-conclusion",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -3620,7 +3723,9 @@
               "type": "text",
               "text": "を調べ、定義を満たすかを判断します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "まず候補$-2$を調べ、定義を満たすかを判断します。"
         },
         {
           "id": "n09-q10-reject-truncation-basis-n09-parts-target-result-0",
@@ -4009,7 +4114,7 @@
         },
         {
           "id": "n09-11-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -4017,9 +4122,20 @@
             },
             {
               "type": "text",
-              "text": "と残りが求まりました。足して元の数へ戻ることと、残りが指定範囲内であることを確認します。"
+              "text": "と残りが求まりました。"
+            },
+            {
+              "type": "text",
+              "text": "足して元の数へ戻ることと、残りが指定範囲内であることを確認します",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "整数部分と残りが求まりました。足して元の数へ戻ることと、残りが指定範囲内であることを確認します。"
         },
         {
           "id": "n09-11-condition-0",
@@ -4191,7 +4307,7 @@
         },
         {
           "id": "n09-q12-lower-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "math",
@@ -4207,7 +4323,16 @@
             },
             {
               "type": "text",
-              "text": "の整数部分を求めるため、まず正の根号を隣接整数で挟みます。左の候補"
+              "text": "の整数部分を求めるため、"
+            },
+            {
+              "type": "text",
+              "text": "まず正の根号を隣接整数で挟みます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。左の候補"
             },
             {
               "type": "math",
@@ -4217,7 +4342,9 @@
               "type": "text",
               "text": "を先に平方します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "$\\sqrt{10}$と$-\\sqrt{10}$の整数部分を求めるため、まず正の根号を隣接整数で挟みます。左の候補$3$を先に平方します。"
         },
         {
           "id": "n09-q12-lower-condition-0",
@@ -4539,13 +4666,15 @@
         },
         {
           "id": "n09-q13-reverse-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
               "text": "確定した比較の各辺を−1倍し、−√10の範囲を表します。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "確定した比較の各辺を−1倍し、−√10の範囲を表します。"
         },
         {
           "id": "n09-q13-reverse-condition-0",
@@ -4626,7 +4755,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "今の並びは大きい順です。小さい順に読むには右端から左端へ順序を入れ替えます。大小関係そのものを変える操作ではありません。"
+              "text": "今の並びは大きい順です。"
+            },
+            {
+              "type": "text",
+              "text": "小さい順に読むには右端から左端へ順序を入れ替えます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。大小関係そのものを変える操作ではありません。"
             }
           ]
         },
@@ -4760,7 +4898,16 @@
             },
             {
               "type": "text",
-              "text": "と比べます。左端の整数を選びます。"
+              "text": "と比べます。"
+            },
+            {
+              "type": "text",
+              "text": "左端の整数を選びます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
@@ -5013,7 +5160,7 @@
         },
         {
           "id": "n09-q14-negative-integer-lead",
-          "type": "paragraph",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
@@ -5025,9 +5172,20 @@
             },
             {
               "type": "text",
-              "text": "の左端を選び、正の整数部分に負号を付けるだけではないことを確かめます。"
+              "text": "の左端を選び、"
+            },
+            {
+              "type": "text",
+              "text": "正の整数部分に負号を付けるだけではないことを確かめます",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
-          ]
+          ],
+          "speaker": "teacher",
+          "text": "負の数でも同じ定義を使います。$-4<-\\sqrt{10}<-3$の左端を選び、正の整数部分に負号を付けるだけではないことを確かめます。"
         },
         {
           "id": "n09-q14-negative-integer-condition-0",
