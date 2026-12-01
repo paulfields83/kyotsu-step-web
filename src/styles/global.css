@@ -362,6 +362,28 @@ a { color: inherit; }
   line-height: 1.85;
   overflow-wrap: anywhere;
 }
+.reading-emphasis {
+  color: var(--color-text);
+  font-weight: 750;
+}
+.reading-dialogue--numbers {
+  position: relative;
+  width: calc(100% - .65rem);
+  margin-inline-start: .65rem;
+  border-radius: 12px 12px 12px 3px;
+}
+.reading-dialogue--numbers::before {
+  content: '';
+  position: absolute;
+  top: 1rem;
+  inset-inline-start: -.4rem;
+  width: .7rem;
+  height: .7rem;
+  background: #f3f6fa;
+  border-inline-start: 1px solid #dde6f0;
+  border-bottom: 1px solid #dde6f0;
+  transform: rotate(45deg);
+}
 @media (max-width: 560px) {
   .reading-dialogue { padding: .65rem .75rem; border-radius: 10px; }
   .reading-dialogue__text { line-height: 1.8; }

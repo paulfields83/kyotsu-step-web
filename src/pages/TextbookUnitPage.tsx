@@ -241,20 +241,24 @@ function renderPart(
   blockId?: string,
   unitId?: string,
 ): ReactNode {
-  if (part.type === 'text') return <KeyConceptText value={part.text} scope={scope} blockId={blockId} unitId={unitId} />
+  if (part.type === 'text') {
+    const content = <KeyConceptText value={part.text} scope={scope} blockId={blockId} unitId={unitId} />
+    return part.emphasis === 'strong' ? <strong className="reading-emphasis">{content}</strong> : content
+  }
   if (part.type === 'term') {
     const reviewed = isReviewedConceptTerm(part.text, scope, blockId, unitId)
     return <strong className={reviewed ? 'reading-term key-concept-emphasis key-concept-emphasis--concept' : 'reading-term'}>{part.text}</strong>
   }
   if (part.type === 'math') {
+    const emphasize = (latex: string) => part.emphasis === 'strong' ? `\\boldsymbol{${latex}}` : latex
     const holeIds = part.holeIds ?? []
-    if (!holeIds.length) return <ReadableMath latex={part.latex} />
+    if (!holeIds.length) return <ReadableMath latex={emphasize(part.latex)} />
     const latexWithAnswers = fillResolvedMathHoles(part.latex, holeIds, progress?.answers)
     const pendingId = holeIds.find((itemId) => !progress?.answers[itemId]?.resolved)
     if (!pendingId) {
       return (
         <span className="reading-math-answered" data-testid={`textbook-math-filled-${holeIds[0]}`}>
-          <ReadableMath latex={latexWithAnswers} />
+          <ReadableMath latex={emphasize(latexWithAnswers)} />
         </span>
       )
     }
@@ -266,7 +270,7 @@ function renderPart(
         onClick={() => onOpen(pendingId)}
         aria-label={text('式の空欄を解答する', '回答公式中的空格')}
       >
-        <InlineMath math={latexWithAnswers} />
+        <InlineMath math={emphasize(latexWithAnswers)} />
         <span className="reading-math-blank-button__hint">{text('選択', '选择')}</span>
       </button>
     )
@@ -476,10 +480,15 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     if (block.type === 'dialogue') {
       const speaker = block.speaker === 'teacher' ? '先生' : block.speaker === 'hanako' ? '花子' : '太郎'
       return (
-        <div className="reading-dialogue" key={block.id} data-testid={`textbook-dialogue-${block.id}`}>
+        <div className={`reading-dialogue${numbersZip ? ' reading-dialogue--numbers' : ''}`} key={block.id}
+          data-speaker={block.speaker} data-testid={`textbook-dialogue-${block.id}`}>
           <span className="reading-dialogue__speaker">{speaker}</span>
           <p className="reading-dialogue__text">
-            <KeyConceptText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} />
+            {block.parts
+              ? block.parts.map((part, index) => (
+                <span key={index}>{renderPart(part, section, progress, setActiveItemId, text, emphasisScope, block.id, unit.unitId)}</span>
+              ))
+              : <KeyConceptText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} />}
           </p>
         </div>
       )
