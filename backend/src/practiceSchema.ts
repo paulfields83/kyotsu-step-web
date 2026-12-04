@@ -7,6 +7,7 @@ export const PracticeContentBlockSchema = z.discriminatedUnion('type', [
   z.object({ id: IdSchema, type: z.literal('text'), text: z.string().min(1) }),
   z.object({ id: IdSchema, type: z.literal('latex'), latex: z.string().min(1), display: z.enum(['inline', 'block']).default('block') }),
   z.object({ id: IdSchema, type: z.literal('image'), assetId: IdSchema, alt: z.string().min(1), caption: z.string().optional() }),
+  z.object({ id: IdSchema, type: z.literal('table'), columns: z.array(z.string()).min(1), rows: z.array(z.array(z.string())).min(1), caption: z.string().optional() }),
 ])
 
 export const PracticeCatalogSchema = z.object({
@@ -41,6 +42,7 @@ const PracticeBlankSchema = z.object({
   stepId: IdSchema,
   prompt: z.string().min(1),
   answerType: z.literal('single-choice'),
+  formulaTemplate: z.string().min(1).optional(),
   options: z.array(PracticeOptionSchema).min(2),
   hints: z.array(z.string().min(1)).min(1).optional(),
   correctOptionIds: z.array(IdSchema).min(1),
@@ -88,6 +90,7 @@ export const PracticeQuestionSchema = z.object({
     substituteCorrectAnswer: z.literal(true),
     lockFutureSteps: z.literal(true),
     solutionStyle: z.literal('continuous').optional(),
+    retryUntilCorrect: z.literal(true).optional(),
   }),
 })
 

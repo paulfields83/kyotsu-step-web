@@ -303,8 +303,17 @@ const server = createServer(async (request, response) => {
       if (selected.some((id) => !validIds.has(id))) {
         return sendJson(request, response, 400, { error: 'unknown practice option' })
       }
-      // The ZIP practice flow checks each blank only once. Keep the chosen
-      // wrong answer, disclose the correct option, and unlock the next step.
+      // New chapter revisions opt into reversible attempts. No key, final
+      // explanation, or completion artifact is returned for a wrong choice.
+      if (!correct && loaded.question.interaction.retryUntilCorrect) {
+        return sendJson(request, response, 200, {
+          correct: false,
+          resolved: false,
+          selectedOptionIds: selected,
+          ...(selectedWrongReason ? { wrongReason: selectedWrongReason } : {}),
+        })
+      }
+      // Existing unflagged questions retain their previous one-attempt flow.
       const orderedBlankIds = loaded.question.solutionSteps.flatMap((step) => step.blankIds)
       const isFinalBlank = orderedBlankIds[orderedBlankIds.length - 1] === blank.id
       return sendJson(request, response, 200, {
