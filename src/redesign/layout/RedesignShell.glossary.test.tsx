@@ -1,11 +1,13 @@
 // @vitest-environment jsdom
-import { fireEvent, render, screen, within } from '@testing-library/react'
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { InlineMath } from 'react-katex'
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { RedesignShell } from './RedesignShell'
 
 describe('standalone study terminology reference', () => {
+  afterEach(cleanup)
+
   beforeEach(() => {
     vi.stubGlobal('scrollTo', vi.fn())
   })

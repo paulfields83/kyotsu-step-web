@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import type { PublicTextbookUnit } from '../domain/textbookPublic'
 import { textbookRepository } from '../repositories/textbookRepository'
 import { useAppStore } from '../stores/useAppStore'
@@ -14,6 +14,8 @@ vi.mock('../repositories/textbookRepository', () => ({
     submitAnswer: vi.fn(),
   },
 }))
+
+afterEach(cleanup)
 
 const unit: PublicTextbookUnit = {
   schemaVersion: '1.0',

@@ -52,6 +52,7 @@ export type PublicPracticeBlank = {
   stepId: string
   prompt: string
   answerType: 'single-choice'
+  formulaTemplate?: string
   options: PublicPracticeOption[]
   hints?: string[]
 }
@@ -81,6 +82,7 @@ export type PublicPracticeQuestion = PracticeQuestionSummary & {
     substituteCorrectAnswer: true
     lockFutureSteps: true
     solutionStyle?: 'continuous'
+    retryUntilCorrect?: true
   }
 }
 

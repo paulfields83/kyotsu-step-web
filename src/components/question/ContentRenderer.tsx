@@ -41,7 +41,7 @@ export function ContentRenderer({ blocks, assets = [], mathInText = false }: {
         return (
           <figure key={block.id} className="question-table-wrap">
             {block.caption && <figcaption>{block.caption}</figcaption>}
-            <div className="table-scroll"><table><thead><tr>{block.columns.map((column) => <th scope="col" key={column}>{column}</th>)}</tr></thead><tbody>{block.rows.map((row, rowIndex) => <tr key={`${block.id}-${rowIndex}`}>{row.map((cell, cellIndex) => <td key={`${block.id}-${rowIndex}-${cellIndex}`}>{cell}</td>)}</tr>)}</tbody></table></div>
+            <div className="table-scroll"><table><thead><tr>{block.columns.map((column) => <th scope="col" key={column}>{mathInText ? <MathText value={column} /> : column}</th>)}</tr></thead><tbody>{block.rows.map((row, rowIndex) => <tr key={`${block.id}-${rowIndex}`}>{row.map((cell, cellIndex) => <td key={`${block.id}-${rowIndex}-${cellIndex}`}>{mathInText ? <MathText value={cell} /> : cell}</td>)}</tr>)}</tbody></table></div>
           </figure>
         )
       })}

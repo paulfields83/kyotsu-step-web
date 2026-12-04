@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import type { PublicPracticeQuestion } from '../domain/practice'
 import { practiceRepository } from '../repositories/practiceRepository'
 import { PracticeSessionPage } from './PracticeSessionPage'
@@ -12,6 +12,8 @@ vi.mock('../repositories/practiceRepository', () => ({
     submitAnswer: vi.fn(),
   },
 }))
+
+afterEach(cleanup)
 
 const question: PublicPracticeQuestion = {
   schemaVersion: '1.0',
@@ -143,4 +145,37 @@ describe('practice auto-expanded current choice', () => {
     expect(screen.getByTestId('practice-explanation-blank-1').textContent).toContain('正答の考え方')
   })
 
+})
+
+it('for opted-in geometry, retries in place and resumes only correct answers until reset', async () => {
+  window.localStorage.clear()
+  vi.mocked(practiceRepository.getQuestion).mockResolvedValue({
+    ...question, majorUnit: 'geometry-measurement', revision: 7,
+    interaction: { ...question.interaction, retryUntilCorrect: true },
+  })
+  vi.mocked(practiceRepository.submitAnswer).mockImplementation(async (_id, _blank, ids) =>
+    ids.includes('option-2')
+      ? { correct: false, resolved: false, selectedOptionIds: ids, wrongReason: '角の基準を確認しよう。' }
+      : { correct: true, resolved: true, selectedOptionIds: ids, correctOptionIds: ids })
+  const open = () => render(
+    <MemoryRouter initialEntries={['/practice/session/practice-auto-open']}>
+      <Routes><Route path="/practice/session/:questionId" element={<PracticeSessionPage />} /></Routes>
+    </MemoryRouter>,
+  )
+  const view = open()
+  const first = await screen.findByRole('group', { name: '第一の空欄【①】' })
+  fireEvent.click(within(first).getByText('第一不正解'))
+  expect(await screen.findByText('角の基準を確認しよう。')).toBeTruthy()
+  expect(screen.queryByTestId('practice-inline-correct-blank-1')).toBeNull()
+  expect(screen.queryByRole('group', { name: '第二の空欄【②】' })).toBeNull()
+  fireEvent.click(within(first).getByText('第一正解'))
+  await screen.findByRole('group', { name: '第二の空欄【②】' })
+  view.unmount()
+  open()
+  await screen.findByRole('group', { name: '第二の空欄【②】' })
+  expect(screen.getByTestId('practice-blank-resolved-blank-1').textContent).toContain('第一正解')
+  fireEvent.click(screen.getByRole('button', { name: /この問題を最初から|重做本题/ }))
+  await screen.findByRole('group', { name: '第一の空欄【①】' })
+  expect(screen.queryByRole('group', { name: '第二の空欄【②】' })).toBeNull()
+  expect(window.localStorage.getItem('kyotsu-geometry-guided-practice:practice-auto-open:r7')).toBeNull()
 })

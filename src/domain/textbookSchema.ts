@@ -51,7 +51,7 @@ export const TextbookReadingBlockSchema = z.discriminatedUnion('type', [
   z.object({ id: IdSchema, type: z.literal('dialogue'), speaker: z.enum(['hanako', 'taro', 'teacher']), text: z.string().min(1), parts: z.array(TextbookReadingPartSchema).min(1).optional() }),
   z.object({ id: IdSchema, type: z.literal('paragraph'), parts: z.array(TextbookReadingPartSchema).min(1), hideAfter: z.array(IdSchema).min(1).optional() }),
   z.object({ id: IdSchema, type: z.literal('formula'), parts: z.array(TextbookReadingPartSchema).min(1), hideAfter: z.array(IdSchema).min(1).optional(), equationNumber: z.string().min(1).optional() }),
-  z.object({ id: IdSchema, type: z.literal('figure'), figureId: IdSchema }),
+  z.object({ id: IdSchema, type: z.literal('figure'), figureId: IdSchema, hideAfter: z.array(IdSchema).min(1).optional() }),
   z.object({ id: IdSchema, type: z.literal('reference-table'), figureIds: z.array(IdSchema).length(2) }),
   z.object({ id: IdSchema, type: z.literal('math-table'), caption: z.string(), headers: z.array(z.string()).min(1), rows: z.array(z.array(z.string()).min(1)).min(1) }),
   z.object({ id: IdSchema, type: z.literal('note'), text: z.string().min(1) }),

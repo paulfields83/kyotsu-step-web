@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ContentRenderer } from '../components/question/ContentRenderer'
 import { MathText } from '../components/learning/MathText'
+import { fillResolvedMathHoles } from '../domain/textbookFormulaFill'
 import { TrigonometryReferenceTable } from '../components/learning/TrigonometryReferenceTable'
 import { ProgressBar } from '../components/ui/Primitives'
 import type { PracticeAnswerResult, PublicPracticeBlank, PublicPracticeQuestion } from '../domain/practice'
@@ -11,6 +12,30 @@ import { useI18n } from '../i18n/runtime'
 
 type BlankState = PracticeAnswerResult & {
   selectedLabel: string
+}
+
+function reviewedPracticeProgressKey(question: PublicPracticeQuestion) {
+  return 'kyotsu-geometry-guided-practice:' + question.questionId + ':r' + question.revision
+}
+
+function readReviewedPracticeProgress(question: PublicPracticeQuestion | undefined): Record<string, BlankState> {
+  if (!question?.interaction.retryUntilCorrect) return {}
+  try {
+    const value: unknown = JSON.parse(window.localStorage.getItem(reviewedPracticeProgressKey(question)) ?? '{}')
+    if (!value || typeof value !== 'object' || Array.isArray(value)) return {}
+    const saved = value as Record<string, BlankState | undefined>
+    const valid: Record<string, BlankState> = {}
+    for (const id of question.solutionSteps.flatMap((step) => step.blankIds)) {
+      const state = saved[id]
+      const blank = question.blanks.find((candidate) => candidate.id === id)
+      if (!state || state.correct !== true || state.resolved !== true || !Array.isArray(state.selectedOptionIds)) break
+      if (state.selectedOptionIds.length !== 1 || !blank?.options.some((option) => option.id === state.selectedOptionIds[0] && option.label === state.selectedLabel)) break
+      valid[id] = state
+    }
+    return valid
+  } catch {
+    return {}
+  }
 }
 
 const circledMarkers = ['①','②','③','④','⑤','⑥','⑦','⑧','⑨','⑩','⑪','⑫','⑬','⑭','⑮','⑯','⑰','⑱','⑲','⑳']
@@ -78,6 +103,13 @@ function PracticeBlankLine({
   return (
     <div className={`practice-blank-block${!answer?.resolved ? ' practice-blank-block--active' : ''}`}>
       <div className="practice-blank-line">
+        {blank.formulaTemplate && (
+          <div data-testid={`practice-formula-${blank.id}`}>
+            <MathText value={'$' + fillResolvedMathHoles(blank.formulaTemplate, [blank.id], answer?.resolved && answer.correct
+              ? { [blank.id]: { resolved: true, value: answer.selectedLabel.replace(/^\$|\$$/g, '') } }
+              : undefined) + '$'} />
+          </div>
+        )}
         {parts.map((part, index) => {
           const marker = markerValue(part)
           if (!marker) return <span key={`${blank.id}-text-${index}`}><MathText value={part} /></span>
@@ -206,6 +238,11 @@ function PracticeBlankLine({
               )}
             </div>
           )}
+          {answer && !answer.resolved && !answer.correct && (
+            <p className="practice-inline-error" role="status">
+              <MathText value={answer.wrongReason ?? text('もう一度考えてみよう。', '再试一次。')} />
+            </p>
+          )}
           {submitError && <div className="practice-inline-error" role="alert"><p>{submitError}</p></div>}
         </div>
       )}
@@ -215,6 +252,10 @@ function PracticeBlankLine({
 
 export function PracticeSessionPage() {
   const { questionId = '' } = useParams()
+  return <PracticeSession key={questionId} questionId={questionId} />
+}
+
+function PracticeSession({ questionId }: { questionId: string }) {
   const { text } = useI18n()
   const [question, setQuestion] = useState<PublicPracticeQuestion | undefined>()
   const [loading, setLoading] = useState(true)
@@ -223,15 +264,19 @@ export function PracticeSessionPage() {
   const [busyBlankId, setBusyBlankId] = useState<string | null>(null)
 
   useEffect(() => {
+    let current = true
     setLoading(true)
     setLoadError(false)
+    setBusyBlankId(null)
     practiceRepository.getQuestion(questionId)
       .then((value) => {
+        if (!current) return
         setQuestion(value)
-        setAnswers({})
+        setAnswers(readReviewedPracticeProgress(value))
       })
-      .catch(() => setLoadError(true))
-      .finally(() => setLoading(false))
+      .catch(() => { if (current) setLoadError(true) })
+      .finally(() => { if (current) setLoading(false) })
+    return () => { current = false }
   }, [questionId])
 
   const blankById = useMemo(() => new Map(question?.blanks.map((blank) => [blank.id, blank]) ?? []), [question])
@@ -272,8 +317,21 @@ export function PracticeSessionPage() {
   )
 
   const handleAnswered = (blankId: string, state: BlankState) => {
-    setAnswers((current) => ({ ...current, [blankId]: state }))
+    const next = { ...answers, [blankId]: state }
+    setAnswers(next)
+    if (question.interaction.retryUntilCorrect && state.resolved && state.correct) {
+      try {
+        window.localStorage.setItem(reviewedPracticeProgressKey(question), JSON.stringify(
+          Object.fromEntries(Object.entries(next).filter(([, answer]) => answer.resolved && answer.correct)),
+        ))
+      } catch { /* Keep current-session answers available when storage is disabled. */ }
+    }
     setBusyBlankId(null)
+  }
+
+  const restartReviewedPractice = () => {
+    try { window.localStorage.removeItem(reviewedPracticeProgressKey(question)) } catch { /* Session reset still works. */ }
+    setAnswers({})
   }
   const assets = [...(question.assets ?? []), ...completionAssets]
   const tableImages = question.referenceTable?.flatMap((id) => {
@@ -301,6 +359,11 @@ export function PracticeSessionPage() {
       </header>
 
       <ProgressBar label={text('空欄の進み具合', '填空进度')} value={completedCount} max={orderedBlankIds.length} />
+      {question.interaction.retryUntilCorrect && completedCount > 0 && (
+        <button type="button" className="v2-secondary-action" disabled={busyBlankId !== null} onClick={restartReviewedPractice}>
+          {text('この問題を最初から', '重做本题')}
+        </button>
+      )}
 
       <article className="question-paper">
         <ContentRenderer blocks={question.stem} assets={assets} mathInText={hasGuidedMath} />
