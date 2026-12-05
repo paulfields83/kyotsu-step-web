@@ -3801,11 +3801,16 @@
     },
     "gm-r07-q6-q6-bracketing-pair": {
       "validator": "exact",
-      "answer": "11^\\circ$ と $12^\\circ",
+      "answer": "$11^\\circ$ と $12^\\circ$",
       "wrongReasons": {
         "10^\\circ$ と $11^\\circ": "10° と 11° の正接は、どちらも 0.2000 より小さい値です。片方は 0.2000 より大きい行を探しましょう。",
-        "12^\\circ$ と $13^\\circ": "12° と 13° の正接は、どちらも 0.2000 より大きい値です。片方は 0.2000 より小さい行を探しましょう。"
-      }
+        "12^\\circ$ と $13^\\circ": "12° と 13° の正接は、どちらも 0.2000 より大きい値です。片方は 0.2000 より小さい行を探しましょう。",
+        "$10^\\circ$ と $11^\\circ$": "10° と 11° の正接は、どちらも 0.2000 より小さい値です。片方は 0.2000 より大きい行を探しましょう。",
+        "$12^\\circ$ と $13^\\circ$": "12° と 13° の正接は、どちらも 0.2000 より大きい値です。片方は 0.2000 より小さい行を探しましょう。"
+      },
+      "acceptedAnswers": [
+        "11^\\circ$ と $12^\\circ"
+      ]
     },
     "gm-r07-q6-q6-nearest-angle": {
       "validator": "exact",
@@ -6363,6 +6368,24 @@
       "wrongReasons": {
         "\\dfrac{\\sqrt2}{2}": "分母は 2 だけではありません。√2⋅√2 の結果もかけよう。",
         "\\dfrac{1}{4}": "分母は 4 になります。分子には、前の式で得た √2 が残ります。"
+      }
+    },
+    "trig-acute-cable-4-followup-sine": {
+      "validator": "exact",
+      "answer": "c\\sin A",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "c\\cos A": "余弦を使うと底辺が求まります。高さは角 $A$ の対辺です。",
+        "\\dfrac{\\sin A}{c}": "分母を消すので、両辺に $c$ をかけます。"
+      }
+    },
+    "trig-acute-cable-4-followup-tangent": {
+      "validator": "exact",
+      "answer": "b\\tan A",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "b\\sin A": "分かっているのは底辺です。対辺と底辺を結ぶ三角比を見直しましょう。",
+        "\\dfrac{\\tan A}{b}": "分母を消すので、両辺に $b$ をかけます。"
       }
     }
   }
