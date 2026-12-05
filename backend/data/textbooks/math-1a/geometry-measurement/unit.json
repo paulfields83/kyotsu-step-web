@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometry-measurement",
-  "revision": 9,
+  "revision": 10,
   "status": "published",
   "subject": "math-1a",
   "title": "数学I 図形と計量（改订版2）",
@@ -50002,7 +50002,7 @@
           ]
         },
         {
-          "id": "c17-b-5-t03-derive-blank",
+          "id": "c17-b-5-t03-blank",
           "type": "formula",
           "parts": [
             {
@@ -50012,30 +50012,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-5-t03-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t03-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "\\sin B="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-5-t03-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t03-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "\\sin B="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -50059,7 +50047,7 @@
           ]
         },
         {
-          "id": "c17-b-5-t04-derive-blank",
+          "id": "c17-b-5-t04-blank",
           "type": "formula",
           "parts": [
             {
@@ -50069,30 +50057,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-5-t04-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t04-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "b="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-5-t04-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t04-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "b="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -50362,7 +50338,7 @@
           ]
         },
         {
-          "id": "c17-b-5-t10-derive-blank",
+          "id": "c17-b-5-t10-blank",
           "type": "formula",
           "parts": [
             {
@@ -50372,30 +50348,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-5-t10-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t10-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "S="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-5-t10-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t10-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "S="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -50423,7 +50387,7 @@
           ]
         },
         {
-          "id": "c17-b-5-t11-derive-blank",
+          "id": "c17-b-5-t11-blank",
           "type": "formula",
           "parts": [
             {
@@ -50433,16 +50397,10 @@
             {
               "type": "choice",
               "itemId": "c17-b-5-t11-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t11-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "S="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -50461,7 +50419,7 @@
           ]
         },
         {
-          "id": "c17-b-5-t12-derive-blank",
+          "id": "c17-b-5-t12-blank",
           "type": "formula",
           "parts": [
             {
@@ -50471,30 +50429,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-5-t12-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t12-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "r="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-5-t12-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t12-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "r="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -50513,7 +50459,7 @@
           ]
         },
         {
-          "id": "c17-b-5-t13-rationalize-blank",
+          "id": "c17-b-5-t13-blank",
           "type": "formula",
           "parts": [
             {
@@ -50523,30 +50469,14 @@
             {
               "type": "choice",
               "itemId": "c17-b-5-t13-rationalize"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-t13-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "r="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-5-t13"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-5-result",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "r=4-\\sqrt5"
             }
           ]
         },
@@ -50666,7 +50596,7 @@
           ]
         },
         {
-          "id": "c17-b-6-t02-derive-blank",
+          "id": "c17-b-6-t02-blank",
           "type": "formula",
           "parts": [
             {
@@ -50676,30 +50606,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-6-t02-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t02-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "AC^2="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-6-t02-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t02-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "AC^2="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -50760,7 +50678,7 @@
           ]
         },
         {
-          "id": "c17-b-6-t04-derive-blank",
+          "id": "c17-b-6-t04-blank",
           "type": "formula",
           "parts": [
             {
@@ -50770,30 +50688,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-6-t04-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t04-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "AC^2="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-6-t04-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t04-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "AC^2="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -50868,7 +50774,7 @@
           ]
         },
         {
-          "id": "c17-b-6-t06-substitution",
+          "id": "c17-b-6-t06-blank",
           "type": "formula",
           "parts": [
             {
@@ -50878,34 +50784,10 @@
             {
               "type": "choice",
               "itemId": "c17-b-6-t06-sub-cos"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t06-simplify",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "負の数を引くと、正の数を足す式になります。"
             },
             {
               "type": "math",
-              "latex": "AC^2"
-            },
-            {
-              "type": "text",
-              "text": " を求めましょう。"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t06-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "AC^2="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -50982,7 +50864,7 @@
           ]
         },
         {
-          "id": "c17-b-6-t08-derive-blank",
+          "id": "c17-b-6-t08-blank",
           "type": "formula",
           "parts": [
             {
@@ -50992,30 +50874,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-6-t08-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t08-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "\\sin\\theta="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-6-t08-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t08-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "\\sin\\theta="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51042,7 +50912,7 @@
           ]
         },
         {
-          "id": "c17-b-6-t09-derive-blank",
+          "id": "c17-b-6-t09-blank",
           "type": "formula",
           "parts": [
             {
@@ -51052,30 +50922,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-6-t09-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t09-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "R="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-6-t09-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t09-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "R="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51161,36 +51019,24 @@
           ]
         },
         {
-          "id": "c17-b-6-t11-area-sum",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "S=S_{ABC}+S_{ADC}"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-t11-substitute-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "S="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t11-substitute"
-            }
-          ]
-        },
-        {
           "id": "c17-b-6-t11-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S="
+              "latex": "S=S_{ABC}+S_{ADC}"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t11-substitute"
+            },
+            {
+              "type": "math",
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51209,20 +51055,6 @@
           ]
         },
         {
-          "id": "c17-b-6-t12-substitute-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "S="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t12-substitute"
-            }
-          ]
-        },
-        {
           "id": "c17-b-6-t12-blank",
           "type": "formula",
           "parts": [
@@ -51232,17 +51064,15 @@
             },
             {
               "type": "choice",
-              "itemId": "c17-b-6-t12"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-6-result",
-          "type": "formula",
-          "parts": [
+              "itemId": "c17-b-6-t12-substitute"
+            },
             {
               "type": "math",
-              "latex": "S=36"
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t12"
             }
           ]
         },
@@ -51357,7 +51187,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t02-derive-blank",
+          "id": "c17-b-7-t02-blank",
           "type": "formula",
           "parts": [
             {
@@ -51367,16 +51197,10 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t02-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t02-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "OB="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51403,7 +51227,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t03-derive-blank",
+          "id": "c17-b-7-t03-blank",
           "type": "formula",
           "parts": [
             {
@@ -51413,16 +51237,10 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t03-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t03-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "OC="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51496,7 +51314,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t05-substitution",
+          "id": "c17-b-7-t05-simplify-blank",
           "type": "formula",
           "parts": [
             {
@@ -51506,16 +51324,10 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t05-sub-cos-term"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t05-simplify-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "100="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51641,7 +51453,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t07-substitute-blank",
+          "id": "c17-b-7-t07-blank",
           "type": "formula",
           "parts": [
             {
@@ -51651,16 +51463,10 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t07-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t07-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "OB="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51688,7 +51494,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t08-derive-blank",
+          "id": "c17-b-7-t08-blank",
           "type": "formula",
           "parts": [
             {
@@ -51698,30 +51504,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t08-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t08-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "S_{OBC}="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-7-t08-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t08-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "S_{OBC}="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51790,7 +51584,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t09-derive-blank",
+          "id": "c17-b-7-t09-blank",
           "type": "formula",
           "parts": [
             {
@@ -51800,30 +51594,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t09-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t09-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "AB="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-7-t09-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t09-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "AB="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51851,7 +51633,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t10-substitute-blank",
+          "id": "c17-b-7-t10-blank",
           "type": "formula",
           "parts": [
             {
@@ -51861,16 +51643,10 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t10-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t10-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "AC="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -51970,7 +51746,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t11-evaluate-blank",
+          "id": "c17-b-7-t11-blank",
           "type": "formula",
           "parts": [
             {
@@ -51980,16 +51756,10 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t11-evaluate"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t11-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "\\cos\\theta="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -52017,7 +51787,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t12-derive-blank",
+          "id": "c17-b-7-t12-blank",
           "type": "formula",
           "parts": [
             {
@@ -52027,30 +51797,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t12-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t12-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "\\sin\\theta="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-7-t12-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t12-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "\\sin\\theta="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -52069,7 +51827,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t13-derive-blank",
+          "id": "c17-b-7-t13-blank",
           "type": "formula",
           "parts": [
             {
@@ -52079,30 +51837,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t13-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t13-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "S_{ABC}="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-7-t13-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t13-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "S_{ABC}="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -52172,7 +51918,7 @@
           ]
         },
         {
-          "id": "c17-b-7-t14-derive-blank",
+          "id": "c17-b-7-t14-blank",
           "type": "formula",
           "parts": [
             {
@@ -52182,30 +51928,18 @@
             {
               "type": "choice",
               "itemId": "c17-b-7-t14-derive"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t14-substitute-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "V="
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "c17-b-7-t14-substitute"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-t14-blank",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "V="
+              "latex": "="
             },
             {
               "type": "choice",
@@ -52274,20 +52008,6 @@
           ]
         },
         {
-          "id": "c17-b-7-t16-derive-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "h="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-7-t16-derive"
-            }
-          ]
-        },
-        {
           "id": "c17-b-7-t16-blank",
           "type": "formula",
           "parts": [
@@ -52297,17 +52017,15 @@
             },
             {
               "type": "choice",
-              "itemId": "c17-b-7-t16"
-            }
-          ]
-        },
-        {
-          "id": "c17-b-7-result",
-          "type": "formula",
-          "parts": [
+              "itemId": "c17-b-7-t16-derive"
+            },
             {
               "type": "math",
-              "latex": "h=2\\sqrt{15}"
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t16"
             }
           ]
         },
@@ -52577,8 +52295,8 @@
         },
         {
           "id": "c17-b-6-t06",
-          "label": "三角形 ABC 側の式に戻り、負の余弦を代入する。AC² を求めよう。",
-          "prompt": "三角形 ABC 側の式に戻り、負の余弦を代入する。AC² を求めよう。",
+          "label": "AC² を計算する",
+          "prompt": "負の数を引くと、正の数を足す式になります。$AC^2$ を求めましょう。",
           "answerType": "formula",
           "choices": [
             "65",
