@@ -1,3 +1,4 @@
+import { removeGeometryIntroductions } from '../domain/geometryMeasurementReading'
 import type { PublicTextbookUnit, TextbookAnswerResult } from '../domain/textbookPublic'
 
 export interface TextbookRepository {
@@ -31,14 +32,15 @@ class ApiTextbookRepository implements TextbookRepository {
   private readonly baseUrl = apiBaseUrl()
 
   async listPublished() {
-    const response = await fetch(`${this.baseUrl}/api/textbooks`)
-    return readJson<PublicTextbookUnit[]>(response)
+    const response = await fetch(`${this.baseUrl}/api/textbooks?include=numbers-expressions-zip`)
+    const units = await readJson<PublicTextbookUnit[]>(response)
+    return units.map(removeGeometryIntroductions)
   }
 
   async getById(unitId: string) {
     const response = await fetch(`${this.baseUrl}/api/textbooks/${encodeURIComponent(unitId)}`)
     if (response.status === 404) return undefined
-    return readJson<PublicTextbookUnit>(response)
+    return removeGeometryIntroductions(await readJson<PublicTextbookUnit>(response))
   }
 
   async submitAnswer(unitId: string, itemId: string, value: string) {
