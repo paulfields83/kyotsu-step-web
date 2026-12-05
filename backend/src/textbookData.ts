@@ -8,6 +8,7 @@ import { applyMathLearningFigures } from './mathLearningFigures'
 import { loadRevisedNumbersExpressions } from './revisedNumbersExpressions'
 import {revisedPhysicsTextbooks} from './zipPhysics/importRevisedPhysics'
 import { assertTextbookContract, type TextbookContractReport } from './textbookContract'
+import { deliverGeometryMeasurementTextbook } from './geometryMeasurementDelivery'
 
 export type LoadedTextbookUnit = {
   unit: TextbookUnit
@@ -135,7 +136,7 @@ function loadJsonTextbooks(): LoadedTextbookUnit[] {
     const answerBook = TextbookAnswerBookSchema.parse(JSON.parse(readFileSync(answerPath, 'utf8')))
     if (answerBook.unitId !== unit.unitId) throw new Error(`answer unitId mismatch: ${unit.unitId}`)
     const corrected = applyContentCorrections(unit, answerBook)
-    return { unit: applyMathLearningFigures(corrected.unit), answerBook: corrected.answerBook, dataDir }
+    return { unit: deliverGeometryMeasurementTextbook(applyMathLearningFigures(corrected.unit)), answerBook: corrected.answerBook, dataDir }
   })
 }
 

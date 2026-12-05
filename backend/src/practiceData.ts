@@ -3,6 +3,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { gunzipSync } from 'node:zlib'
 import { zipPracticeCatalog, zipPracticeQuestions } from './zipPracticeImport'
+import { deliverGeometryMeasurementPractice } from './geometryMeasurementDelivery'
 import {
   PracticeCatalogSchema,
   PracticeQuestionSetSchema,
@@ -110,8 +111,9 @@ function loadPracticeUnits(): LoadedPracticeUnit[] {
       )
     }
 
-    validateHierarchy(catalog, questions)
-    return { catalog, questions, dataDir }
+    const delivered = questions.map(deliverGeometryMeasurementPractice)
+    validateHierarchy(catalog, delivered)
+    return { catalog, questions: delivered, dataDir }
   })
 }
 
