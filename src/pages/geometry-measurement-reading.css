@@ -12,3 +12,8 @@
   color: var(--v2-muted, var(--color-muted));
   font-size: .8rem;
 }
+
+.textbook-reading-flow--measurement .geometry-followup-title {
+  margin-block-start: 1.75rem;
+  box-shadow: 0 -1px var(--color-border);
+}

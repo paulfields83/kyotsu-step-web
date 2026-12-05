@@ -139,6 +139,8 @@ function ReadableMath({ latex }: { latex: string }) {
 }
 
 function GuidedChoiceValue({ value }: { value: string }) {
+  const savedAnglePair = value.match(/^(\d+\^\\circ)\$ と \$(\d+\^\\circ)$/u)
+  if (savedAnglePair) return <><ReadableMath latex={savedAnglePair[1]} /> と <ReadableMath latex={savedAnglePair[2]} /></>
   if (value.includes('$') || value.includes('\\(')) return <MathText value={value} />
   const setList = splitTopLevelSetList(value)
   if (setList.length) return <span className="reading-math-set-list">
@@ -228,7 +230,7 @@ function renderActiveChoice(
       aria-label={showLabel ? `${item.label} ${action}` : action}
     >
       {showLabel && <span>{item.label}</span>}
-      <strong>{value || action}</strong>
+      <strong>{value ? <GuidedChoiceValue value={value} /> : action}</strong>
     </button>
   )
 }
@@ -402,7 +404,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
               </button>
               {hintCount > 0 && (
                 <ol className="reading-hint-steps">
-                  {item.hints?.slice(0, hintCount).map((hint, index) => <li key={index}>{revisedPhysics ? <PhysicsInlineText value={hint}/> : numbersZip ? <MathText value={hint} /> : hint}</li>)}
+                  {item.hints?.slice(0, hintCount).map((hint, index) => <li key={index}>{revisedPhysics ? <PhysicsInlineText value={hint}/> : numbersZip || isGeometryMeasurement ? <MathText value={hint} /> : hint}</li>)}
                 </ol>
               )}
             </div>
@@ -540,7 +542,9 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
 
     if (block.type === 'heading') {
       const methodHeading = isGeometryMeasurement && block.id.startsWith('trig-l-trig-') && block.id.endsWith('-topic')
-      return <h4 className={methodHeading ? 'reading-subheading geometry-method-title' : 'reading-subheading'} key={block.id}>{block.text}</h4>
+      const followupHeading = isGeometryMeasurement && block.id === 'trig-acute-cable-4-followup-heading'
+      const headingClass = methodHeading ? ' geometry-method-title' : followupHeading ? ' geometry-followup-title' : ''
+      return <h4 className={'reading-subheading' + headingClass} key={block.id}>{block.text}</h4>
     }
 
     if (block.type === 'note') return <aside className="reading-note" key={block.id}>{revisedPhysics ? <PhysicsInlineText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} /> : <KeyConceptText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} />}</aside>
@@ -570,9 +574,15 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       return <TrigonometryReferenceTable key={block.id} images={images} />
     }
 
+    const renderGeometryTableHeader = (header: string) => {
+      if (!isGeometryMeasurement) return header
+      const latex = textbookMathLatex(header)
+      return latex ? <ReadableMath latex={latex} /> : <MathText value={header} />
+    }
+
     if (block.type === 'math-table') return <div className="numbers-zip-math-table" key={block.id}>
       <table><caption>{block.caption}</caption><thead><tr>{block.headers.map((header, index) =>
-        <th key={index} scope="col">{header}</th>)}</tr></thead><tbody>{block.rows.map((row, index) =>
+        <th key={index} scope="col">{renderGeometryTableHeader(header)}</th>)}</tr></thead><tbody>{block.rows.map((row, index) =>
         <tr key={index}>{row.map((cell, column) => <td key={column}><ReadableMath latex={cell} /></td>)}</tr>)}</tbody></table>
     </div>
 
@@ -607,9 +617,12 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       (lastPart?.type === 'math' && lastPart.latex.startsWith('='))
     const delayedParts = firstUnansweredPart >= 0 && hasResultSuffix
       ? guidedDerivations.get(block.id) ?? 0 : 0
+    const keepSentenceEnding = isGeometryMeasurement && block.type === 'paragraph'
+      && block.parts.length === answerParts.length + 1 && lastPart?.type === 'text'
+      && /^\s*(?:です|の行です|を使おう|で割ろう|となる|と同じ角です|に当たる|と分解できる)?。$/u.test(lastPart.text)
     const visibleParts = numbersZip
       ? block.parts.slice(0, Math.max(answerParts.length, block.parts.length - delayedParts))
-      : answerParts
+      : keepSentenceEnding ? block.parts : answerParts
     const linkedAnswerId = blockItemIds(block)[0]
     const renderVisiblePart = (part: TextbookReadingPart, index: number): ReactNode => {
       if (numbersZip && firstUnansweredPart >= 0 && index > firstUnansweredPart) {
