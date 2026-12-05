@@ -31,6 +31,24 @@ const sineCosineRepeatedHeadings = new Set([
   'c4-20-figure-heading',
 ])
 
+const sineCosineProblemTitles = new Map([
+  ['q18', '外接円の半径と角を求める'],
+  ['q19', '正弦定理で辺と角を求める'],
+  ['q21', '三辺から余弦定理で角を求める'],
+  ['q22', '三辺から角の種類を判定する'],
+  ['q24', '正弦定理と余弦定理で三角形を解く'],
+  ['s3e01', '垂線と正弦定理を組み合わせる'],
+  ['s3e02', '余弦定理で余弦と中線を求める'],
+])
+
+function sineCosineSubproblem(topicId: string | undefined) {
+  const match = topicId?.match(/^trig-l-trig-(\w+)-(\d+)-topic$/u)
+  if (!match) return undefined
+  const [, problemId, part] = match
+  const title = sineCosineProblemTitles.get(problemId)
+  return title ? { problemId, part: Number(part), title } : undefined
+}
+
 function conciseTextbookTitle(unit: PublicTextbookUnit) {
   return unit.subject === 'math-1a'
     ? unit.title.replace(/^数学[ⅠⅡⅢIVXIA・\s]+\s*/u, '')
@@ -566,18 +584,6 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       if (isSineCosine) {
         if (sineCosineRepeatedHeadings.has(block.id)) return null
         if (!methodHeading) return <h5 className="geometry-reasoning-heading" key={block.id}>{block.text}</h5>
-
-        const subproblem = /^trig-l-trig-(q|s3e)(\d+)-(0[2-9])-topic$/u.exec(block.id)
-        if (subproblem) {
-          const [, kind, number, part] = subproblem
-          const label = kind === 'q' ? `問${Number(number)}` : `節末 ${Number(number)}`
-          return (
-            <h4 className="geometry-subproblem-heading" key={block.id}>
-              <span>{label}({Number(part)})</span>
-              {block.text}
-            </h4>
-          )
-        }
       }
       const headingClass = methodHeading ? ' geometry-method-title' : followupHeading ? ' geometry-followup-title' : ''
       return <h4 className={'reading-subheading' + headingClass} key={block.id}>{block.text}</h4>
@@ -911,7 +917,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     ? displayedGroups
     : displayedGroups.slice(0, firstPendingGeometryGroup + 1)
 
-  const readingContent = visibleGroups.map((group) => {
+  const readingContent = visibleGroups.map((group, visibleIndex) => {
     const readingBlocks = isGeometryMeasurement ? geometryReadingBlocks(group) : group
     // Keep each original problem's steps gated by its own answers.
     const unansweredBlock = unit.subject === 'math-1a'
@@ -927,6 +933,12 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     const groupItemIds = readingGroupItemIds(group)
     const completed = groupItemIds.length > 0 && groupItemIds.every((itemId) => progress?.answers[itemId]?.resolved)
     const topic = group[0]
+    const opening = visibleGroup[0]
+    const subproblem = isSineCosine && opening.type === 'heading' && opening.id === topic?.id
+      ? sineCosineSubproblem(topic.id)
+      : undefined
+    const continuesProblem = subproblem !== undefined
+      && sineCosineSubproblem(visibleGroups[visibleIndex - 1]?.[0]?.id)?.problemId === subproblem.problemId
     if (!isGeometryMeasurement && selectedKnowledge && topic?.type === 'topic' && topic.role === 'application') {
       const applicationId = expandedApplication?.knowledgeId === selectedKnowledge.id
         ? expandedApplication.topicId
@@ -951,8 +963,17 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       )
     }
     return (
-      <section className={`reading-subsection${!knowledgeGroups && group[0]?.type === 'topic' ? ' reading-topic-card' : ''}`} data-testid={`reading-subsection-${groupIndex}`} key={group[0]?.id ?? groupIndex}>
-        {isGeometryExtension ? renderExtensionSequence(visibleGroup) : renderExampleSequence(visibleGroup)}
+      <section className={`reading-subsection${!knowledgeGroups && topic?.type === 'topic' ? ' reading-topic-card' : ''}${continuesProblem ? ' geometry-subproblem-continuation' : ''}`} data-testid={`reading-subsection-${groupIndex}`} key={topic?.id ?? groupIndex}>
+        {subproblem && opening.type === 'heading' && (
+          <>
+            {!continuesProblem && <h4 className="reading-subheading geometry-method-title">{subproblem.title}</h4>}
+            <h5 className="geometry-subproblem-heading">
+              <span>({subproblem.part})</span>
+              {opening.text !== subproblem.title && opening.text}
+            </h5>
+          </>
+        )}
+        {isGeometryExtension ? renderExtensionSequence(visibleGroup) : renderExampleSequence(subproblem ? visibleGroup.slice(1) : visibleGroup)}
         {isGeometryMeasurement && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
           <p className="geometry-source-note" key={note.id}>{note.text}</p>
         ))}

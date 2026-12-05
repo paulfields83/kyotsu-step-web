@@ -37,7 +37,13 @@
 
 .textbook-reading-flow--sine-cosine .geometry-subproblem-heading span {
   color: var(--color-primary);
-  font-size: .9em;
+  white-space: nowrap;
+}
+
+.textbook-reading-flow--sine-cosine .reading-subsection + .geometry-subproblem-continuation {
+  margin-block-start: .85rem;
+  padding-block-start: .85rem;
+  border-color: var(--v2-line, var(--color-line));
 }
 
 .textbook-reading-flow--geometry-extension .reading-subsection {
