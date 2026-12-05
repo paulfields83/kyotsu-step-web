@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometry-measurement",
-  "revision": 8,
+  "revision": 9,
   "status": "published",
   "subject": "math-1a",
   "title": "数学I 図形と計量（改订版2）",
@@ -49940,7 +49940,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "正弦定理の式を "
+              "text": "正弦定理から "
             },
             {
               "type": "math",
@@ -49948,7 +49948,7 @@
             },
             {
               "type": "text",
-              "text": " について解きます。辺の長さと外接円の直径を代入し、分母を有理化しましょう。"
+              "text": " を求めます。式を変形して、分子と分母にそれぞれ値を入れましょう。"
             }
           ]
         },
@@ -49958,7 +49958,23 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin A=\\frac{a}{2R}=\\frac{5}{5\\sqrt5}="
+              "latex": "\\sin A="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t02-derive"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t02-substitute"
+            },
+            {
+              "type": "math",
+              "latex": "="
             },
             {
               "type": "choice",
@@ -49986,12 +50002,40 @@
           ]
         },
         {
+          "id": "c17-b-5-t03-derive-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin B="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t03-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-5-t03-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin B="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t03-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-5-t03-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin B=\\sqrt{1-\\cos^2 B}=\\sqrt{1-\\left(\\frac35\\right)^2}="
+              "latex": "\\sin B="
             },
             {
               "type": "choice",
@@ -50015,12 +50059,40 @@
           ]
         },
         {
+          "id": "c17-b-5-t04-derive-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "b="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t04-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-5-t04-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "b="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t04-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-5-t04-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "b=2R\\sin B=5\\sqrt5\\cdot\\frac45="
+              "latex": "b="
             },
             {
               "type": "choice",
@@ -50290,12 +50362,30 @@
           ]
         },
         {
-          "id": "c17-b-5-t10-relation",
+          "id": "c17-b-5-t10-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S=\\frac12ac\\sin B"
+              "latex": "S="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t10-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-5-t10-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t10-substitute"
             }
           ]
         },
@@ -50305,7 +50395,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "S=\\frac12\\cdot5\\cdot11\\cdot\\frac45="
+              "latex": "S="
             },
             {
               "type": "choice",
@@ -50333,12 +50423,16 @@
           ]
         },
         {
-          "id": "c17-b-5-t11-area-sum",
+          "id": "c17-b-5-t11-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S=\\frac12ar+\\frac12br+\\frac12cr"
+              "latex": "S="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t11-derive"
             }
           ]
         },
@@ -50367,12 +50461,30 @@
           ]
         },
         {
-          "id": "c17-b-5-t12-relation",
+          "id": "c17-b-5-t12-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "r=\\frac{2S}{a+b+c}"
+              "latex": "r="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t12-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-5-t12-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "r="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t12-substitute"
             }
           ]
         },
@@ -50382,7 +50494,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "r=\\frac{2\\cdot22}{5+4\\sqrt5+11}="
+              "latex": "r="
             },
             {
               "type": "choice",
@@ -50396,15 +50508,21 @@
           "parts": [
             {
               "type": "text",
-              "text": "分子と分母に "
-            },
+              "text": "分母の根号をなくすために、分母の共役を使います。"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-5-t13-rationalize-blank",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "4-\\sqrt5"
+              "latex": "r=\\frac{11}{4+\\sqrt5}\\times"
             },
             {
-              "type": "text",
-              "text": " を掛けます。分母を計算して約分しましょう。"
+              "type": "choice",
+              "itemId": "c17-b-5-t13-rationalize"
             }
           ]
         },
@@ -50414,7 +50532,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "r=\\frac{11}{4+\\sqrt5}\\cdot\\frac{4-\\sqrt5}{4-\\sqrt5}="
+              "latex": "r="
             },
             {
               "type": "choice",
@@ -50548,12 +50666,30 @@
           ]
         },
         {
-          "id": "c17-b-6-t02-relation",
+          "id": "c17-b-6-t02-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2=AB^2+BC^2-2AB\\cdot BC\\cos\\theta"
+              "latex": "AC^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t02-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t02-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t02-substitute"
             }
           ]
         },
@@ -50563,7 +50699,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2=4^2+5^2-2\\cdot4\\cdot5\\cos\\theta="
+              "latex": "AC^2="
             },
             {
               "type": "choice",
@@ -50624,12 +50760,30 @@
           ]
         },
         {
-          "id": "c17-b-6-t04-relation",
+          "id": "c17-b-6-t04-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2=CD^2+DA^2-2CD\\cdot DA\\cos\\angle ADC"
+              "latex": "AC^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t04-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t04-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t04-substitute"
             }
           ]
         },
@@ -50639,7 +50793,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2=7^2+10^2+2\\cdot7\\cdot10\\cos\\theta="
+              "latex": "AC^2="
             },
             {
               "type": "choice",
@@ -50668,12 +50822,16 @@
           ]
         },
         {
-          "id": "c17-b-6-t05-rearrange",
+          "id": "c17-b-6-t05-rearrange-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "180\\cos\\theta=41-149"
+              "latex": "180\\cos\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t05-rearrange"
             }
           ]
         },
@@ -50824,12 +50982,40 @@
           ]
         },
         {
+          "id": "c17-b-6-t08-derive-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t08-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t08-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t08-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t08-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin\\theta=\\sqrt{1-\\cos^2\\theta}=\\sqrt{1-\\left(-\\frac35\\right)^2}="
+              "latex": "\\sin\\theta="
             },
             {
               "type": "choice",
@@ -50856,12 +51042,40 @@
           ]
         },
         {
+          "id": "c17-b-6-t09-derive-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "R="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t09-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t09-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "R="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t09-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t09-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "R=\\frac{AC}{2\\sin\\theta}=\\frac{\\sqrt{65}}{2\\cdot\\frac45}="
+              "latex": "R="
             },
             {
               "type": "choice",
@@ -50957,12 +51171,16 @@
           ]
         },
         {
-          "id": "c17-b-6-t11-substitution",
+          "id": "c17-b-6-t11-substitute-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S=\\left(\\frac12\\cdot4\\cdot5+\\frac12\\cdot7\\cdot10\\right)\\sin\\theta"
+              "latex": "S="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t11-substitute"
             }
           ]
         },
@@ -50991,12 +51209,26 @@
           ]
         },
         {
+          "id": "c17-b-6-t12-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t12-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t12-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S=45\\sin\\theta=45\\cdot\\frac45="
+              "latex": "S="
             },
             {
               "type": "choice",
@@ -51125,12 +51357,26 @@
           ]
         },
         {
+          "id": "c17-b-7-t02-derive-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OB="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t02-derive"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t02-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "OB=\\frac{x}{\\tan60^\\circ}="
+              "latex": "OB="
             },
             {
               "type": "choice",
@@ -51157,12 +51403,26 @@
           ]
         },
         {
+          "id": "c17-b-7-t03-derive-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OC="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t03-derive"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t03-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "OC=\\frac{x}{\\tan45^\\circ}="
+              "latex": "OC="
             },
             {
               "type": "choice",
@@ -51222,6 +51482,20 @@
           ]
         },
         {
+          "id": "c17-b-7-t05-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OB^2+OC^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t05-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t05-substitution",
           "type": "formula",
           "parts": [
@@ -51236,12 +51510,16 @@
           ]
         },
         {
-          "id": "c17-b-7-t05-calculation",
+          "id": "c17-b-7-t05-simplify-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "100=\\frac{x^2}{3}+x^2-x^2"
+              "latex": "100="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t05-simplify"
             }
           ]
         },
@@ -51251,7 +51529,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "右辺で打ち消し合う二つの項を消し、両辺を 3 倍しましょう。"
+              "text": "右辺の同類項をまとめて、"
+            },
+            {
+              "type": "math",
+              "latex": "x^2"
+            },
+            {
+              "type": "text",
+              "text": " を求める式にしましょう。"
             }
           ]
         },
@@ -51355,12 +51641,26 @@
           ]
         },
         {
+          "id": "c17-b-7-t07-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OB="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t07-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t07-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "OB=\\frac{x}{\\sqrt3}=\\frac{10\\sqrt3}{\\sqrt3}="
+              "latex": "OB="
             },
             {
               "type": "choice",
@@ -51388,12 +51688,30 @@
           ]
         },
         {
-          "id": "c17-b-7-t08-relation",
+          "id": "c17-b-7-t08-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S_{OBC}=\\frac12OB\\cdot OC\\sin30^\\circ"
+              "latex": "S_{OBC}="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t08-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t08-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{OBC}="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t08-substitute"
             }
           ]
         },
@@ -51403,7 +51721,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "S_{OBC}=\\frac12\\cdot10\\cdot10\\sqrt3\\cdot\\frac12="
+              "latex": "S_{OBC}="
             },
             {
               "type": "choice",
@@ -51472,12 +51790,40 @@
           ]
         },
         {
+          "id": "c17-b-7-t09-derive-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t09-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t09-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t09-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t09-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AB=\\frac{OB}{\\cos60^\\circ}=\\frac{10}{\\frac12}="
+              "latex": "AB="
             },
             {
               "type": "choice",
@@ -51505,12 +51851,26 @@
           ]
         },
         {
+          "id": "c17-b-7-t10-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t10-substitute"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t10-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AC=\\sqrt2\\cdot OA=\\sqrt2\\cdot10\\sqrt3="
+              "latex": "AC="
             },
             {
               "type": "choice",
@@ -51538,12 +51898,16 @@
           ]
         },
         {
-          "id": "c17-b-7-t11-relation",
+          "id": "c17-b-7-t11-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\cos\\theta=\\frac{AB^2+AC^2-BC^2}{2AB\\cdot AC}"
+              "latex": "\\cos\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t11-derive"
             }
           ]
         },
@@ -51601,7 +51965,21 @@
           "parts": [
             {
               "type": "text",
-              "text": "分子と分母を計算したら、約分して分母を有理化しましょう。"
+              "text": "それぞれ代入した分子と分母を計算し、分数にまとめましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t11-evaluate-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\cos\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t11-evaluate"
             }
           ]
         },
@@ -51611,7 +51989,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\cos\\theta=\\frac{900}{400\\sqrt6}="
+              "latex": "\\cos\\theta="
             },
             {
               "type": "choice",
@@ -51639,12 +52017,30 @@
           ]
         },
         {
-          "id": "c17-b-7-t12-relation",
+          "id": "c17-b-7-t12-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin\\theta=\\sqrt{1-\\cos^2\\theta}"
+              "latex": "\\sin\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t12-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t12-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t12-substitute"
             }
           ]
         },
@@ -51654,7 +52050,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin\\theta=\\sqrt{1-\\left(\\frac{3\\sqrt6}{8}\\right)^2}="
+              "latex": "\\sin\\theta="
             },
             {
               "type": "choice",
@@ -51673,12 +52069,30 @@
           ]
         },
         {
-          "id": "c17-b-7-t13-relation",
+          "id": "c17-b-7-t13-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S_{ABC}=\\frac12AB\\cdot AC\\sin\\theta"
+              "latex": "S_{ABC}="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t13-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t13-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{ABC}="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t13-substitute"
             }
           ]
         },
@@ -51688,7 +52102,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "S_{ABC}=\\frac12\\cdot20\\cdot10\\sqrt6\\cdot\\frac{\\sqrt{10}}8="
+              "latex": "S_{ABC}="
             },
             {
               "type": "choice",
@@ -51758,12 +52172,30 @@
           ]
         },
         {
-          "id": "c17-b-7-t14-relation",
+          "id": "c17-b-7-t14-derive-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "V=\\frac13 S_{OBC}\\cdot OA"
+              "latex": "V="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t14-derive"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t14-substitute-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "V="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t14-substitute"
             }
           ]
         },
@@ -51773,7 +52205,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "V=\\frac13\\cdot25\\sqrt3\\cdot10\\sqrt3="
+              "latex": "V="
             },
             {
               "type": "choice",
@@ -51842,12 +52274,26 @@
           ]
         },
         {
+          "id": "c17-b-7-t16-derive-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "h="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t16-derive"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t16-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "h=\\frac{3\\cdot250}{25\\sqrt{15}}=\\frac{30}{\\sqrt{15}}="
+              "latex": "h="
             },
             {
               "type": "choice",
@@ -52544,6 +52990,510 @@
             "2\\cdot20\\cdot10\\sqrt6",
             "20\\cdot10\\sqrt6",
             "2\\cdot20\\cdot10"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t02-derive",
+          "label": "正弦定理を変形する",
+          "prompt": "a を sin A で割ると 2R になります。sin A について解いた式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{a}{2R}",
+            "\\frac{2R}{a}",
+            "\\frac{a}{R}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t02-substitute",
+          "label": "辺の長さと直径を代入する",
+          "prompt": "分子に辺 a の長さ、分母に外接円の直径 2R を入れましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{5}{5\\sqrt5}",
+            "\\frac{5\\sqrt5}{5}",
+            "\\frac{5}{5\\sqrt5/2}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t03-derive",
+          "label": "式を立てる",
+          "prompt": "sin² B を cos B で表し、内角の正弦の符号を考えましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\sqrt{1-\\cos^2 B}",
+            "-\\sqrt{1-\\cos^2 B}",
+            "\\sqrt{1-\\cos B}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t03-substitute",
+          "label": "代入する",
+          "prompt": "根号の中の cos B に問題の値を入れましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\sqrt{1-\\left(\\frac35\\right)^2}",
+            "\\sqrt{1-\\frac35}",
+            "\\sqrt{1-\\left(\\frac45\\right)^2}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t04-derive",
+          "label": "式を立てる",
+          "prompt": "正弦定理から、外接円の直径と角 B の正弦を使って b を表しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "2R\\sin B",
+            "R\\sin B",
+            "\\frac{2R}{\\sin B}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t04-substitute",
+          "label": "代入する",
+          "prompt": "直径と直前に求めた sin B を代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "5\\sqrt5\\cdot\\frac45",
+            "5\\sqrt5\\cdot\\frac35",
+            "\\frac{5\\sqrt5}{2}\\cdot\\frac45"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t10-derive",
+          "label": "式を立てる",
+          "prompt": "角 B をはさむ二辺 a、c を使う面積の式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac12ac\\sin B",
+            "\\frac12ab\\sin B",
+            "ac\\sin B"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t10-substitute",
+          "label": "代入する",
+          "prompt": "a、c、sin B にそれぞれ値を入れましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac12\\cdot5\\cdot11\\cdot\\frac45",
+            "\\frac12\\cdot5\\cdot11\\cdot\\frac35",
+            "5\\cdot11\\cdot\\frac45"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t11-derive",
+          "label": "式を立てる",
+          "prompt": "底辺が a、b、c、高さがすべて r の三角形に分け、面積の和を書きましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac12ar+\\frac12br+\\frac12cr",
+            "ar+br+cr",
+            "\\frac12ar+\\frac12br"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t12-derive",
+          "label": "式を立てる",
+          "prompt": "S＝(a＋b＋c)r/2 を r について解きましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{2S}{a+b+c}",
+            "\\frac{S}{a+b+c}",
+            "\\frac{a+b+c}{2S}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t12-substitute",
+          "label": "代入する",
+          "prompt": "分子に面積の 2 倍、分母に三辺の長さの和を入れましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{2\\cdot22}{5+4\\sqrt5+11}",
+            "\\frac{22}{5+4\\sqrt5+11}",
+            "\\frac{2\\cdot22}{5+11}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t13-rationalize",
+          "label": "共役を使う",
+          "prompt": "分数の値を変えずに分母を有理化できるように、掛ける分数を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{4-\\sqrt5}{4-\\sqrt5}",
+            "\\frac{4-\\sqrt5}{4+\\sqrt5}",
+            "\\frac{4+\\sqrt5}{4+\\sqrt5}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t02-derive",
+          "label": "式を立てる",
+          "prompt": "AC の向かいの角 θ と、その角をはさむ二辺を使って余弦定理の式を作りましょう。",
+          "answerType": "formula",
+          "choices": [
+            "AB^2+BC^2-2AB\\cdot BC\\cos\\theta",
+            "AB^2+BC^2+2AB\\cdot BC\\cos\\theta",
+            "AB^2+BC^2-AB\\cdot BC\\cos\\theta"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t02-substitute",
+          "label": "代入する",
+          "prompt": "AB と BC に長さを代入し、θ はそのままにしましょう。",
+          "answerType": "formula",
+          "choices": [
+            "4^2+5^2-2\\cdot4\\cdot5\\cos\\theta",
+            "4^2+7^2-2\\cdot4\\cdot7\\cos\\theta",
+            "4+5-2\\cdot4\\cdot5\\cos\\theta"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t04-derive",
+          "label": "式を立てる",
+          "prompt": "今度は三角形 ADC です。角 ADC と、その角をはさむ二辺を使いましょう。",
+          "answerType": "formula",
+          "choices": [
+            "CD^2+DA^2-2CD\\cdot DA\\cos\\angle ADC",
+            "CD^2+DA^2+2CD\\cdot DA\\cos\\angle ADC",
+            "CD^2+DA^2-2CD\\cdot DA\\cos\\theta"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t04-substitute",
+          "label": "代入する",
+          "prompt": "CD、DA の値と補角の余弦を代入しましょう。余弦を含む項の符号も考えます。",
+          "answerType": "formula",
+          "choices": [
+            "7^2+10^2+2\\cdot7\\cdot10\\cos\\theta",
+            "7^2+10^2-2\\cdot7\\cdot10\\cos\\theta",
+            "7^2+10^2+2\\cdot7\\cdot10\\sin\\theta"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t05-rearrange",
+          "label": "移項する",
+          "prompt": "左辺に余弦の項、右辺に定数項を集めましょう。",
+          "answerType": "formula",
+          "choices": [
+            "41-149",
+            "149-41",
+            "41+149"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t08-derive",
+          "label": "式を立てる",
+          "prompt": "三角形の内角なので、余弦から正の正弦を求めましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\sqrt{1-\\cos^2\\theta}",
+            "-\\sqrt{1-\\cos^2\\theta}",
+            "\\sqrt{1-\\cos\\theta}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t08-substitute",
+          "label": "代入する",
+          "prompt": "負の余弦を、符号ごと二乗する形にしましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\sqrt{1-\\left(-\\frac35\\right)^2}",
+            "\\sqrt{1+\\left(-\\frac35\\right)^2}",
+            "\\sqrt{1-\\left(-\\frac53\\right)^2}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t09-derive",
+          "label": "式を立てる",
+          "prompt": "AC とその対角 θ の正弦から、直径の半分を表しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{AC}{2\\sin\\theta}",
+            "\\frac{AC}{\\sin\\theta}",
+            "\\frac{2AC}{\\sin\\theta}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t09-substitute",
+          "label": "代入する",
+          "prompt": "対角線の長さ AC と sin θ に、それぞれ求めた値を入れましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{\\sqrt{65}}{2\\cdot\\frac45}",
+            "\\frac{65}{2\\cdot\\frac45}",
+            "\\frac{\\sqrt{65}}{2\\cdot\\frac35}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t11-substitute",
+          "label": "代入する",
+          "prompt": "各三角形で、共通の sin θ に掛かる係数を作り、二つの面積を足しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\left(\\frac12\\cdot4\\cdot5+\\frac12\\cdot7\\cdot10\\right)\\sin\\theta",
+            "(4\\cdot5+7\\cdot10)\\sin\\theta",
+            "\\left(\\frac12\\cdot4\\cdot7+\\frac12\\cdot5\\cdot10\\right)\\sin\\theta"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t12-substitute",
+          "label": "代入する",
+          "prompt": "前の式で sin θ を値に置き換えましょう。",
+          "answerType": "formula",
+          "choices": [
+            "45\\cdot\\frac45",
+            "45\\cdot\\frac35",
+            "45\\div\\frac45"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t02-derive",
+          "label": "式を立てる",
+          "prompt": "tan 60°＝x/OB を OB について解きましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{x}{\\tan60^\\circ}",
+            "x\\tan60^\\circ",
+            "\\frac{\\tan60^\\circ}{x}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t03-derive",
+          "label": "式を立てる",
+          "prompt": "角 C の対辺 OA＝x と tan 45° を使って OC を表しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{x}{\\tan45^\\circ}",
+            "\\frac{\\tan45^\\circ}{x}",
+            "\\frac{x}{\\tan60^\\circ}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t05-substitute",
+          "label": "代入する",
+          "prompt": "先に、二辺の平方の和へ OB と OC を代入してみましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\left(\\frac{x}{\\sqrt3}\\right)^2+x^2",
+            "\\frac{x^2}{\\sqrt3}+x^2",
+            "\\left(\\frac{x}{\\sqrt3}\\right)^2+x"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t05-simplify",
+          "label": "同類項を整理する",
+          "prompt": "余弦の項を計算すると −x² になります。右辺に残る式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{x^2}{3}",
+            "\\frac{x^2}{3}+x^2",
+            "\\frac{x^2}{\\sqrt3}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t07-substitute",
+          "label": "代入する",
+          "prompt": "OB＝x/√3 の x に、先ほど求めた OA の長さを代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{10\\sqrt3}{\\sqrt3}",
+            "\\frac{10\\sqrt3}{3}",
+            "10\\sqrt3\\cdot\\sqrt3"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t08-derive",
+          "label": "式を立てる",
+          "prompt": "OB と OC がはさむ 30° を使って、三角形 OBC の面積を表しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac12 OB\\cdot OC\\sin30^\\circ",
+            "\\frac12 OB\\cdot BC\\sin30^\\circ",
+            "\\frac12 OB\\cdot OC\\cos30^\\circ"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t08-substitute",
+          "label": "代入する",
+          "prompt": "OB、OC、sin 30° を数値に置き換えましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac12\\cdot10\\cdot10\\sqrt3\\cdot\\frac12",
+            "\\frac12\\cdot10\\cdot10\\sqrt3\\cdot\\frac{\\sqrt3}{2}",
+            "\\frac12\\cdot10\\cdot10\\cdot\\frac12"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t09-derive",
+          "label": "式を立てる",
+          "prompt": "cos 60°＝OB/AB を、斜辺 AB について解きましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{OB}{\\cos60^\\circ}",
+            "OB\\cos60^\\circ",
+            "\\frac{\\cos60^\\circ}{OB}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t09-substitute",
+          "label": "代入する",
+          "prompt": "OB と cos 60° に値を代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{10}{\\frac12}",
+            "\\frac{10}{\\frac{\\sqrt3}{2}}",
+            "10\\cdot\\frac12"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t10-substitute",
+          "label": "代入する",
+          "prompt": "斜辺が直角辺の √2 倍になることを使い、OA の値を入れましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\sqrt2\\cdot10\\sqrt3",
+            "\\sqrt2\\cdot10",
+            "\\frac{10\\sqrt3}{\\sqrt2}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t11-derive",
+          "label": "式を立てる",
+          "prompt": "角 θ の対辺を見分け、余弦定理を cos θ について解いた式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{AB^2+AC^2-BC^2}{2AB\\cdot AC}",
+            "\\frac{AB^2+BC^2-AC^2}{2AB\\cdot BC}",
+            "\\frac{AB^2+AC^2+BC^2}{2AB\\cdot AC}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t11-evaluate",
+          "label": "分子と分母を計算する",
+          "prompt": "まだ約分や有理化をせず、分子と分母を計算した形を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{900}{400\\sqrt6}",
+            "\\frac{1100}{400\\sqrt6}",
+            "\\frac{900}{200\\sqrt6}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t12-derive",
+          "label": "式を立てる",
+          "prompt": "余弦から内角の正弦を求めます。平方根の符号も選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\sqrt{1-\\cos^2\\theta}",
+            "-\\sqrt{1-\\cos^2\\theta}",
+            "\\sqrt{1-\\cos\\theta}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t12-substitute",
+          "label": "代入する",
+          "prompt": "求めた cos θ を、かっこでまとめて代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\sqrt{1-\\left(\\frac{3\\sqrt6}{8}\\right)^2}",
+            "\\sqrt{1-\\frac{3\\sqrt6}{8}}",
+            "\\sqrt{1+\\left(\\frac{3\\sqrt6}{8}\\right)^2}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t13-derive",
+          "label": "式を立てる",
+          "prompt": "角 θ をはさむ二辺を見分け、面積の式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac12AB\\cdot AC\\sin\\theta",
+            "\\frac12AB\\cdot BC\\sin\\theta",
+            "\\frac12AB\\cdot AC\\cos\\theta"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t13-substitute",
+          "label": "代入する",
+          "prompt": "AB、AC、sin θ に求めた値を代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac12\\cdot20\\cdot10\\sqrt6\\cdot\\frac{\\sqrt{10}}8",
+            "\\frac12\\cdot20\\cdot10\\cdot\\frac{\\sqrt{10}}8",
+            "\\frac12\\cdot20\\cdot10\\sqrt6\\cdot\\frac{3\\sqrt6}{8}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t14-derive",
+          "label": "式を立てる",
+          "prompt": "面 OBC を底面としたときの高さを使い、三角錐の体積の式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac13 S_{OBC}\\cdot OA",
+            "\\frac13 S_{OBC}\\cdot OB",
+            "S_{OBC}\\cdot OA"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t14-substitute",
+          "label": "代入する",
+          "prompt": "底面積と高さに、それぞれ求めた値を入れましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac13\\cdot25\\sqrt3\\cdot10\\sqrt3",
+            "\\frac13\\cdot25\\sqrt{15}\\cdot10\\sqrt3",
+            "\\frac13\\cdot25\\sqrt3\\cdot10"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t16-derive",
+          "label": "式を立てる",
+          "prompt": "両辺を 3 倍してから、h の係数を割りましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{3\\cdot250}{25\\sqrt{15}}",
+            "\\frac{250}{3\\cdot25\\sqrt{15}}",
+            "\\frac{25\\sqrt{15}}{3\\cdot250}"
           ],
           "hints": []
         }

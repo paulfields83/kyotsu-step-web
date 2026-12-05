@@ -6576,6 +6576,384 @@
         "20\\cdot10\\sqrt6": "二辺の積をさらに 2 倍します。",
         "2\\cdot20\\cdot10": "角 θ をはさむ辺は AB と AC です。"
       }
+    },
+    "c17-b-5-t02-derive": {
+      "validator": "exact",
+      "answer": "\\frac{a}{2R}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{2R}{a}": "分子と分母が逆です。a を 2R で割ります。",
+        "\\frac{a}{R}": "正弦定理では半径 R の 2 倍を使います。"
+      }
+    },
+    "c17-b-5-t02-substitute": {
+      "validator": "exact",
+      "answer": "\\frac{5}{5\\sqrt5}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{5\\sqrt5}{5}": "分子が辺の長さ、分母が直径です。",
+        "\\frac{5}{5\\sqrt5/2}": "分母には半径ではなく直径を使います。"
+      }
+    },
+    "c17-b-5-t03-derive": {
+      "validator": "exact",
+      "answer": "\\sqrt{1-\\cos^2 B}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "-\\sqrt{1-\\cos^2 B}": "三角形の内角の正弦は正です。",
+        "\\sqrt{1-\\cos B}": "1 から引くのは cos B の平方です。"
+      }
+    },
+    "c17-b-5-t03-substitute": {
+      "validator": "exact",
+      "answer": "\\sqrt{1-\\left(\\frac35\\right)^2}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\sqrt{1-\\frac35}": "分子と分母を含めて cos B 全体を二乗します。",
+        "\\sqrt{1-\\left(\\frac45\\right)^2}": "問題で与えられた値は cos B＝3/5 です。"
+      }
+    },
+    "c17-b-5-t04-derive": {
+      "validator": "exact",
+      "answer": "2R\\sin B",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "R\\sin B": "正弦定理で使うのは外接円の直径です。",
+        "\\frac{2R}{\\sin B}": "b ÷ sin B＝2R の両辺に sin B を掛けます。"
+      }
+    },
+    "c17-b-5-t04-substitute": {
+      "validator": "exact",
+      "answer": "5\\sqrt5\\cdot\\frac45",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "5\\sqrt5\\cdot\\frac35": "3/5 は cos B です。ここは sin B を使います。",
+        "\\frac{5\\sqrt5}{2}\\cdot\\frac45": "直径は半径の 2 倍です。"
+      }
+    },
+    "c17-b-5-t10-derive": {
+      "validator": "exact",
+      "answer": "\\frac12ac\\sin B",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac12ab\\sin B": "角 B をはさむ辺は a と c です。",
+        "ac\\sin B": "三角形の面積なので積の半分です。"
+      }
+    },
+    "c17-b-5-t10-substitute": {
+      "validator": "exact",
+      "answer": "\\frac12\\cdot5\\cdot11\\cdot\\frac45",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac12\\cdot5\\cdot11\\cdot\\frac35": "3/5 は余弦の値です。",
+        "5\\cdot11\\cdot\\frac45": "面積の式に 1/2 を残しましょう。"
+      }
+    },
+    "c17-b-5-t11-derive": {
+      "validator": "exact",
+      "answer": "\\frac12ar+\\frac12br+\\frac12cr",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "ar+br+cr": "それぞれ三角形の面積なので、底辺と高さの積の半分です。",
+        "\\frac12ar+\\frac12br": "内心と頂点を結ぶと三つの三角形ができます。"
+      }
+    },
+    "c17-b-5-t12-derive": {
+      "validator": "exact",
+      "answer": "\\frac{2S}{a+b+c}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{S}{a+b+c}": "両辺を 2 倍してから周の長さで割ります。",
+        "\\frac{a+b+c}{2S}": "周の長さは分母に置きます。"
+      }
+    },
+    "c17-b-5-t12-substitute": {
+      "validator": "exact",
+      "answer": "\\frac{2\\cdot22}{5+4\\sqrt5+11}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{22}{5+4\\sqrt5+11}": "分子は S の 2 倍です。",
+        "\\frac{2\\cdot22}{5+11}": "分母には辺 b も足します。"
+      }
+    },
+    "c17-b-5-t13-rationalize": {
+      "validator": "exact",
+      "answer": "\\frac{4-\\sqrt5}{4-\\sqrt5}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{4-\\sqrt5}{4+\\sqrt5}": "値を変えないよう、分子と分母に同じ式を掛けます。",
+        "\\frac{4+\\sqrt5}{4+\\sqrt5}": "根号を消すには、分母と符号の異なる共役を使います。"
+      }
+    },
+    "c17-b-6-t02-derive": {
+      "validator": "exact",
+      "answer": "AB^2+BC^2-2AB\\cdot BC\\cos\\theta",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "AB^2+BC^2+2AB\\cdot BC\\cos\\theta": "余弦を含む項は引きます。",
+        "AB^2+BC^2-AB\\cdot BC\\cos\\theta": "余弦を含む項は二辺の積を 2 倍します。"
+      }
+    },
+    "c17-b-6-t02-substitute": {
+      "validator": "exact",
+      "answer": "4^2+5^2-2\\cdot4\\cdot5\\cos\\theta",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "4^2+7^2-2\\cdot4\\cdot7\\cos\\theta": "三角形 ABC で使うのは AB と BC です。",
+        "4+5-2\\cdot4\\cdot5\\cos\\theta": "最初の二項はそれぞれ辺の長さの平方です。"
+      }
+    },
+    "c17-b-6-t04-derive": {
+      "validator": "exact",
+      "answer": "CD^2+DA^2-2CD\\cdot DA\\cos\\angle ADC",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "CD^2+DA^2+2CD\\cdot DA\\cos\\angle ADC": "余弦定理の余弦を含む項にはマイナスを付けます。",
+        "CD^2+DA^2-2CD\\cdot DA\\cos\\theta": "この三角形で使うのは角 ADC です。"
+      }
+    },
+    "c17-b-6-t04-substitute": {
+      "validator": "exact",
+      "answer": "7^2+10^2+2\\cdot7\\cdot10\\cos\\theta",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "7^2+10^2-2\\cdot7\\cdot10\\cos\\theta": "補角の余弦は −cos θ なので、二つのマイナスが打ち消し合います。",
+        "7^2+10^2+2\\cdot7\\cdot10\\sin\\theta": "補角の余弦の置き換えには cos θ を使います。"
+      }
+    },
+    "c17-b-6-t05-rearrange": {
+      "validator": "exact",
+      "answer": "41-149",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "149-41": "余弦の係数を正にするため、余弦の項は右辺、定数項は左辺に集めます。",
+        "41+149": "反対側に移した定数の符号を変えます。"
+      }
+    },
+    "c17-b-6-t08-derive": {
+      "validator": "exact",
+      "answer": "\\sqrt{1-\\cos^2\\theta}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "-\\sqrt{1-\\cos^2\\theta}": "内角の正弦は正です。",
+        "\\sqrt{1-\\cos\\theta}": "1 から引くのは余弦の平方です。"
+      }
+    },
+    "c17-b-6-t08-substitute": {
+      "validator": "exact",
+      "answer": "\\sqrt{1-\\left(-\\frac35\\right)^2}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\sqrt{1+\\left(-\\frac35\\right)^2}": "1 から引くのは、正になる余弦の平方です。",
+        "\\sqrt{1-\\left(-\\frac53\\right)^2}": "直前に求めた余弦は −3/5 です。"
+      }
+    },
+    "c17-b-6-t09-derive": {
+      "validator": "exact",
+      "answer": "\\frac{AC}{2\\sin\\theta}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{AC}{\\sin\\theta}": "その値は半径ではなく直径です。",
+        "\\frac{2AC}{\\sin\\theta}": "直径を 2 で割ると半径になります。"
+      }
+    },
+    "c17-b-6-t09-substitute": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt{65}}{2\\cdot\\frac45}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{65}{2\\cdot\\frac45}": "分子は AC² ではなく長さ AC です。",
+        "\\frac{\\sqrt{65}}{2\\cdot\\frac35}": "4/5 が正弦です。余弦の値とは区別します。"
+      }
+    },
+    "c17-b-6-t11-substitute": {
+      "validator": "exact",
+      "answer": "\\left(\\frac12\\cdot4\\cdot5+\\frac12\\cdot7\\cdot10\\right)\\sin\\theta",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "(4\\cdot5+7\\cdot10)\\sin\\theta": "それぞれ三角形なので、二辺の積に 1/2 が付きます。",
+        "\\left(\\frac12\\cdot4\\cdot7+\\frac12\\cdot5\\cdot10\\right)\\sin\\theta": "ABC は AB と BC、ADC は CD と DA の組を使います。"
+      }
+    },
+    "c17-b-6-t12-substitute": {
+      "validator": "exact",
+      "answer": "45\\cdot\\frac45",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "45\\cdot\\frac35": "使うのは sin θ＝4/5 です。",
+        "45\\div\\frac45": "前の式では係数 45 と sin θ を掛けています。"
+      }
+    },
+    "c17-b-7-t02-derive": {
+      "validator": "exact",
+      "answer": "\\frac{x}{\\tan60^\\circ}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "x\\tan60^\\circ": "x を tan 60° で割ると OB になります。",
+        "\\frac{\\tan60^\\circ}{x}": "分子と分母が逆です。"
+      }
+    },
+    "c17-b-7-t03-derive": {
+      "validator": "exact",
+      "answer": "\\frac{x}{\\tan45^\\circ}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{\\tan45^\\circ}{x}": "対辺 x を正接で割ると隣辺になります。",
+        "\\frac{x}{\\tan60^\\circ}": "三角形 AOC で使う角は 45° です。"
+      }
+    },
+    "c17-b-7-t05-substitute": {
+      "validator": "exact",
+      "answer": "\\left(\\frac{x}{\\sqrt3}\\right)^2+x^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{x^2}{\\sqrt3}+x^2": "OB を二乗するときは分母の √3 も二乗します。",
+        "\\left(\\frac{x}{\\sqrt3}\\right)^2+x": "OC にも二乗が付きます。"
+      }
+    },
+    "c17-b-7-t05-simplify": {
+      "validator": "exact",
+      "answer": "\\frac{x^2}{3}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{x^2}{3}+x^2": "余弦の項 −x² と ＋x² をまとめます。",
+        "\\frac{x^2}{\\sqrt3}": "OB² の分母は √3 を二乗した 3 です。"
+      }
+    },
+    "c17-b-7-t07-substitute": {
+      "validator": "exact",
+      "answer": "\\frac{10\\sqrt3}{\\sqrt3}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{10\\sqrt3}{3}": "OB の式の分母は √3 のままです。",
+        "10\\sqrt3\\cdot\\sqrt3": "x を √3 で割ります。"
+      }
+    },
+    "c17-b-7-t08-derive": {
+      "validator": "exact",
+      "answer": "\\frac12 OB\\cdot OC\\sin30^\\circ",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac12 OB\\cdot BC\\sin30^\\circ": "30° をはさむ辺の組は OB と OC です。",
+        "\\frac12 OB\\cdot OC\\cos30^\\circ": "二辺から面積を出すときは、間の角の正弦を使います。"
+      }
+    },
+    "c17-b-7-t08-substitute": {
+      "validator": "exact",
+      "answer": "\\frac12\\cdot10\\cdot10\\sqrt3\\cdot\\frac12",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac12\\cdot10\\cdot10\\sqrt3\\cdot\\frac{\\sqrt3}{2}": "√3/2 は余弦の値です。",
+        "\\frac12\\cdot10\\cdot10\\cdot\\frac12": "OC は x と同じ長さです。"
+      }
+    },
+    "c17-b-7-t09-derive": {
+      "validator": "exact",
+      "answer": "\\frac{OB}{\\cos60^\\circ}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "OB\\cos60^\\circ": "斜辺 AB を出すには隣辺を余弦で割ります。",
+        "\\frac{\\cos60^\\circ}{OB}": "分子は隣辺の長さです。"
+      }
+    },
+    "c17-b-7-t09-substitute": {
+      "validator": "exact",
+      "answer": "\\frac{10}{\\frac12}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{10}{\\frac{\\sqrt3}{2}}": "cos 60° は 1/2 です。",
+        "10\\cdot\\frac12": "隣辺を余弦で割ります。"
+      }
+    },
+    "c17-b-7-t10-substitute": {
+      "validator": "exact",
+      "answer": "\\sqrt2\\cdot10\\sqrt3",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\sqrt2\\cdot10": "ここで使う直角辺は OB ではなく OA です。",
+        "\\frac{10\\sqrt3}{\\sqrt2}": "斜辺は直角辺より長いので、√2 を掛けます。"
+      }
+    },
+    "c17-b-7-t11-derive": {
+      "validator": "exact",
+      "answer": "\\frac{AB^2+AC^2-BC^2}{2AB\\cdot AC}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{AB^2+BC^2-AC^2}{2AB\\cdot BC}": "角 BAC をはさむ辺は AB と AC、対辺は BC です。",
+        "\\frac{AB^2+AC^2+BC^2}{2AB\\cdot AC}": "対辺の平方は分子で引きます。"
+      }
+    },
+    "c17-b-7-t11-evaluate": {
+      "validator": "exact",
+      "answer": "\\frac{900}{400\\sqrt6}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{1100}{400\\sqrt6}": "分子では対辺 BC の平方を引きます。",
+        "\\frac{900}{200\\sqrt6}": "分母は AB と AC の積の 2 倍です。"
+      }
+    },
+    "c17-b-7-t12-derive": {
+      "validator": "exact",
+      "answer": "\\sqrt{1-\\cos^2\\theta}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "-\\sqrt{1-\\cos^2\\theta}": "三角形の内角の正弦は正です。",
+        "\\sqrt{1-\\cos\\theta}": "1 から引くのは余弦の平方です。"
+      }
+    },
+    "c17-b-7-t12-substitute": {
+      "validator": "exact",
+      "answer": "\\sqrt{1-\\left(\\frac{3\\sqrt6}{8}\\right)^2}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\sqrt{1-\\frac{3\\sqrt6}{8}}": "代入した余弦全体を二乗します。",
+        "\\sqrt{1+\\left(\\frac{3\\sqrt6}{8}\\right)^2}": "余弦の平方は 1 から引きます。"
+      }
+    },
+    "c17-b-7-t13-derive": {
+      "validator": "exact",
+      "answer": "\\frac12AB\\cdot AC\\sin\\theta",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac12AB\\cdot BC\\sin\\theta": "角 BAC をはさむのは AB と AC です。",
+        "\\frac12AB\\cdot AC\\cos\\theta": "二辺から面積を求める式には間の角の正弦を使います。"
+      }
+    },
+    "c17-b-7-t13-substitute": {
+      "validator": "exact",
+      "answer": "\\frac12\\cdot20\\cdot10\\sqrt6\\cdot\\frac{\\sqrt{10}}8",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac12\\cdot20\\cdot10\\cdot\\frac{\\sqrt{10}}8": "この式に使うのは BC ではなく AC です。",
+        "\\frac12\\cdot20\\cdot10\\sqrt6\\cdot\\frac{3\\sqrt6}{8}": "式の最後に入るのは sin θ です。"
+      }
+    },
+    "c17-b-7-t14-derive": {
+      "validator": "exact",
+      "answer": "\\frac13 S_{OBC}\\cdot OA",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac13 S_{OBC}\\cdot OB": "面 OBC に垂直なのは OA です。",
+        "S_{OBC}\\cdot OA": "三角錐の体積は底面積と高さの積の 1/3 です。"
+      }
+    },
+    "c17-b-7-t14-substitute": {
+      "validator": "exact",
+      "answer": "\\frac13\\cdot25\\sqrt3\\cdot10\\sqrt3",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac13\\cdot25\\sqrt{15}\\cdot10\\sqrt3": "この式では面 OBC の面積を使います。",
+        "\\frac13\\cdot25\\sqrt3\\cdot10": "高さは OB ではなく OA です。"
+      }
+    },
+    "c17-b-7-t16-derive": {
+      "validator": "exact",
+      "answer": "\\frac{3\\cdot250}{25\\sqrt{15}}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{250}{3\\cdot25\\sqrt{15}}": "まず 250 を 3 倍します。",
+        "\\frac{25\\sqrt{15}}{3\\cdot250}": "求める h の分子は 3×250 です。"
+      }
     }
   }
 }
