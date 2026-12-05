@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometry-measurement",
-  "revision": 6,
+  "revision": 7,
   "status": "published",
   "subject": "math-1a",
   "title": "数学I 図形と計量（改订版2）",
@@ -29818,7 +29818,7 @@
         {
           "id": "c4-20-apply-heading",
           "type": "heading",
-          "text": "問20の数値を入れて辺の長さを求める"
+          "text": "数値を入れて辺の長さを求める"
         },
         {
           "id": "c4-20-square-sum-substitution-prompt",
@@ -31459,15 +31459,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "この問題の辺の長さを代入します。まず、角 "
-            },
+              "text": "角 A をはさむ二辺の長さを、平方の和の式に代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c6-22-1-t14-substitution-blank",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "A"
+              "latex": "b^2+c^2="
             },
             {
+              "type": "choice",
+              "itemId": "c6-22-1-t14-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c6-22-1-t14-substitution-compute",
+          "type": "paragraph",
+          "parts": [
+            {
               "type": "text",
-              "text": " をはさむ二辺の平方の和を求めましょう。"
+              "text": "それぞれを二乗して、和を求めましょう。"
             }
           ]
         },
@@ -31477,7 +31493,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "b^2+c^2=3^2+2^2="
+              "latex": "3^2+2^2="
             },
             {
               "type": "choice",
@@ -31491,15 +31507,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "次に、角 "
-            },
+              "text": "角 A の対辺の長さを、平方の式に代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c6-22-1-t15-substitution-blank",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "A"
+              "latex": "a^2="
             },
             {
+              "type": "choice",
+              "itemId": "c6-22-1-t15-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c6-22-1-t15-substitution-compute",
+          "type": "paragraph",
+          "parts": [
+            {
               "type": "text",
-              "text": " の向かいにある辺の平方を求めましょう。"
+              "text": "この平方の値を計算しましょう。"
             }
           ]
         },
@@ -31509,7 +31541,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "a^2=4^2="
+              "latex": "4^2="
             },
             {
               "type": "choice",
@@ -31742,7 +31774,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "二辺の長さを代入して、平方の和を求めましょう。"
+              "text": "角 A をはさむ二辺の長さを、平方の和の式に代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c6-22-2-t22-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "b^2+c^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c6-22-2-t22-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c6-22-2-t22-substitution-compute",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "それぞれを二乗して、和を求めましょう。"
             }
           ]
         },
@@ -31752,7 +31808,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "b^2+c^2=5^2+4^2="
+              "latex": "5^2+4^2="
             },
             {
               "type": "choice",
@@ -31766,16 +31822,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "次に、"
+              "text": "次に、角 A の対辺の長さを代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c6-22-2-t23-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "a^2="
             },
             {
-              "type": "text",
-              "text": "対辺",
-              "emphasis": "strong"
-            },
+              "type": "choice",
+              "itemId": "c6-22-2-t23-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c6-22-2-t23-substitution-compute",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "text",
-              "text": "の平方を求めましょう。"
+              "text": "この平方の値を計算しましょう。"
             }
           ]
         },
@@ -31785,7 +31856,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "a^2=6^2="
+              "latex": "6^2="
             },
             {
               "type": "choice",
@@ -32099,7 +32170,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "まず、二辺の平方の和を求めましょう。"
+              "text": "最長辺以外の二辺の長さを、平方の和の式に代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c6-23-t34-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "a^2+b^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c6-23-t34-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c6-23-t34-substitution-compute",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "それぞれを二乗して、和を求めましょう。"
             }
           ]
         },
@@ -32109,7 +32204,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "a^2+b^2=4^2+8^2="
+              "latex": "4^2+8^2="
             },
             {
               "type": "choice",
@@ -32123,7 +32218,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "次に、最長辺の平方を求めましょう。"
+              "text": "次に、最長辺の長さを平方の式に代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c6-23-t35-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "c^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c6-23-t35-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c6-23-t35-substitution-compute",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この平方の値を計算しましょう。"
             }
           ]
         },
@@ -32133,7 +32252,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "c^2=9^2="
+              "latex": "9^2="
             },
             {
               "type": "choice",
@@ -33189,15 +33308,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "角と辺を含む条件式から、三角形の形を読み取りたい。正弦が並ぶときは正弦定理の同じ "
-            },
-            {
-              "type": "math",
-              "latex": "2R"
-            },
-            {
-              "type": "text",
-              "text": " を使って辺へ、余弦があるときは余弦定理の分数形へ置き換える。変形後の積が0なら、各因子が0になる可能性を分ける。"
+              "text": "角と辺を含む条件から、三角形の形を調べます。正弦・余弦を、対応する辺で表しましょう。"
             }
           ]
         },
@@ -33221,7 +33332,7 @@
             },
             {
               "type": "text",
-              "text": " に余弦定理を代入し、正の "
+              "text": " に余弦定理を代入します。両辺に正の "
             },
             {
               "type": "math",
@@ -33229,15 +33340,27 @@
             },
             {
               "type": "text",
-              "text": " を掛けると "
-            },
+              "text": " を掛けます。"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-clear-denominators",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "a^2(b^2+c^2-a^2)=b^2(c^2+a^2-b^2)"
-            },
+              "latex": "\\begin{aligned}a^2(b^2+c^2-a^2)\\\\&=b^2(c^2+a^2-b^2)\\end{aligned}"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-cancel",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "text",
-              "text": "。両辺に共通の "
+              "text": "両辺の "
             },
             {
               "type": "math",
@@ -33245,15 +33368,17 @@
             },
             {
               "type": "text",
-              "text": " を消し、左に集めると "
-            },
+              "text": " を消し、残りを左辺に集めます。"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-collect",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
               "latex": "c^2(a^2-b^2)-(a^4-b^4)=0"
-            },
-            {
-              "type": "text",
-              "text": "。"
             }
           ]
         },
@@ -33263,31 +33388,70 @@
           "parts": [
             {
               "type": "text",
-              "text": "平方差 "
-            },
+              "text": "平方の差を使って、共通の因子をくくります。"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-square-difference",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
               "latex": "a^4-b^4=(a^2-b^2)(a^2+b^2)"
-            },
-            {
-              "type": "text",
-              "text": " を使ってくくると、"
-            },
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-factored",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
               "latex": "(a^2-b^2)(c^2-a^2-b^2)=0"
-            },
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-case-prompt",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "text",
-              "text": "。ここから残す場合は "
-            },
+              "text": "積が 0 になる場合を、どう分けますか。"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-case-blank",
+          "type": "formula",
+          "parts": [
             {
               "type": "choice",
               "itemId": "math-trig-c18-r2-cases"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-isosceles",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二等辺三角形",
+              "emphasis": "strong"
             },
             {
               "type": "text",
-              "text": "。最初は長さが正だから "
+              "text": "　"
+            },
+            {
+              "type": "math",
+              "latex": "a^2-b^2=0"
+            },
+            {
+              "type": "text",
+              "text": " なら、辺の長さは正なので "
             },
             {
               "type": "math",
@@ -33295,7 +33459,30 @@
             },
             {
               "type": "text",
-              "text": " の二等辺三角形、後者は三平方の逆から "
+              "text": " です。"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-right",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直角三角形",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": "　"
+            },
+            {
+              "type": "math",
+              "latex": "c^2=a^2+b^2"
+            },
+            {
+              "type": "text",
+              "text": " なら、三平方の定理の逆から "
             },
             {
               "type": "math",
@@ -33303,15 +33490,32 @@
             },
             {
               "type": "text",
-              "text": " の直角三角形である。0かもしれない "
-            },
+              "text": " です。"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-division-warning",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "0 になる可能性がある式では、そのまま割れません。",
+              "emphasis": "strong"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-division-reason",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "math",
               "latex": "a^2-b^2"
             },
             {
               "type": "text",
-              "text": " で割ると、二等辺の場合を失う。"
+              "text": " で割ると、二等辺三角形の場合が抜け落ちます。二つの条件が両方成り立つ場合もあります。"
             }
           ]
         },
@@ -33326,20 +33530,38 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "text",
+              "text": "正弦定理を使い、条件式の三つの正弦を辺と外接円の半径で表します。"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-sine-condition",
+          "type": "formula",
+          "parts": [
+            {
               "type": "math",
               "latex": "\\sin^2 A+\\sin^2 B=\\sin^2 C"
-            },
-            {
-              "type": "text",
-              "text": " には "
-            },
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-sine-substitution",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "\\sin A=a/(2R)"
-            },
+              "latex": "\\frac{a^2}{4R^2}+\\frac{b^2}{4R^2}=\\frac{c^2}{4R^2}"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-sine-prompt",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "text",
-              "text": " などを代入する。共通の正の "
+              "text": "両辺に正の "
             },
             {
               "type": "math",
@@ -33347,15 +33569,27 @@
             },
             {
               "type": "text",
-              "text": " を掛けると "
-            },
+              "text": " を掛けると、どの等式が残りますか。"
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-sine-blank",
+          "type": "formula",
+          "parts": [
             {
               "type": "choice",
               "itemId": "math-trig-c18-r2-sides"
-            },
+            }
+          ]
+        },
+        {
+          "id": "trig-c18-r2-sine-result",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "text",
-              "text": " が残り、"
+              "text": "三平方の定理の逆から "
             },
             {
               "type": "math",
@@ -33363,7 +33597,7 @@
             },
             {
               "type": "text",
-              "text": " と分かる。「二等辺または直角」の「または」は、両方を同時に満たす場合も含む。"
+              "text": " です。"
             }
           ]
         },
@@ -34295,6 +34529,30 @@
           ]
         },
         {
+          "id": "c9-end-1-t03-ratio-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "c9-end-1-t03-ratio"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-t03-ratio-compute",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "辺の長さを代入して、比を簡単にしましょう。"
+            }
+          ]
+        },
+        {
           "id": "c9-end-1-t03-blank",
           "type": "formula",
           "parts": [
@@ -34344,6 +34602,16 @@
             {
               "type": "text",
               "text": "の関係を使い、三角形 ABC の角 C の正弦を求めよう。"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-supplement-identity",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin(180^\\circ-\\theta)=\\sin\\theta"
             }
           ]
         },
@@ -34535,16 +34803,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "AB を角 C の正弦で割り、"
+              "text": "正弦定理で直径を表し、分かった値を代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-t09-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "2R=\\frac{AB}{\\sin\\angle ACB}="
             },
             {
-              "type": "text",
-              "text": "外接円の直径",
-              "emphasis": "strong"
-            },
+              "type": "choice",
+              "itemId": "c9-end-1-t09-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-t09-substitution-compute",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "text",
-              "text": "を求めよう。"
+              "text": "分数の逆数を掛けて、直径を計算しましょう。"
             }
           ]
         },
@@ -34568,7 +34851,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "求めた直径を半径に直そう。"
+              "text": "求めた直径を使って、半径の式を作りましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-t10-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "R="
+            },
+            {
+              "type": "choice",
+              "itemId": "c9-end-1-t10-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-t10-substitution-compute",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式を簡単にして、半径を求めましょう。"
             }
           ]
         },
@@ -34688,16 +34995,63 @@
           "parts": [
             {
               "type": "text",
-              "text": "その"
+              "text": "対辺を外接円の直径で割ります。前の小問で求めた直径を使いましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-t12-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin\\angle BAC=\\frac{BC}{2R}="
+            },
+            {
+              "type": "choice",
+              "itemId": "c9-end-1-t12-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-t12-simplified-prompt",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直径の逆数を掛けて約分しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-t12-simplified-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{6}{3\\sqrt{65}/2}="
+            },
+            {
+              "type": "choice",
+              "itemId": "c9-end-1-t12-simplified"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-1-rationalize",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "分母と分子に "
+            },
+            {
+              "type": "math",
+              "latex": "\\sqrt{65}"
             },
             {
               "type": "text",
-              "text": "対辺",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "を直径で割り、分母を有理化して角 A の正弦を求めよう。"
+              "text": " を掛けて、有理化しましょう。"
             }
           ]
         },
@@ -34712,16 +35066,6 @@
             {
               "type": "choice",
               "itemId": "c9-end-1-t12"
-            }
-          ]
-        },
-        {
-          "id": "c9-end-1-result",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\begin{gathered}\\sin\\angle ACB=\\frac2{\\sqrt5}\\\\R=\\frac{3\\sqrt{65}}4\\\\\\sin\\angle BAC=\\frac{4\\sqrt{65}}{65}\\end{gathered}"
             }
           ]
         },
@@ -36043,7 +36387,39 @@
           "parts": [
             {
               "type": "text",
-              "text": "正の倍率を k とし、角 C に対応する余弦の分子を計算しよう。"
+              "text": "正の倍率を "
+            },
+            {
+              "type": "math",
+              "latex": "k"
+            },
+            {
+              "type": "text",
+              "text": " として三辺を表し、角 C の余弦の分子 N に代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-5-t07-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "N=a^2+b^2-c^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c9-end-5-t07-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-5-t07-substitution-compute",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "平方を展開して、係数をまとめましょう。"
             }
           ]
         },
@@ -36067,7 +36443,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "角 C をはさむ二辺の積を 2 倍したものが分母。係数と文字を整理しよう。"
+              "text": "角 C をはさむ二辺の積を 2 倍すると分母 D になります。"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-5-t08-substitution-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "D=2ab="
+            },
+            {
+              "type": "choice",
+              "itemId": "c9-end-5-t08-substitution"
+            }
+          ]
+        },
+        {
+          "id": "c9-end-5-t08-substitution-compute",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "係数と文字を整理しましょう。"
             }
           ]
         },
@@ -36231,7 +36631,8 @@
             "弧BCD",
             "弧ABC",
             "弧BAD"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-trig-c11-r2-coordinates",
@@ -36330,7 +36731,8 @@
             "両方の因子が同時に0の場合だけ",
             "二つの因子それぞれが0になる場合",
             "後ろの因子が0になる場合だけ"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-trig-c18-r2-sides",
@@ -36341,7 +36743,8 @@
             "$a^2-b^2=c^2$",
             "$a^2+b^2=c^2$",
             "$a+b=c$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "c9-end-3-t01",
@@ -37354,6 +37757,19 @@
           "retryOnWrong": true
         },
         {
+          "id": "c6-22-1-t14-substitution",
+          "label": "二辺の長さを代入した式を選びましょう。",
+          "prompt": "二辺の長さを代入した式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "3^2+2^2",
+            "4^2+3^2",
+            "3+2"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
           "id": "c6-22-1-t14",
           "label": "角 A をはさむ二辺の平方の和を計算しましょう。",
           "prompt": "角 A をはさむ二辺の平方の和を計算しましょう。",
@@ -37363,6 +37779,19 @@
             "5",
             "11",
             "25"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
+          "id": "c6-22-1-t15-substitution",
+          "label": "対辺の長さを代入した平方の式を選びましょう。",
+          "prompt": "対辺の長さを代入した平方の式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "4^2",
+            "3^2",
+            "4"
           ],
           "hints": [],
           "retryOnWrong": true
@@ -37435,6 +37864,19 @@
           "retryOnWrong": true
         },
         {
+          "id": "c6-22-2-t22-substitution",
+          "label": "二辺の長さを代入した式を選びましょう。",
+          "prompt": "二辺の長さを代入した式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "5^2+4^2",
+            "6^2+4^2",
+            "5+4"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
           "id": "c6-22-2-t22",
           "label": "角 A をはさむ二辺の平方の和を求めましょう。",
           "prompt": "角 A をはさむ二辺の平方の和を求めましょう。",
@@ -37444,6 +37886,19 @@
             "29",
             "39",
             "81"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
+          "id": "c6-22-2-t23-substitution",
+          "label": "対辺の長さを代入した平方の式を選びましょう。",
+          "prompt": "対辺の長さを代入した平方の式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "6^2",
+            "5^2",
+            "6"
           ],
           "hints": [],
           "retryOnWrong": true
@@ -37529,6 +37984,19 @@
           "retryOnWrong": true
         },
         {
+          "id": "c6-23-t34-substitution",
+          "label": "二辺の長さを代入した式を選びましょう。",
+          "prompt": "二辺の長さを代入した式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "4^2+8^2",
+            "8^2+9^2",
+            "4+8"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
           "id": "c6-23-t34",
           "label": "角 C をはさむ二辺の平方の和を求めましょう。",
           "prompt": "角 C をはさむ二辺の平方の和を求めましょう。",
@@ -37538,6 +38006,19 @@
             "64",
             "72",
             "144"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
+          "id": "c6-23-t35-substitution",
+          "label": "対辺の長さを代入した平方の式を選びましょう。",
+          "prompt": "対辺の長さを代入した平方の式を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "9^2",
+            "8^2",
+            "9"
           ],
           "hints": [],
           "retryOnWrong": true
@@ -38013,6 +38494,19 @@
           "retryOnWrong": true
         },
         {
+          "id": "c9-end-5-t07-substitution",
+          "label": "角 C の余弦の分子に三辺を代入しましょう。",
+          "prompt": "角 C の余弦の分子に三辺を代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "(5k)^2+(3k)^2-(7k)^2",
+            "(5k)^2+(7k)^2-(3k)^2",
+            "(5k)^2+(3k)^2+(7k)^2"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
           "id": "c9-end-5-t07",
           "label": "正の倍率を k とし、角 C に対応する余弦の分子を計算しよう。",
           "prompt": "正の倍率を k とし、角 C に対応する余弦の分子を計算しよう。",
@@ -38022,6 +38516,19 @@
             "15k^2",
             "-15k",
             "-21k^2"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
+          "id": "c9-end-5-t08-substitution",
+          "label": "角 C の余弦の分母に二辺を代入しましょう。",
+          "prompt": "角 C の余弦の分母に二辺を代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "2\\cdot5k\\cdot3k",
+            "2\\cdot5k\\cdot7k",
+            "5k\\cdot3k"
           ],
           "hints": [],
           "retryOnWrong": true
@@ -38514,6 +39021,19 @@
           "retryOnWrong": true
         },
         {
+          "id": "c9-end-1-t03-ratio",
+          "label": "角 ACH の対辺と斜辺から、正弦を表しましょう。",
+          "prompt": "角 ACH の対辺と斜辺から、正弦を表しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{AH}{AC}",
+            "\\frac{CH}{AC}",
+            "\\frac{AH}{CH}"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
           "id": "c9-end-1-t03",
           "label": "角 ACH を θ とする。この角の正弦を、直角三角形の対辺と斜辺から求めよう。",
           "prompt": "角 ACH を θ とする。この角の正弦を、直角三角形の対辺と斜辺から求めよう。",
@@ -38597,6 +39117,19 @@
           "retryOnWrong": true
         },
         {
+          "id": "c9-end-1-t09-substitution",
+          "label": "角 C の対辺と正弦の値を、直径の式に代入しましょう。",
+          "prompt": "角 C の対辺と正弦の値を、直径の式に代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{3\\sqrt{13}}{2/\\sqrt{5}}",
+            "\\frac{3\\sqrt{5}}{2/\\sqrt{5}}",
+            "3\\sqrt{13}\\cdot\\frac{2}{\\sqrt{5}}"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
           "id": "c9-end-1-t09",
           "label": "AB を角 C の正弦で割り、外接円の直径を求めよう。",
           "prompt": "AB を角 C の正弦で割り、外接円の直径を求めよう。",
@@ -38606,6 +39139,19 @@
             "\\frac{3\\sqrt{65}}{4}",
             "\\frac{6\\sqrt{13}}{\\sqrt5}",
             "\\frac{\\sqrt{65}}{2}"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
+          "id": "c9-end-1-t10-substitution",
+          "label": "求めた直径を使って、半径を表す式を完成させましょう。",
+          "prompt": "求めた直径を使って、半径を表す式を完成させましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac12\\cdot\\frac{3\\sqrt{65}}{2}",
+            "2\\cdot\\frac{3\\sqrt{65}}{2}",
+            "\\frac{3\\sqrt{65}}{2}"
           ],
           "hints": [],
           "retryOnWrong": true
@@ -38634,6 +39180,32 @@
             "AB",
             "AC",
             "AH"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
+          "id": "c9-end-1-t12-substitution",
+          "label": "角 A の対辺と外接円の直径を、正弦の式に代入しましょう。",
+          "prompt": "角 A の対辺と外接円の直径を、正弦の式に代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{6}{3\\sqrt{65}/2}",
+            "\\frac{6}{3\\sqrt{65}/4}",
+            "\\frac{3\\sqrt{65}/2}{6}"
+          ],
+          "hints": [],
+          "retryOnWrong": true
+        },
+        {
+          "id": "c9-end-1-t12-simplified",
+          "label": "分数を計算して、有理化する前の形に直しましょう。",
+          "prompt": "分数を計算して、有理化する前の形に直しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{4}{\\sqrt{65}}",
+            "\\frac{1}{\\sqrt{65}}",
+            "\\frac{8}{\\sqrt{65}}"
           ],
           "hints": [],
           "retryOnWrong": true

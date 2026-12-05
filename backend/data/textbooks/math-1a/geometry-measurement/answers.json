@@ -6387,6 +6387,123 @@
         "b\\sin A": "分かっているのは底辺です。対辺と底辺を結ぶ三角比を見直しましょう。",
         "\\dfrac{\\tan A}{b}": "分母を消すので、両辺に $b$ をかけます。"
       }
+    },
+    "c6-22-1-t14-substitution": {
+      "validator": "exact",
+      "answer": "3^2+2^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "4^2+3^2": "角 A の対辺 a は、角 A をはさむ二辺に含まれません。",
+        "3+2": "辺の長さをそのまま足さず、二辺をそれぞれ二乗します。"
+      }
+    },
+    "c6-22-1-t15-substitution": {
+      "validator": "exact",
+      "answer": "4^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "4": "辺 a の長さそのものではなく、その平方を表します。",
+        "3^2": "3 は辺 b の長さです。角 A に向かい合う辺を見直しましょう。"
+      }
+    },
+    "c6-22-2-t22-substitution": {
+      "validator": "exact",
+      "answer": "5^2+4^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "6^2+4^2": "角 A をはさむ辺は b と c です。対辺 a の長さを含めません。",
+        "5+4": "二辺の長さをそれぞれ二乗してから足します。"
+      }
+    },
+    "c6-22-2-t23-substitution": {
+      "validator": "exact",
+      "answer": "6^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "6": "辺 a の長さを二乗しましょう。",
+        "5^2": "5 は辺 b の長さです。角 A の対辺 a を使います。"
+      }
+    },
+    "c6-23-t34-substitution": {
+      "validator": "exact",
+      "answer": "4^2+8^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "8^2+9^2": "最長辺 c は別に計算します。ここでは残りの二辺を使います。",
+        "4+8": "長さを直接足すのではなく、二辺をそれぞれ二乗します。"
+      }
+    },
+    "c6-23-t35-substitution": {
+      "validator": "exact",
+      "answer": "9^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "9": "長さではなく、その平方を求めます。",
+        "8^2": "8 は辺 b の長さです。最長辺 c の長さを使いましょう。"
+      }
+    },
+    "c9-end-5-t07-substitution": {
+      "validator": "exact",
+      "answer": "(5k)^2+(3k)^2-(7k)^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "(5k)^2+(7k)^2-(3k)^2": "引くのは角 C の対辺 c の平方です。",
+        "(5k)^2+(3k)^2+(7k)^2": "余弦定理を変形した式では、対辺の平方を引きます。"
+      }
+    },
+    "c9-end-5-t08-substitution": {
+      "validator": "exact",
+      "answer": "2\\cdot5k\\cdot3k",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "2\\cdot5k\\cdot7k": "分母には対辺 c ではなく、角 C をはさむ辺 a と b を使います。",
+        "5k\\cdot3k": "角 C をはさむ二辺の積を 2 倍します。"
+      }
+    },
+    "c9-end-1-t03-ratio": {
+      "validator": "exact",
+      "answer": "\\frac{AH}{AC}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{CH}{AC}": "角 ACH の向かい側にある辺が分子です。",
+        "\\frac{AH}{CH}": "正弦の分母は、直角の向かいにある斜辺です。"
+      }
+    },
+    "c9-end-1-t09-substitution": {
+      "validator": "exact",
+      "answer": "\\frac{3\\sqrt{13}}{2/\\sqrt{5}}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{3\\sqrt{5}}{2/\\sqrt{5}}": "角 C の対辺は AC ではなく AB です。",
+        "3\\sqrt{13}\\cdot\\frac{2}{\\sqrt{5}}": "直径を求めるときは、対辺を角 C の正弦で割ります。"
+      }
+    },
+    "c9-end-1-t10-substitution": {
+      "validator": "exact",
+      "answer": "\\frac12\\cdot\\frac{3\\sqrt{65}}{2}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "2\\cdot\\frac{3\\sqrt{65}}{2}": "半径は直径の半分です。",
+        "\\frac{3\\sqrt{65}}{2}": "これは直径そのものです。半径に直しましょう。"
+      }
+    },
+    "c9-end-1-t12-substitution": {
+      "validator": "exact",
+      "answer": "\\frac{6}{3\\sqrt{65}/2}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{6}{3\\sqrt{65}/4}": "分母に使うのは外接円の半径ではなく直径です。",
+        "\\frac{3\\sqrt{65}/2}{6}": "分子が対辺、分母が外接円の直径です。"
+      }
+    },
+    "c9-end-1-t12-simplified": {
+      "validator": "exact",
+      "answer": "\\frac{4}{\\sqrt{65}}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac{1}{\\sqrt{65}}": "分数で割るので、その逆数を掛けます。",
+        "\\frac{8}{\\sqrt{65}}": "6 と 3 を約分し、直径の分母にある 2 を分子に移します。"
+      }
     }
   }
 }
