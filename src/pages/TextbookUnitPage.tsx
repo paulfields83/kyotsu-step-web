@@ -20,6 +20,17 @@ import { useI18n } from '../i18n/runtime'
 import { geometryMeasurementUnitId, geometryReadingBlocks, geometrySourceNotes } from '../domain/geometryMeasurementReading'
 import './geometry-measurement-reading.css'
 
+const sineCosineRepeatedHeadings = new Set([
+  'c3-18-1-side-heading',
+  'c3-18-1-calculation-heading',
+  'c3-18-1-radius-heading',
+  'c3-18-2-sine-heading',
+  'c3-18-2-compute-heading',
+  'c2-range-heading',
+  'c2-ratio-heading',
+  'c4-20-figure-heading',
+])
+
 function conciseTextbookTitle(unit: PublicTextbookUnit) {
   return unit.subject === 'math-1a'
     ? unit.title.replace(/^数学[ⅠⅡⅢIVXIA・\s]+\s*/u, '')
@@ -306,6 +317,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const revisedPhysics = unit.subject === 'physics' && unit.unitId.endsWith('-revised')
   const isGeometryMeasurement = unit.unitId === geometryMeasurementUnitId
   const isGeometryExtension = isGeometryMeasurement && section.id === 's2-geometry-measurement'
+  const isSineCosine = isGeometryMeasurement && section.id === 's3-geometry-measurement'
   const isGeometryUnit = isGeometryMeasurement || unit.unitId === 'math-1a-geometric-properties'
   const emphasisScope = textbookEmphasisScope(unit.subject, unit.unitId)
   const [activeItemId, setActiveItemId] = useState<string | null>(null)
@@ -551,6 +563,22 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     if (block.type === 'heading') {
       const methodHeading = isGeometryMeasurement && block.id.startsWith('trig-l-trig-') && block.id.endsWith('-topic')
       const followupHeading = isGeometryMeasurement && block.id === 'trig-acute-cable-4-followup-heading'
+      if (isSineCosine) {
+        if (sineCosineRepeatedHeadings.has(block.id)) return null
+        if (!methodHeading) return <h5 className="geometry-reasoning-heading" key={block.id}>{block.text}</h5>
+
+        const subproblem = /^trig-l-trig-(q|s3e)(\d+)-(0[2-9])-topic$/u.exec(block.id)
+        if (subproblem) {
+          const [, kind, number, part] = subproblem
+          const label = kind === 'q' ? `問${Number(number)}` : `節末 ${Number(number)}`
+          return (
+            <h4 className="geometry-subproblem-heading" key={block.id}>
+              <span>{label}({Number(part)})</span>
+              {block.text}
+            </h4>
+          )
+        }
+      }
       const headingClass = methodHeading ? ' geometry-method-title' : followupHeading ? ' geometry-followup-title' : ''
       return <h4 className={'reading-subheading' + headingClass} key={block.id}>{block.text}</h4>
     }
@@ -943,7 +971,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   })
 
   return (
-    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${isGeometryMeasurement ? ' textbook-reading-flow--measurement' : ''}${isGeometryExtension ? ' textbook-reading-flow--geometry-extension' : ''}`} data-testid="textbook-reading-flow">
+    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${isGeometryMeasurement ? ' textbook-reading-flow--measurement' : ''}${isGeometryExtension ? ' textbook-reading-flow--geometry-extension' : ''}${isSineCosine ? ' textbook-reading-flow--sine-cosine' : ''}`} data-testid="textbook-reading-flow">
       {knowledgePoints && (
         <KnowledgePointGrid label={text('知識項目', '知识点')} points={knowledgePoints}
           selectedId={selectedKnowledgeId} onSelect={(id) => {

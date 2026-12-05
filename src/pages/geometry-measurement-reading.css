@@ -18,6 +18,28 @@
   box-shadow: 0 -1px var(--color-border);
 }
 
+.textbook-reading-flow--sine-cosine .geometry-reasoning-heading {
+  margin: .75rem 0 0;
+  color: var(--color-primary);
+  font-size: .95rem;
+  line-height: 1.45;
+}
+
+.textbook-reading-flow--sine-cosine .geometry-subproblem-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .6rem;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.textbook-reading-flow--sine-cosine .geometry-subproblem-heading span {
+  color: var(--color-primary);
+  font-size: .9em;
+}
+
 .textbook-reading-flow--geometry-extension .reading-subsection {
   gap: .75rem;
 }
