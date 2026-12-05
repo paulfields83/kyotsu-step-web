@@ -2,6 +2,7 @@
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { removeGeometryIntroductions } from '../domain/geometryMeasurementReading'
 import type { PublicTextbookUnit } from '../domain/textbookPublic'
 import { textbookRepository } from '../repositories/textbookRepository'
 import { useAppStore } from '../stores/useAppStore'
@@ -119,30 +120,41 @@ describe('textbook choice auto-expand', () => {
     expect(container.querySelector('.reading-choice-options')).not.toBeNull()
   })
 
-  it('continues into geometry methods from a knowledge card without a second click', async () => {
+  it('starts geometry with the first exercise and counts only the remaining questions', async () => {
     const first = unit.sections[0]
-    const lesson = { id: 'trig-c01-topic', type: 'topic', text: '1.1 坂道と直角三角形' } as const
+    const intro = { id: 'trig-c01-topic', type: 'topic', text: '1.1 坂道と直角三角形' } as const
     const exercise = { id: 'trig-l-trig-q01-01-topic', type: 'topic', text: '1.2 問1 (1)', role: 'application' } as const
-    vi.mocked(textbookRepository.getById).mockResolvedValue({
+    const nextExercise = { id: 'trig-l-trig-q01-02-topic', type: 'topic', text: '1.3 問1 (2)', role: 'application' } as const
+    const geometry = removeGeometryIntroductions({
       ...unit,
       unitId: 'math-1a-geometry-measurement',
       sections: [{
         ...first,
-        items: [{ ...first.items[0], retryOnWrong: true }, first.items[1]],
-        knowledgeGroups: [{ id: 'test-ratios', title: '三角比の定義', topicIds: [lesson.id, exercise.id], practiceQuestionIds: [] }],
+        items: [
+          first.items[0],
+          { ...first.items[1], retryOnWrong: true },
+          { ...first.items[1], id: 'choice-three' },
+        ],
+        knowledgeGroups: [{
+          id: 'test-ratios', title: '三角比の定義',
+          topicIds: [intro.id, exercise.id, nextExercise.id], practiceQuestionIds: [],
+        }],
         readingFlow: [
-          lesson,
-          { ...first.readingFlow[0], id: 'trig-c01-r2-p3' },
+          intro,
+          first.readingFlow[0],
           exercise,
           { id: 'source', type: 'note', text: '深進数学Ⅰ 教科書ガイド 問1' },
           { id: 'numbered-title', type: 'heading', text: '問1(1)' },
           first.readingFlow[1],
+          nextExercise,
+          { id: 'third-block', type: 'paragraph', parts: [{ type: 'choice', itemId: 'choice-three' }] },
         ],
       }],
     })
+    vi.mocked(textbookRepository.getById).mockResolvedValue(geometry)
     vi.mocked(textbookRepository.submitAnswer).mockImplementation(async (_unitId, _itemId, value) =>
-      value === '正しい'
-        ? { correct: true, resolved: true, correctAnswer: '正しい' }
+      value === '続行'
+        ? { correct: true, resolved: true, correctAnswer: '続行' }
         : { correct: false, resolved: false })
 
     render(
@@ -151,19 +163,21 @@ describe('textbook choice auto-expand', () => {
       </MemoryRouter>,
     )
 
-    fireEvent.click(await screen.findByRole('button', { name: /三角比の定義/ }))
-    const intro = await screen.findByTestId('inline-choice-panel-choice-one')
-    expect(screen.getByText('同じ鋭角をもつ直角三角形では、対応する辺の比は等しい。').tagName).toBe('STRONG')
-    fireEvent.click(within(intro).getByTestId('textbook-choice-choice-one-1'))
-    await waitFor(() => expect(within(intro).getByTestId('textbook-choice-choice-one-1').className).toContain('reading-choice-option--wrong'))
-    expect(screen.queryByRole('heading', { name: '辺の比から三角比を求める' })).toBeNull()
-
-    fireEvent.click(within(intro).getByTestId('textbook-choice-choice-one-0'))
+    fireEvent.click(await screen.findByRole('button', { name: /三角比の定義.*0\/2/ }))
     expect(await screen.findByRole('heading', { name: '辺の比から三角比を求める' })).toBeTruthy()
-    expect(screen.getByTestId('resolved-choice-one')).toBeTruthy()
-    expect(screen.getByTestId('inline-choice-panel-choice-two')).toBeTruthy()
+    expect(screen.queryByRole('heading', { name: '坂道と直角三角形' })).toBeNull()
     expect(screen.queryByRole('button', { name: /問1/ })).toBeNull()
     expect(screen.queryByRole('heading', { name: '問1(1)' })).toBeNull()
+    expect(screen.queryByTestId('inline-choice-panel-choice-one')).toBeNull()
+    const panel = await screen.findByTestId('inline-choice-panel-choice-two')
+    fireEvent.click(within(panel).getByTestId('textbook-choice-choice-two-1'))
+    await waitFor(() => expect(within(panel).getByTestId('textbook-choice-choice-two-1').className).toContain('reading-choice-option--wrong'))
+    expect(screen.queryByTestId('inline-choice-panel-choice-three')).toBeNull()
+
+    fireEvent.click(within(panel).getByTestId('textbook-choice-choice-two-0'))
+    expect(await screen.findByRole('heading', { name: '角が右側にある図で三角比を求める' })).toBeTruthy()
+    expect(screen.getByTestId('resolved-choice-two')).toBeTruthy()
+    expect(screen.getByTestId('inline-choice-panel-choice-three')).toBeTruthy()
   })
 
   it('shows the current choice without clicking and advances even after a wrong answer', async () => {

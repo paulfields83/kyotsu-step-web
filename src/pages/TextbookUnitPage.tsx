@@ -543,17 +543,6 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       return <h4 className={methodHeading ? 'reading-subheading geometry-method-title' : 'reading-subheading'} key={block.id}>{block.text}</h4>
     }
 
-    if (isGeometryMeasurement && block.id === 'trig-c01-r2-p4') {
-      return <div key={block.id}>
-        <p className="reading-paragraph">直角を <ReadableMath latex="C" />、基準の鋭角を <ReadableMath latex="A" /> とします。</p>
-        <dl className="geometry-side-key">
-          <div><dt>斜辺</dt><dd><ReadableMath latex="AB" />（直角の向かい）</dd></div>
-          <div><dt>対辺</dt><dd><ReadableMath latex="BC" />（角 <ReadableMath latex="A" /> の向かい）</dd></div>
-          <div><dt>隣辺</dt><dd><ReadableMath latex="CA" />（角 <ReadableMath latex="A" /> に接する直角辺）</dd></div>
-        </dl>
-        <p className="reading-paragraph">図の向きが変わっても、辺の見分け方は同じです。</p>
-      </div>
-    }
     if (block.type === 'note') return <aside className="reading-note" key={block.id}>{revisedPhysics ? <PhysicsInlineText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} /> : <KeyConceptText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} />}</aside>
 
     if (hasSolutionTrack && block.type === 'paragraph') {

@@ -1,6 +1,60 @@
+import type { PublicTextbookSection, PublicTextbookUnit } from './textbookPublic'
 import type { TextbookReadingBlock } from './textbookSchema'
 
 export const geometryMeasurementUnitId = 'math-1a-geometry-measurement'
+
+const referenceTableTargets = new Map([
+  ['trig-c02-table', 'gm-acute-q2-table-1'],
+  ['trig-c03-table', 'gm-acute-q4-table-1'],
+])
+
+export function removeGeometryIntroductions(unit: PublicTextbookUnit): PublicTextbookUnit {
+  if (unit.unitId !== geometryMeasurementUnitId) return unit
+  return { ...unit, sections: unit.sections.map(removeSectionIntroductions) }
+}
+
+function removeSectionIntroductions(section: PublicTextbookSection): PublicTextbookSection {
+  const topics = section.readingFlow.filter((block) => block.type === 'topic')
+  const introTopicIds = new Set(section.knowledgeGroups?.flatMap(({ topicIds }) => {
+    const orderedTopics = topics.filter((topic) => topicIds.includes(topic.id))
+    const firstExercise = orderedTopics.findIndex((topic) => topic.role === 'application')
+    return firstExercise < 1 ? [] : orderedTopics.slice(0, firstExercise).map((topic) => topic.id)
+  }))
+  if (!introTopicIds.size) return section
+
+  const removedItems = new Set<string>()
+  const retainedItems = new Set<string>()
+  const referenceTables = new Map<string, TextbookReadingBlock>()
+  let inIntroduction = false
+  const retainedBlocks = section.readingFlow.filter((block) => {
+    if (block.type === 'topic') inIntroduction = introTopicIds.has(block.id)
+    const itemIds = inIntroduction ? removedItems : retainedItems
+    if ('parts' in block) {
+      for (const part of block.parts ?? []) {
+        if (part.type === 'choice') itemIds.add(part.itemId)
+        if (part.type === 'math') part.holeIds?.forEach((id) => itemIds.add(id))
+      }
+    }
+    if (inIntroduction && block.type === 'reference-table') {
+      const target = referenceTableTargets.get(block.id)
+      if (target) referenceTables.set(target, block)
+    }
+    return !inIntroduction
+  })
+
+  return {
+    ...section,
+    readingFlow: retainedBlocks.flatMap((block) => {
+      const reference = referenceTables.get(block.id)
+      return reference ? [block, reference] : [block]
+    }),
+    items: section.items.filter(({ id }) => !removedItems.has(id) || retainedItems.has(id)),
+    knowledgeGroups: section.knowledgeGroups?.map((group) => ({
+      ...group,
+      topicIds: group.topicIds.filter((id) => !introTopicIds.has(id)),
+    })),
+  }
+}
 
 const methodTitles: Record<string, string> = {
   'q01-01': '辺の比から三角比を求める',
@@ -115,33 +169,6 @@ export function geometryReadingBlocks(blocks: TextbookReadingBlock[]) {
       reading.push({ ...block, text: '② 同じ角で辺の比が変わらない理由を確かめる' })
     } else if (block.type === 'heading' && block.id === 'trig-acute-apply') {
       reading.push({ ...block, text: '③ 元の図で三角比を求める' })
-    } else if (block.type === 'paragraph' && block.id === 'trig-c01-r2-p1') {
-      reading.push({
-        ...block,
-        parts: [{ type: 'text', text: '同じ坂道なら、切り取る長さを変えても傾きは同じです。図で辺の比を比べましょう。' }],
-      })
-    } else if (block.type === 'paragraph' && block.id === 'trig-c01-r2-p3') {
-      const scaleChoice = block.parts.find((part) => part.type === 'choice')
-      if (!scaleChoice) {
-        reading.push(block)
-        continue
-      }
-      reading.push({
-        id: 'trig-c01-r2-takeaway',
-        type: 'paragraph',
-        parts: [{ type: 'text', text: '同じ鋭角をもつ直角三角形では、対応する辺の比は等しい。' }],
-      }, {
-        ...block,
-        parts: [
-          { type: 'text', text: '二つの直角三角形は相似です。対応する辺が ' },
-          { type: 'math', latex: 'k' },
-          { type: 'text', text: ' 倍になるとき、倍率を約分して比を確かめましょう。' },
-        ],
-      }, {
-        id: 'trig-c01-r2-scale-line',
-        type: 'formula',
-        parts: [{ type: 'math', latex: '\\dfrac{ka}{kc}=' }, scaleChoice],
-      })
     } else {
       reading.push(block)
     }
