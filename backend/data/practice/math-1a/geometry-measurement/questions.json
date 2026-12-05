@@ -45306,8 +45306,9 @@
       "completionContent": [
         {
           "id": "c10-293-1-result",
-          "type": "text",
-          "text": "$S=\\frac{15}2$"
+          "type": "latex",
+          "latex": "S=\\frac{15}2",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -45510,7 +45511,7 @@
         {
           "id": "c10-293-2-p02",
           "stepId": "c10-293-2-p02-step",
-          "prompt": "【②】",
+          "prompt": "$S=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -45542,7 +45543,7 @@
         {
           "id": "c10-293-2-p03",
           "stepId": "c10-293-2-p03-step",
-          "prompt": "【③】",
+          "prompt": "$180^\\circ-120^\\circ=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -45574,7 +45575,7 @@
         {
           "id": "c10-293-2-p04",
           "stepId": "c10-293-2-p04-step",
-          "prompt": "【④】",
+          "prompt": "$\\sin120^\\circ=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -45606,7 +45607,7 @@
         {
           "id": "c10-293-2-p05",
           "stepId": "c10-293-2-p05-step",
-          "prompt": "【⑤】",
+          "prompt": "$\\frac12\\cdot2\\cdot3=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -45638,7 +45639,7 @@
         {
           "id": "c10-293-2-p06",
           "stepId": "c10-293-2-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$S=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -45670,7 +45671,7 @@
         {
           "id": "c10-293-2-p07",
           "stepId": "c10-293-2-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$S=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -45703,8 +45704,9 @@
       "completionContent": [
         {
           "id": "c10-293-2-result",
-          "type": "text",
-          "text": "$S=\\frac{3\\sqrt3}{2}$"
+          "type": "latex",
+          "latex": "S=\\frac{3\\sqrt3}{2}",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -46193,8 +46195,9 @@
             },
             {
               "id": "c11-294-1-p12-calculation",
-              "type": "text",
-              "text": "$21\\cdot\\frac{4\\sqrt5}{21}$"
+              "type": "latex",
+              "latex": "21\\cdot\\frac{4\\sqrt5}{21}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -46206,7 +46209,7 @@
         {
           "id": "c11-294-1-p01",
           "stepId": "c11-294-1-p01-step",
-          "prompt": "【①】",
+          "prompt": "$\\cos A=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46238,7 +46241,7 @@
         {
           "id": "c11-294-1-p02",
           "stepId": "c11-294-1-p02-step",
-          "prompt": "【②】",
+          "prompt": "$6^2+7^2-3^2=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46270,7 +46273,7 @@
         {
           "id": "c11-294-1-p03",
           "stepId": "c11-294-1-p03-step",
-          "prompt": "【③】",
+          "prompt": "$2\\cdot6\\cdot7=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46302,7 +46305,7 @@
         {
           "id": "c11-294-1-p04",
           "stepId": "c11-294-1-p04-step",
-          "prompt": "【④】",
+          "prompt": "$\\cos A=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46334,7 +46337,7 @@
         {
           "id": "c11-294-1-p05",
           "stepId": "c11-294-1-p05-step",
-          "prompt": "【⑤】",
+          "prompt": "$\\sin^2 A=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46366,7 +46369,7 @@
         {
           "id": "c11-294-1-p06",
           "stepId": "c11-294-1-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$\\left(\\frac{19}{21}\\right)^2=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46398,7 +46401,7 @@
         {
           "id": "c11-294-1-p07",
           "stepId": "c11-294-1-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$1-\\frac{361}{441}=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46456,7 +46459,7 @@
         {
           "id": "c11-294-1-p09",
           "stepId": "c11-294-1-p09-step",
-          "prompt": "【⑨】",
+          "prompt": "$\\sin A=$【⑨】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46488,7 +46491,7 @@
         {
           "id": "c11-294-1-p10",
           "stepId": "c11-294-1-p10-step",
-          "prompt": "【⑩】",
+          "prompt": "$S=$【⑩】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46520,7 +46523,7 @@
         {
           "id": "c11-294-1-p11",
           "stepId": "c11-294-1-p11-step",
-          "prompt": "【⑪】",
+          "prompt": "$\\frac12\\cdot6\\cdot7=$【⑪】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46552,7 +46555,7 @@
         {
           "id": "c11-294-1-p12",
           "stepId": "c11-294-1-p12-step",
-          "prompt": "【⑫】",
+          "prompt": "$S=$【⑫】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46585,8 +46588,9 @@
       "completionContent": [
         {
           "id": "c11-294-1-result",
-          "type": "text",
-          "text": "$S=4\\sqrt5$"
+          "type": "latex",
+          "latex": "S=4\\sqrt5",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -46864,8 +46868,9 @@
             },
             {
               "id": "c11-294-2-p13-calculation",
-              "type": "text",
-              "text": "$12\\cdot\\frac{\\sqrt{15}}4$"
+              "type": "latex",
+              "latex": "12\\cdot\\frac{\\sqrt{15}}4",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -46877,7 +46882,7 @@
         {
           "id": "c11-294-2-p01",
           "stepId": "c11-294-2-p01-step",
-          "prompt": "【①】",
+          "prompt": "$\\cos A=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46909,7 +46914,7 @@
         {
           "id": "c11-294-2-p02",
           "stepId": "c11-294-2-p02-step",
-          "prompt": "【②】",
+          "prompt": "$6^2+4^2-8^2=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46941,7 +46946,7 @@
         {
           "id": "c11-294-2-p03",
           "stepId": "c11-294-2-p03-step",
-          "prompt": "【③】",
+          "prompt": "$2\\cdot6\\cdot4=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -46973,7 +46978,7 @@
         {
           "id": "c11-294-2-p04",
           "stepId": "c11-294-2-p04-step",
-          "prompt": "【④】",
+          "prompt": "$\\cos A=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -47031,7 +47036,7 @@
         {
           "id": "c11-294-2-p06",
           "stepId": "c11-294-2-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$\\sin^2 A=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -47063,7 +47068,7 @@
         {
           "id": "c11-294-2-p07",
           "stepId": "c11-294-2-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$\\left(-\\frac14\\right)^2=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -47095,7 +47100,7 @@
         {
           "id": "c11-294-2-p08",
           "stepId": "c11-294-2-p08-step",
-          "prompt": "【⑧】",
+          "prompt": "$1-\\frac1{16}=$【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -47153,7 +47158,7 @@
         {
           "id": "c11-294-2-p10",
           "stepId": "c11-294-2-p10-step",
-          "prompt": "【⑩】",
+          "prompt": "$\\sin A=$【⑩】",
           "answerType": "single-choice",
           "options": [
             {
@@ -47185,7 +47190,7 @@
         {
           "id": "c11-294-2-p11",
           "stepId": "c11-294-2-p11-step",
-          "prompt": "【⑪】",
+          "prompt": "$S=$【⑪】",
           "answerType": "single-choice",
           "options": [
             {
@@ -47217,7 +47222,7 @@
         {
           "id": "c11-294-2-p12",
           "stepId": "c11-294-2-p12-step",
-          "prompt": "【⑫】",
+          "prompt": "$\\frac12\\cdot6\\cdot4=$【⑫】",
           "answerType": "single-choice",
           "options": [
             {
@@ -47249,7 +47254,7 @@
         {
           "id": "c11-294-2-p13",
           "stepId": "c11-294-2-p13-step",
-          "prompt": "【⑬】",
+          "prompt": "$S=$【⑬】",
           "answerType": "single-choice",
           "options": [
             {
@@ -47282,8 +47287,9 @@
       "completionContent": [
         {
           "id": "c11-294-2-result",
-          "type": "text",
-          "text": "$S=3\\sqrt{15}$"
+          "type": "latex",
+          "latex": "S=3\\sqrt{15}",
+          "display": "block"
         },
         {
           "id": "c11-294-2-explanation",
@@ -49447,8 +49453,9 @@
             },
             {
               "id": "c13-302-1-p03-calculation",
-              "type": "text",
-              "text": "$\\frac{45}{2\\cdot5\\cdot6}$"
+              "type": "latex",
+              "latex": "\\frac{45}{2\\cdot5\\cdot6}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -49547,8 +49554,9 @@
             },
             {
               "id": "c13-302-1-p08-calculation",
-              "type": "text",
-              "text": "$\\frac12\\cdot5\\cdot6\\cdot\\frac{\\sqrt7}{4}$"
+              "type": "latex",
+              "latex": "\\frac12\\cdot5\\cdot6\\cdot\\frac{\\sqrt7}{4}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -49609,8 +49617,9 @@
             },
             {
               "id": "c13-302-1-p11-calculation",
-              "type": "text",
-              "text": "$\\frac{15\\sqrt7}{4}\\div\\frac{15}{2}$"
+              "type": "latex",
+              "latex": "\\frac{15\\sqrt7}{4}\\div\\frac{15}{2}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -49622,7 +49631,7 @@
         {
           "id": "c13-302-1-p01",
           "stepId": "c13-302-1-p01-step",
-          "prompt": "【①】",
+          "prompt": "$\\cos A=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49654,7 +49663,7 @@
         {
           "id": "c13-302-1-p02",
           "stepId": "c13-302-1-p02-step",
-          "prompt": "【②】",
+          "prompt": "$5^2+6^2-4^2=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49686,7 +49695,7 @@
         {
           "id": "c13-302-1-p03",
           "stepId": "c13-302-1-p03-step",
-          "prompt": "【③】",
+          "prompt": "$\\cos A=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49718,7 +49727,7 @@
         {
           "id": "c13-302-1-p04",
           "stepId": "c13-302-1-p04-step",
-          "prompt": "【④】",
+          "prompt": "$\\sin^2 A=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49776,7 +49785,7 @@
         {
           "id": "c13-302-1-p06",
           "stepId": "c13-302-1-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$\\sin A=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49808,7 +49817,7 @@
         {
           "id": "c13-302-1-p07",
           "stepId": "c13-302-1-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$S=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49840,7 +49849,7 @@
         {
           "id": "c13-302-1-p08",
           "stepId": "c13-302-1-p08-step",
-          "prompt": "【⑧】",
+          "prompt": "$S=$【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49872,7 +49881,7 @@
         {
           "id": "c13-302-1-p09",
           "stepId": "c13-302-1-p09-step",
-          "prompt": "【⑨】",
+          "prompt": "$s=$【⑨】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49904,7 +49913,7 @@
         {
           "id": "c13-302-1-p10",
           "stepId": "c13-302-1-p10-step",
-          "prompt": "【⑩】",
+          "prompt": "$r=$【⑩】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49936,7 +49945,7 @@
         {
           "id": "c13-302-1-p11",
           "stepId": "c13-302-1-p11-step",
-          "prompt": "【⑪】",
+          "prompt": "$r=$【⑪】",
           "answerType": "single-choice",
           "options": [
             {
@@ -49969,8 +49978,9 @@
       "completionContent": [
         {
           "id": "c13-302-1-result",
-          "type": "text",
-          "text": "$r=\\frac{\\sqrt7}2$"
+          "type": "latex",
+          "latex": "r=\\frac{\\sqrt7}2",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -50153,8 +50163,9 @@
             },
             {
               "id": "c13-302-2-p08-calculation",
-              "type": "text",
-              "text": "$\\frac12\\cdot7\\cdot8\\cdot\\frac{\\sqrt3}{2}$"
+              "type": "latex",
+              "latex": "\\frac12\\cdot7\\cdot8\\cdot\\frac{\\sqrt3}{2}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -50215,8 +50226,9 @@
             },
             {
               "id": "c13-302-2-p11-calculation",
-              "type": "text",
-              "text": "$14\\sqrt3\\div14$"
+              "type": "latex",
+              "latex": "14\\sqrt3\\div14",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -50228,7 +50240,7 @@
         {
           "id": "c13-302-2-p01",
           "stepId": "c13-302-2-p01-step",
-          "prompt": "【①】",
+          "prompt": "$a^2=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50260,7 +50272,7 @@
         {
           "id": "c13-302-2-p02",
           "stepId": "c13-302-2-p02-step",
-          "prompt": "【②】",
+          "prompt": "$\\cos120^\\circ=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50292,7 +50304,7 @@
         {
           "id": "c13-302-2-p03",
           "stepId": "c13-302-2-p03-step",
-          "prompt": "【③】",
+          "prompt": "$-2\\cdot7\\cdot8\\cdot\\left(-\\frac12\\right)=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50324,7 +50336,7 @@
         {
           "id": "c13-302-2-p04",
           "stepId": "c13-302-2-p04-step",
-          "prompt": "【④】",
+          "prompt": "$7^2+8^2+56=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50356,7 +50368,7 @@
         {
           "id": "c13-302-2-p05",
           "stepId": "c13-302-2-p05-step",
-          "prompt": "【⑤】",
+          "prompt": "$a=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50388,7 +50400,7 @@
         {
           "id": "c13-302-2-p06",
           "stepId": "c13-302-2-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$\\sin120^\\circ=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50420,7 +50432,7 @@
         {
           "id": "c13-302-2-p07",
           "stepId": "c13-302-2-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$\\sin120^\\circ=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50452,7 +50464,7 @@
         {
           "id": "c13-302-2-p08",
           "stepId": "c13-302-2-p08-step",
-          "prompt": "【⑧】",
+          "prompt": "$S=$【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50484,7 +50496,7 @@
         {
           "id": "c13-302-2-p09",
           "stepId": "c13-302-2-p09-step",
-          "prompt": "【⑨】",
+          "prompt": "$s=$【⑨】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50516,7 +50528,7 @@
         {
           "id": "c13-302-2-p10",
           "stepId": "c13-302-2-p10-step",
-          "prompt": "【⑩】",
+          "prompt": "$r=$【⑩】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50548,7 +50560,7 @@
         {
           "id": "c13-302-2-p11",
           "stepId": "c13-302-2-p11-step",
-          "prompt": "【⑪】",
+          "prompt": "$r=$【⑪】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50581,8 +50593,9 @@
       "completionContent": [
         {
           "id": "c13-302-2-result",
-          "type": "text",
-          "text": "$r=\\sqrt3$"
+          "type": "latex",
+          "latex": "r=\\sqrt3",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -50614,7 +50627,7 @@
         {
           "id": "c15-303-stem",
           "type": "text",
-          "text": "凸四角形ABCDの対角線の交点をOとし $AC=4,BD=7,\\angle AOB=45^\\circ$。面積を求めよ。"
+          "text": "四角形 ABCD の対角線 AC と BD は O で交わる。$AC=4,\\ BD=7,\\ \\angle AOB=45^\\circ$ のとき、面積 S を求めよう。"
         },
         {
           "id": "c15-303-figure",
@@ -50796,7 +50809,7 @@
         {
           "id": "c15-303-p02",
           "stepId": "c15-303-p02-step",
-          "prompt": "【②】",
+          "prompt": "$AP=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50828,7 +50841,7 @@
         {
           "id": "c15-303-p03",
           "stepId": "c15-303-p03-step",
-          "prompt": "【③】",
+          "prompt": "$CQ=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50860,7 +50873,7 @@
         {
           "id": "c15-303-p04",
           "stepId": "c15-303-p04-step",
-          "prompt": "【④】",
+          "prompt": "$AO+CO=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50892,7 +50905,7 @@
         {
           "id": "c15-303-p05",
           "stepId": "c15-303-p05-step",
-          "prompt": "【⑤】",
+          "prompt": "$S=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50924,7 +50937,7 @@
         {
           "id": "c15-303-p06",
           "stepId": "c15-303-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$\\sin45^\\circ=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50956,7 +50969,7 @@
         {
           "id": "c15-303-p07",
           "stepId": "c15-303-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$S=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -50997,8 +51010,9 @@
       "completionContent": [
         {
           "id": "c15-303-result",
-          "type": "text",
-          "text": "$S=7\\sqrt2$"
+          "type": "latex",
+          "latex": "S=7\\sqrt2",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -51247,7 +51261,15 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "math-trig-practice-practice-304-1-result",
+          "type": "latex",
+          "latex": "a=\\frac{c\\sin A}{\\sin(A+B)}",
+          "display": "block"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -51333,7 +51355,7 @@
         {
           "id": "c15-304-p05",
           "stepId": "c15-304-p05-step",
-          "prompt": "$S=$【⑤】",
+          "prompt": "$S=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51365,7 +51387,7 @@
         {
           "id": "c15-304-p06",
           "stepId": "c15-304-p06-step",
-          "prompt": "$c\\cdot c=$【⑥】",
+          "prompt": "$c\\cdot c=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51397,7 +51419,7 @@
         {
           "id": "c15-304-p07",
           "stepId": "c15-304-p07-step",
-          "prompt": "$\\text{分母}=$【⑦】",
+          "prompt": "$\\text{分母}=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51435,7 +51457,15 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "c15-304-result",
+          "type": "latex",
+          "latex": "S=\\frac{c^2\\sin A\\sin B}{2\\sin(A+B)}",
+          "display": "block"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -51616,7 +51646,7 @@
         {
           "id": "c14-305-1-p01",
           "stepId": "c14-305-1-p01-step",
-          "prompt": "【①】",
+          "prompt": "$s=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51648,7 +51678,7 @@
         {
           "id": "c14-305-1-p02",
           "stepId": "c14-305-1-p02-step",
-          "prompt": "【②】",
+          "prompt": "$s-a=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51680,7 +51710,7 @@
         {
           "id": "c14-305-1-p03",
           "stepId": "c14-305-1-p03-step",
-          "prompt": "【③】",
+          "prompt": "$s-b=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51712,7 +51742,7 @@
         {
           "id": "c14-305-1-p04",
           "stepId": "c14-305-1-p04-step",
-          "prompt": "【④】",
+          "prompt": "$s-c=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51744,7 +51774,7 @@
         {
           "id": "c14-305-1-p05",
           "stepId": "c14-305-1-p05-step",
-          "prompt": "【⑤】",
+          "prompt": "$S^2=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51776,7 +51806,7 @@
         {
           "id": "c14-305-1-p06",
           "stepId": "c14-305-1-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$S^2=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51839,7 +51869,7 @@
         {
           "id": "c14-305-1-p08",
           "stepId": "c14-305-1-p08-step",
-          "prompt": "【⑧】",
+          "prompt": "$S=$【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51872,8 +51902,9 @@
       "completionContent": [
         {
           "id": "c14-305-1-result",
-          "type": "text",
-          "text": "$S=2\\sqrt{14}$"
+          "type": "latex",
+          "latex": "S=2\\sqrt{14}",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -52064,7 +52095,7 @@
         {
           "id": "c14-305-2-p01",
           "stepId": "c14-305-2-p01-step",
-          "prompt": "【①】",
+          "prompt": "$s=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52096,7 +52127,7 @@
         {
           "id": "c14-305-2-p02",
           "stepId": "c14-305-2-p02-step",
-          "prompt": "【②】",
+          "prompt": "$\\frac92-2=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52128,7 +52159,7 @@
         {
           "id": "c14-305-2-p03",
           "stepId": "c14-305-2-p03-step",
-          "prompt": "【③】",
+          "prompt": "$\\frac92-3=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52160,7 +52191,7 @@
         {
           "id": "c14-305-2-p04",
           "stepId": "c14-305-2-p04-step",
-          "prompt": "【④】",
+          "prompt": "$\\frac92-4=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52192,7 +52223,7 @@
         {
           "id": "c14-305-2-p05",
           "stepId": "c14-305-2-p05-step",
-          "prompt": "【⑤】",
+          "prompt": "$S^2=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52224,7 +52255,7 @@
         {
           "id": "c14-305-2-p06",
           "stepId": "c14-305-2-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$S^2=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52256,7 +52287,7 @@
         {
           "id": "c14-305-2-p07",
           "stepId": "c14-305-2-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$\\sqrt{16}=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52288,7 +52319,7 @@
         {
           "id": "c14-305-2-p08",
           "stepId": "c14-305-2-p08-step",
-          "prompt": "【⑧】",
+          "prompt": "$S=$【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52321,8 +52352,9 @@
       "completionContent": [
         {
           "id": "c14-305-2-result",
-          "type": "text",
-          "text": "$S=\\frac{3\\sqrt{15}}4$"
+          "type": "latex",
+          "latex": "S=\\frac{3\\sqrt{15}}4",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -52738,7 +52770,15 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "math-trig-practice-practice-306-1-result",
+          "type": "latex",
+          "latex": "\\angle ACF=60^\\circ",
+          "display": "block"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -52830,7 +52870,7 @@
         {
           "id": "c15-306-p08",
           "stepId": "c15-306-p08-step",
-          "prompt": "$\\sin60^\\circ=$【⑧】",
+          "prompt": "$\\sin60^\\circ=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52862,7 +52902,7 @@
         {
           "id": "c15-306-p09",
           "stepId": "c15-306-p09-step",
-          "prompt": "$\\frac12\\cdot AC\\cdot CF=$【⑨】",
+          "prompt": "$\\frac12\\cdot AC\\cdot CF=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52894,7 +52934,7 @@
         {
           "id": "c15-306-p10",
           "stepId": "c15-306-p10-step",
-          "prompt": "$S=$【⑩】",
+          "prompt": "$S=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52940,7 +52980,15 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "c15-306-result",
+          "type": "latex",
+          "latex": "S=\\frac{3\\sqrt3}{2}",
+          "display": "block"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -54467,8 +54515,9 @@
             },
             {
               "id": "c12-310-p03-calculation",
-              "type": "text",
-              "text": "$1-\\left(\\frac{11}{16}\\right)^2$"
+              "type": "latex",
+              "latex": "1-\\left(\\frac{11}{16}\\right)^2",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -54548,8 +54597,9 @@
             },
             {
               "id": "c12-310-p07-calculation",
-              "type": "text",
-              "text": "$\\frac12\\cdot2\\cdot4\\cdot\\frac{3\\sqrt{15}}{16}$"
+              "type": "latex",
+              "latex": "\\frac12\\cdot2\\cdot4\\cdot\\frac{3\\sqrt{15}}{16}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -54686,8 +54736,9 @@
             },
             {
               "id": "c12-310-p14-calculation",
-              "type": "text",
-              "text": "$\\frac32\\div\\frac{3\\sqrt{15}}{16}$"
+              "type": "latex",
+              "latex": "\\frac32\\div\\frac{3\\sqrt{15}}{16}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -54805,8 +54856,9 @@
             },
             {
               "id": "c12-310-p20-calculation",
-              "type": "text",
-              "text": "$\\frac13\\cdot\\frac{3\\sqrt{15}}4\\cdot\\sqrt{\\frac{11}{15}}$"
+              "type": "latex",
+              "latex": "\\frac13\\cdot\\frac{3\\sqrt{15}}4\\cdot\\sqrt{\\frac{11}{15}}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -54818,7 +54870,7 @@
         {
           "id": "c12-310-p01",
           "stepId": "c12-310-p01-step",
-          "prompt": "【①】",
+          "prompt": "$\\cos A=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -54850,7 +54902,7 @@
         {
           "id": "c12-310-p02",
           "stepId": "c12-310-p02-step",
-          "prompt": "【②】",
+          "prompt": "$\\cos A=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -54882,7 +54934,7 @@
         {
           "id": "c12-310-p03",
           "stepId": "c12-310-p03-step",
-          "prompt": "【③】",
+          "prompt": "$\\sin^2 A=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -54940,7 +54992,7 @@
         {
           "id": "c12-310-p05",
           "stepId": "c12-310-p05-step",
-          "prompt": "【⑤】",
+          "prompt": "$\\sin A=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -54972,7 +55024,7 @@
         {
           "id": "c12-310-p06",
           "stepId": "c12-310-p06-step",
-          "prompt": "【⑥】",
+          "prompt": "$S=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55004,7 +55056,7 @@
         {
           "id": "c12-310-p07",
           "stepId": "c12-310-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$S=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55181,7 +55233,7 @@
         {
           "id": "c12-310-p13",
           "stepId": "c12-310-p13-step",
-          "prompt": "【⑬】",
+          "prompt": "$2AH=$【⑬】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55213,7 +55265,7 @@
         {
           "id": "c12-310-p14",
           "stepId": "c12-310-p14-step",
-          "prompt": "【⑭】",
+          "prompt": "$AH=$【⑭】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55245,7 +55297,7 @@
         {
           "id": "c12-310-p15",
           "stepId": "c12-310-p15-step",
-          "prompt": "【⑮】",
+          "prompt": "$PH^2=$【⑮】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55277,7 +55329,7 @@
         {
           "id": "c12-310-p16",
           "stepId": "c12-310-p16-step",
-          "prompt": "【⑯】",
+          "prompt": "$\\left(\\frac8{\\sqrt{15}}\\right)^2=$【⑯】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55309,7 +55361,7 @@
         {
           "id": "c12-310-p17",
           "stepId": "c12-310-p17-step",
-          "prompt": "【⑰】",
+          "prompt": "$5-\\frac{64}{15}=$【⑰】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55341,7 +55393,7 @@
         {
           "id": "c12-310-p18",
           "stepId": "c12-310-p18-step",
-          "prompt": "【⑱】",
+          "prompt": "$PH=$【⑱】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55373,7 +55425,7 @@
         {
           "id": "c12-310-p19",
           "stepId": "c12-310-p19-step",
-          "prompt": "【⑲】",
+          "prompt": "$V=$【⑲】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55405,7 +55457,7 @@
         {
           "id": "c12-310-p20",
           "stepId": "c12-310-p20-step",
-          "prompt": "【⑳】",
+          "prompt": "$V=$【⑳】",
           "answerType": "single-choice",
           "options": [
             {
@@ -55446,8 +55498,9 @@
       "completionContent": [
         {
           "id": "c12-310-result",
-          "type": "text",
-          "text": "$V=\\frac{\\sqrt{11}}4$"
+          "type": "latex",
+          "latex": "V=\\frac{\\sqrt{11}}4",
+          "display": "block"
         },
         {
           "id": "c12-310-explanation",
@@ -56460,7 +56513,7 @@
         {
           "id": "c15-313-p01",
           "stepId": "c15-313-p01-step",
-          "prompt": "【①】",
+          "prompt": "$\\tan45^\\circ=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56492,7 +56545,7 @@
         {
           "id": "c15-313-p02",
           "stepId": "c15-313-p02-step",
-          "prompt": "【②】",
+          "prompt": "$BH=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56524,7 +56577,7 @@
         {
           "id": "c15-313-p03",
           "stepId": "c15-313-p03-step",
-          "prompt": "【③】",
+          "prompt": "$\\tan30^\\circ=\\frac{50}{d},\\quad d=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56556,7 +56609,7 @@
         {
           "id": "c15-313-p04",
           "stepId": "c15-313-p04-step",
-          "prompt": "【④】",
+          "prompt": "$\\tan30^\\circ=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56588,7 +56641,7 @@
         {
           "id": "c15-313-p05",
           "stepId": "c15-313-p05-step",
-          "prompt": "【⑤】",
+          "prompt": "$AH=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56651,7 +56704,7 @@
         {
           "id": "c15-313-p07",
           "stepId": "c15-313-p07-step",
-          "prompt": "【⑦】",
+          "prompt": "$(50\\sqrt3)^2+50^2=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56683,7 +56736,7 @@
         {
           "id": "c15-313-p08",
           "stepId": "c15-313-p08-step",
-          "prompt": "【⑧】",
+          "prompt": "$2\\cdot50\\sqrt3\\cdot50\\cos30^\\circ=$【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56715,7 +56768,7 @@
         {
           "id": "c15-313-p09",
           "stepId": "c15-313-p09-step",
-          "prompt": "【⑨】",
+          "prompt": "$AB^2=$【⑨】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56747,7 +56800,7 @@
         {
           "id": "c15-313-p10",
           "stepId": "c15-313-p10-step",
-          "prompt": "【⑩】",
+          "prompt": "$AB=$【⑩】",
           "answerType": "single-choice",
           "options": [
             {
@@ -56788,8 +56841,9 @@
       "completionContent": [
         {
           "id": "c15-313-result",
-          "type": "text",
-          "text": "$AB=50\\,\\mathrm{m}$"
+          "type": "latex",
+          "latex": "AB=50\\,\\mathrm{m}",
+          "display": "block"
         }
       ],
       "interaction": {
@@ -58397,7 +58451,20 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "math-trig-practice-exercise-28-1-result",
+          "type": "latex",
+          "latex": "PQ=100\\,\\mathrm{m}",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-28-1-conclusion",
+          "type": "text",
+          "text": "建物の高さは 100 m。"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -58508,7 +58575,7 @@
         {
           "id": "c16-exercise-28-p08",
           "stepId": "c16-exercise-28-p08-step",
-          "prompt": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。 【⑧】",
+          "prompt": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。 【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58539,7 +58606,7 @@
         {
           "id": "c16-exercise-28-p09",
           "stepId": "c16-exercise-28-p09-step",
-          "prompt": "$\\cos60^\\circ=$【⑨】",
+          "prompt": "$\\cos60^\\circ=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58571,7 +58638,7 @@
         {
           "id": "c16-exercise-28-p10",
           "stepId": "c16-exercise-28-p10-step",
-          "prompt": "$BC=$【⑩】",
+          "prompt": "$BC=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58603,7 +58670,7 @@
         {
           "id": "c16-exercise-28-p11",
           "stepId": "c16-exercise-28-p11-step",
-          "prompt": "$\\text{秒数}=$【⑪】",
+          "prompt": "$\\text{秒数}=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58649,7 +58716,20 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "math-trig-practice-exercise-28-2-result",
+          "type": "latex",
+          "latex": "t=5\\,\\mathrm{s}",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-28-2-conclusion",
+          "type": "text",
+          "text": "C を通過するのは B を通過してから 5 秒後。"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -58771,8 +58851,9 @@
             },
             {
               "id": "c16-exercise-28-p16-calculation",
-              "type": "text",
-              "text": "$\\cos\\alpha=\\frac{50}{100\\sqrt2}$"
+              "type": "latex",
+              "latex": "\\cos\\alpha=\\frac{50}{100\\sqrt2}",
+              "display": "block"
             }
           ],
           "blankIds": [
@@ -58784,7 +58865,7 @@
         {
           "id": "c16-exercise-28-p12",
           "stepId": "c16-exercise-28-p12-step",
-          "prompt": "$\\angle QCB=$【⑫】",
+          "prompt": "$\\angle QCB=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58816,7 +58897,7 @@
         {
           "id": "c16-exercise-28-p13",
           "stepId": "c16-exercise-28-p13-step",
-          "prompt": "$\\cos45^\\circ=$【⑬】",
+          "prompt": "$\\cos45^\\circ=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58848,7 +58929,7 @@
         {
           "id": "c16-exercise-28-p14",
           "stepId": "c16-exercise-28-p14-step",
-          "prompt": "$BQ=$【⑭】",
+          "prompt": "$BQ=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58880,7 +58961,7 @@
         {
           "id": "c16-exercise-28-p15",
           "stepId": "c16-exercise-28-p15-step",
-          "prompt": "$\\cos\\alpha=$【⑮】",
+          "prompt": "$\\cos\\alpha=$【④】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58912,7 +58993,7 @@
         {
           "id": "c16-exercise-28-p16",
           "stepId": "c16-exercise-28-p16-step",
-          "prompt": "$\\cos\\alpha=$【⑯】",
+          "prompt": "$\\cos\\alpha=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58958,7 +59039,20 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "c16-exercise-28-result",
+          "type": "latex",
+          "latex": "\\cos\\alpha=\\frac{\\sqrt2}{4}",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-28-3-conclusion",
+          "type": "text",
+          "text": "は道路と屋上への視線がつくる角で、45° の仰角とは別の角である。"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -61070,7 +61164,20 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "math-trig-practice-exercise-34-1-result",
+          "type": "latex",
+          "latex": "S_{ABP}=3\\sqrt3",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-34-1-conclusion",
+          "type": "text",
+          "text": "面積は 3√3。"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -61162,7 +61269,7 @@
         {
           "id": "c17-exercise-34-p07",
           "stepId": "c17-exercise-34-p07-step",
-          "prompt": "$\\angle A_2A_1M=$【⑦】",
+          "prompt": "$\\angle A_2A_1M=$【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61194,7 +61301,7 @@
         {
           "id": "c17-exercise-34-p08",
           "stepId": "c17-exercise-34-p08-step",
-          "prompt": "$A_2M^2=$【⑧】",
+          "prompt": "$A_2M^2=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61226,7 +61333,7 @@
         {
           "id": "c17-exercise-34-p09",
           "stepId": "c17-exercise-34-p09-step",
-          "prompt": "$APQM\\text{ の長さ}=$【⑨】",
+          "prompt": "$APQM\\text{ の長さ}=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61272,7 +61379,20 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "math-trig-practice-exercise-34-2-result",
+          "type": "latex",
+          "latex": "AP+PQ+QM=2\\sqrt{13}",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-34-2-conclusion",
+          "type": "text",
+          "text": "経路の長さは 2√13。"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
@@ -61364,7 +61484,7 @@
         {
           "id": "c17-exercise-34-p10",
           "stepId": "c17-exercise-34-p10-step",
-          "prompt": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。 【⑩】",
+          "prompt": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。 【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61395,7 +61515,7 @@
         {
           "id": "c17-exercise-34-p12",
           "stepId": "c17-exercise-34-p12-step",
-          "prompt": "$\\cos\\angle BAP=$【⑪】",
+          "prompt": "$\\cos\\angle BAP=$【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61427,7 +61547,7 @@
         {
           "id": "c17-exercise-34-p11",
           "stepId": "c17-exercise-34-p11-step",
-          "prompt": "$\\phantom{\\cos\\angle BAP}=$【⑫】",
+          "prompt": "$\\cos\\angle BAP=$【②】$=$【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61453,8 +61573,7 @@
           "correctOptionIds": [
             "c17-exercise-34-p11-o1"
           ],
-          "explanation": "$\\cos\\angle BAP=\\frac{5\\sqrt{13}}{26}$",
-          "formulaTemplate": "\\cos\\angle BAP=□"
+          "explanation": "$\\cos\\angle BAP=\\frac{5\\sqrt{13}}{26}$"
         }
       ],
       "assets": [
@@ -61473,7 +61592,20 @@
         "solutionStyle": "continuous",
         "retryUntilCorrect": true
       },
-      "retryUntilCorrect": true
+      "retryUntilCorrect": true,
+      "completionContent": [
+        {
+          "id": "c17-exercise-34-result",
+          "type": "latex",
+          "latex": "\\cos\\angle BAP=\\frac{5\\sqrt{13}}{26}",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-34-3-conclusion",
+          "type": "text",
+          "text": "余弦は 5√13/26。"
+        }
+      ]
     },
     {
       "schemaVersion": "1.0",
