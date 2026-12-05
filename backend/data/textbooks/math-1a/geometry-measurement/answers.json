@@ -6504,6 +6504,78 @@
         "\\frac{1}{\\sqrt{65}}": "分数で割るので、その逆数を掛けます。",
         "\\frac{8}{\\sqrt{65}}": "6 と 3 を約分し、直径の分母にある 2 を分子に移します。"
       }
+    },
+    "c17-b-5-t07-sub-b-squared": {
+      "validator": "exact",
+      "answer": "80",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "20": "4 と √5 の両方を二乗します。",
+        "4\\sqrt5": "左辺は b ではなく b² です。"
+      }
+    },
+    "c17-b-5-t07-sub-a-squared": {
+      "validator": "exact",
+      "answer": "25",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "5": "ここには a の二乗を代入します。",
+        "10": "a を 2 倍するのではなく、二乗します。"
+      }
+    },
+    "c17-b-5-t07-sub-a": {
+      "validator": "exact",
+      "answer": "5",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "25": "積には二乗する前の a を使います。",
+        "4\\sqrt5": "その値は辺 b の長さです。"
+      }
+    },
+    "c17-b-5-t07-sub-cos-b": {
+      "validator": "exact",
+      "answer": "\\frac35",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac45": "4/5 は sin B の値です。ここでは cos B を使います。",
+        "-\\frac35": "問題で与えられた cos B は正です。"
+      }
+    },
+    "c17-b-6-t06-sub-cos": {
+      "validator": "exact",
+      "answer": "\\left(-\\frac35\\right)",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "\\frac35": "cos θ は負です。求めた値の符号を確認しましょう。",
+        "\\left(-\\frac53\\right)": "分子と分母が逆です。"
+      }
+    },
+    "c17-b-7-t05-sub-cos-term": {
+      "validator": "exact",
+      "answer": "-2\\cdot\\frac{x}{\\sqrt3}\\cdot x\\cdot\\frac{\\sqrt3}{2}",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "-2\\cdot\\frac{x}{\\sqrt3}\\cdot x\\cdot\\frac12": "1/2 は sin 30° の値です。余弦を使いましょう。",
+        "+2\\cdot\\frac{x}{\\sqrt3}\\cdot x\\cdot\\frac{\\sqrt3}{2}": "余弦定理の項にはマイナスが付きます。"
+      }
+    },
+    "c17-b-7-t11-sub-numerator": {
+      "validator": "exact",
+      "answer": "20^2+(10\\sqrt6)^2-10^2",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "20^2+10^2-(10\\sqrt6)^2": "角 θ の対辺 BC の平方を引きます。",
+        "20^2+(10\\sqrt6)^2+10^2": "対辺 BC の平方を足すのではなく、引きます。"
+      }
+    },
+    "c17-b-7-t11-sub-denominator": {
+      "validator": "exact",
+      "answer": "2\\cdot20\\cdot10\\sqrt6",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "20\\cdot10\\sqrt6": "二辺の積をさらに 2 倍します。",
+        "2\\cdot20\\cdot10": "角 θ をはさむ辺は AB と AC です。"
+      }
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometry-measurement",
-  "revision": 7,
+  "revision": 8,
   "status": "published",
   "subject": "math-1a",
   "title": "数学I 図形と計量（改订版2）",
@@ -49940,7 +49940,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "辺 a を直径で割ると sin A が出る。直径 5√5 を使って簡単にしよう。"
+              "text": "正弦定理の式を "
+            },
+            {
+              "type": "math",
+              "latex": "\\sin A"
+            },
+            {
+              "type": "text",
+              "text": " について解きます。辺の長さと外接円の直径を代入し、分母を有理化しましょう。"
             }
           ]
         },
@@ -49950,7 +49958,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin A="
+              "latex": "\\sin A=\\frac{a}{2R}=\\frac{5}{5\\sqrt5}="
             },
             {
               "type": "choice",
@@ -49983,7 +49991,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin B="
+              "latex": "\\sin B=\\sqrt{1-\\cos^2 B}=\\sqrt{1-\\left(\\frac35\\right)^2}="
             },
             {
               "type": "choice",
@@ -50012,7 +50020,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "b="
+              "latex": "b=2R\\sin B=5\\sqrt5\\cdot\\frac45="
             },
             {
               "type": "choice",
@@ -50079,7 +50087,23 @@
           "parts": [
             {
               "type": "text",
-              "text": "既知の値を代入し、左辺の 80 を右辺に移して整理しよう。"
+              "text": "余弦定理の式に、求めた "
+            },
+            {
+              "type": "math",
+              "latex": "b"
+            },
+            {
+              "type": "text",
+              "text": " と、問題で与えられた "
+            },
+            {
+              "type": "math",
+              "latex": "a,\\ \\cos B"
+            },
+            {
+              "type": "text",
+              "text": " を代入しましょう。"
             }
           ]
         },
@@ -50088,8 +50112,42 @@
           "type": "formula",
           "parts": [
             {
+              "type": "choice",
+              "itemId": "c17-b-5-t07-sub-b-squared"
+            },
+            {
               "type": "math",
-              "latex": "80=c^2+25-2\\cdot c\\cdot5\\cdot\\frac35"
+              "latex": "=c^2+"
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t07-sub-a-squared"
+            },
+            {
+              "type": "math",
+              "latex": "-2\\cdot c\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t07-sub-a"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-5-t07-sub-cos-b"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-5-t07-rearrange",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "代入した余弦の項を計算し、左辺の値を右辺へ移して整理しましょう。"
             }
           ]
         },
@@ -50136,8 +50194,20 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "(c+5)(c-11)=0"
+            },
+            {
               "type": "text",
-              "text": "解のうち、辺の長さとして使える根を選ぼう。"
+              "text": " なので、どちらかの因子が 0 です。"
+            },
+            {
+              "type": "math",
+              "latex": "c>0"
+            },
+            {
+              "type": "text",
+              "text": " を満たす解を選びましょう。"
             }
           ]
         },
@@ -50220,12 +50290,22 @@
           ]
         },
         {
+          "id": "c17-b-5-t10-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S=\\frac12ac\\sin B"
+            }
+          ]
+        },
+        {
           "id": "c17-b-5-t10-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S="
+              "latex": "S=\\frac12\\cdot5\\cdot11\\cdot\\frac45="
             },
             {
               "type": "choice",
@@ -50249,6 +50329,16 @@
             {
               "type": "text",
               "text": "と S の関係を選ぼう。"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-5-t11-area-sum",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S=\\frac12ar+\\frac12br+\\frac12cr"
             }
           ]
         },
@@ -50277,12 +50367,22 @@
           ]
         },
         {
+          "id": "c17-b-5-t12-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "r=\\frac{2S}{a+b+c}"
+            }
+          ]
+        },
+        {
           "id": "c17-b-5-t12-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "r="
+              "latex": "r=\\frac{2\\cdot22}{5+4\\sqrt5+11}="
             },
             {
               "type": "choice",
@@ -50296,7 +50396,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "分母の共役を掛けよう。分母は 16−5=11 になるので、残る式を選ぶ。"
+              "text": "分子と分母に "
+            },
+            {
+              "type": "math",
+              "latex": "4-\\sqrt5"
+            },
+            {
+              "type": "text",
+              "text": " を掛けます。分母を計算して約分しましょう。"
             }
           ]
         },
@@ -50306,7 +50414,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "r="
+              "latex": "r=\\frac{11}{4+\\sqrt5}\\cdot\\frac{4-\\sqrt5}{4-\\sqrt5}="
             },
             {
               "type": "choice",
@@ -50398,6 +50506,16 @@
           ]
         },
         {
+          "id": "c17-b-6-t01-angle-sum",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC+\\angle ADC=180^\\circ"
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t01-blank",
           "type": "formula",
           "parts": [
@@ -50417,7 +50535,25 @@
           "parts": [
             {
               "type": "text",
-              "text": "三角形 ABC から AC² を立式しよう。θ をはさむ辺は 4 と 5。"
+              "text": "三角形 ABC に余弦定理を使います。角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\theta"
+            },
+            {
+              "type": "text",
+              "text": " をはさむ二辺の長さを代入し、式を整理しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t02-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC^2=AB^2+BC^2-2AB\\cdot BC\\cos\\theta"
             }
           ]
         },
@@ -50427,7 +50563,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2="
+              "latex": "AC^2=4^2+5^2-2\\cdot4\\cdot5\\cos\\theta="
             },
             {
               "type": "choice",
@@ -50488,12 +50624,22 @@
           ]
         },
         {
+          "id": "c17-b-6-t04-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC^2=CD^2+DA^2-2CD\\cdot DA\\cos\\angle ADC"
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t04-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2="
+              "latex": "AC^2=7^2+10^2+2\\cdot7\\cdot10\\cos\\theta="
             },
             {
               "type": "choice",
@@ -50522,6 +50668,16 @@
           ]
         },
         {
+          "id": "c17-b-6-t05-rearrange",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "180\\cos\\theta=41-149"
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t05-blank",
           "type": "formula",
           "parts": [
@@ -50541,7 +50697,47 @@
           "parts": [
             {
               "type": "text",
-              "text": "三角形 ABC 側の式に戻り、負の余弦を代入する。AC² を求めよう。"
+              "text": "三角形 ABC で立てた式に戻り、先ほど求めた "
+            },
+            {
+              "type": "math",
+              "latex": "\\cos\\theta"
+            },
+            {
+              "type": "text",
+              "text": " を代入しましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t06-substitution",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC^2=41-40\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-6-t06-sub-cos"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t06-simplify",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "負の数を引くと、正の数を足す式になります。"
+            },
+            {
+              "type": "math",
+              "latex": "AC^2"
+            },
+            {
+              "type": "text",
+              "text": " を求めましょう。"
             }
           ]
         },
@@ -50575,7 +50771,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AC="
+              "latex": "AC=\\sqrt{AC^2}="
             },
             {
               "type": "choice",
@@ -50633,7 +50829,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin\\theta="
+              "latex": "\\sin\\theta=\\sqrt{1-\\cos^2\\theta}=\\sqrt{1-\\left(-\\frac35\\right)^2}="
             },
             {
               "type": "choice",
@@ -50647,16 +50843,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "三角形 ABC は元の円に内接している。θ の"
+              "text": "三角形 ABC に正弦定理を使います。角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\theta"
             },
             {
               "type": "text",
-              "text": "対辺",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": " AC を使って、同じ円の半径を求めよう。"
+              "text": " の対辺 AC を正弦で割ると、外接円の直径が得られます。半径を求めましょう。"
             }
           ]
         },
@@ -50666,7 +50861,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "R="
+              "latex": "R=\\frac{AC}{2\\sin\\theta}=\\frac{\\sqrt{65}}{2\\cdot\\frac45}="
             },
             {
               "type": "choice",
@@ -50752,6 +50947,26 @@
           ]
         },
         {
+          "id": "c17-b-6-t11-area-sum",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S=S_{ABC}+S_{ADC}"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t11-substitution",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S=\\left(\\frac12\\cdot4\\cdot5+\\frac12\\cdot7\\cdot10\\right)\\sin\\theta"
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t11-blank",
           "type": "formula",
           "parts": [
@@ -50781,7 +50996,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "S="
+              "latex": "S=45\\sin\\theta=45\\cdot\\frac45="
             },
             {
               "type": "choice",
@@ -50915,7 +51130,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "OB="
+              "latex": "OB=\\frac{x}{\\tan60^\\circ}="
             },
             {
               "type": "choice",
@@ -50929,7 +51144,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "次は三角形 AOC。C が 45° で O が直角なので、OC を x で表すとどうなるか。"
+              "text": "直角三角形 AOC で、角 C の対辺は OA、隣辺は OC です。"
+            },
+            {
+              "type": "math",
+              "latex": "\\tan45^\\circ=1"
+            },
+            {
+              "type": "text",
+              "text": " を使って OC を表しましょう。"
             }
           ]
         },
@@ -50939,7 +51162,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "OC="
+              "latex": "OC=\\frac{x}{\\tan45^\\circ}="
             },
             {
               "type": "choice",
@@ -50986,7 +51209,29 @@
           "parts": [
             {
               "type": "text",
-              "text": "OB と OC を代入すると、余弦の項の大きさはちょうど x² になる。式を解き、x² を求めよう。"
+              "text": "余弦定理に "
+            },
+            {
+              "type": "math",
+              "latex": "OB=\\frac{x}{\\sqrt3},\\ OC=x"
+            },
+            {
+              "type": "text",
+              "text": " を代入します。とくに余弦を含む項を、符号に注意して組み立てましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t05-substitution",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "100=\\left(\\frac{x}{\\sqrt3}\\right)^2+x^2"
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t05-sub-cos-term"
             }
           ]
         },
@@ -50997,6 +51242,16 @@
             {
               "type": "math",
               "latex": "100=\\frac{x^2}{3}+x^2-x^2"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t05-simplify",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "右辺で打ち消し合う二つの項を消し、両辺を 3 倍しましょう。"
             }
           ]
         },
@@ -51039,7 +51294,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "OA="
+              "latex": "OA=x=\\sqrt{x^2}="
             },
             {
               "type": "choice",
@@ -51105,7 +51360,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "OB="
+              "latex": "OB=\\frac{x}{\\sqrt3}=\\frac{10\\sqrt3}{\\sqrt3}="
             },
             {
               "type": "choice",
@@ -51133,12 +51388,22 @@
           ]
         },
         {
+          "id": "c17-b-7-t08-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{OBC}=\\frac12OB\\cdot OC\\sin30^\\circ"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t08-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S_{OBC}="
+              "latex": "S_{OBC}=\\frac12\\cdot10\\cdot10\\sqrt3\\cdot\\frac12="
             },
             {
               "type": "choice",
@@ -51194,16 +51459,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "(3) 面 ABC の三辺をそろえる。"
+              "text": "面 ABC の三辺をそろえます。直角三角形 AOB で、角 B の隣辺は OB、斜辺は AB です。"
+            },
+            {
+              "type": "math",
+              "latex": "\\cos60^\\circ=\\frac12"
             },
             {
               "type": "text",
-              "text": "直角三角形",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": " AOB で OB の 2 倍になる斜辺を求めよう。"
+              "text": " を使って AB を求めましょう。"
             }
           ]
         },
@@ -51213,7 +51477,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AB="
+              "latex": "AB=\\frac{OB}{\\cos60^\\circ}=\\frac{10}{\\frac12}="
             },
             {
               "type": "choice",
@@ -51246,7 +51510,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AC="
+              "latex": "AC=\\sqrt2\\cdot OA=\\sqrt2\\cdot10\\sqrt3="
             },
             {
               "type": "choice",
@@ -51274,12 +51538,70 @@
           ]
         },
         {
-          "id": "c17-b-7-t11-calculation",
+          "id": "c17-b-7-t11-relation",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\cos\\theta=\\frac{900}{400\\sqrt6}"
+              "latex": "\\cos\\theta=\\frac{AB^2+AC^2-BC^2}{2AB\\cdot AC}"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t11-numerator-prompt",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "まず分子に、角をはさむ二辺と対辺の長さを入れましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t11-numerator",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB^2+AC^2-BC^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t11-sub-numerator"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t11-denominator-prompt",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "次に分母に、角をはさむ二辺の長さを入れましょう。"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t11-denominator",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "2AB\\cdot AC="
+            },
+            {
+              "type": "choice",
+              "itemId": "c17-b-7-t11-sub-denominator"
+            }
+          ]
+        },
+        {
+          "id": "c17-b-7-t11-calculation",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "分子と分母を計算したら、約分して分母を有理化しましょう。"
             }
           ]
         },
@@ -51289,7 +51611,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\cos\\theta="
+              "latex": "\\cos\\theta=\\frac{900}{400\\sqrt6}="
             },
             {
               "type": "choice",
@@ -51317,12 +51639,22 @@
           ]
         },
         {
+          "id": "c17-b-7-t12-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin\\theta=\\sqrt{1-\\cos^2\\theta}"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t12-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin\\theta="
+              "latex": "\\sin\\theta=\\sqrt{1-\\left(\\frac{3\\sqrt6}{8}\\right)^2}="
             },
             {
               "type": "choice",
@@ -51341,12 +51673,22 @@
           ]
         },
         {
+          "id": "c17-b-7-t13-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{ABC}=\\frac12AB\\cdot AC\\sin\\theta"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t13-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S_{ABC}="
+              "latex": "S_{ABC}=\\frac12\\cdot20\\cdot10\\sqrt6\\cdot\\frac{\\sqrt{10}}8="
             },
             {
               "type": "choice",
@@ -51416,12 +51758,22 @@
           ]
         },
         {
+          "id": "c17-b-7-t14-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "V=\\frac13 S_{OBC}\\cdot OA"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t14-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "V="
+              "latex": "V=\\frac13\\cdot25\\sqrt3\\cdot10\\sqrt3="
             },
             {
               "type": "choice",
@@ -51435,16 +51787,23 @@
           "parts": [
             {
               "type": "text",
-              "text": "次は面 ABC を底面とする。O からこの面までの高さを h とすると、"
+              "text": "今度は面 ABC を底面にします。底面積 "
+            },
+            {
+              "type": "math",
+              "latex": "S_{ABC}"
             },
             {
               "type": "text",
-              "text": "同じ体積",
-              "emphasis": "strong"
+              "text": " に高さ "
+            },
+            {
+              "type": "math",
+              "latex": "h"
             },
             {
               "type": "text",
-              "text": " V をどう書けるか。"
+              "text": " を掛け、その 3 分の 1 を体積として表しましょう。"
             }
           ]
         },
@@ -51454,7 +51813,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "V="
+              "latex": "V=\\frac13 S_{ABC}h="
             },
             {
               "type": "choice",
@@ -51473,12 +51832,22 @@
           ]
         },
         {
+          "id": "c17-b-7-t16-equation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "250=\\frac{25\\sqrt{15}}3h"
+            }
+          ]
+        },
+        {
           "id": "c17-b-7-t16-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "h="
+              "latex": "h=\\frac{3\\cdot250}{25\\sqrt{15}}=\\frac{30}{\\sqrt{15}}="
             },
             {
               "type": "choice",
@@ -52081,6 +52450,102 @@
           ],
           "hints": [],
           "retryOnWrong": true
+        },
+        {
+          "id": "c17-b-5-t07-sub-b-squared",
+          "label": "左辺の b²",
+          "prompt": "左辺の b² に入る値を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "80",
+            "20",
+            "4\\sqrt5"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t07-sub-a-squared",
+          "label": "右辺の a²",
+          "prompt": "右辺の a² に入る値を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "25",
+            "5",
+            "10"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t07-sub-a",
+          "label": "余弦の項の a",
+          "prompt": "積にある a に入る値を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "5",
+            "25",
+            "4\\sqrt5"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-5-t07-sub-cos-b",
+          "label": "cos B の代入",
+          "prompt": "余弦の項に入る cos B の値を選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac35",
+            "\\frac45",
+            "-\\frac35"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-6-t06-sub-cos",
+          "label": "cos θ の代入",
+          "prompt": "cos θ に入る値を、符号も含めて選びましょう。",
+          "answerType": "formula",
+          "choices": [
+            "\\left(-\\frac35\\right)",
+            "\\frac35",
+            "\\left(-\\frac53\\right)"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t05-sub-cos-term",
+          "label": "余弦の項への代入",
+          "prompt": "−2·OB·OC·cos 30° に数値と式を代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "-2\\cdot\\frac{x}{\\sqrt3}\\cdot x\\cdot\\frac{\\sqrt3}{2}",
+            "-2\\cdot\\frac{x}{\\sqrt3}\\cdot x\\cdot\\frac12",
+            "+2\\cdot\\frac{x}{\\sqrt3}\\cdot x\\cdot\\frac{\\sqrt3}{2}"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t11-sub-numerator",
+          "label": "分子への代入",
+          "prompt": "余弦定理の分子に三辺の長さを代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "20^2+(10\\sqrt6)^2-10^2",
+            "20^2+10^2-(10\\sqrt6)^2",
+            "20^2+(10\\sqrt6)^2+10^2"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c17-b-7-t11-sub-denominator",
+          "label": "分母への代入",
+          "prompt": "余弦定理の分母に二辺の長さを代入しましょう。",
+          "answerType": "formula",
+          "choices": [
+            "2\\cdot20\\cdot10\\sqrt6",
+            "20\\cdot10\\sqrt6",
+            "2\\cdot20\\cdot10"
+          ],
+          "hints": []
         }
       ],
       "knowledgeGroups": [
