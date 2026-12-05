@@ -14,12 +14,20 @@ type BlankState = PracticeAnswerResult & {
   selectedLabel: string
 }
 
+function isGeometryMeasurementPractice(question: PublicPracticeQuestion) {
+  return question.majorUnit === 'geometry-measurement'
+}
+
+function keepsReviewedPracticeProgress(question: PublicPracticeQuestion) {
+  return question.interaction.retryUntilCorrect || isGeometryMeasurementPractice(question)
+}
+
 function reviewedPracticeProgressKey(question: PublicPracticeQuestion) {
   return 'kyotsu-geometry-guided-practice:' + question.questionId + ':r' + question.revision
 }
 
 function readReviewedPracticeProgress(question: PublicPracticeQuestion | undefined): Record<string, BlankState> {
-  if (!question?.interaction.retryUntilCorrect) return {}
+  if (!question || !keepsReviewedPracticeProgress(question)) return {}
   try {
     const value: unknown = JSON.parse(window.localStorage.getItem(reviewedPracticeProgressKey(question)) ?? '{}')
     if (!value || typeof value !== 'object' || Array.isArray(value)) return {}
@@ -28,8 +36,13 @@ function readReviewedPracticeProgress(question: PublicPracticeQuestion | undefin
     for (const id of question.solutionSteps.flatMap((step) => step.blankIds)) {
       const state = saved[id]
       const blank = question.blanks.find((candidate) => candidate.id === id)
-      if (!state || state.correct !== true || state.resolved !== true || !Array.isArray(state.selectedOptionIds)) break
-      if (state.selectedOptionIds.length !== 1 || !blank?.options.some((option) => option.id === state.selectedOptionIds[0] && option.label === state.selectedLabel)) break
+      if (!blank || !state || state.resolved !== true || !Array.isArray(state.selectedOptionIds)) break
+      if (state.selectedOptionIds.length !== 1 || !blank.options.some((option) => option.id === state.selectedOptionIds[0] && option.label === state.selectedLabel)) break
+      if (state.correct !== true) {
+        const correct = state.correctOptionIds
+        if (!isGeometryMeasurementPractice(question) || state.correct !== false
+          || !Array.isArray(correct) || !correct.length || !correct.every((optionId) => blank.options.some((option) => option.id === optionId))) break
+      }
       valid[id] = state
     }
     return valid
@@ -59,6 +72,7 @@ function PracticeBlankLine({
   currentMarker,
   resolvedLabelsByMarker,
   continuous,
+  revealCorrectFormula,
 }: {
   questionId: string
   blank: PublicPracticeBlank
@@ -69,6 +83,7 @@ function PracticeBlankLine({
   currentMarker: string
   resolvedLabelsByMarker: Record<string, string>
   continuous: boolean
+  revealCorrectFormula: boolean
 }) {
   const { text } = useI18n()
   const [submitError, setSubmitError] = useState('')
@@ -84,6 +99,12 @@ function PracticeBlankLine({
   const correctLabels = answer?.correctOptionIds
     ?.map((id) => blank.options.find((option) => option.id === id)?.label)
     .filter((label): label is string => Boolean(label)) ?? []
+  const formulaValue = answer?.resolved
+    ? answer.correct ? answer.selectedLabel : revealCorrectFormula ? correctLabels[0] : undefined
+    : undefined
+  const formulaTemplate = revealCorrectFormula
+    ? blank.formulaTemplate?.replaceAll('□', '\\square ')
+    : blank.formulaTemplate
 
   const choose = async (optionId: string) => {
     if (busy || answer?.resolved) return
@@ -103,10 +124,10 @@ function PracticeBlankLine({
   return (
     <div className={`practice-blank-block${!answer?.resolved ? ' practice-blank-block--active' : ''}`}>
       <div className="practice-blank-line">
-        {blank.formulaTemplate && (
+        {formulaTemplate && (
           <div data-testid={`practice-formula-${blank.id}`}>
-            <MathText value={'$' + fillResolvedMathHoles(blank.formulaTemplate, [blank.id], answer?.resolved && answer.correct
-              ? { [blank.id]: { resolved: true, value: answer.selectedLabel.replace(/^\$|\$$/g, '') } }
+            <MathText value={'$' + fillResolvedMathHoles(formulaTemplate, [blank.id], formulaValue
+              ? { [blank.id]: { resolved: true, value: formulaValue.replace(/^\$|\$$/g, '') } }
               : undefined) + '$'} />
           </div>
         )}
@@ -316,13 +337,15 @@ function PracticeSession({ questionId }: { questionId: string }) {
     </div>
   )
 
+  const isGeometryMeasurement = isGeometryMeasurementPractice(question)
+  const keepProgress = keepsReviewedPracticeProgress(question)
   const handleAnswered = (blankId: string, state: BlankState) => {
     const next = { ...answers, [blankId]: state }
     setAnswers(next)
-    if (question.interaction.retryUntilCorrect && state.resolved && state.correct) {
+    if (keepProgress && state.resolved && (state.correct || isGeometryMeasurement)) {
       try {
         window.localStorage.setItem(reviewedPracticeProgressKey(question), JSON.stringify(
-          Object.fromEntries(Object.entries(next).filter(([, answer]) => answer.resolved && answer.correct)),
+          Object.fromEntries(Object.entries(next).filter(([, answer]) => answer.resolved && (answer.correct || isGeometryMeasurement))),
         ))
       } catch { /* Keep current-session answers available when storage is disabled. */ }
     }
@@ -350,7 +373,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
         <div>
           <p className="eyebrow">PRACTICE / BACKEND</p>
           <h1>{question.title}</h1>
-          {hasGuidedMath && <p>{question.source.label}</p>}
+          {hasGuidedMath && !isGeometryMeasurement && <p>{question.source.label}</p>}
         </div>
         <div className="tag-row">
           <span className="status-badge">{question.knowledgeGroupTitle ?? question.subcategoryLabel ?? question.subcategory}</span>
@@ -359,7 +382,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
       </header>
 
       <ProgressBar label={text('空欄の進み具合', '填空进度')} value={completedCount} max={orderedBlankIds.length} />
-      {question.interaction.retryUntilCorrect && completedCount > 0 && (
+      {keepProgress && completedCount > 0 && (
         <button type="button" className="v2-secondary-action" disabled={busyBlankId !== null} onClick={restartReviewedPractice}>
           {text('この問題を最初から', '重做本题')}
         </button>
@@ -402,6 +425,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
                       currentMarker={circledMarkers[blankIndex] ?? String(blankIndex + 1)}
                       resolvedLabelsByMarker={resolvedLabelsByMarker}
                       continuous={continuous}
+                      revealCorrectFormula={isGeometryMeasurement}
                       onBusyChange={setBusyBlankId}
                       onAnswered={handleAnswered}
                     />
