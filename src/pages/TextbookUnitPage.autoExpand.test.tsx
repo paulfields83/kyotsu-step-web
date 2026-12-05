@@ -119,6 +119,53 @@ describe('textbook choice auto-expand', () => {
     expect(container.querySelector('.reading-choice-options')).not.toBeNull()
   })
 
+  it('continues into geometry methods from a knowledge card without a second click', async () => {
+    const first = unit.sections[0]
+    const lesson = { id: 'trig-c01-topic', type: 'topic', text: '1.1 坂道と直角三角形' } as const
+    const exercise = { id: 'trig-l-trig-q01-01-topic', type: 'topic', text: '1.2 問1 (1)', role: 'application' } as const
+    vi.mocked(textbookRepository.getById).mockResolvedValue({
+      ...unit,
+      unitId: 'math-1a-geometry-measurement',
+      sections: [{
+        ...first,
+        items: [{ ...first.items[0], retryOnWrong: true }, first.items[1]],
+        knowledgeGroups: [{ id: 'test-ratios', title: '三角比の定義', topicIds: [lesson.id, exercise.id], practiceQuestionIds: [] }],
+        readingFlow: [
+          lesson,
+          { ...first.readingFlow[0], id: 'trig-c01-r2-p3' },
+          exercise,
+          { id: 'source', type: 'note', text: '深進数学Ⅰ 教科書ガイド 問1' },
+          { id: 'numbered-title', type: 'heading', text: '問1(1)' },
+          first.readingFlow[1],
+        ],
+      }],
+    })
+    vi.mocked(textbookRepository.submitAnswer).mockImplementation(async (_unitId, _itemId, value) =>
+      value === '正しい'
+        ? { correct: true, resolved: true, correctAnswer: '正しい' }
+        : { correct: false, resolved: false })
+
+    render(
+      <MemoryRouter initialEntries={['/learning/textbook/math-1a-geometry-measurement']}>
+        <Routes><Route path="/learning/textbook/:unitId" element={<TextbookUnitPage />} /></Routes>
+      </MemoryRouter>,
+    )
+
+    fireEvent.click(await screen.findByRole('button', { name: /三角比の定義/ }))
+    const intro = await screen.findByTestId('inline-choice-panel-choice-one')
+    expect(screen.getByText('同じ鋭角をもつ直角三角形では、対応する辺の比は等しい。').tagName).toBe('STRONG')
+    fireEvent.click(within(intro).getByTestId('textbook-choice-choice-one-1'))
+    await waitFor(() => expect(within(intro).getByTestId('textbook-choice-choice-one-1').className).toContain('reading-choice-option--wrong'))
+    expect(screen.queryByRole('heading', { name: '辺の比から三角比を求める' })).toBeNull()
+
+    fireEvent.click(within(intro).getByTestId('textbook-choice-choice-one-0'))
+    expect(await screen.findByRole('heading', { name: '辺の比から三角比を求める' })).toBeTruthy()
+    expect(screen.getByTestId('resolved-choice-one')).toBeTruthy()
+    expect(screen.getByTestId('inline-choice-panel-choice-two')).toBeTruthy()
+    expect(screen.queryByRole('button', { name: /問1/ })).toBeNull()
+    expect(screen.queryByRole('heading', { name: '問1(1)' })).toBeNull()
+  })
+
   it('shows the current choice without clicking and advances even after a wrong answer', async () => {
     render(
       <MemoryRouter initialEntries={['/learning/textbook/math-auto-expand-test']}>

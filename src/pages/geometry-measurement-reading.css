@@ -1,0 +1,35 @@
+.textbook-reading-flow--measurement .reading-subsection + .reading-subsection {
+  margin-block-start: 1.5rem;
+}
+
+.textbook-reading-flow--measurement .geometry-method-title {
+  margin-block: 0 .65rem;
+  font-size: 1.15rem;
+}
+
+.textbook-reading-flow--measurement .geometry-source-note {
+  margin-block-start: .65rem;
+  color: var(--v2-muted, var(--color-muted));
+  font-size: .8rem;
+}
+
+.textbook-reading-flow--measurement .geometry-side-key {
+  display: grid;
+  gap: .35rem;
+  margin: .5rem 0 0;
+}
+
+.textbook-reading-flow--measurement .geometry-side-key > div {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: .4rem;
+}
+
+.textbook-reading-flow--measurement .geometry-side-key dt {
+  font-weight: 700;
+}
+
+.textbook-reading-flow--measurement .geometry-side-key dd {
+  margin: 0;
+}

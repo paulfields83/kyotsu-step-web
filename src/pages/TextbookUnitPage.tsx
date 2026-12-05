@@ -17,6 +17,8 @@ import { KnowledgePointGrid } from '../components/learning/KnowledgePointGrid'
 import { useAppStore } from '../stores/useAppStore'
 import { isNumbersZipUnit } from '../domain/numbersZip'
 import { useI18n } from '../i18n/runtime'
+import { geometryMeasurementUnitId, geometryReadingBlocks, geometrySourceNotes } from '../domain/geometryMeasurementReading'
+import './geometry-measurement-reading.css'
 
 function conciseTextbookTitle(unit: PublicTextbookUnit) {
   return unit.subject === 'math-1a'
@@ -293,7 +295,8 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const { text } = useI18n()
   const numbersZip = isNumbersZipUnit(unit.unitId)
   const revisedPhysics = unit.subject === 'physics' && unit.unitId.endsWith('-revised')
-  const isGeometryUnit = ['math-1a-geometry-measurement', 'math-1a-geometric-properties'].includes(unit.unitId)
+  const isGeometryMeasurement = unit.unitId === geometryMeasurementUnitId
+  const isGeometryUnit = isGeometryMeasurement || unit.unitId === 'math-1a-geometric-properties'
   const emphasisScope = textbookEmphasisScope(unit.subject, unit.unitId)
   const [activeItemId, setActiveItemId] = useState<string | null>(null)
   const [hintCounts, setHintCounts] = useState<Record<string, number>>({})
@@ -535,7 +538,22 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       }
     }
 
-    if (block.type === 'heading') return <h4 className="reading-subheading" key={block.id}>{block.text}</h4>
+    if (block.type === 'heading') {
+      const methodHeading = isGeometryMeasurement && block.id.startsWith('trig-l-trig-') && block.id.endsWith('-topic')
+      return <h4 className={methodHeading ? 'reading-subheading geometry-method-title' : 'reading-subheading'} key={block.id}>{block.text}</h4>
+    }
+
+    if (isGeometryMeasurement && block.id === 'trig-c01-r2-p4') {
+      return <div key={block.id}>
+        <p className="reading-paragraph">直角を <ReadableMath latex="C" />、基準の鋭角を <ReadableMath latex="A" /> とします。</p>
+        <dl className="geometry-side-key">
+          <div><dt>斜辺</dt><dd><ReadableMath latex="AB" />（直角の向かい）</dd></div>
+          <div><dt>対辺</dt><dd><ReadableMath latex="BC" />（角 <ReadableMath latex="A" /> の向かい）</dd></div>
+          <div><dt>隣辺</dt><dd><ReadableMath latex="CA" />（角 <ReadableMath latex="A" /> に接する直角辺）</dd></div>
+        </dl>
+        <p className="reading-paragraph">図の向きが変わっても、辺の見分け方は同じです。</p>
+      </div>
+    }
     if (block.type === 'note') return <aside className="reading-note" key={block.id}>{revisedPhysics ? <PhysicsInlineText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} /> : <KeyConceptText value={block.text} scope={emphasisScope} blockId={block.id} unitId={unit.unitId} />}</aside>
 
     if (hasSolutionTrack && block.type === 'paragraph') {
@@ -819,13 +837,21 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     ? displayedGroups[0]?.[0]?.id
     : undefined
 
-  const readingContent = displayedGroups.map((group) => {
+  const firstPendingGeometryGroup = isGeometryMeasurement
+    ? displayedGroups.findIndex((group) => readingGroupItemIds(group).some((id) => !progress?.answers[id]?.resolved))
+    : -1
+  const visibleGroups = firstPendingGeometryGroup < 0
+    ? displayedGroups
+    : displayedGroups.slice(0, firstPendingGeometryGroup + 1)
+
+  const readingContent = visibleGroups.map((group) => {
+    const readingBlocks = isGeometryMeasurement ? geometryReadingBlocks(group) : group
     // Keep each original problem's steps gated by its own answers.
     const unansweredBlock = unit.subject === 'math-1a'
-      ? group.findIndex((block) => (block.type === 'paragraph' || block.type === 'formula')
+      ? readingBlocks.findIndex((block) => (block.type === 'paragraph' || block.type === 'formula')
         && blockItemIds(block).some((id) => !progress?.answers[id]?.resolved))
       : -1
-    const mathVisibleGroup = unansweredBlock < 0 ? group : group.slice(0, unansweredBlock + 1)
+    const mathVisibleGroup = unansweredBlock < 0 ? readingBlocks : readingBlocks.slice(0, unansweredBlock + 1)
     const visibleGroup = mathVisibleGroup.filter((block) =>
       (!visiblePhysicsBlockIds || visiblePhysicsBlockIds.has(block.id)) &&
       (!('hideAfter' in block) || !block.hideAfter?.every((id) => progress?.answers[id]?.resolved)))
@@ -834,7 +860,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     const groupItemIds = readingGroupItemIds(group)
     const completed = groupItemIds.length > 0 && groupItemIds.every((itemId) => progress?.answers[itemId]?.resolved)
     const topic = group[0]
-    if (selectedKnowledge && topic?.type === 'topic' && topic.role === 'application') {
+    if (!isGeometryMeasurement && selectedKnowledge && topic?.type === 'topic' && topic.role === 'application') {
       const applicationId = expandedApplication?.knowledgeId === selectedKnowledge.id
         ? expandedApplication.topicId
         : defaultApplication
@@ -860,6 +886,9 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     return (
       <section className={`reading-subsection${!knowledgeGroups && group[0]?.type === 'topic' ? ' reading-topic-card' : ''}`} data-testid={`reading-subsection-${groupIndex}`} key={group[0]?.id ?? groupIndex}>
         {renderExampleSequence(visibleGroup)}
+        {isGeometryMeasurement && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
+          <p className="geometry-source-note" key={note.id}>{note.text}</p>
+        ))}
         {!knowledgeGroups && (completed || (numbersZip && hasTopicNavigation && !groupItemIds.length)) && groupIndex < groups.length - 1 && (
           <div className="reading-subsection-complete">
             <Check size={16} aria-hidden="true" />
@@ -875,7 +904,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   })
 
   return (
-    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}`} data-testid="textbook-reading-flow">
+    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${isGeometryMeasurement ? ' textbook-reading-flow--measurement' : ''}`} data-testid="textbook-reading-flow">
       {knowledgePoints && (
         <KnowledgePointGrid label={text('知識項目', '知识点')} points={knowledgePoints}
           selectedId={selectedKnowledgeId} onSelect={(id) => {

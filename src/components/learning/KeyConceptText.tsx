@@ -1,5 +1,7 @@
 import type { ReactNode } from 'react'
 import { mathSetsEmphasis, type EmphasisMark } from '../../domain/emphasis/mathSetsEmphasis'
+import { geometryMeasurementEmphasis } from '../../domain/emphasis/geometryMeasurementEmphasis'
+import { geometryMeasurementUnitId } from '../../domain/geometryMeasurementReading'
 import { physicsMotionEmphasis } from '../../domain/emphasis/physicsMotionEmphasis'
 
 /**
@@ -8,7 +10,7 @@ import { physicsMotionEmphasis } from '../../domain/emphasis/physicsMotionEmphas
  * choices. Only explicitly annotated visible text/terms are decorated.
  */
 export type EmphasisScope =
-  | 'math-sets-propositions'
+  | 'math-sets-propositions' | 'math-geometry-measurement'
   | 'physics-1a' | 'physics-1b' | 'physics-1c' | 'physics-1d'
   | 'physics-1e' | 'physics-1f' | 'physics-1g'
 
@@ -20,6 +22,7 @@ const mathUnitIds = new Set([
 ])
 
 export function textbookEmphasisScope(subject: string, unitId: string): EmphasisScope | undefined {
+  if (subject === 'math-1a' && unitId === geometryMeasurementUnitId) return 'math-geometry-measurement'
   if (subject === 'math-1a' && mathUnitIds.has(unitId)) return 'math-sets-propositions'
   if (subject !== 'physics' || !unitId.endsWith('-revised')) return undefined
   if (unitId.startsWith('physics-a-displacement-velocity-')) return 'physics-1a'
@@ -33,6 +36,7 @@ function marksFor(
   unitId?: string,
 ): readonly EmphasisMark[] {
   if (!scope || !blockId) return []
+  if (scope === 'math-geometry-measurement') return geometryMeasurementEmphasis[blockId] ?? []
   if (scope === 'math-sets-propositions')
     return mathSetsEmphasis[unitId ?? '']?.[blockId] ?? []
   return physicsMotionEmphasis[scope]?.[blockId] ?? []
