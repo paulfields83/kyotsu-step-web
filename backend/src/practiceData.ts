@@ -127,9 +127,31 @@ const zipPracticeUnit:LoadedPracticeUnit={
 validateHierarchy(zipPracticeUnit.catalog,zipPracticeUnit.questions)
 export const loadedPracticeUnits = [...loadPracticeUnits(),zipPracticeUnit]
 
+const practiceQuestionAliases = new Map<string, string>()
+const publishedIds = new Set(loadedPracticeUnits.flatMap((unit) =>
+  unit.questions.filter(({ status }) => status === 'published').map(({ questionId }) => questionId)))
+for (const { questions } of loadedPracticeUnits) {
+  for (const question of questions) {
+    if (question.status !== 'published') continue
+    for (const { questionId } of question.previousVersions ?? []) {
+      if (questionId === question.questionId) continue
+      const existing = practiceQuestionAliases.get(questionId)
+      if (publishedIds.has(questionId) || (existing && existing !== question.questionId)) {
+        throw new Error(`Conflicting practice question alias: ${questionId}`)
+      }
+      practiceQuestionAliases.set(questionId, question.questionId)
+    }
+  }
+}
+
+export function canonicalPracticeQuestionId(questionId: string) {
+  return practiceQuestionAliases.get(questionId) ?? questionId
+}
+
 export function findPracticeQuestion(questionId: string) {
+  const canonicalId = canonicalPracticeQuestionId(questionId)
   for (const unit of loadedPracticeUnits) {
-    const question = unit.questions.find((candidate) => candidate.questionId === questionId && candidate.status === 'published')
+    const question = unit.questions.find((candidate) => candidate.questionId === canonicalId && candidate.status === 'published')
     if (question) return { unit, question }
   }
   return undefined

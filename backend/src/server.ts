@@ -6,19 +6,33 @@ import { findLoadedTextbook, loadedTextbookUnits, textbookContractReports, textb
 import { isNumbersZipUnit } from './numbersZip'
 import { publicTextbookUnit } from './publicTextbook'
 import { textbookInteractionContract } from './textbookContract'
-import { findPracticeQuestion, loadedPracticeUnits } from './practiceData'
+import { canonicalPracticeQuestionId, findPracticeQuestion, loadedPracticeUnits } from './practiceData'
 import { publicPracticeCompletion, publicPracticeQuestion, publicPracticeSummary } from './publicPractice'
 import { loadedPracticeSourceItems } from './practiceSourceData'
 
 const practiceKnowledgeTitles = new Map<string, string>()
-const practiceKnowledgeUnits = new Map<string, (typeof loadedTextbookUnits)[number]['unit']>()
+function buildPracticeKnowledge(unit: (typeof loadedTextbookUnits)[number]['unit']) {
+  return {
+    unitId: unit.unitId,
+    sections: unit.sections.map(({ id, title, knowledgeGroups }) => ({
+      id,
+      title,
+      groups: (knowledgeGroups ?? []).map((group) => ({
+        ...group,
+        practiceQuestionIds: [...new Set(group.practiceQuestionIds.map(canonicalPracticeQuestionId))],
+      })),
+    })),
+  }
+}
+const practiceKnowledgeByUnit = new Map<string, ReturnType<typeof buildPracticeKnowledge>>()
 for (const { unit } of loadedTextbookUnits) {
-  const groups = unit.sections.flatMap((section) => section.knowledgeGroups ?? [])
-  if (!groups.length) continue
+  if (!unit.sections.some(({ knowledgeGroups }) => knowledgeGroups?.length)) continue
+  const knowledge = buildPracticeKnowledge(unit)
+  const groups = knowledge.sections.flatMap((section) => section.groups)
   const practice = loadedPracticeUnits.find(({ catalog }) =>
     unit.unitId === `math-1a-${catalog.majorUnit.id}`)
   if (!practice) throw new Error(`No practice catalog for ${unit.unitId}`)
-  practiceKnowledgeUnits.set(practice.catalog.majorUnit.id, unit)
+  practiceKnowledgeByUnit.set(practice.catalog.majorUnit.id, knowledge)
   const remaining = new Set(practice.questions
     .filter((question) => question.status === 'published').map((question) => question.questionId))
   for (const group of groups) {
@@ -206,17 +220,10 @@ const server = createServer(async (request, response) => {
       .filter((unit) => !majorUnit || unit.catalog.majorUnit.id === majorUnit)
       .map((unit) => {
         const published = unit.questions.filter((question) => question.status === 'published')
-        const textbook = practiceKnowledgeUnits.get(unit.catalog.majorUnit.id)
+        const knowledge = practiceKnowledgeByUnit.get(unit.catalog.majorUnit.id)
         return {
           ...unit.catalog,
-          ...(textbook ? {
-            knowledge: {
-              unitId: textbook.unitId,
-              sections: textbook.sections.map(({ id, title, knowledgeGroups }) => ({
-                id, title, groups: knowledgeGroups ?? [],
-              })),
-            },
-          } : {}),
+          ...(knowledge && { knowledge }),
           subcategories: unit.catalog.subcategories.map((subcategory) => ({
             ...subcategory,
             questionCount: published.filter((question) => question.subcategory === subcategory.id).length,

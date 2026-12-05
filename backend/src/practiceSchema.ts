@@ -63,6 +63,10 @@ export const PracticeQuestionSchema = z.object({
   schemaVersion: z.literal('1.0'),
   questionId: IdSchema,
   revision: z.number().int().positive(),
+  previousVersions: z.array(z.object({
+    questionId: IdSchema,
+    revision: z.number().int().positive(),
+  })).min(1).optional(),
   status: z.enum(['draft', 'review', 'published']),
   subject: z.literal('math-1a'),
   course: z.enum(['math-i', 'math-a']),

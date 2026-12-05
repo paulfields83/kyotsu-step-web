@@ -51038,8 +51038,8 @@
         "type": "reference",
         "label": "4STEP 数学Ⅰ+A 304（p.76 / PDF 80）・解答編 PDF 88"
       },
-      "title": "304 (1)",
-      "revision": 7,
+      "title": "304",
+      "revision": 8,
       "stem": [
         {
           "id": "c15-304-stem",
@@ -51120,6 +51120,63 @@
           ],
           "blankIds": [
             "c15-304-p04"
+          ]
+        },
+        {
+          "id": "c15-304-p05-step",
+          "dependsOn": [
+            "c15-304-p04-step"
+          ],
+          "basis": [],
+          "purpose": "(2) a と c がつくる角を見よう。この二辺を使って、代入前の面積の式を選ぶ。",
+          "operation": "(2) a と c がつくる角を見よう。この二辺を使って、代入前の面積の式を選ぶ。",
+          "content": [
+            {
+              "id": "c15-304-p05-prompt",
+              "type": "text",
+              "text": "(2) a と c がつくる角を見よう。この二辺を使って、代入前の面積の式を選ぶ。"
+            }
+          ],
+          "blankIds": [
+            "c15-304-p05"
+          ]
+        },
+        {
+          "id": "c15-304-p06-step",
+          "dependsOn": [
+            "c15-304-p05-step"
+          ],
+          "basis": [],
+          "purpose": "a の代わりに (1) の式を入れる。a に含まれる c と、面積式にもともとあった c を掛け合わせよう。",
+          "operation": "a の代わりに (1) の式を入れる。a に含まれる c と、面積式にもともとあった c を掛け合わせよう。",
+          "content": [
+            {
+              "id": "c15-304-p06-prompt",
+              "type": "text",
+              "text": "a の代わりに (1) の式を入れる。a に含まれる c と、面積式にもともとあった c を掛け合わせよう。"
+            }
+          ],
+          "blankIds": [
+            "c15-304-p06"
+          ]
+        },
+        {
+          "id": "c15-304-p07-step",
+          "dependsOn": [
+            "c15-304-p06-step"
+          ],
+          "basis": [],
+          "purpose": "残った二つの正弦は分子で掛ける。分母に残る式を選ぼう。",
+          "operation": "残った二つの正弦は分子で掛ける。分母に残る式を選ぼう。",
+          "content": [
+            {
+              "id": "c15-304-p07-prompt",
+              "type": "text",
+              "text": "残った二つの正弦は分子で掛ける。分母に残る式を選ぼう。"
+            }
+          ],
+          "blankIds": [
+            "c15-304-p07"
           ]
         }
       ],
@@ -51251,111 +51308,11 @@
           ],
           "explanation": "$a=\\frac{c\\sin A}{\\sin(A+B)}$",
           "formulaTemplate": "a=□"
-        }
-      ],
-      "interaction": {
-        "reveal": "sequential",
-        "options": "inline-expand",
-        "substituteCorrectAnswer": true,
-        "lockFutureSteps": true,
-        "solutionStyle": "continuous",
-        "retryUntilCorrect": true
-      },
-      "retryUntilCorrect": true,
-      "completionContent": [
-        {
-          "id": "math-trig-practice-practice-304-1-result",
-          "type": "latex",
-          "latex": "a=\\frac{c\\sin A}{\\sin(A+B)}",
-          "display": "block"
-        }
-      ]
-    },
-    {
-      "schemaVersion": "1.0",
-      "questionId": "math-trig-practice-practice-304-2",
-      "status": "published",
-      "subject": "math-1a",
-      "course": "math-i",
-      "majorUnit": "geometry-measurement",
-      "subcategory": "area",
-      "problemType": "numbered",
-      "difficulty": "standard",
-      "source": {
-        "type": "reference",
-        "label": "4STEP 数学Ⅰ+A 304（p.76 / PDF 80）・解答編 PDF 88"
-      },
-      "title": "304 (2)",
-      "revision": 7,
-      "stem": [
-        {
-          "id": "c15-304-stem",
-          "type": "text",
-          "text": "三角形 ABC の辺 c と二つの角 A、B が与えられている。(1) a を c、A、B で表そう。(2) 面積 S について、$S=\\frac{c^2\\sin A\\sin B}{2\\sin(A+B)}$ を証明しよう。"
-        }
-      ],
-      "solutionSteps": [
-        {
-          "id": "c15-304-p05-step",
-          "dependsOn": [],
-          "basis": [],
-          "purpose": "(2) a と c がつくる角を見よう。この二辺を使って、代入前の面積の式を選ぶ。",
-          "operation": "(2) a と c がつくる角を見よう。この二辺を使って、代入前の面積の式を選ぶ。",
-          "content": [
-            {
-              "id": "c15-304-p05-prompt",
-              "type": "text",
-              "text": "(2) a と c がつくる角を見よう。この二辺を使って、代入前の面積の式を選ぶ。"
-            }
-          ],
-          "blankIds": [
-            "c15-304-p05"
-          ]
         },
-        {
-          "id": "c15-304-p06-step",
-          "dependsOn": [
-            "c15-304-p05-step"
-          ],
-          "basis": [],
-          "purpose": "a の代わりに (1) の式を入れる。a に含まれる c と、面積式にもともとあった c を掛け合わせよう。",
-          "operation": "a の代わりに (1) の式を入れる。a に含まれる c と、面積式にもともとあった c を掛け合わせよう。",
-          "content": [
-            {
-              "id": "c15-304-p06-prompt",
-              "type": "text",
-              "text": "a の代わりに (1) の式を入れる。a に含まれる c と、面積式にもともとあった c を掛け合わせよう。"
-            }
-          ],
-          "blankIds": [
-            "c15-304-p06"
-          ]
-        },
-        {
-          "id": "c15-304-p07-step",
-          "dependsOn": [
-            "c15-304-p06-step"
-          ],
-          "basis": [],
-          "purpose": "残った二つの正弦は分子で掛ける。分母に残る式を選ぼう。",
-          "operation": "残った二つの正弦は分子で掛ける。分母に残る式を選ぼう。",
-          "content": [
-            {
-              "id": "c15-304-p07-prompt",
-              "type": "text",
-              "text": "残った二つの正弦は分子で掛ける。分母に残る式を選ぼう。"
-            }
-          ],
-          "blankIds": [
-            "c15-304-p07"
-          ]
-        }
-      ],
-      "blanks": [
         {
           "id": "c15-304-p05",
           "stepId": "c15-304-p05-step",
-          "prompt": "$S=$【①】",
+          "prompt": "$S=$【⑤】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51387,7 +51344,7 @@
         {
           "id": "c15-304-p06",
           "stepId": "c15-304-p06-step",
-          "prompt": "$c\\cdot c=$【②】",
+          "prompt": "$c\\cdot c=$【⑥】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51419,7 +51376,7 @@
         {
           "id": "c15-304-p07",
           "stepId": "c15-304-p07-step",
-          "prompt": "$\\text{分母}=$【③】",
+          "prompt": "$\\text{分母}=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -51460,10 +51417,26 @@
       "retryUntilCorrect": true,
       "completionContent": [
         {
+          "id": "math-trig-practice-practice-304-1-result",
+          "type": "latex",
+          "latex": "a=\\frac{c\\sin A}{\\sin(A+B)}",
+          "display": "block"
+        },
+        {
           "id": "c15-304-result",
           "type": "latex",
           "latex": "S=\\frac{c^2\\sin A\\sin B}{2\\sin(A+B)}",
           "display": "block"
+        }
+      ],
+      "previousVersions": [
+        {
+          "questionId": "math-trig-practice-practice-304-1",
+          "revision": 7
+        },
+        {
+          "questionId": "math-trig-practice-practice-304-2",
+          "revision": 7
         }
       ]
     },
@@ -52380,8 +52353,8 @@
         "type": "reference",
         "label": "4STEP 数学Ⅰ+A 306（p.77 / PDF 81）・解答編 PDF 89"
       },
-      "title": "306 (1)",
-      "revision": 7,
+      "title": "306",
+      "revision": 8,
       "stem": [
         {
           "id": "c15-306-stem",
@@ -52525,6 +52498,63 @@
           ],
           "blankIds": [
             "c15-306-p07"
+          ]
+        },
+        {
+          "id": "c15-306-p08-step",
+          "dependsOn": [
+            "c15-306-p07-step"
+          ],
+          "basis": [],
+          "purpose": "(2) 切り口の面積には、角 C の正弦を使う。この角の正弦を求めよう。",
+          "operation": "(2) 切り口の面積には、角 C の正弦を使う。この角の正弦を求めよう。",
+          "content": [
+            {
+              "id": "c15-306-p08-prompt",
+              "type": "text",
+              "text": "(2) 切り口の面積には、角 C の正弦を使う。この角の正弦を求めよう。"
+            }
+          ],
+          "blankIds": [
+            "c15-306-p08"
+          ]
+        },
+        {
+          "id": "c15-306-p09-step",
+          "dependsOn": [
+            "c15-306-p08-step"
+          ],
+          "basis": [],
+          "purpose": "角 C をはさむ二辺の長さで面積を表す。正弦を掛ける前の係数を計算しよう。",
+          "operation": "角 C をはさむ二辺の長さで面積を表す。正弦を掛ける前の係数を計算しよう。",
+          "content": [
+            {
+              "id": "c15-306-p09-prompt",
+              "type": "text",
+              "text": "角 C をはさむ二辺の長さで面積を表す。正弦を掛ける前の係数を計算しよう。"
+            }
+          ],
+          "blankIds": [
+            "c15-306-p09"
+          ]
+        },
+        {
+          "id": "c15-306-p10-step",
+          "dependsOn": [
+            "c15-306-p09-step"
+          ],
+          "basis": [],
+          "purpose": "求めた係数と正弦を掛けて、断面積を求めよう。",
+          "operation": "求めた係数と正弦を掛けて、断面積を求めよう。",
+          "content": [
+            {
+              "id": "c15-306-p10-prompt",
+              "type": "text",
+              "text": "求めた係数と正弦を掛けて、断面積を求めよう。"
+            }
+          ],
+          "blankIds": [
+            "c15-306-p10"
           ]
         }
       ],
@@ -52752,125 +52782,11 @@
           ],
           "explanation": "$\\angle ACF=60^\\circ$",
           "formulaTemplate": "\\angle ACF=□"
-        }
-      ],
-      "assets": [
-        {
-          "id": "c15-306-triangle",
-          "src": "assets/gm-review-fdf109108e83c412365c89ed.png",
-          "alt": "上面に A、B、C、D、B の真下に F がある直方体。三つの面の対角線 AC、CF、FA が切り口をつくる。",
-          "type": "image"
-        }
-      ],
-      "interaction": {
-        "reveal": "sequential",
-        "options": "inline-expand",
-        "substituteCorrectAnswer": true,
-        "lockFutureSteps": true,
-        "solutionStyle": "continuous",
-        "retryUntilCorrect": true
-      },
-      "retryUntilCorrect": true,
-      "completionContent": [
-        {
-          "id": "math-trig-practice-practice-306-1-result",
-          "type": "latex",
-          "latex": "\\angle ACF=60^\\circ",
-          "display": "block"
-        }
-      ]
-    },
-    {
-      "schemaVersion": "1.0",
-      "questionId": "math-trig-practice-practice-306-2",
-      "status": "published",
-      "subject": "math-1a",
-      "course": "math-i",
-      "majorUnit": "geometry-measurement",
-      "subcategory": "spatial",
-      "problemType": "numbered",
-      "difficulty": "standard",
-      "source": {
-        "type": "reference",
-        "label": "4STEP 数学Ⅰ+A 306（p.77 / PDF 81）・解答編 PDF 89"
-      },
-      "title": "306 (2)",
-      "revision": 7,
-      "stem": [
-        {
-          "id": "c15-306-stem",
-          "type": "text",
-          "text": "直方体 ABCD–EFGH で $AB=\\sqrt6,\\ AD=\\sqrt3,\\ AE=1$ とする。(1) 角 ACF の大きさ、(2) 三角形 ACF の面積を求めよう。"
         },
-        {
-          "id": "c15-306-figure",
-          "type": "image",
-          "assetId": "c15-306-triangle",
-          "alt": "上面に A、B、C、D、B の真下に F がある直方体。三つの面の対角線 AC、CF、FA が切り口をつくる。"
-        }
-      ],
-      "solutionSteps": [
-        {
-          "id": "c15-306-p08-step",
-          "dependsOn": [],
-          "basis": [],
-          "purpose": "(2) 切り口の面積には、角 C の正弦を使う。この角の正弦を求めよう。",
-          "operation": "(2) 切り口の面積には、角 C の正弦を使う。この角の正弦を求めよう。",
-          "content": [
-            {
-              "id": "c15-306-p08-prompt",
-              "type": "text",
-              "text": "(2) 切り口の面積には、角 C の正弦を使う。この角の正弦を求めよう。"
-            }
-          ],
-          "blankIds": [
-            "c15-306-p08"
-          ]
-        },
-        {
-          "id": "c15-306-p09-step",
-          "dependsOn": [
-            "c15-306-p08-step"
-          ],
-          "basis": [],
-          "purpose": "角 C をはさむ二辺の長さで面積を表す。正弦を掛ける前の係数を計算しよう。",
-          "operation": "角 C をはさむ二辺の長さで面積を表す。正弦を掛ける前の係数を計算しよう。",
-          "content": [
-            {
-              "id": "c15-306-p09-prompt",
-              "type": "text",
-              "text": "角 C をはさむ二辺の長さで面積を表す。正弦を掛ける前の係数を計算しよう。"
-            }
-          ],
-          "blankIds": [
-            "c15-306-p09"
-          ]
-        },
-        {
-          "id": "c15-306-p10-step",
-          "dependsOn": [
-            "c15-306-p09-step"
-          ],
-          "basis": [],
-          "purpose": "求めた係数と正弦を掛けて、断面積を求めよう。",
-          "operation": "求めた係数と正弦を掛けて、断面積を求めよう。",
-          "content": [
-            {
-              "id": "c15-306-p10-prompt",
-              "type": "text",
-              "text": "求めた係数と正弦を掛けて、断面積を求めよう。"
-            }
-          ],
-          "blankIds": [
-            "c15-306-p10"
-          ]
-        }
-      ],
-      "blanks": [
         {
           "id": "c15-306-p08",
           "stepId": "c15-306-p08-step",
-          "prompt": "$\\sin60^\\circ=$【①】",
+          "prompt": "$\\sin60^\\circ=$【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52902,7 +52818,7 @@
         {
           "id": "c15-306-p09",
           "stepId": "c15-306-p09-step",
-          "prompt": "$\\frac12\\cdot AC\\cdot CF=$【②】",
+          "prompt": "$\\frac12\\cdot AC\\cdot CF=$【⑨】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52934,7 +52850,7 @@
         {
           "id": "c15-306-p10",
           "stepId": "c15-306-p10-step",
-          "prompt": "$S=$【③】",
+          "prompt": "$S=$【⑩】",
           "answerType": "single-choice",
           "options": [
             {
@@ -52983,10 +52899,26 @@
       "retryUntilCorrect": true,
       "completionContent": [
         {
+          "id": "math-trig-practice-practice-306-1-result",
+          "type": "latex",
+          "latex": "\\angle ACF=60^\\circ",
+          "display": "block"
+        },
+        {
           "id": "c15-306-result",
           "type": "latex",
           "latex": "S=\\frac{3\\sqrt3}{2}",
           "display": "block"
+        }
+      ],
+      "previousVersions": [
+        {
+          "questionId": "math-trig-practice-practice-306-1",
+          "revision": 7
+        },
+        {
+          "questionId": "math-trig-practice-practice-306-2",
+          "revision": 7
         }
       ]
     },
@@ -58061,8 +57993,8 @@
         "type": "reference",
         "label": "4STEP 数学Ⅰ+A 演習28（p.80 / PDF 84）・解答編 PDF 111"
       },
-      "title": "演習28 (1)",
-      "revision": 7,
+      "title": "演習28",
+      "revision": 8,
       "stem": [
         {
           "id": "c16-exercise-28-stem",
@@ -58206,6 +58138,183 @@
           ],
           "blankIds": [
             "c16-exercise-28-p07"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p08-step",
+          "dependsOn": [
+            "c16-exercise-28-p07-step"
+          ],
+          "basis": [],
+          "purpose": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。",
+          "operation": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p08-prompt",
+              "type": "text",
+              "text": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p08"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p09-step",
+          "dependsOn": [
+            "c16-exercise-28-p08-step"
+          ],
+          "basis": [],
+          "purpose": "直角三角形 BCP で、B の角は進行方向から測った 60°。隣辺と斜辺の比を作ろう。",
+          "operation": "直角三角形 BCP で、B の角は進行方向から測った 60°。隣辺と斜辺の比を作ろう。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p09-prompt",
+              "type": "text",
+              "text": "直角三角形 BCP で、B の角は進行方向から測った 60°。隣辺と斜辺の比を作ろう。"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p09"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p10-step",
+          "dependsOn": [
+            "c16-exercise-28-p09-step"
+          ],
+          "basis": [],
+          "purpose": "両辺に BP=100 を掛けよう。cos 60° を入れて B から C の距離を求める。",
+          "operation": "両辺に BP=100 を掛けよう。cos 60° を入れて B から C の距離を求める。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p10-prompt",
+              "type": "text",
+              "text": "両辺に BP=100 を掛けよう。cos 60° を入れて B から C の距離を求める。"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p10"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p11-step",
+          "dependsOn": [
+            "c16-exercise-28-p10-step"
+          ],
+          "basis": [],
+          "purpose": "B から C までは 50 m。毎秒 10 m で進むと、B 通過から何秒かかるか。",
+          "operation": "B から C までは 50 m。毎秒 10 m で進むと、B 通過から何秒かかるか。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p11-prompt",
+              "type": "text",
+              "text": "B から C までは 50 m。毎秒 10 m で進むと、B 通過から何秒かかるか。"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p11"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p12-step",
+          "dependsOn": [
+            "c16-exercise-28-p11-step"
+          ],
+          "basis": [],
+          "purpose": "(3) 地面への QC の投影は PC。道路 BC は PC に垂直で、高さの方向とも直交する。すると QC と道路が交わる C の角は何度か。",
+          "operation": "(3) 地面への QC の投影は PC。道路 BC は PC に垂直で、高さの方向とも直交する。すると QC と道路が交わる C の角は何度か。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p12-prompt",
+              "type": "text",
+              "text": "(3) 地面への QC の投影は PC。道路 BC は PC に垂直で、高さの方向とも直交する。すると QC と道路が交わる C の角は何度か。"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p12"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p13-step",
+          "dependsOn": [
+            "c16-exercise-28-p12-step"
+          ],
+          "basis": [],
+          "purpose": "BQ は直角三角形 BPQ の斜辺。仰角 45° の余弦の比を、この三角形で作ろう。",
+          "operation": "BQ は直角三角形 BPQ の斜辺。仰角 45° の余弦の比を、この三角形で作ろう。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p13-prompt",
+              "type": "text",
+              "text": "BQ は直角三角形 BPQ の斜辺。仰角 45° の余弦の比を、この三角形で作ろう。"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p13"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p14-step",
+          "dependsOn": [
+            "c16-exercise-28-p13-step"
+          ],
+          "basis": [],
+          "purpose": "余弦の式を BQ について解く。BP=100 を cos 45° で割り、斜めの距離を求めよう。",
+          "operation": "余弦の式を BQ について解く。BP=100 を cos 45° で割り、斜めの距離を求めよう。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p14-prompt",
+              "type": "text",
+              "text": "余弦の式を BQ について解く。BP=100 を cos 45° で割り、斜めの距離を求めよう。"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p14"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p15-step",
+          "dependsOn": [
+            "c16-exercise-28-p14-step"
+          ],
+          "basis": [],
+          "purpose": "直角三角形 BCQ に戻る。角 α の隣辺は BC。斜辺との比を書こう。",
+          "operation": "直角三角形 BCQ に戻る。角 α の隣辺は BC。斜辺との比を書こう。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p15-prompt",
+              "type": "text",
+              "text": "直角三角形 BCQ に戻る。角 α の隣辺は BC。斜辺との比を書こう。"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p15"
+          ]
+        },
+        {
+          "id": "c16-exercise-28-p16-step",
+          "dependsOn": [
+            "c16-exercise-28-p15-step"
+          ],
+          "basis": [],
+          "purpose": "BC=50 と BQ=100√2 を入れよう。約分し、分母の根号を有理化する。",
+          "operation": "BC=50 と BQ=100√2 を入れよう。約分し、分母の根号を有理化する。",
+          "content": [
+            {
+              "id": "c16-exercise-28-p16-prompt",
+              "type": "text",
+              "text": "BC=50 と BQ=100√2 を入れよう。約分し、分母の根号を有理化する。"
+            },
+            {
+              "id": "c16-exercise-28-p16-calculation",
+              "type": "latex",
+              "latex": "\\cos\\alpha=\\frac{50}{100\\sqrt2}",
+              "display": "block"
+            }
+          ],
+          "blankIds": [
+            "c16-exercise-28-p16"
           ]
         }
       ],
@@ -58433,149 +58542,11 @@
           ],
           "explanation": "$PQ=100$",
           "formulaTemplate": "PQ=□"
-        }
-      ],
-      "assets": [
-        {
-          "id": "c16-exercise-28-triangle",
-          "src": "assets/gm-review-ad71336bae191a72725a69a3.png",
-          "alt": "車は道路上を A、B、C の順に進む。P と Q は建物の足元と屋上。進行方向に対する地上の角と B での仰角を示す。",
-          "type": "image"
-        }
-      ],
-      "interaction": {
-        "reveal": "sequential",
-        "options": "inline-expand",
-        "substituteCorrectAnswer": true,
-        "lockFutureSteps": true,
-        "solutionStyle": "continuous",
-        "retryUntilCorrect": true
-      },
-      "retryUntilCorrect": true,
-      "completionContent": [
-        {
-          "id": "math-trig-practice-exercise-28-1-result",
-          "type": "latex",
-          "latex": "PQ=100\\,\\mathrm{m}",
-          "display": "block"
         },
-        {
-          "id": "math-trig-practice-exercise-28-1-conclusion",
-          "type": "text",
-          "text": "建物の高さは 100 m。"
-        }
-      ]
-    },
-    {
-      "schemaVersion": "1.0",
-      "questionId": "math-trig-practice-exercise-28-2",
-      "status": "published",
-      "subject": "math-1a",
-      "course": "math-i",
-      "majorUnit": "geometry-measurement",
-      "subcategory": "chapter-review",
-      "problemType": "exercise",
-      "difficulty": "standard",
-      "source": {
-        "type": "reference",
-        "label": "4STEP 数学Ⅰ+A 演習28（p.80 / PDF 84）・解答編 PDF 111"
-      },
-      "title": "演習28 (2)",
-      "revision": 7,
-      "stem": [
-        {
-          "id": "c16-exercise-28-stem",
-          "type": "text",
-          "text": "車が水平な直線道路を毎秒 10 m で走り、A を通過して 10 秒後に B に着いた。建物の足元 P は、A では進行方向の右 30°、B では右 60° に見えた。B から屋上 Q を見上げた仰角は 45°。道路と建物の幅や奥行き、車の大きさは考えない。(1) 高さ PQ、(2) B を通過してから建物に最も近い道路上の点 C に着くまでの時間、(3) $\\alpha=\\angle CBQ$ の余弦を求めよう。"
-        },
-        {
-          "id": "c16-exercise-28-figure",
-          "type": "image",
-          "assetId": "c16-exercise-28-triangle",
-          "alt": "車は道路上を A、B、C の順に進む。P と Q は建物の足元と屋上。進行方向に対する地上の角と B での仰角を示す。"
-        }
-      ],
-      "solutionSteps": [
-        {
-          "id": "c16-exercise-28-p08-step",
-          "dependsOn": [],
-          "basis": [],
-          "purpose": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。",
-          "operation": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p08-prompt",
-              "type": "text",
-              "text": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p08"
-          ]
-        },
-        {
-          "id": "c16-exercise-28-p09-step",
-          "dependsOn": [
-            "c16-exercise-28-p08-step"
-          ],
-          "basis": [],
-          "purpose": "直角三角形 BCP で、B の角は進行方向から測った 60°。隣辺と斜辺の比を作ろう。",
-          "operation": "直角三角形 BCP で、B の角は進行方向から測った 60°。隣辺と斜辺の比を作ろう。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p09-prompt",
-              "type": "text",
-              "text": "直角三角形 BCP で、B の角は進行方向から測った 60°。隣辺と斜辺の比を作ろう。"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p09"
-          ]
-        },
-        {
-          "id": "c16-exercise-28-p10-step",
-          "dependsOn": [
-            "c16-exercise-28-p09-step"
-          ],
-          "basis": [],
-          "purpose": "両辺に BP=100 を掛けよう。cos 60° を入れて B から C の距離を求める。",
-          "operation": "両辺に BP=100 を掛けよう。cos 60° を入れて B から C の距離を求める。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p10-prompt",
-              "type": "text",
-              "text": "両辺に BP=100 を掛けよう。cos 60° を入れて B から C の距離を求める。"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p10"
-          ]
-        },
-        {
-          "id": "c16-exercise-28-p11-step",
-          "dependsOn": [
-            "c16-exercise-28-p10-step"
-          ],
-          "basis": [],
-          "purpose": "B から C までは 50 m。毎秒 10 m で進むと、B 通過から何秒かかるか。",
-          "operation": "B から C までは 50 m。毎秒 10 m で進むと、B 通過から何秒かかるか。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p11-prompt",
-              "type": "text",
-              "text": "B から C までは 50 m。毎秒 10 m で進むと、B 通過から何秒かかるか。"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p11"
-          ]
-        }
-      ],
-      "blanks": [
         {
           "id": "c16-exercise-28-p08",
           "stepId": "c16-exercise-28-p08-step",
-          "prompt": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。 【①】",
+          "prompt": "(2) P から道路上の点までの距離が最短になるのは垂線を下ろしたとき。点 C を決める、地面上の二線分の関係を選ぼう。 【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58606,7 +58577,7 @@
         {
           "id": "c16-exercise-28-p09",
           "stepId": "c16-exercise-28-p09-step",
-          "prompt": "$\\cos60^\\circ=$【②】",
+          "prompt": "$\\cos60^\\circ=$【⑨】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58638,7 +58609,7 @@
         {
           "id": "c16-exercise-28-p10",
           "stepId": "c16-exercise-28-p10-step",
-          "prompt": "$BC=$【③】",
+          "prompt": "$BC=$【⑩】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58670,7 +58641,7 @@
         {
           "id": "c16-exercise-28-p11",
           "stepId": "c16-exercise-28-p11-step",
-          "prompt": "$\\text{秒数}=$【④】",
+          "prompt": "$\\text{秒数}=$【⑪】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58698,174 +58669,11 @@
           ],
           "explanation": "$\\text{秒数}=5$",
           "formulaTemplate": "\\text{秒数}=□"
-        }
-      ],
-      "assets": [
-        {
-          "id": "c16-exercise-28-triangle",
-          "src": "assets/gm-review-ad71336bae191a72725a69a3.png",
-          "alt": "車は道路上を A、B、C の順に進む。P と Q は建物の足元と屋上。進行方向に対する地上の角と B での仰角を示す。",
-          "type": "image"
-        }
-      ],
-      "interaction": {
-        "reveal": "sequential",
-        "options": "inline-expand",
-        "substituteCorrectAnswer": true,
-        "lockFutureSteps": true,
-        "solutionStyle": "continuous",
-        "retryUntilCorrect": true
-      },
-      "retryUntilCorrect": true,
-      "completionContent": [
-        {
-          "id": "math-trig-practice-exercise-28-2-result",
-          "type": "latex",
-          "latex": "t=5\\,\\mathrm{s}",
-          "display": "block"
         },
-        {
-          "id": "math-trig-practice-exercise-28-2-conclusion",
-          "type": "text",
-          "text": "C を通過するのは B を通過してから 5 秒後。"
-        }
-      ]
-    },
-    {
-      "schemaVersion": "1.0",
-      "questionId": "math-trig-practice-exercise-28-3",
-      "status": "published",
-      "subject": "math-1a",
-      "course": "math-i",
-      "majorUnit": "geometry-measurement",
-      "subcategory": "chapter-review",
-      "problemType": "exercise",
-      "difficulty": "standard",
-      "source": {
-        "type": "reference",
-        "label": "4STEP 数学Ⅰ+A 演習28（p.80 / PDF 84）・解答編 PDF 111"
-      },
-      "title": "演習28 (3)",
-      "revision": 7,
-      "stem": [
-        {
-          "id": "c16-exercise-28-stem",
-          "type": "text",
-          "text": "車が水平な直線道路を毎秒 10 m で走り、A を通過して 10 秒後に B に着いた。建物の足元 P は、A では進行方向の右 30°、B では右 60° に見えた。B から屋上 Q を見上げた仰角は 45°。道路と建物の幅や奥行き、車の大きさは考えない。(1) 高さ PQ、(2) B を通過してから建物に最も近い道路上の点 C に着くまでの時間、(3) $\\alpha=\\angle CBQ$ の余弦を求めよう。"
-        },
-        {
-          "id": "c16-exercise-28-figure",
-          "type": "image",
-          "assetId": "c16-exercise-28-triangle",
-          "alt": "車は道路上を A、B、C の順に進む。P と Q は建物の足元と屋上。進行方向に対する地上の角と B での仰角を示す。"
-        }
-      ],
-      "solutionSteps": [
-        {
-          "id": "c16-exercise-28-p12-step",
-          "dependsOn": [],
-          "basis": [],
-          "purpose": "(3) 地面への QC の投影は PC。道路 BC は PC に垂直で、高さの方向とも直交する。すると QC と道路が交わる C の角は何度か。",
-          "operation": "(3) 地面への QC の投影は PC。道路 BC は PC に垂直で、高さの方向とも直交する。すると QC と道路が交わる C の角は何度か。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p12-prompt",
-              "type": "text",
-              "text": "(3) 地面への QC の投影は PC。道路 BC は PC に垂直で、高さの方向とも直交する。すると QC と道路が交わる C の角は何度か。"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p12"
-          ]
-        },
-        {
-          "id": "c16-exercise-28-p13-step",
-          "dependsOn": [
-            "c16-exercise-28-p12-step"
-          ],
-          "basis": [],
-          "purpose": "BQ は直角三角形 BPQ の斜辺。仰角 45° の余弦の比を、この三角形で作ろう。",
-          "operation": "BQ は直角三角形 BPQ の斜辺。仰角 45° の余弦の比を、この三角形で作ろう。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p13-prompt",
-              "type": "text",
-              "text": "BQ は直角三角形 BPQ の斜辺。仰角 45° の余弦の比を、この三角形で作ろう。"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p13"
-          ]
-        },
-        {
-          "id": "c16-exercise-28-p14-step",
-          "dependsOn": [
-            "c16-exercise-28-p13-step"
-          ],
-          "basis": [],
-          "purpose": "余弦の式を BQ について解く。BP=100 を cos 45° で割り、斜めの距離を求めよう。",
-          "operation": "余弦の式を BQ について解く。BP=100 を cos 45° で割り、斜めの距離を求めよう。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p14-prompt",
-              "type": "text",
-              "text": "余弦の式を BQ について解く。BP=100 を cos 45° で割り、斜めの距離を求めよう。"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p14"
-          ]
-        },
-        {
-          "id": "c16-exercise-28-p15-step",
-          "dependsOn": [
-            "c16-exercise-28-p14-step"
-          ],
-          "basis": [],
-          "purpose": "直角三角形 BCQ に戻る。角 α の隣辺は BC。斜辺との比を書こう。",
-          "operation": "直角三角形 BCQ に戻る。角 α の隣辺は BC。斜辺との比を書こう。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p15-prompt",
-              "type": "text",
-              "text": "直角三角形 BCQ に戻る。角 α の隣辺は BC。斜辺との比を書こう。"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p15"
-          ]
-        },
-        {
-          "id": "c16-exercise-28-p16-step",
-          "dependsOn": [
-            "c16-exercise-28-p15-step"
-          ],
-          "basis": [],
-          "purpose": "BC=50 と BQ=100√2 を入れよう。約分し、分母の根号を有理化する。",
-          "operation": "BC=50 と BQ=100√2 を入れよう。約分し、分母の根号を有理化する。",
-          "content": [
-            {
-              "id": "c16-exercise-28-p16-prompt",
-              "type": "text",
-              "text": "BC=50 と BQ=100√2 を入れよう。約分し、分母の根号を有理化する。"
-            },
-            {
-              "id": "c16-exercise-28-p16-calculation",
-              "type": "latex",
-              "latex": "\\cos\\alpha=\\frac{50}{100\\sqrt2}",
-              "display": "block"
-            }
-          ],
-          "blankIds": [
-            "c16-exercise-28-p16"
-          ]
-        }
-      ],
-      "blanks": [
         {
           "id": "c16-exercise-28-p12",
           "stepId": "c16-exercise-28-p12-step",
-          "prompt": "$\\angle QCB=$【①】",
+          "prompt": "$\\angle QCB=$【⑫】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58897,7 +58705,7 @@
         {
           "id": "c16-exercise-28-p13",
           "stepId": "c16-exercise-28-p13-step",
-          "prompt": "$\\cos45^\\circ=$【②】",
+          "prompt": "$\\cos45^\\circ=$【⑬】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58929,7 +58737,7 @@
         {
           "id": "c16-exercise-28-p14",
           "stepId": "c16-exercise-28-p14-step",
-          "prompt": "$BQ=$【③】",
+          "prompt": "$BQ=$【⑭】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58961,7 +58769,7 @@
         {
           "id": "c16-exercise-28-p15",
           "stepId": "c16-exercise-28-p15-step",
-          "prompt": "$\\cos\\alpha=$【④】",
+          "prompt": "$\\cos\\alpha=$【⑮】",
           "answerType": "single-choice",
           "options": [
             {
@@ -58993,7 +58801,7 @@
         {
           "id": "c16-exercise-28-p16",
           "stepId": "c16-exercise-28-p16-step",
-          "prompt": "$\\cos\\alpha=$【⑤】",
+          "prompt": "$\\cos\\alpha=$【⑯】",
           "answerType": "single-choice",
           "options": [
             {
@@ -59042,6 +58850,28 @@
       "retryUntilCorrect": true,
       "completionContent": [
         {
+          "id": "math-trig-practice-exercise-28-1-result",
+          "type": "latex",
+          "latex": "PQ=100\\,\\mathrm{m}",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-28-1-conclusion",
+          "type": "text",
+          "text": "建物の高さは 100 m。"
+        },
+        {
+          "id": "math-trig-practice-exercise-28-2-result",
+          "type": "latex",
+          "latex": "t=5\\,\\mathrm{s}",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-28-2-conclusion",
+          "type": "text",
+          "text": "C を通過するのは B を通過してから 5 秒後。"
+        },
+        {
           "id": "c16-exercise-28-result",
           "type": "latex",
           "latex": "\\cos\\alpha=\\frac{\\sqrt2}{4}",
@@ -59051,6 +58881,20 @@
           "id": "math-trig-practice-exercise-28-3-conclusion",
           "type": "text",
           "text": "は道路と屋上への視線がつくる角で、45° の仰角とは別の角である。"
+        }
+      ],
+      "previousVersions": [
+        {
+          "questionId": "math-trig-practice-exercise-28-1",
+          "revision": 7
+        },
+        {
+          "questionId": "math-trig-practice-exercise-28-2",
+          "revision": 7
+        },
+        {
+          "questionId": "math-trig-practice-exercise-28-3",
+          "revision": 7
         }
       ]
     },
@@ -60822,8 +60666,8 @@
         "type": "reference",
         "label": "4STEP 数学Ⅰ+A 演習34（p.81 / PDF 85）・解答編 PDF 114"
       },
-      "title": "演習34 (1)",
-      "revision": 7,
+      "title": "演習34",
+      "revision": 8,
       "stem": [
         {
           "id": "c17-exercise-34-stem",
@@ -60953,6 +60797,120 @@
           ],
           "blankIds": [
             "c17-exercise-34-p06"
+          ]
+        },
+        {
+          "id": "c17-exercise-34-p07-step",
+          "dependsOn": [
+            "c17-exercise-34-p06-step"
+          ],
+          "basis": [],
+          "purpose": "(2) 三角形 A₁A₂M に余弦定理を使う。長さ 8 と 6 の二辺の間の角を選ぼう。",
+          "operation": "(2) 三角形 A₁A₂M に余弦定理を使う。長さ 8 と 6 の二辺の間の角を選ぼう。",
+          "content": [
+            {
+              "id": "c17-exercise-34-p07-prompt",
+              "type": "text",
+              "text": "(2) 三角形 A₁A₂M に余弦定理を使う。長さ 8 と 6 の二辺の間の角を選ぼう。"
+            }
+          ],
+          "blankIds": [
+            "c17-exercise-34-p07"
+          ]
+        },
+        {
+          "id": "c17-exercise-34-p08-step",
+          "dependsOn": [
+            "c17-exercise-34-p07-step"
+          ],
+          "basis": [],
+          "purpose": "余弦定理に辺と角を代入し、経路の長さの二乗を求めよう。",
+          "operation": "余弦定理に辺と角を代入し、経路の長さの二乗を求めよう。",
+          "content": [
+            {
+              "id": "c17-exercise-34-p08-prompt",
+              "type": "text",
+              "text": "余弦定理に辺と角を代入し、経路の長さの二乗を求めよう。"
+            }
+          ],
+          "blankIds": [
+            "c17-exercise-34-p08"
+          ]
+        },
+        {
+          "id": "c17-exercise-34-p09-step",
+          "dependsOn": [
+            "c17-exercise-34-p08-step"
+          ],
+          "basis": [],
+          "purpose": "長さとして正の平方根を取る。",
+          "operation": "長さとして正の平方根を取る。",
+          "content": [
+            {
+              "id": "c17-exercise-34-p09-prompt",
+              "type": "text",
+              "text": "長さとして正の平方根を取る。"
+            }
+          ],
+          "blankIds": [
+            "c17-exercise-34-p09"
+          ]
+        },
+        {
+          "id": "c17-exercise-34-p10-step",
+          "dependsOn": [
+            "c17-exercise-34-p09-step"
+          ],
+          "basis": [],
+          "purpose": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。",
+          "operation": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。",
+          "content": [
+            {
+              "id": "c17-exercise-34-p10-prompt",
+              "type": "text",
+              "text": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。"
+            }
+          ],
+          "blankIds": [
+            "c17-exercise-34-p10"
+          ]
+        },
+        {
+          "id": "c17-exercise-34-p12-step",
+          "dependsOn": [
+            "c17-exercise-34-p10-step"
+          ],
+          "basis": [],
+          "purpose": "展開図の三角形 A₁A₂M で、角 A₂ をはさむ二辺と対辺を余弦定理に代入しよう。",
+          "operation": "展開図の三角形 A₁A₂M で、角 A₂ をはさむ二辺と対辺を余弦定理に代入しよう。",
+          "content": [
+            {
+              "id": "c17-exercise-34-p12-prompt",
+              "type": "text",
+              "text": "展開図の三角形 A₁A₂M で、角 A₂ をはさむ二辺と対辺を余弦定理に代入しよう。"
+            }
+          ],
+          "blankIds": [
+            "c17-exercise-34-p12"
+          ]
+        },
+        {
+          "id": "c17-exercise-34-p11-step",
+          "dependsOn": [
+            "c17-exercise-34-p12-step"
+          ],
+          "basis": [],
+          "purpose": "続けて分子を計算し、約分して分母を有理化しよう。",
+          "operation": "続けて分子を計算し、約分して分母を有理化しよう。",
+          "content": [
+            {
+              "id": "c17-exercise-34-p11-prompt",
+              "type": "text",
+              "text": "続けて分子を計算し、約分して分母を有理化しよう。"
+            }
+          ],
+          "blankIds": [
+            "c17-exercise-34-p11"
           ]
         }
       ],
@@ -61146,130 +61104,11 @@
           ],
           "explanation": "$S_{ABP}=3\\sqrt3$",
           "formulaTemplate": "S_{ABP}=□"
-        }
-      ],
-      "assets": [
-        {
-          "id": "c17-exercise-34-triangle",
-          "src": "assets/gm-review-d394972c0d976a7df501071a.png",
-          "alt": "正四面体を広げた正三角形四枚の展開図。A の写しを A1、A2、A3 とし、A2 から M に向かう線分が辺 BC と CD を順に横切る。",
-          "type": "image"
-        }
-      ],
-      "interaction": {
-        "reveal": "sequential",
-        "options": "inline-expand",
-        "substituteCorrectAnswer": true,
-        "lockFutureSteps": true,
-        "solutionStyle": "continuous",
-        "retryUntilCorrect": true
-      },
-      "retryUntilCorrect": true,
-      "completionContent": [
-        {
-          "id": "math-trig-practice-exercise-34-1-result",
-          "type": "latex",
-          "latex": "S_{ABP}=3\\sqrt3",
-          "display": "block"
         },
-        {
-          "id": "math-trig-practice-exercise-34-1-conclusion",
-          "type": "text",
-          "text": "面積は 3√3。"
-        }
-      ]
-    },
-    {
-      "schemaVersion": "1.0",
-      "questionId": "math-trig-practice-exercise-34-2",
-      "status": "published",
-      "subject": "math-1a",
-      "course": "math-i",
-      "majorUnit": "geometry-measurement",
-      "subcategory": "chapter-review",
-      "problemType": "exercise",
-      "difficulty": "standard",
-      "source": {
-        "type": "reference",
-        "label": "4STEP 数学Ⅰ+A 演習34（p.81 / PDF 85）・解答編 PDF 114"
-      },
-      "title": "演習34 (2)",
-      "revision": 7,
-      "stem": [
-        {
-          "id": "c17-exercise-34-stem",
-          "type": "text",
-          "text": "一辺の長さが 4 の正四面体 ABCD がある。M は AD の中点とする。表面上で A から辺 BC、辺 CD をこの順に通り、M に至る最短経路を考える。BC との交点を P、CD との交点を Q とする。 (1) 三角形 ABP の面積、(2) 経路 APQM の長さ、(3) $\\cos\\angle BAP$ を求めよ。"
-        },
-        {
-          "id": "c17-exercise-34-figure",
-          "type": "image",
-          "assetId": "c17-exercise-34-triangle",
-          "alt": "正四面体を広げた正三角形四枚の展開図。A の写しを A1、A2、A3 とし、A2 から M に向かう線分が辺 BC と CD を順に横切る。"
-        }
-      ],
-      "solutionSteps": [
-        {
-          "id": "c17-exercise-34-p07-step",
-          "dependsOn": [],
-          "basis": [],
-          "purpose": "(2) 三角形 A₁A₂M に余弦定理を使う。長さ 8 と 6 の二辺の間の角を選ぼう。",
-          "operation": "(2) 三角形 A₁A₂M に余弦定理を使う。長さ 8 と 6 の二辺の間の角を選ぼう。",
-          "content": [
-            {
-              "id": "c17-exercise-34-p07-prompt",
-              "type": "text",
-              "text": "(2) 三角形 A₁A₂M に余弦定理を使う。長さ 8 と 6 の二辺の間の角を選ぼう。"
-            }
-          ],
-          "blankIds": [
-            "c17-exercise-34-p07"
-          ]
-        },
-        {
-          "id": "c17-exercise-34-p08-step",
-          "dependsOn": [
-            "c17-exercise-34-p07-step"
-          ],
-          "basis": [],
-          "purpose": "余弦定理に辺と角を代入し、経路の長さの二乗を求めよう。",
-          "operation": "余弦定理に辺と角を代入し、経路の長さの二乗を求めよう。",
-          "content": [
-            {
-              "id": "c17-exercise-34-p08-prompt",
-              "type": "text",
-              "text": "余弦定理に辺と角を代入し、経路の長さの二乗を求めよう。"
-            }
-          ],
-          "blankIds": [
-            "c17-exercise-34-p08"
-          ]
-        },
-        {
-          "id": "c17-exercise-34-p09-step",
-          "dependsOn": [
-            "c17-exercise-34-p08-step"
-          ],
-          "basis": [],
-          "purpose": "長さとして正の平方根を取る。",
-          "operation": "長さとして正の平方根を取る。",
-          "content": [
-            {
-              "id": "c17-exercise-34-p09-prompt",
-              "type": "text",
-              "text": "長さとして正の平方根を取る。"
-            }
-          ],
-          "blankIds": [
-            "c17-exercise-34-p09"
-          ]
-        }
-      ],
-      "blanks": [
         {
           "id": "c17-exercise-34-p07",
           "stepId": "c17-exercise-34-p07-step",
-          "prompt": "$\\angle A_2A_1M=$【①】",
+          "prompt": "$\\angle A_2A_1M=$【⑦】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61301,7 +61140,7 @@
         {
           "id": "c17-exercise-34-p08",
           "stepId": "c17-exercise-34-p08-step",
-          "prompt": "$A_2M^2=$【②】",
+          "prompt": "$A_2M^2=$【⑧】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61333,7 +61172,7 @@
         {
           "id": "c17-exercise-34-p09",
           "stepId": "c17-exercise-34-p09-step",
-          "prompt": "$APQM\\text{ の長さ}=$【③】",
+          "prompt": "$APQM\\text{ の長さ}=$【⑨】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61361,130 +61200,11 @@
           ],
           "explanation": "$APQM\\text{ の長さ}=2\\sqrt{13}$",
           "formulaTemplate": "APQM\\text{ の長さ}=□"
-        }
-      ],
-      "assets": [
-        {
-          "id": "c17-exercise-34-triangle",
-          "src": "assets/gm-review-d394972c0d976a7df501071a.png",
-          "alt": "正四面体を広げた正三角形四枚の展開図。A の写しを A1、A2、A3 とし、A2 から M に向かう線分が辺 BC と CD を順に横切る。",
-          "type": "image"
-        }
-      ],
-      "interaction": {
-        "reveal": "sequential",
-        "options": "inline-expand",
-        "substituteCorrectAnswer": true,
-        "lockFutureSteps": true,
-        "solutionStyle": "continuous",
-        "retryUntilCorrect": true
-      },
-      "retryUntilCorrect": true,
-      "completionContent": [
-        {
-          "id": "math-trig-practice-exercise-34-2-result",
-          "type": "latex",
-          "latex": "AP+PQ+QM=2\\sqrt{13}",
-          "display": "block"
         },
-        {
-          "id": "math-trig-practice-exercise-34-2-conclusion",
-          "type": "text",
-          "text": "経路の長さは 2√13。"
-        }
-      ]
-    },
-    {
-      "schemaVersion": "1.0",
-      "questionId": "math-trig-practice-exercise-34-3",
-      "status": "published",
-      "subject": "math-1a",
-      "course": "math-i",
-      "majorUnit": "geometry-measurement",
-      "subcategory": "chapter-review",
-      "problemType": "exercise",
-      "difficulty": "standard",
-      "source": {
-        "type": "reference",
-        "label": "4STEP 数学Ⅰ+A 演習34（p.81 / PDF 85）・解答編 PDF 114"
-      },
-      "title": "演習34 (3)",
-      "revision": 7,
-      "stem": [
-        {
-          "id": "c17-exercise-34-stem",
-          "type": "text",
-          "text": "一辺の長さが 4 の正四面体 ABCD がある。M は AD の中点とする。表面上で A から辺 BC、辺 CD をこの順に通り、M に至る最短経路を考える。BC との交点を P、CD との交点を Q とする。 (1) 三角形 ABP の面積、(2) 経路 APQM の長さ、(3) $\\cos\\angle BAP$ を求めよ。"
-        },
-        {
-          "id": "c17-exercise-34-figure",
-          "type": "image",
-          "assetId": "c17-exercise-34-triangle",
-          "alt": "正四面体を広げた正三角形四枚の展開図。A の写しを A1、A2、A3 とし、A2 から M に向かう線分が辺 BC と CD を順に横切る。"
-        }
-      ],
-      "solutionSteps": [
-        {
-          "id": "c17-exercise-34-p10-step",
-          "dependsOn": [],
-          "basis": [],
-          "purpose": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。",
-          "operation": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。",
-          "content": [
-            {
-              "id": "c17-exercise-34-p10-prompt",
-              "type": "text",
-              "text": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。"
-            }
-          ],
-          "blankIds": [
-            "c17-exercise-34-p10"
-          ]
-        },
-        {
-          "id": "c17-exercise-34-p12-step",
-          "dependsOn": [
-            "c17-exercise-34-p10-step"
-          ],
-          "basis": [],
-          "purpose": "展開図の三角形 A₁A₂M で、角 A₂ をはさむ二辺と対辺を余弦定理に代入しよう。",
-          "operation": "展開図の三角形 A₁A₂M で、角 A₂ をはさむ二辺と対辺を余弦定理に代入しよう。",
-          "content": [
-            {
-              "id": "c17-exercise-34-p12-prompt",
-              "type": "text",
-              "text": "展開図の三角形 A₁A₂M で、角 A₂ をはさむ二辺と対辺を余弦定理に代入しよう。"
-            }
-          ],
-          "blankIds": [
-            "c17-exercise-34-p12"
-          ]
-        },
-        {
-          "id": "c17-exercise-34-p11-step",
-          "dependsOn": [
-            "c17-exercise-34-p12-step"
-          ],
-          "basis": [],
-          "purpose": "続けて分子を計算し、約分して分母を有理化しよう。",
-          "operation": "続けて分子を計算し、約分して分母を有理化しよう。",
-          "content": [
-            {
-              "id": "c17-exercise-34-p11-prompt",
-              "type": "text",
-              "text": "続けて分子を計算し、約分して分母を有理化しよう。"
-            }
-          ],
-          "blankIds": [
-            "c17-exercise-34-p11"
-          ]
-        }
-      ],
-      "blanks": [
         {
           "id": "c17-exercise-34-p10",
           "stepId": "c17-exercise-34-p10-step",
-          "prompt": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。 【①】",
+          "prompt": "(3) 角 BAP は展開図の角 BA₂P。P は A₂M 上にあるので、三角形 A₁A₂M でその角の対辺を選ぼう。 【⑩】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61515,7 +61235,7 @@
         {
           "id": "c17-exercise-34-p12",
           "stepId": "c17-exercise-34-p12-step",
-          "prompt": "$\\cos\\angle BAP=$【②】",
+          "prompt": "$\\cos\\angle BAP=$【⑪】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61547,7 +61267,7 @@
         {
           "id": "c17-exercise-34-p11",
           "stepId": "c17-exercise-34-p11-step",
-          "prompt": "$\\cos\\angle BAP=$【②】$=$【③】",
+          "prompt": "$\\cos\\angle BAP=$【⑪】$=$【⑫】",
           "answerType": "single-choice",
           "options": [
             {
@@ -61595,6 +61315,28 @@
       "retryUntilCorrect": true,
       "completionContent": [
         {
+          "id": "math-trig-practice-exercise-34-1-result",
+          "type": "latex",
+          "latex": "S_{ABP}=3\\sqrt3",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-34-1-conclusion",
+          "type": "text",
+          "text": "面積は 3√3。"
+        },
+        {
+          "id": "math-trig-practice-exercise-34-2-result",
+          "type": "latex",
+          "latex": "AP+PQ+QM=2\\sqrt{13}",
+          "display": "block"
+        },
+        {
+          "id": "math-trig-practice-exercise-34-2-conclusion",
+          "type": "text",
+          "text": "経路の長さは 2√13。"
+        },
+        {
           "id": "c17-exercise-34-result",
           "type": "latex",
           "latex": "\\cos\\angle BAP=\\frac{5\\sqrt{13}}{26}",
@@ -61604,6 +61346,20 @@
           "id": "math-trig-practice-exercise-34-3-conclusion",
           "type": "text",
           "text": "余弦は 5√13/26。"
+        }
+      ],
+      "previousVersions": [
+        {
+          "questionId": "math-trig-practice-exercise-34-1",
+          "revision": 7
+        },
+        {
+          "questionId": "math-trig-practice-exercise-34-2",
+          "revision": 7
+        },
+        {
+          "questionId": "math-trig-practice-exercise-34-3",
+          "revision": 7
         }
       ]
     },
