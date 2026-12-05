@@ -7,7 +7,7 @@ import { Check, RotateCcw, X } from 'lucide-react'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { ErrorState, ProgressBar, RaisedButton, StatusBadge } from '../components/ui/Primitives'
-import { fillResolvedMathHoles } from '../domain/textbookFormulaFill'
+import { fillResolvedMathHoles, markMathHole } from '../domain/textbookFormulaFill'
 import { textbookRepository } from '../repositories/textbookRepository'
 import { textbookSectionProgress, textbookUnitProgress, type TextbookAnswerRecord, type TextbookUnitProgress } from '../domain/textbook'
 import { findTextbookLessonTarget, numbersZipGroupPrefix, physicsTopicPrefix, type TextbookLessonTarget } from '../domain/textbookCatalog'
@@ -257,7 +257,8 @@ function renderPart(
     const emphasize = (latex: string) => part.emphasis === 'strong' ? `\\boldsymbol{${latex}}` : latex
     const holeIds = part.holeIds ?? []
     if (!holeIds.length) return <ReadableMath latex={emphasize(part.latex)} />
-    const latexWithAnswers = fillResolvedMathHoles(part.latex, holeIds, progress?.answers)
+    const formatHole = unitId === geometryMeasurementUnitId ? markMathHole : undefined
+    const latexWithAnswers = fillResolvedMathHoles(part.latex, holeIds, progress?.answers, formatHole)
     const pendingId = holeIds.find((itemId) => !progress?.answers[itemId]?.resolved)
     if (!pendingId) {
       return (

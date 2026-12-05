@@ -1,6 +1,18 @@
 import katex from 'katex'
 
 type AnswerRecord = { value: string; resolved: boolean }
+type MathHoleState = 'active' | 'resolved' | 'waiting'
+
+const mathHoleColors: Record<MathHoleState, [border: string, background: string]> = {
+  active: ['#265e96', '#e8f3ff'],
+  resolved: ['#285a34', '#f6fff8'],
+  waiting: ['#718094', '#f5f7fa'],
+}
+
+export function markMathHole(latex: string, state: MathHoleState): string {
+  const [border, background] = mathHoleColors[state]
+  return String.raw`\fcolorbox{${border}}{${background}}{$\textcolor{${border}}{${latex}}$}`
+}
 
 const superscripts: Record<string, string> = {
   '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4',
@@ -34,11 +46,20 @@ export function fillResolvedMathHoles(
   latex: string,
   holeIds: readonly string[],
   answers: Record<string, AnswerRecord> | undefined,
+  formatHole?: (latex: string, state: MathHoleState) => string,
 ): string {
   let index = 0
+  let foundPendingHole = false
   return latex.replace(mathHolePattern, marker => {
     const itemId = holeIds[index++]
-    const record = itemId ? answers?.[itemId] : undefined
-    return record?.resolved ? answerAsLatex(record.value) : marker
+    if (!itemId) return marker
+    const record = answers?.[itemId]
+    if (record?.resolved) {
+      const answer = answerAsLatex(record.value)
+      return formatHole ? formatHole(answer, 'resolved') : answer
+    }
+    const state = foundPendingHole ? 'waiting' : 'active'
+    foundPendingHole = true
+    return formatHole ? formatHole(marker, state) : marker
   })
 }
