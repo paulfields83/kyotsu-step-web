@@ -45,6 +45,12 @@ function readingGroupItemIds(blocks: TextbookReadingBlock[]) {
   return [...new Set(blocks.flatMap(blockItemIds))]
 }
 
+const extensionFormulaGroups = [
+  { first: 'gm-r07-q10-b21', last: 'gm-r07-q10-b26', ja: '座標で表す三角比', zh: '用坐标表示三角比' },
+  { first: 'gm-r07-q10-b28', last: 'gm-r07-q10-b33', ja: '135° の三角比', zh: '135° 的三角比' },
+  { first: 'gm-r07-q10-b51', last: 'gm-r07-q10-b56', ja: '150° の三角比', zh: '150° 的三角比' },
+]
+
 function groupReadingFlow(blocks: TextbookReadingBlock[]) {
   const groups: TextbookReadingBlock[][] = []
   let current: TextbookReadingBlock[] = []
@@ -299,6 +305,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const numbersZip = isNumbersZipUnit(unit.unitId)
   const revisedPhysics = unit.subject === 'physics' && unit.unitId.endsWith('-revised')
   const isGeometryMeasurement = unit.unitId === geometryMeasurementUnitId
+  const isGeometryExtension = isGeometryMeasurement && section.id === 's2-geometry-measurement'
   const isGeometryUnit = isGeometryMeasurement || unit.unitId === 'math-1a-geometric-properties'
   const emphasisScope = textbookEmphasisScope(unit.subject, unit.unitId)
   const [activeItemId, setActiveItemId] = useState<string | null>(null)
@@ -697,6 +704,35 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   }
 
 
+  const renderExtensionSequence = (blocks: TextbookReadingBlock[]) => {
+    const result: ReactNode[] = []
+    let nextBlock = 0
+    for (const group of extensionFormulaGroups) {
+      const start = blocks.findIndex(block => block.id === group.first)
+      if (start < 0) continue
+      const last = blocks.findIndex(block => block.id === group.last)
+      // The current exercise may stop inside this group while an answer is pending.
+      const end = last < 0 ? blocks.length : last + 1
+      result.push(...blocks.slice(nextBlock, start).map(renderBlock))
+      const rows: ReactNode[] = []
+      for (let index = start; index < end; index += 2) {
+        rows.push(
+          <div className="geometry-equation-row" key={blocks[index].id}>
+            {blocks.slice(index, Math.min(index + 2, end)).map(renderBlock)}
+          </div>,
+        )
+      }
+      result.push(
+        <section className="geometry-equation-group" key={group.first} aria-labelledby={group.first + '-title'}>
+          <h5 id={group.first + '-title'}>{text(group.ja, group.zh)}</h5>
+          {rows}
+        </section>,
+      )
+      nextBlock = end
+    }
+    return result.concat(blocks.slice(nextBlock).map(renderBlock))
+  }
+
   const renderExampleSequence = (blocks: TextbookReadingBlock[]) => {
     if (!hasSolutionTrack) return blocks.map(renderBlock)
 
@@ -888,7 +924,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     }
     return (
       <section className={`reading-subsection${!knowledgeGroups && group[0]?.type === 'topic' ? ' reading-topic-card' : ''}`} data-testid={`reading-subsection-${groupIndex}`} key={group[0]?.id ?? groupIndex}>
-        {renderExampleSequence(visibleGroup)}
+        {isGeometryExtension ? renderExtensionSequence(visibleGroup) : renderExampleSequence(visibleGroup)}
         {isGeometryMeasurement && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
           <p className="geometry-source-note" key={note.id}>{note.text}</p>
         ))}
@@ -907,7 +943,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   })
 
   return (
-    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${isGeometryMeasurement ? ' textbook-reading-flow--measurement' : ''}`} data-testid="textbook-reading-flow">
+    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${isGeometryMeasurement ? ' textbook-reading-flow--measurement' : ''}${isGeometryExtension ? ' textbook-reading-flow--geometry-extension' : ''}`} data-testid="textbook-reading-flow">
       {knowledgePoints && (
         <KnowledgePointGrid label={text('知識項目', '知识点')} points={knowledgePoints}
           selectedId={selectedKnowledgeId} onSelect={(id) => {
