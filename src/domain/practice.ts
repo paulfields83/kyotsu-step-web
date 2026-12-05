@@ -69,6 +69,7 @@ export type PublicPracticeStep = {
 
 export type PublicPracticeQuestion = PracticeQuestionSummary & {
   knowledgeGroupTitle?: string
+  previousVersions?: Array<{ questionId: string; revision: number }>
   schemaVersion: '1.0'
   status: 'draft' | 'review' | 'published'
   stem: ContentBlock[]

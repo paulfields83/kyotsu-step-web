@@ -22,28 +22,47 @@ function keepsReviewedPracticeProgress(question: PublicPracticeQuestion) {
   return question.interaction.retryUntilCorrect || isGeometryMeasurementPractice(question)
 }
 
-function reviewedPracticeProgressKey(question: PublicPracticeQuestion) {
+function reviewedPracticeProgressKey(question: Pick<PublicPracticeQuestion, 'questionId' | 'revision'>) {
   return 'kyotsu-geometry-guided-practice:' + question.questionId + ':r' + question.revision
+}
+
+function readPracticeAnswers(value: string | null): Record<string, BlankState | undefined> {
+  try {
+    const parsed: unknown = JSON.parse(value ?? '{}')
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+      return parsed as Record<string, BlankState | undefined>
+    }
+  } catch { /* A malformed record should not discard the other parts. */ }
+  return {}
 }
 
 function readReviewedPracticeProgress(question: PublicPracticeQuestion | undefined): Record<string, BlankState> {
   if (!question || !keepsReviewedPracticeProgress(question)) return {}
   try {
-    const value: unknown = JSON.parse(window.localStorage.getItem(reviewedPracticeProgressKey(question)) ?? '{}')
-    if (!value || typeof value !== 'object' || Array.isArray(value)) return {}
-    const saved = value as Record<string, BlankState | undefined>
+    const storage = window.localStorage
+    const current = storage.getItem(reviewedPracticeProgressKey(question))
+    const previous = question.previousVersions ?? []
+    const saved = current !== null
+      ? readPracticeAnswers(current)
+      : Object.assign({}, ...previous.map((version) => readPracticeAnswers(storage.getItem(reviewedPracticeProgressKey(version)))))
     const valid: Record<string, BlankState> = {}
     for (const id of question.solutionSteps.flatMap((step) => step.blankIds)) {
       const state = saved[id]
       const blank = question.blanks.find((candidate) => candidate.id === id)
-      if (!blank || !state || state.resolved !== true || !Array.isArray(state.selectedOptionIds)) break
-      if (state.selectedOptionIds.length !== 1 || !blank.options.some((option) => option.id === state.selectedOptionIds[0] && option.label === state.selectedLabel)) break
-      if (state.correct !== true) {
-        const correct = state.correctOptionIds
-        if (!isGeometryMeasurementPractice(question) || state.correct !== false
-          || !Array.isArray(correct) || !correct.length || !correct.every((optionId) => blank.options.some((option) => option.id === optionId))) break
+      const optionIds = state?.selectedOptionIds
+      const correctIds = state?.correctOptionIds
+      const validSelection = blank && state?.resolved === true && Array.isArray(optionIds) && optionIds.length === 1
+        && blank.options.some((option) => option.id === optionIds[0] && option.label === state.selectedLabel)
+      const validFeedback = state?.correct === true || (isGeometryMeasurementPractice(question) && state?.correct === false
+        && blank && Array.isArray(correctIds) && correctIds.length > 0
+        && correctIds.every((id) => blank.options.some((option) => option.id === id)))
+      if (validSelection && validFeedback && state) {
+        valid[id] = state
+      } else if (!previous.length) {
+        break
       }
-      valid[id] = state
+      // Merged exercises may have saved answers after a gap between parts.
+      // The normal step gate still keeps those later blanks hidden.
     }
     return valid
   } catch {
@@ -322,12 +341,15 @@ function PracticeSession({ questionId }: { questionId: string }) {
   const fullExplanation = orderedBlankIds
     .map((blankId) => answers[blankId]?.fullExplanation)
     .find((value): value is string => Boolean(value))
-  const completionContent = orderedBlankIds
-    .map((blankId) => answers[blankId]?.completionContent)
-    .find((value) => value !== undefined)
-  const completionAssets = orderedBlankIds
-    .map((blankId) => answers[blankId]?.completionAssets)
-    .find((value) => value !== undefined) ?? []
+  const savedCompletion = orderedBlankIds.map((blankId) => answers[blankId])
+  const completionContent = question?.previousVersions
+    ? [...new Map(savedCompletion.flatMap((answer) => (answer?.completionContent ?? [])
+      .map((block) => [block.id, block] as const))).values()]
+    : savedCompletion.find((answer) => answer?.completionContent)?.completionContent
+  const completionAssets = question?.previousVersions
+    ? [...new Map(savedCompletion.flatMap((answer) => (answer?.completionAssets ?? [])
+      .map((asset) => [asset.id, asset] as const))).values()]
+    : savedCompletion.find((answer) => answer?.completionAssets)?.completionAssets ?? []
 
   if (loading) return <div className="page-stack"><div className="v2-empty-card">{text('問題を読み込んでいます…', '正在读取题目…')}</div></div>
   if (loadError || !question) return (
@@ -353,7 +375,11 @@ function PracticeSession({ questionId }: { questionId: string }) {
   }
 
   const restartReviewedPractice = () => {
-    try { window.localStorage.removeItem(reviewedPracticeProgressKey(question)) } catch { /* Session reset still works. */ }
+    try {
+      const key = reviewedPracticeProgressKey(question)
+      if (question.previousVersions) window.localStorage.setItem(key, '{}')
+      else window.localStorage.removeItem(key)
+    } catch { /* Session reset still works. */ }
     setAnswers({})
   }
   const assets = [...(question.assets ?? []), ...completionAssets]
