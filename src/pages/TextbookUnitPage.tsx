@@ -1,13 +1,15 @@
 import { InlineMath } from 'react-katex'
 import { KeyConceptText, isReviewedConceptTerm, textbookEmphasisScope, type EmphasisScope } from '../components/learning/KeyConceptText'
 import { MathText } from '../components/learning/MathText'
+import { GeometryMathSlot } from '../components/learning/GeometryMathSlot'
+import { GeometryDerivation } from '../components/learning/GeometryDerivation'
 import { TrigonometryReferenceTable } from '../components/learning/TrigonometryReferenceTable'
 import { textbookMathLatex } from '../domain/textbookMathDisplay'
 import { Check, RotateCcw, X } from 'lucide-react'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { ErrorState, ProgressBar, RaisedButton, StatusBadge } from '../components/ui/Primitives'
-import { fillResolvedMathHoles, markMathHole } from '../domain/textbookFormulaFill'
+import { fillResolvedMathHoles } from '../domain/textbookFormulaFill'
 import { textbookRepository } from '../repositories/textbookRepository'
 import { textbookSectionProgress, textbookUnitProgress, type TextbookAnswerRecord, type TextbookUnitProgress } from '../domain/textbook'
 import { findTextbookLessonTarget, numbersZipGroupPrefix, physicsTopicPrefix, type TextbookLessonTarget } from '../domain/textbookCatalog'
@@ -17,7 +19,7 @@ import { KnowledgePointGrid } from '../components/learning/KnowledgePointGrid'
 import { useAppStore } from '../stores/useAppStore'
 import { isNumbersZipUnit } from '../domain/numbersZip'
 import { useI18n } from '../i18n/runtime'
-import { geometryMeasurementUnitId, geometryReadingBlocks, geometrySourceNotes } from '../domain/geometryMeasurementReading'
+import { geometryComparablePrompt, geometryInstructionText, geometryMeasurementUnitId, geometryReadingBlocks, geometrySourceNotes } from '../domain/geometryMeasurementReading'
 import './geometry-measurement-reading.css'
 
 const sineCosineRepeatedHeadings = new Set([
@@ -292,8 +294,11 @@ function renderPart(
     const emphasize = (latex: string) => part.emphasis === 'strong' ? `\\boldsymbol{${latex}}` : latex
     const holeIds = part.holeIds ?? []
     if (!holeIds.length) return <ReadableMath latex={emphasize(part.latex)} />
-    const formatHole = unitId === geometryMeasurementUnitId ? markMathHole : undefined
-    const latexWithAnswers = fillResolvedMathHoles(part.latex, holeIds, progress?.answers, formatHole)
+    if (unitId === geometryMeasurementUnitId) {
+      return <GeometryMathSlot latex={emphasize(part.latex)} holeIds={holeIds} answers={progress?.answers}
+        label={text('式の空欄を解答する', '回答公式中的空格')} onOpen={onOpen} />
+    }
+    const latexWithAnswers = fillResolvedMathHoles(part.latex, holeIds, progress?.answers)
     const pendingId = holeIds.find((itemId) => !progress?.answers[itemId]?.resolved)
     if (!pendingId) {
       return (
@@ -320,8 +325,12 @@ function renderPart(
   const item = section.items.find((candidate) => candidate.id === part.itemId)
   if (!item) return null
   const record = progress?.answers[item.id]
-  if (record?.resolved) return renderResolvedChoice(item, record, !guidedDerivations.has(blockId ?? ''))
-  return renderActiveChoice(item, record?.value, Boolean(record && !record.resolved), onOpen, text, !isNumbersZipUnit(unitId ?? ''))
+  if (record?.resolved) {
+    if (unitId === geometryMeasurementUnitId) return <span data-testid={`resolved-${item.id}`}><GuidedChoiceValue value={record.value} /></span>
+    return renderResolvedChoice(item, record, !guidedDerivations.has(blockId ?? ''))
+  }
+  return renderActiveChoice(item, record?.value, Boolean(record && !record.resolved), onOpen, text,
+    unitId !== geometryMeasurementUnitId && !isNumbersZipUnit(unitId ?? ''))
 }
 
 function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: {
@@ -351,6 +360,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const [selectedKnowledgeId, setSelectedKnowledgeId] = useState(requestedKnowledgeId ?? null)
   const [expandedApplication, setExpandedApplication] = useState<{ knowledgeId: string; topicId: string | null }>()
   const groups = useMemo(() => groupReadingFlow(section.readingFlow), [section.readingFlow])
+  const geometryPrevious = useMemo(() => new Map(section.readingFlow.map((block, index, all) => [block.id, all[index - 1]])), [section.readingFlow])
   const hasTopicNavigation = groups.some((group) => group[0]?.type === 'topic')
   const knowledgeGroups = section.knowledgeGroups?.filter((group) => group.topicIds.length > 0)
   const selectedKnowledge = knowledgeGroups?.find((group) => group.id === selectedKnowledgeId)
@@ -394,7 +404,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       return [...lastWrong, ...(next ? [next] : [])]
     }))].filter((id) =>
       !progress?.answers[id]?.resolved ||
-      (id === activeItemId && !progress?.answers[id]?.isFirstCorrect),
+      (!isGeometryMeasurement && id === activeItemId && !progress?.answers[id]?.isFirstCorrect),
     )
 
     return ids.map((id) => {
@@ -406,10 +416,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       const hintCount = hintCounts[id] ?? 0
       return (
         <div key={id} className="reading-inline-choice-panel" data-testid={`inline-choice-panel-${id}`}>
-          <div className="reading-inline-choice-panel__head">
+          {!isGeometryMeasurement && <div className="reading-inline-choice-panel__head">
             {!numbersZip && <strong>{item.label}</strong>}<span><MathText value={item.prompt} /></span>
-          </div>
-          {item.choices.length > 0 && <div className="reading-choice-options" role="group" aria-label={numbersZip ? text('選択肢', '选项') : `${item.label} ${text('選択肢', '选项')}`}>
+          </div>}
+          {item.choices.length > 0 && <div className="reading-choice-options" role="group" aria-label={numbersZip || isGeometryMeasurement ? text('選択肢', '选项') : `${item.label} ${text('選択肢', '选项')}`}>
             {item.choices.map((choice, index) => {
               const selectedWrong = Boolean((revealedWrong && record?.firstValue === choice) || (needsRetry && record?.value === choice))
               const revealedCorrect = Boolean(revealedWrong && record?.value === choice)
@@ -665,7 +675,18 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     const visibleParts = numbersZip
       ? block.parts.slice(0, Math.max(answerParts.length, block.parts.length - delayedParts))
       : keepSentenceEnding ? block.parts : answerParts
-    const linkedAnswerId = blockItemIds(block)[0]
+    const ids = blockItemIds(block)
+    const linkedAnswerId = ids[0]
+    const pending = isGeometryMeasurement ? ids.find((id) => !progress?.answers[id]?.resolved) : undefined
+    const instruction = pending ? section.items.find((item) => item.id === pending)?.prompt : undefined
+    const previous = geometryPrevious.get(block.id)
+    const previousHidden = previous && 'hideAfter' in previous && previous.hideAfter?.every((id) => progress?.answers[id]?.resolved)
+    const previousText = previousHidden ? '' : geometryComparablePrompt(geometryInstructionText(previous))
+    const instructionKey = instruction ? geometryComparablePrompt(instruction) : ''
+    const hasCurrentInstruction = previousText.endsWith(instructionKey) ||
+      (previous?.id.endsWith('-current-instruction') && previousText && instructionKey.endsWith(previousText))
+    const showInstruction = instruction && instructionKey && !hasCurrentInstruction
+    const wrong = isGeometryMeasurement && activeItemId && ids.includes(activeItemId) ? progress?.answers[activeItemId] : undefined
     const renderVisiblePart = (part: TextbookReadingPart, index: number): ReactNode => {
       if (numbersZip && firstUnansweredPart >= 0 && index > firstUnansweredPart) {
         if (part.type === 'choice' && !progress?.answers[part.itemId]?.resolved) {
@@ -729,16 +750,46 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
 
     return (
       <div className="reading-block-with-choice" key={block.id}>
+        {showInstruction && <p className="geometry-current-instruction" data-testid={`geometry-instruction-${pending}`}><MathText value={instruction} /></p>}
         {block.type === 'formula'
           ? <div className="reading-formula-line">{content}{block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}</div>
           : <p className="reading-paragraph">{content}</p>}
+        {wrong?.resolved && !wrong.isFirstCorrect && <p className="reading-inline-choice-error geometry-inline-feedback" role="status"
+          data-testid={`answer-reveal-${activeItemId}`}>
+          {text('不正解です。', '回答错误。')}{wrong.wrongReason && <MathText value={wrong.wrongReason} />}
+        </p>}
         {renderInlineChoicePanel(answerParts, guidedDerivations.has(block.id))}
       </div>
     )
   }
 
+  const renderGeometrySequence = (blocks: TextbookReadingBlock[]) => {
+    const content: ReactNode[] = []
+    let index = 0
+    while (index < blocks.length) {
+      const block = blocks[index]
+      const id = 'derivationId' in block ? block.derivationId : undefined
+      if (!id) {
+        content.push(renderBlock(block))
+        index++
+        continue
+      }
+      let end = index + 1
+      while (end < blocks.length) {
+        const next = blocks[end]
+        if (!('derivationId' in next) || next.derivationId !== id) break
+        end++
+      }
+      content.push(<GeometryDerivation id={id} key={block.id}>
+        {blocks.slice(index, end).map(renderBlock)}
+      </GeometryDerivation>)
+      index = end
+    }
+    return content
+  }
 
-  const renderExtensionSequence = (blocks: TextbookReadingBlock[]) => {
+
+  const renderExtensionSequence = (blocks: TextbookReadingBlock[], isVisible: (block: TextbookReadingBlock) => boolean) => {
     const result: ReactNode[] = []
     let nextBlock = 0
     for (const group of extensionFormulaGroups) {
@@ -747,15 +798,23 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       const last = blocks.findIndex(block => block.id === group.last)
       // The current exercise may stop inside this group while an answer is pending.
       const end = last < 0 ? blocks.length : last + 1
-      result.push(...blocks.slice(nextBlock, start).map(renderBlock))
+      result.push(...renderGeometrySequence(blocks.slice(nextBlock, start).filter(isVisible)))
       const rows: ReactNode[] = []
-      for (let index = start; index < end; index += 2) {
+      let instruction: TextbookReadingBlock[] = []
+      for (const block of blocks.slice(start, end)) {
+        if (!blockItemIds(block).length) {
+          if (isVisible(block)) instruction.push(block)
+          continue
+        }
         rows.push(
-          <div className="geometry-equation-row" key={blocks[index].id}>
-            {blocks.slice(index, Math.min(index + 2, end)).map(renderBlock)}
+          <div className="geometry-equation-row" key={block.id}>
+            <div className="geometry-equation-instruction">{instruction.map(renderBlock)}</div>
+            {renderBlock(block)}
           </div>,
         )
+        instruction = []
       }
+      if (instruction.length) rows.push(...instruction.map(renderBlock))
       result.push(
         <section className="geometry-equation-group" key={group.first} aria-labelledby={group.first + '-title'}>
           <h5 id={group.first + '-title'}>{text(group.ja, group.zh)}</h5>
@@ -764,7 +823,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       )
       nextBlock = end
     }
-    return result.concat(blocks.slice(nextBlock).map(renderBlock))
+    return result.concat(renderGeometrySequence(blocks.slice(nextBlock).filter(isVisible)))
   }
 
   const renderExampleSequence = (blocks: TextbookReadingBlock[]) => {
@@ -925,9 +984,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         && blockItemIds(block).some((id) => !progress?.answers[id]?.resolved))
       : -1
     const mathVisibleGroup = unansweredBlock < 0 ? readingBlocks : readingBlocks.slice(0, unansweredBlock + 1)
-    const visibleGroup = mathVisibleGroup.filter((block) =>
+    const isBlockVisible = (block: TextbookReadingBlock) =>
       (!visiblePhysicsBlockIds || visiblePhysicsBlockIds.has(block.id)) &&
-      (!('hideAfter' in block) || !block.hideAfter?.every((id) => progress?.answers[id]?.resolved)))
+      (!('hideAfter' in block) || !block.hideAfter?.every((id) => progress?.answers[id]?.resolved))
+    const visibleGroup = mathVisibleGroup.filter(isBlockVisible)
     if (!visibleGroup.length) return null
     const groupIndex = groups.indexOf(group)
     const groupItemIds = readingGroupItemIds(group)
@@ -973,7 +1033,9 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
             </h5>
           </>
         )}
-        {isGeometryExtension ? renderExtensionSequence(visibleGroup) : renderExampleSequence(subproblem ? visibleGroup.slice(1) : visibleGroup)}
+        {isGeometryExtension ? renderExtensionSequence(mathVisibleGroup, isBlockVisible)
+          : isGeometryMeasurement ? renderGeometrySequence(subproblem ? visibleGroup.slice(1) : visibleGroup)
+            : renderExampleSequence(visibleGroup)}
         {isGeometryMeasurement && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
           <p className="geometry-source-note" key={note.id}>{note.text}</p>
         ))}

@@ -1,5 +1,5 @@
 import type { PublicTextbookSection, PublicTextbookUnit } from './textbookPublic'
-import type { TextbookReadingBlock } from './textbookSchema'
+import type { TextbookReadingBlock, TextbookReadingPart } from './textbookSchema'
 
 export const geometryMeasurementUnitId = 'math-1a-geometry-measurement'
 
@@ -156,22 +156,38 @@ export function geometryReadingBlocks(blocks: TextbookReadingBlock[]) {
 
   for (const block of blocks) {
     if (isSourceNote(block)) continue
+    if (block.type === 'paragraph' && /^trig-acute-(?:[23]-)?(?:sine|cosine|tangent)-prompt$/u.test(block.id)
+      && geometryComparablePrompt(geometryInstructionText(block)) === '空欄に入る辺の比を選ぼう') continue
     if (application && block.type === 'topic') {
       reading.push({ id: block.id, type: 'heading', text: methodTitle ?? block.text })
       continue
     }
     if (application && atStart && block.type === 'heading' && /^問\s*\d+\s*(?:\(\d+\))?$/u.test(block.text)) continue
     if (block.type !== 'topic') atStart = false
-    if (block.id === 'trig-acute-hanako') {
-      reading.push({ id: 'trig-acute-identify-sides', type: 'heading', text: '① 斜辺・対辺・隣辺を見分ける' })
-    }
     if (block.type === 'heading' && block.id === 'trig-acute-same-angle') {
-      reading.push({ ...block, text: '② 同じ角で辺の比が変わらない理由を確かめる' })
+      reading.push({ ...block, text: '同じ角と辺の比' })
     } else if (block.type === 'heading' && block.id === 'trig-acute-apply') {
-      reading.push({ ...block, text: '③ 元の図で三角比を求める' })
+      reading.push({ ...block, text: '元の図で三角比を求める' })
     } else {
-      reading.push(block)
+      reading.push(block.type === 'formula' ? { ...block, parts: geometryWholeFormula(block.parts) } : block)
     }
   }
   return reading
+}
+
+export function geometryWholeFormula(parts: TextbookReadingPart[]): TextbookReadingPart[] {
+  if (!parts.some((part) => part.type === 'choice') || !parts.every((part) => part.type === 'math' || part.type === 'choice')) return parts
+  const holeIds = parts.flatMap((part) => part.type === 'choice' ? [part.itemId] : part.holeIds ?? [])
+  const latex = parts.map((part) => part.type === 'choice' ? String.raw`\square` : part.latex).join(' ')
+  return [{ type: 'math', latex, holeIds }]
+}
+
+export function geometryComparablePrompt(value: string) {
+  return value.normalize('NFKC').replace(/\\(?:angle|dfrac|frac|left|right|text)/gu, (command) => command === '\\angle' ? '∠' : '')
+    .replace(/[\s$\\{}「」。？?、,]/gu, '')
+}
+
+export function geometryInstructionText(block: TextbookReadingBlock | undefined) {
+  if (block?.type !== 'paragraph' || block.parts.some((part) => part.type === 'choice' || (part.type === 'math' && part.holeIds?.length))) return ''
+  return block.parts.map((part) => part.type === 'math' ? part.latex : part.type === 'choice' ? '' : part.text).join('')
 }

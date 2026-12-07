@@ -85,11 +85,19 @@
   display: contents;
 }
 
+.geometry-equation-instruction,
 .geometry-equation-row > .reading-paragraph {
   min-width: 0;
   overflow-x: auto;
 }
 
+.geometry-equation-instruction:empty {
+  display: none;
+}
+
+.geometry-equation-row:has(.geometry-equation-instruction:empty) > .reading-paragraph,
+.geometry-equation-row > .geometry-current-instruction,
+.geometry-equation-row > .geometry-inline-feedback,
 .geometry-equation-row > .reading-inline-choice-panel {
   grid-column: 1 / -1;
   margin-block: .1rem;
@@ -100,4 +108,64 @@
     grid-template-columns: minmax(0, 1fr);
     gap: .3rem;
   }
+}
+
+.geometry-derivation {
+  display: grid;
+  gap: .4rem;
+  min-width: 0;
+  padding: .6rem .75rem;
+  border: 1px solid var(--v2-border, var(--color-line));
+  border-radius: .65rem;
+  background: white;
+}
+
+.geometry-derivation .reading-formula-line {
+  padding: .3rem .2rem;
+  border: 0;
+  border-radius: 0;
+}
+
+.geometry-current-instruction,
+.geometry-inline-feedback {
+  margin: 0;
+}
+
+.geometry-current-instruction {
+  font-size: .9rem;
+  line-height: 1.6;
+}
+
+.geometry-slot-math {
+  position: relative;
+  display: inline-block;
+}
+
+.geometry-slot-math [data-geometry-active-slot] {
+  color: var(--color-primary);
+}
+
+.geometry-slot-hit-area {
+  position: absolute;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.geometry-slot-hit-area:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+.geometry-derivation .reading-formula-line > span:only-child {
+  display: inline-block;
+  position: relative;
+  left: var(--geometry-relation-shift, 0px);
+}
+
+.textbook-reading-flow--measurement .reading-formula-line:has(.geometry-slot-hit-area) {
+  padding-block: .9rem;
 }
