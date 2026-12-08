@@ -698,12 +698,12 @@
           ]
         },
         {
-          "id": "trig-acute-reading",
+          "id": "trig-acute-example-purpose",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "読み方　サイン・エー、コサイン・エー、タンジェント・エー"
+              "text": "これらを求めるには、辺の長さの比を使います。まず、比に使う辺を図で確かめましょう。"
             }
           ]
         },
@@ -713,18 +713,22 @@
           "figureId": "trig-acute-question-figure"
         },
         {
-          "id": "trig-acute-hanako",
-          "type": "dialogue",
-          "speaker": "hanako",
-          "text": "直角の向かいにある辺はどれ？"
-        },
-        {
-          "id": "trig-acute-hypotenuse-blank",
-          "type": "formula",
+          "id": "trig-acute-hypotenuse-definition",
+          "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "斜辺は "
+              "text": "直角の向かいにある辺を斜辺といいます。"
+            }
+          ]
+        },
+        {
+          "id": "trig-acute-hypotenuse-blank",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この図の斜辺は "
             },
             {
               "type": "choice",
@@ -742,16 +746,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "次に、"
-            },
-            {
-              "type": "text",
-              "text": "印をつけた角",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": " "
+              "text": "角 "
             },
             {
               "type": "math",
@@ -759,13 +754,21 @@
             },
             {
               "type": "text",
-              "text": " を見よう。"
+              "text": " の向かいにある辺を、角 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " の対辺といいます。"
             }
           ]
         },
         {
           "id": "trig-acute-opposite-blank",
-          "type": "formula",
+          "type": "paragraph",
           "parts": [
             {
               "type": "text",
@@ -790,8 +793,8 @@
           ]
         },
         {
-          "id": "trig-acute-adjacent-blank",
-          "type": "formula",
+          "id": "trig-acute-base-definition",
+          "type": "paragraph",
           "parts": [
             {
               "type": "text",
@@ -803,7 +806,25 @@
             },
             {
               "type": "text",
-              "text": " に接する直角辺は "
+              "text": " に接する二辺のうち、斜辺でないほうを、ここでは底辺といいます。"
+            }
+          ]
+        },
+        {
+          "id": "trig-acute-adjacent-blank",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "角 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " を基準にすると、底辺は "
             },
             {
               "type": "choice",
@@ -834,15 +855,9 @@
             },
             {
               "type": "text",
-              "text": " を保って、三角形を大きくしてみよう。"
+              "text": " の大きさを変えずに三角形を大きくすると、辺の長さの比はどうなるでしょうか。"
             }
           ]
-        },
-        {
-          "id": "trig-acute-taro",
-          "type": "dialogue",
-          "speaker": "taro",
-          "text": "辺の長さは変わるね。二つの辺の比はどうかな。"
         },
         {
           "id": "trig-acute-enlarged-figure",
@@ -850,10 +865,30 @@
           "figureId": "trig-acute-same-angle-figure"
         },
         {
-          "id": "trig-acute-shared-angle-dialogue",
+          "id": "trig-acute-hanako",
           "type": "dialogue",
           "speaker": "hanako",
-          "text": "頂点 A から出る二本の辺を見比べよう。"
+          "text": "あれ、大きさは違うけど、形は同じに見えるね。"
+        },
+        {
+          "id": "trig-acute-taro",
+          "type": "dialogue",
+          "speaker": "taro",
+          "text": "角を比べてみよう。まずは頂点 A の角から。",
+          "parts": [
+            {
+              "type": "text",
+              "text": "角を比べてみよう。まずは頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " の角から。"
+            }
+          ]
         },
         {
           "id": "trig-acute-shared-angle-prompt",
@@ -861,7 +896,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "大きい三角形のどの角が "
+              "text": "大きい三角形で、"
             },
             {
               "type": "math",
@@ -869,7 +904,7 @@
             },
             {
               "type": "text",
-              "text": " と等しい？"
+              "text": " と等しい角はどれでしょうか。"
             }
           ],
           "hideAfter": [
@@ -891,10 +926,14 @@
           ]
         },
         {
-          "id": "trig-acute-right-angle-dialogue",
-          "type": "dialogue",
-          "speaker": "taro",
-          "text": "今度は、直角の印に注目しよう。"
+          "id": "trig-acute-right-angle-cue",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "次は、二つの三角形の直角の印を見ましょう。"
+            }
+          ]
         },
         {
           "id": "trig-acute-right-angle-prompt",
@@ -902,7 +941,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "大きい三角形のどの角が "
+              "text": "大きい三角形で、"
             },
             {
               "type": "math",
@@ -910,7 +949,7 @@
             },
             {
               "type": "text",
-              "text": " と等しい？"
+              "text": " と等しい角はどれでしょうか。"
             }
           ],
           "hideAfter": [
@@ -932,18 +971,12 @@
           ]
         },
         {
-          "id": "trig-acute-similarity-dialogue",
-          "type": "dialogue",
-          "speaker": "teacher",
-          "text": "ここまでに確かめた角を使って、相似であることを説明しよう。"
-        },
-        {
           "id": "trig-acute-similarity-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "どの相似条件が使える？"
+              "text": "この二つの三角形には、どの相似条件が使えるでしょうか。"
             }
           ],
           "hideAfter": [
@@ -962,13 +995,9 @@
         },
         {
           "id": "trig-acute-similarity-reason",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "したがって、二つの三角形は相似です。"
-            }
-          ]
+          "type": "dialogue",
+          "speaker": "teacher",
+          "text": "対応する二組の角がそれぞれ等しいので、この二つの三角形は相似です。"
         },
         {
           "id": "trig-acute-similarity-conclusion",
@@ -981,66 +1010,69 @@
           ]
         },
         {
+          "id": "trig-acute-scale-prompt",
+          "type": "dialogue",
+          "speaker": "teacher",
+          "text": "相似な三角形では、対応する辺の長さはどれも同じ倍率になります。小さい三角形から大きい三角形への倍率を k とすると、斜辺について AB'=k\\cdot AB が成り立ちます。",
+          "parts": [
+            {
+              "type": "text",
+              "text": "相似な三角形では、対応する辺の長さはどれも同じ倍率になります。小さい三角形から大きい三角形への倍率を "
+            },
+            {
+              "type": "math",
+              "latex": "k"
+            },
+            {
+              "type": "text",
+              "text": " とすると、斜辺について "
+            },
+            {
+              "type": "math",
+              "latex": "AB'=k\\cdot AB"
+            },
+            {
+              "type": "text",
+              "text": " が成り立ちます。"
+            }
+          ]
+        },
+        {
           "id": "trig-acute-correspondence",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "相似の式では、同じ順番に書かれた頂点どうしが対応します。"
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "B"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "B'"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "C"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "C'"
-            },
-            {
-              "type": "text",
-              "text": " です。"
+              "text": "相似の式では、対応する頂点が同じ順に並んでいます。"
             }
-          ]
+          ],
+          "derivationId": "trig-acute-ratio-derivation"
+        },
+        {
+          "id": "trig-acute-correspondence-question",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "大きい三角形で、辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " に対応する辺を選びましょう。"
+            }
+          ],
+          "hideAfter": [
+            "trig-acute-corresponding-side"
+          ],
+          "derivationId": "trig-acute-ratio-derivation"
         },
         {
           "id": "trig-acute-corresponding-side-blank",
-          "type": "formula",
+          "type": "paragraph",
           "parts": [
             {
               "type": "text",
@@ -1062,61 +1094,43 @@
               "type": "text",
               "text": " です。"
             }
-          ]
+          ],
+          "derivationId": "trig-acute-ratio-derivation"
         },
         {
-          "id": "trig-acute-scale-prompt",
+          "id": "trig-acute-scale-leg-question",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "相似な三角形では、対応する辺はすべて"
-            },
-            {
-              "type": "text",
-              "text": "同じ倍率",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "になります。この図では、斜辺が "
+              "text": "同じ倍率を使うと、辺 "
             },
             {
               "type": "math",
-              "latex": "k"
+              "latex": "B'C'"
             },
             {
               "type": "text",
-              "text": " 倍になったとします。大きくなるので "
+              "text": " の長さを "
             },
             {
               "type": "math",
-              "latex": "k>1"
+              "latex": "BC"
             },
             {
               "type": "text",
-              "text": " です。"
+              "text": " でどう表せますか。"
             }
-          ]
-        },
-        {
-          "id": "trig-acute-scale-hypotenuse",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "AB'=k\\cdot AB"
-            }
-          ]
+          ],
+          "hideAfter": [
+            "trig-acute-scale-leg"
+          ],
+          "derivationId": "trig-acute-ratio-derivation"
         },
         {
           "id": "trig-acute-scale-leg-blank",
           "type": "formula",
           "parts": [
-            {
-              "type": "text",
-              "text": "同じ倍率を使うと、"
-            },
             {
               "type": "math",
               "latex": "B'C'="
@@ -1124,12 +1138,9 @@
             {
               "type": "choice",
               "itemId": "trig-acute-scale-leg"
-            },
-            {
-              "type": "text",
-              "text": "。"
             }
-          ]
+          ],
+          "derivationId": "trig-acute-ratio-derivation"
         },
         {
           "id": "trig-acute-invariance-prompt",
@@ -1137,18 +1148,21 @@
           "parts": [
             {
               "type": "text",
-              "text": "対辺と斜辺の長さの比を求めよう。分子と分母に"
+              "text": "対辺と斜辺の長さの比に注目しましょう。分子と分母を同じ "
+            },
+            {
+              "type": "math",
+              "latex": "k"
             },
             {
               "type": "text",
-              "text": "共通する因数",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "に注目しよう。"
+              "text": " で割ると、どの式になりますか。"
             }
-          ]
+          ],
+          "hideAfter": [
+            "trig-acute-cancel-scale"
+          ],
+          "derivationId": "trig-acute-ratio-derivation"
         },
         {
           "id": "trig-acute-cancel-scale-blank",
@@ -1166,28 +1180,16 @@
               "type": "choice",
               "itemId": "trig-acute-cancel-scale"
             }
-          ]
+          ],
+          "derivationId": "trig-acute-ratio-derivation"
         },
         {
           "id": "trig-acute-invariance",
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "k>0"
-            },
-            {
               "type": "text",
-              "text": " なので、"
-            },
-            {
-              "type": "text",
-              "text": "分子と分母",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "を同じ "
+              "text": "対辺も斜辺も "
             },
             {
               "type": "math",
@@ -1195,7 +1197,15 @@
             },
             {
               "type": "text",
-              "text": " で割っても比は変わりません。角 "
+              "text": " 倍になっています。分子と分母を同じ "
+            },
+            {
+              "type": "math",
+              "latex": "k"
+            },
+            {
+              "type": "text",
+              "text": " で割ると、元の三角形の比に戻ります。角 "
             },
             {
               "type": "math",
@@ -1203,9 +1213,10 @@
             },
             {
               "type": "text",
-              "text": " を保って三角形の大きさを変えても、対応する二辺の長さの比は同じです。"
+              "text": " が同じなら、対辺と斜辺の長さの比は変わりません。"
             }
-          ]
+          ],
+          "derivationId": "trig-acute-ratio-derivation"
         },
         {
           "id": "trig-acute-invariance-use",
@@ -1213,12 +1224,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "対辺と斜辺",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "、底辺と斜辺、対辺と底辺のどの組も、同じように確かめられます。"
+              "text": "底辺と斜辺の比も、対辺と底辺の比も、分子と分母が同じ倍率になるので変わりません。"
             }
           ]
         },
@@ -1226,24 +1232,27 @@
           "id": "trig-acute-teacher",
           "type": "dialogue",
           "speaker": "teacher",
-          "text": "同じ角をもつ直角三角形なら、対応する辺の比は同じになる。これらの比を三角比とよぶよ。"
-        },
-        {
-          "id": "trig-acute-base-definition",
-          "type": "paragraph",
+          "text": "角 A が決まれば、三つの比も決まります。これらを角 A の三角比といいます。",
           "parts": [
             {
               "type": "text",
-              "text": "底辺は、"
+              "text": "角 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
             },
             {
               "type": "text",
-              "text": "印をつけた角",
-              "emphasis": "strong"
+              "text": " が決まれば、三つの比も決まります。これらを角 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
             },
             {
               "type": "text",
-              "text": "に接する直角辺です。"
+              "text": " の三角比といいます。"
             }
           ]
         },
@@ -1253,20 +1262,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "直角三角形",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "で "
+              "text": "直角三角形の鋭角 "
             },
             {
               "type": "math",
-              "latex": "0^\\circ<A<90^\\circ"
+              "latex": "A"
             },
             {
               "type": "text",
-              "text": " のとき、三角比は次のように定まります。"
+              "text": " に対して、三つの三角比を次のように定めます。"
             }
           ]
         },
@@ -1313,6 +1317,36 @@
           ]
         },
         {
+          "id": "trig-acute-reading",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin A"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "\\cos A"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "\\tan A"
+            },
+            {
+              "type": "text",
+              "text": " は、それぞれ「サイン・エー」「コサイン・エー」「タンジェント・エー」と読みます。"
+            }
+          ]
+        },
+        {
           "id": "trig-acute-apply",
           "type": "heading",
           "text": "もとの問題を解く"
@@ -1323,15 +1357,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "もとの図に戻って、角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " の三角比を求めよう。"
+              "text": "元の図に戻りましょう。まず、分子と分母に使う辺を選び、それぞれの長さを図から読み取ります。"
             }
           ]
         },
@@ -14473,7 +14499,7 @@
         {
           "id": "trig-acute-hypotenuse",
           "label": "斜辺",
-          "prompt": "斜辺に入る辺を選ぼう。",
+          "prompt": "直角の向かいにある辺を斜辺といいます。",
           "answerType": "formula",
           "choices": [
             "AC",
@@ -14485,7 +14511,7 @@
         {
           "id": "trig-acute-opposite",
           "label": "角 A の対辺",
-          "prompt": "角 A の対辺を選ぼう。",
+          "prompt": "角 A の向かいにある辺を、角 A の対辺といいます。",
           "answerType": "formula",
           "choices": [
             "AB",
@@ -14497,7 +14523,7 @@
         {
           "id": "trig-acute-adjacent",
           "label": "角 A に接する直角辺を選ぼう。",
-          "prompt": "角 A に接する直角辺を選ぼう。",
+          "prompt": "角 A に接する二辺のうち、斜辺でないほうを、ここでは底辺といいます。",
           "answerType": "formula",
           "choices": [
             "AB",
@@ -14509,7 +14535,7 @@
         {
           "id": "trig-acute-shared-angle",
           "label": "大きい三角形のどの角が ∠BAC と等しい？",
-          "prompt": "大きい三角形のどの角が ∠BAC と等しい？",
+          "prompt": "大きい三角形で、\\angle BAC と等しい角はどれでしょうか。",
           "answerType": "formula",
           "choices": [
             "\\angle AB'C'",
@@ -14521,7 +14547,7 @@
         {
           "id": "trig-acute-right-angle",
           "label": "大きい三角形のどの角が ∠ACB と等しい？",
-          "prompt": "大きい三角形のどの角が ∠ACB と等しい？",
+          "prompt": "大きい三角形で、\\angle ACB と等しい角はどれでしょうか。",
           "answerType": "formula",
           "choices": [
             "\\angle AB'C'",
@@ -14533,7 +14559,7 @@
         {
           "id": "trig-acute-similarity-criterion",
           "label": "三角形の相似条件",
-          "prompt": "どの相似条件が使える？",
+          "prompt": "この二つの三角形には、どの相似条件が使えるでしょうか。",
           "answerType": "text",
           "choices": [
             "3組の辺の比がすべて等しい",
@@ -14545,7 +14571,7 @@
         {
           "id": "trig-acute-corresponding-side",
           "label": "大きい三角形で、辺 BC に対応する辺を選ぼう。",
-          "prompt": "大きい三角形で、辺 BC に対応する辺を選ぼう。",
+          "prompt": "大きい三角形で、辺 BC に対応する辺を選びましょう。",
           "answerType": "formula",
           "choices": [
             "AC'",
@@ -14557,7 +14583,7 @@
         {
           "id": "trig-acute-scale-leg",
           "label": "同じ倍率を使うと、辺 B′C′ の長さを BC でどう表せる？",
-          "prompt": "同じ倍率を使うと、辺 B′C′ の長さを BC でどう表せる？",
+          "prompt": "同じ倍率を使うと、辺 B'C' の長さを BC でどう表せますか。",
           "answerType": "formula",
           "choices": [
             "k+BC",
@@ -14569,7 +14595,7 @@
         {
           "id": "trig-acute-cancel-scale",
           "label": "分子と分母に共通の k を約分した式を選ぼう。",
-          "prompt": "分子と分母に共通の k を約分した式を選ぼう。",
+          "prompt": "対辺と斜辺の長さの比に注目しましょう。分子と分母を同じ k で割ると、どの式になりますか。",
           "answerType": "formula",
           "choices": [
             "\\dfrac{AB}{BC}",
