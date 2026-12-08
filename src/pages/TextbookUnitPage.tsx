@@ -326,7 +326,9 @@ function renderPart(
   if (!item) return null
   const record = progress?.answers[item.id]
   if (record?.resolved) {
-    if (unitId === geometryMeasurementUnitId) return <span data-testid={`resolved-${item.id}`}><GuidedChoiceValue value={record.value} /></span>
+    if (unitId === geometryMeasurementUnitId) return (
+      <span className="geometry-filled-answer" data-testid={`resolved-${item.id}`}><GuidedChoiceValue value={record.value} /></span>
+    )
     return renderResolvedChoice(item, record, !guidedDerivations.has(blockId ?? ''))
   }
   return renderActiveChoice(item, record?.value, Boolean(record && !record.resolved), onOpen, text,
@@ -686,7 +688,6 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     const hasCurrentInstruction = previousText.endsWith(instructionKey) ||
       (previous?.id.endsWith('-current-instruction') && previousText && instructionKey.endsWith(previousText))
     const showInstruction = instruction && instructionKey && !hasCurrentInstruction
-    const wrong = isGeometryMeasurement && activeItemId && ids.includes(activeItemId) ? progress?.answers[activeItemId] : undefined
     const renderVisiblePart = (part: TextbookReadingPart, index: number): ReactNode => {
       if (numbersZip && firstUnansweredPart >= 0 && index > firstUnansweredPart) {
         if (part.type === 'choice' && !progress?.answers[part.itemId]?.resolved) {
@@ -754,10 +755,19 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         {block.type === 'formula'
           ? <div className="reading-formula-line">{content}{block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}</div>
           : <p className="reading-paragraph">{content}</p>}
-        {wrong?.resolved && !wrong.isFirstCorrect && <p className="reading-inline-choice-error geometry-inline-feedback" role="status"
-          data-testid={`answer-reveal-${activeItemId}`}>
-          {text('不正解です。', '回答错误。')}{wrong.wrongReason && <MathText value={wrong.wrongReason} />}
-        </p>}
+        {isGeometryMeasurement && ids.map((id) => {
+          const record = progress?.answers[id]
+          if (!record?.resolved || record.isFirstCorrect) return null
+          return (
+            <div className="geometry-inline-feedback" role="status" key={id} data-testid={`answer-reveal-${id}`}>
+              <p>
+                <strong>{text('不正解', '回答错误')}</strong>
+                {record.firstValue && <span>{text('選んだ答え ', '你选的答案 ')}<GuidedChoiceValue value={record.firstValue} /></span>}
+              </p>
+              {record.wrongReason && <p>{text('ヒント：', '提示：')}<MathText value={record.wrongReason} /></p>}
+            </div>
+          )
+        })}
         {renderInlineChoicePanel(answerParts, guidedDerivations.has(block.id))}
       </div>
     )

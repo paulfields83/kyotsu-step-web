@@ -120,7 +120,7 @@ describe('textbook choice auto-expand', () => {
     expect(container.querySelector('.reading-choice-options')).not.toBeNull()
   })
 
-  it('starts geometry with the first exercise and counts only the remaining questions', async () => {
+  it('starts with the first geometry exercise and keeps the wrong choice separate from the filled answer', async () => {
     const first = unit.sections[0]
     const intro = { id: 'trig-c01-topic', type: 'topic', text: '1.1 坂道と直角三角形' } as const
     const exercise = { id: 'trig-l-trig-q01-01-topic', type: 'topic', text: '1.2 問1 (1)', role: 'application' } as const
@@ -132,7 +132,7 @@ describe('textbook choice auto-expand', () => {
         ...first,
         items: [
           first.items[0],
-          { ...first.items[1], retryOnWrong: true },
+          first.items[1],
           { ...first.items[1], id: 'choice-three' },
         ],
         knowledgeGroups: [{
@@ -155,7 +155,7 @@ describe('textbook choice auto-expand', () => {
     vi.mocked(textbookRepository.submitAnswer).mockImplementation(async (_unitId, _itemId, value) =>
       value === '続行'
         ? { correct: true, resolved: true, correctAnswer: '続行' }
-        : { correct: false, resolved: false })
+        : { correct: false, resolved: true, correctAnswer: '続行', wrongReason: 'この例題から考えよう。' })
 
     render(
       <MemoryRouter initialEntries={['/learning/textbook/math-1a-geometry-measurement']}>
@@ -171,13 +171,18 @@ describe('textbook choice auto-expand', () => {
     expect(screen.queryByTestId('inline-choice-panel-choice-one')).toBeNull()
     const panel = await screen.findByTestId('inline-choice-panel-choice-two')
     fireEvent.click(within(panel).getByTestId('textbook-choice-choice-two-1'))
-    await waitFor(() => expect(within(panel).getByTestId('textbook-choice-choice-two-1').className).toContain('reading-choice-option--wrong'))
-    expect(screen.queryByTestId('inline-choice-panel-choice-three')).toBeNull()
-
-    fireEvent.click(within(panel).getByTestId('textbook-choice-choice-two-0'))
+    const wrong = await screen.findByTestId('answer-reveal-choice-two')
+    expect(wrong.textContent).toContain('選んだ答え 終了')
+    expect(wrong.textContent).toContain('ヒント：この例題から考えよう。')
+    expect(wrong.textContent).not.toContain('続行')
+    expect(screen.getByTestId('resolved-choice-two').className).toContain('geometry-filled-answer')
+    expect(screen.getByTestId('resolved-choice-two').textContent).toBe('続行')
+    expect(screen.queryByTestId('inline-choice-panel-choice-two')).toBeNull()
     expect(await screen.findByRole('heading', { name: '角が右側にある図で三角比を求める' })).toBeTruthy()
-    expect(screen.getByTestId('resolved-choice-two')).toBeTruthy()
-    expect(screen.getByTestId('inline-choice-panel-choice-three')).toBeTruthy()
+    fireEvent.click(within(screen.getByTestId('inline-choice-panel-choice-three')).getByTestId('textbook-choice-choice-three-0'))
+    await screen.findByTestId('resolved-choice-three')
+    expect(screen.getByTestId('answer-reveal-choice-two')).toBe(wrong)
+    expect(screen.queryByTestId('answer-reveal-choice-three')).toBeNull()
   })
 
   it('shows the current choice without clicking and advances even after a wrong answer', async () => {

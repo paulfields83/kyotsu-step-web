@@ -25,7 +25,8 @@ export function GeometryMathSlot({ latex, holeIds, answers, label, onOpen }: Geo
       mathAnswers[id] = { ...answer, value: unwrapped }
     }
     const filled = fillResolvedMathHoles(latex, holeIds, mathAnswers, (value, state) => {
-      if (state !== 'active') return value
+      if (state === 'resolved') return String.raw`\htmlData{geometry-filled-slot=1}{\boxed{${value}}}`
+      if (state === 'waiting') return value
       return String.raw`\htmlData{geometry-active-slot=1}{\boxed{${value}}}`
     })
     return katex.renderToString(filled, {
@@ -33,7 +34,8 @@ export function GeometryMathSlot({ latex, holeIds, answers, label, onOpen }: Geo
       strict: 'ignore',
       trust: (context) => context.command === '\\htmlData' &&
         'attributes' in context && Object.keys(context.attributes).length === 1 &&
-        context.attributes['data-geometry-active-slot'] === '1',
+        (context.attributes['data-geometry-active-slot'] === '1' ||
+          context.attributes['data-geometry-filled-slot'] === '1'),
     })
   }, [latex, holeIds, answers])
 
