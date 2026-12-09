@@ -5200,33 +5200,6 @@
         "98.5": "98.5 は小数第1位までにした値です。整数のメートルにするときは、98.48 をそのまま使い、小数第1位を見ましょう。"
       }
     },
-    "trig-acute-hypotenuse": {
-      "validator": "exact",
-      "answer": "AB",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AC": "直角の印がある頂点を見つけよう。",
-        "BC": "その頂点を通らない辺を探そう。"
-      }
-    },
-    "trig-acute-opposite": {
-      "validator": "exact",
-      "answer": "BC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AB": "今度は角 A を基準にしよう。",
-        "AC": "頂点 A から出る二本の辺を見て、残る辺を探そう。"
-      }
-    },
-    "trig-acute-adjacent": {
-      "validator": "exact",
-      "answer": "AC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AB": "角 A に接する辺のうち、直角をつくる方の辺を見よう。",
-        "BC": "角 A に接する辺のうち、直角をつくる方の辺を見よう。"
-      }
-    },
     "trig-acute-shared-angle": {
       "validator": "exact",
       "answer": "\\angle B'AC'",
@@ -5389,33 +5362,6 @@
         "13": "図で辺 AC の長さをもう一度確かめよう。"
       }
     },
-    "trig-acute-2-hypotenuse": {
-      "validator": "exact",
-      "answer": "AB",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AC": "AC は直角の点 C に接しています。C の向かい側を見よう。",
-        "BC": "BC は直角をつくる一辺です。C を通らない辺を探そう。"
-      }
-    },
-    "trig-acute-2-opposite": {
-      "validator": "exact",
-      "answer": "BC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AB": "AB は角 A に接しています。今は A の向かい側の辺を見よう。",
-        "AC": "AC は A から出る一辺です。残りの一辺を見つけよう。"
-      }
-    },
-    "trig-acute-2-adjacent": {
-      "validator": "exact",
-      "answer": "AC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "BC": "BC は A の向かい側です。A を端にもつ直角辺を探そう。",
-        "AB": "AB は角 A に接していますが、斜辺です。A に接するもう一方の辺を見よう。"
-      }
-    },
     "trig-acute-2-sine-side-numerator": {
       "validator": "exact",
       "answer": "BC",
@@ -5531,24 +5477,6 @@
       "wrongReasons": {
         "AC": "AC は図で斜めに見えますが、直角の点 C に接しています。C の向かい側を見よう。",
         "BC": "BC も C に接する直角辺です。C を通らない辺を探そう。"
-      }
-    },
-    "trig-acute-3-opposite": {
-      "validator": "exact",
-      "answer": "BC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AC": "AC は点 A から伸びる辺です。A を端にもたない辺を見よう。",
-        "AB": "AB は A に接する斜辺です。角 A の向かい側を探そう。"
-      }
-    },
-    "trig-acute-3-adjacent": {
-      "validator": "exact",
-      "answer": "AC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AB": "AB は下に書かれていますが斜辺です。A に接するもう一方の辺を見よう。",
-        "BC": "BC は A の対辺です。A と直角の点 C を結ぶ辺を見よう。"
       }
     },
     "trig-acute-3-sine-side-numerator": {
@@ -6010,49 +5938,22 @@
         "5x-\\dfrac{2}{3}x": "2/3 は角 D の正接の値です。DC を表したときに使った係数を確かめよう。"
       }
     },
-    "trig-acute-end-1-combine-scale": {
-      "validator": "exact",
-      "answer": "\\dfrac{7}{2}",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "1": "5 を分母が 2 の分数に直すと 10/2 です。そこから 3/2 を引こう。",
-        "\\dfrac{13}{2}": "係数は足さずに引きます。10/2－3/2 を計算しよう。"
-      }
-    },
-    "trig-acute-end-1-divide-coefficient": {
-      "validator": "exact",
-      "answer": "6\\div\\dfrac{7}{2}",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "6\\times\\dfrac{7}{2}": "x に 7/2 がかかっています。係数を消すには両辺を 7/2 で割ろう。",
-        "\\dfrac{7}{2}\\div6": "右辺は 6 です。割られる数と割る数の順を確かめよう。"
-      }
-    },
     "trig-acute-end-1-height-value": {
       "validator": "exact",
       "answer": "\\dfrac{12}{7}",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "21": "7/2 をそのままかけず、逆数をかけよう。",
+        "21": "両辺を 7/2 で割ろう。",
         "\\dfrac{7}{12}": "逆数にするのは割る数 7/2 だけです。6×(2/7) を計算しよう。"
       }
     },
-    "trig-acute-end-2-part-1-function": {
+    "trig-acute-end-2-part-1-ratio": {
       "validator": "exact",
-      "answer": "正弦",
+      "answer": "\\sin A",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "余弦": "BC は角 A の向かいにあります。対辺と斜辺を使う比を選ぼう。",
-        "正接": "AB は斜辺です。正接が使うのは二つの直角辺です。"
-      }
-    },
-    "trig-acute-end-2-part-1-numerator": {
-      "validator": "exact",
-      "answer": "BC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AC": "AC は角 A に接する直角辺です。向かい側を見よう。",
-        "CD": "CD は内側に引いた垂線です。三角形 ABC の三辺から選ぼう。"
+        "\\cos A": "BC は角 A の向かいにあります。対辺と斜辺を使う比を選ぼう。",
+        "\\tan A": "AB は斜辺です。正接が使うのは二つの直角辺です。"
       }
     },
     "trig-acute-end-2-part-1-length": {

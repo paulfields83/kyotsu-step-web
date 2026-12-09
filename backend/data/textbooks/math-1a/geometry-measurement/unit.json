@@ -693,7 +693,7 @@
             },
             {
               "type": "text",
-              "text": " を求めよう。まず、比に使う辺を図で確かめよう。"
+              "text": " を求めよう。"
             }
           ]
         },
@@ -713,136 +713,9 @@
           "figureId": "trig-acute-question-figure"
         },
         {
-          "id": "trig-acute-hanako",
-          "type": "dialogue",
-          "speaker": "hanako",
-          "text": "あ、直角の印があるね。斜辺はその向かいの辺だったよね。"
-        },
-        {
-          "id": "trig-acute-hypotenuse-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "text",
-              "text": "斜辺は "
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-hypotenuse"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-opposite-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "今度は、"
-            },
-            {
-              "type": "text",
-              "text": "印をつけた角",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": " "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " を見ましょう。その角の向かいにある辺が対辺です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-opposite-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " の対辺は "
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-opposite"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-adjacent-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " に接する直角辺は "
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-adjacent"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ]
-        },
-        {
           "id": "trig-acute-same-angle",
           "type": "heading",
           "text": "同じ角と辺の比"
-        },
-        {
-          "id": "trig-acute-enlarge",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " の大きさを変えずに、三角形を大きくしてみましょう。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-taro",
-          "type": "dialogue",
-          "speaker": "taro",
-          "text": "辺の長さの比はどうなるんだろう。まず、二つの三角形の角を比べてみよう。"
         },
         {
           "id": "trig-acute-enlarged-figure",
@@ -979,6 +852,11 @@
               "latex": "\\triangle ABC\\sim\\triangle AB'C'"
             }
           ]
+        },
+        {
+          "id": "trig-acute-figure-correspondence",
+          "type": "figure",
+          "figureId": "trig-acute-same-angle-figure"
         },
         {
           "id": "trig-acute-correspondence",
@@ -1381,6 +1259,11 @@
           "derivationId": "trig-acute-sine-blank"
         },
         {
+          "id": "trig-acute-figure-cosine",
+          "type": "figure",
+          "figureId": "trig-acute-question-figure"
+        },
+        {
           "id": "trig-acute-cosine-prompt",
           "type": "paragraph",
           "parts": [
@@ -1419,6 +1302,11 @@
             }
           ],
           "derivationId": "trig-acute-cosine-blank"
+        },
+        {
+          "id": "trig-acute-figure-tangent",
+          "type": "figure",
+          "figureId": "trig-acute-question-figure"
         },
         {
           "id": "trig-acute-tangent-prompt",
@@ -1591,91 +1479,7 @@
             },
             {
               "type": "text",
-              "text": " が図の右側にあります。同じ決まりで、辺の役割を見直そう。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-2-hypotenuse-blank",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "直角の印",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "を見よう。斜辺は"
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-2-hypotenuse"
-            },
-            {
-              "type": "text",
-              "text": "です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-2-opposite-blank",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "右側の角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " を見よう。"
-            },
-            {
-              "type": "text",
-              "text": "対辺",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "は"
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-2-opposite"
-            },
-            {
-              "type": "text",
-              "text": "です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-2-adjacent-blank",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " に接する直角辺は"
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-2-adjacent"
-            },
-            {
-              "type": "text",
-              "text": "です。"
+              "text": " が図の右側にあります。"
             }
           ]
         },
@@ -1747,6 +1551,11 @@
           "derivationId": "trig-acute-2-sine-blank"
         },
         {
+          "id": "trig-acute-2-figure-cosine",
+          "type": "figure",
+          "figureId": "trig-acute-2-figure"
+        },
+        {
           "id": "trig-acute-2-cosine-blank-prompt",
           "type": "paragraph",
           "parts": [
@@ -1785,6 +1594,11 @@
             }
           ],
           "derivationId": "trig-acute-2-cosine-blank"
+        },
+        {
+          "id": "trig-acute-2-figure-tangent",
+          "type": "figure",
+          "figureId": "trig-acute-2-figure"
         },
         {
           "id": "trig-acute-2-tangent-blank-prompt",
@@ -1955,90 +1769,6 @@
           ]
         },
         {
-          "id": "trig-acute-3-hypotenuse-blank",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "直角の印",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "を見よう。斜辺は"
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-3-hypotenuse"
-            },
-            {
-              "type": "text",
-              "text": "です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-3-opposite-blank",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "左下の角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " から見て、"
-            },
-            {
-              "type": "text",
-              "text": "対辺",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "は"
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-3-opposite"
-            },
-            {
-              "type": "text",
-              "text": "です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-3-adjacent-blank",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " に接する直角辺は"
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-3-adjacent"
-            },
-            {
-              "type": "text",
-              "text": "です。"
-            }
-          ]
-        },
-        {
           "id": "trig-acute-3-after-roles",
           "type": "paragraph",
           "parts": [
@@ -2064,20 +1794,10 @@
             },
             {
               "type": "math",
-              "latex": "AB"
-            },
-            {
-              "type": "text",
-              "text": " は"
-            },
-            {
-              "type": "text",
-              "text": "斜辺",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "です。"
+              "latex": "\\square\\text{ は}\\textbf{斜辺}\\text{です。}",
+              "holeIds": [
+                "trig-acute-3-hypotenuse"
+              ]
             }
           ]
         },
@@ -2122,6 +1842,11 @@
           "derivationId": "trig-acute-3-sine-blank"
         },
         {
+          "id": "trig-acute-3-figure-cosine",
+          "type": "figure",
+          "figureId": "trig-acute-3-figure"
+        },
+        {
           "id": "trig-acute-3-cosine-blank-prompt",
           "type": "paragraph",
           "parts": [
@@ -2160,6 +1885,11 @@
             }
           ],
           "derivationId": "trig-acute-3-cosine-blank"
+        },
+        {
+          "id": "trig-acute-3-figure-tangent",
+          "type": "figure",
+          "figureId": "trig-acute-3-figure"
         },
         {
           "id": "trig-acute-3-tangent-blank-prompt",
@@ -10299,6 +10029,11 @@
           "derivationId": "trig-acute-end-1-large-denominator-blank"
         },
         {
+          "id": "trig-acute-end-1-diagram-small-angle",
+          "type": "figure",
+          "figureId": "trig-acute-end-1-diagram"
+        },
+        {
           "id": "trig-acute-end-1-small-transition",
           "type": "paragraph",
           "parts": [
@@ -10507,6 +10242,11 @@
           "derivationId": "trig-acute-end-1-small-denominator-blank"
         },
         {
+          "id": "trig-acute-end-1-diagram-collinear",
+          "type": "figure",
+          "figureId": "trig-acute-end-1-diagram"
+        },
+        {
           "id": "trig-acute-end-1-base-difference-prompt",
           "type": "paragraph",
           "parts": [
@@ -10613,129 +10353,15 @@
           ]
         },
         {
-          "id": "trig-acute-end-1-height-equation-reversed",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "5x-\\dfrac{3}{2}x=6"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-1-combine-scale-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "x"
-            },
-            {
-              "type": "text",
-              "text": " の係数を一つにまとめよう。"
-            }
-          ],
-          "hideAfter": [
-            "trig-acute-end-1-combine-scale"
-          ]
-        },
-        {
-          "id": "trig-acute-end-1-combine-scale-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "5x-\\dfrac{3}{2}x="
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-end-1-combine-scale"
-            },
-            {
-              "type": "math",
-              "latex": "x"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-1-combined-height-equation",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\dfrac{7}{2}x=6"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-1-divide-coefficient-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\dfrac{7}{2}x=6"
-            },
-            {
-              "type": "text",
-              "text": " で、"
-            },
-            {
-              "type": "math",
-              "latex": "x"
-            },
-            {
-              "type": "text",
-              "text": " だけが"
-            },
-            {
-              "type": "text",
-              "text": "左辺に残",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "るようにしよう。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-1-divide-coefficient-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "x="
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-end-1-divide-coefficient"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-1-height-value-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "分数の割り算をしよう。"
-            }
-          ],
-          "hideAfter": [
-            "trig-acute-end-1-height-value"
-          ]
-        },
-        {
           "id": "trig-acute-end-1-height-value-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "x=6\\div\\dfrac{7}{2}="
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-end-1-height-value"
+              "latex": "\\begin{aligned}5x-\\dfrac32x&=6\\\\\\dfrac72x&=6\\\\x&=\\square\\end{aligned}",
+              "holeIds": [
+                "trig-acute-end-1-height-value"
+              ]
             }
           ]
         },
@@ -10916,16 +10542,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "まず大きい"
-            },
-            {
-              "type": "text",
-              "text": "直角三角形",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": " "
+              "text": "大きい直角三角形 "
             },
             {
               "type": "math",
@@ -10933,126 +10550,27 @@
             },
             {
               "type": "text",
-              "text": " で、辺 "
+              "text": " で、角 "
             },
             {
               "type": "math",
-              "latex": "AB"
+              "latex": "A"
             },
             {
               "type": "text",
-              "text": " から辺 "
-            },
-            {
-              "type": "math",
-              "latex": "BC"
-            },
-            {
-              "type": "text",
-              "text": " の長さを求めよう。"
+              "text": " を基準にすると、次の式が成り立ちます。"
             }
           ]
         },
         {
           "id": "trig-acute-end-2-part-1-function-blank",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " を基準に、"
-            },
-            {
-              "type": "math",
-              "latex": "BC"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "AB"
-            },
-            {
-              "type": "text",
-              "text": " の長さをつなぐ三角比は"
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-end-2-part-1-function"
-            },
-            {
-              "type": "text",
-              "text": "です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-1-hypotenuse",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "AB=c"
-            },
-            {
-              "type": "text",
-              "text": " は"
-            },
-            {
-              "type": "text",
-              "text": "直角三角形",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": " "
-            },
-            {
-              "type": "math",
-              "latex": "ABC"
-            },
-            {
-              "type": "text",
-              "text": " の斜辺です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-1-numerator-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " の向かい側の辺を分子に置こう。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-1-numerator-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin A=\\frac{\\square}{c}",
+              "latex": "\\dfrac{BC}{AB}=\\square",
               "holeIds": [
-                "trig-acute-end-2-part-1-numerator"
+                "trig-acute-end-2-part-1-ratio"
               ]
             }
           ]
@@ -11063,11 +10581,19 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin A=BC/c"
+              "latex": "AB=c"
             },
             {
               "type": "text",
-              "text": " の両辺に同じ長さ "
+              "text": " を代入すると、"
+            },
+            {
+              "type": "math",
+              "latex": "\\dfrac{BC}{c}=\\sin A"
+            },
+            {
+              "type": "text",
+              "text": " です。この式の両辺に "
             },
             {
               "type": "math",
@@ -11489,6 +11015,11 @@
           ]
         },
         {
+          "id": "trig-acute-end-2-diagram-angle",
+          "type": "figure",
+          "figureId": "trig-acute-end-2-diagram"
+        },
+        {
           "id": "trig-acute-end-2-part-2-angle-transition",
           "type": "paragraph",
           "parts": [
@@ -11730,49 +11261,20 @@
           ]
         },
         {
-          "id": "trig-acute-end-2-part-2-sine-product",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "CD=BC\\sin\\angle CBD"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-2-complement-product",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "CD=BC\\cos A"
-            }
-          ]
-        },
-        {
           "id": "trig-acute-end-2-part-2-length-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "(1) の "
+              "text": "余角の関係を使い、(1) で求めた "
             },
             {
               "type": "math",
-              "latex": "BC"
+              "latex": "BC=c\\sin A"
             },
             {
               "type": "text",
-              "text": " と、"
-            },
-            {
-              "type": "text",
-              "text": "余角",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "の式を代入してまとめよう。"
+              "text": " を代入しよう。"
             }
           ]
         },
@@ -11782,11 +11284,10 @@
           "parts": [
             {
               "type": "math",
-              "latex": "CD="
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-end-2-part-2-length"
+              "latex": "\\begin{aligned}CD&=BC\\sin\\angle CBD\\\\&=BC\\cos A\\\\&=(c\\sin A)\\cos A\\\\&=\\square\\end{aligned}",
+              "holeIds": [
+                "trig-acute-end-2-part-2-length"
+              ]
             }
           ]
         },
@@ -11931,11 +11432,17 @@
           "parts": [
             {
               "type": "text",
-              "text": "(3) でも同じ三角形 "
+              "text": "(3) でも同じ"
+            },
+            {
+              "type": "text",
+              "text": "三角形 ",
+              "emphasis": "strong"
             },
             {
               "type": "math",
-              "latex": "BCD"
+              "latex": "BCD",
+              "emphasis": "strong"
             },
             {
               "type": "text",
@@ -12103,32 +11610,28 @@
           ]
         },
         {
-          "id": "trig-acute-end-2-part-3-cosine-product",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "BD=BC\\cos(90^\\circ-A)"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-3-complement-product",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "BD=BC\\sin A"
-            }
-          ]
-        },
-        {
           "id": "trig-acute-end-2-part-3-length-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "同じ正弦を二回かけた部分を、二乗の記号で表そう。"
+              "text": "(1) で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "BC=c\\sin A"
+            },
+            {
+              "type": "text",
+              "text": " を "
+            },
+            {
+              "type": "math",
+              "latex": "BD=BC\\sin A"
+            },
+            {
+              "type": "text",
+              "text": " に代入し、同じ正弦の積を二乗で表そう。"
             }
           ]
         },
@@ -12138,11 +11641,10 @@
           "parts": [
             {
               "type": "math",
-              "latex": "BD=c\\sin A\\times\\sin A="
-            },
-            {
-              "type": "choice",
-              "itemId": "trig-acute-end-2-part-3-length"
+              "latex": "\\begin{aligned}BD&=BC\\cos(90^\\circ-A)\\\\&=BC\\sin A\\\\&=(c\\sin A)\\times\\sin A\\\\&=\\square\\end{aligned}",
+              "holeIds": [
+                "trig-acute-end-2-part-3-length"
+              ]
             }
           ]
         },
@@ -14471,42 +13973,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "trig-acute-hypotenuse",
-          "label": "斜辺",
-          "prompt": "斜辺に入る辺を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "AC",
-            "AB",
-            "BC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "trig-acute-opposite",
-          "label": "角 A の対辺",
-          "prompt": "角 A の対辺を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "AB",
-            "AC",
-            "BC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "trig-acute-adjacent",
-          "label": "角 A に接する直角辺を選ぼう。",
-          "prompt": "角 A に接する直角辺を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "AB",
-            "AC",
-            "BC"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "trig-acute-shared-angle",
           "label": "大きい三角形のどの角が ∠BAC と等しい？",
           "prompt": "大きい三角形のどの角が ∠BAC と等しい？",
@@ -14723,42 +14189,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "trig-acute-2-hypotenuse",
-          "label": "斜辺を選ぼう。",
-          "prompt": "斜辺を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "AC",
-            "AB",
-            "BC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "trig-acute-2-opposite",
-          "label": "角 A の対辺を選ぼう。",
-          "prompt": "角 A の対辺を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "AB",
-            "AC",
-            "BC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "trig-acute-2-adjacent",
-          "label": "角 A に接する直角辺を選ぼう。",
-          "prompt": "角 A に接する直角辺を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "AC",
-            "BC",
-            "AB"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "trig-acute-2-sine-side-numerator",
           "label": "正弦の分子に入る辺を選ぼう。",
           "prompt": "正弦の分子に入る辺を選ぼう。",
@@ -14911,30 +14341,6 @@
             "AC",
             "BC",
             "AB"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "trig-acute-3-opposite",
-          "label": "角 A の対辺を選ぼう。",
-          "prompt": "角 A の対辺を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "AC",
-            "BC",
-            "AB"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "trig-acute-3-adjacent",
-          "label": "角 A に接する直角辺を選ぼう。",
-          "prompt": "角 A に接する直角辺を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "AB",
-            "BC",
-            "AC"
           ],
           "retryOnWrong": true
         },
@@ -15551,33 +14957,9 @@
           "retryOnWrong": true
         },
         {
-          "id": "trig-acute-end-1-combine-scale",
-          "label": "x の係数を一つにまとめよう。",
-          "prompt": "x の係数を一つにまとめよう。",
-          "answerType": "formula",
-          "choices": [
-            "\\dfrac{13}{2}",
-            "\\dfrac{7}{2}",
-            "1"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "trig-acute-end-1-divide-coefficient",
-          "label": "x だけが左辺に残る式を選ぼう。",
-          "prompt": "x だけが左辺に残る式を選ぼう。",
-          "answerType": "formula",
-          "choices": [
-            "6\\times\\dfrac{7}{2}",
-            "\\dfrac{7}{2}\\div6",
-            "6\\div\\dfrac{7}{2}"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "trig-acute-end-1-height-value",
-          "label": "分数の割り算をしよう。",
-          "prompt": "分数の割り算をしよう。",
+          "label": "方程式を解き、x の値を選ぼう。",
+          "prompt": "方程式を解き、x の値を選ぼう。",
           "answerType": "formula",
           "choices": [
             "\\dfrac{12}{7}",
@@ -15587,26 +14969,14 @@
           "retryOnWrong": true
         },
         {
-          "id": "trig-acute-end-2-part-1-function",
-          "label": "BC と AB の長さをつなぐ三角比を選ぼう。",
-          "prompt": "BC と AB の長さをつなぐ三角比を選ぼう。",
-          "answerType": "text",
-          "choices": [
-            "余弦",
-            "正弦",
-            "正接"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "trig-acute-end-2-part-1-numerator",
-          "label": "角 A の向かい側の辺を分子に置こう。",
-          "prompt": "角 A の向かい側の辺を分子に置こう。",
+          "id": "trig-acute-end-2-part-1-ratio",
+          "label": "空欄に入る三角比を選ぼう。",
+          "prompt": "空欄に入る三角比を選ぼう。",
           "answerType": "formula",
           "choices": [
-            "AC",
-            "CD",
-            "BC"
+            "\\cos A",
+            "\\sin A",
+            "\\tan A"
           ],
           "retryOnWrong": true
         },
@@ -15696,8 +15066,8 @@
         },
         {
           "id": "trig-acute-end-2-part-2-length",
-          "label": "(1) の BC と余角の式を代入し、CD をまとめよう。",
-          "prompt": "(1) の BC と余角の式を代入し、CD をまとめよう。",
+          "label": "余角の関係を使い、(1) で求めた BC=c\\sin A を代入しよう。",
+          "prompt": "余角の関係を使い、(1) で求めた BC=c\\sin A を代入しよう。",
           "answerType": "formula",
           "choices": [
             "c\\cos A",
@@ -15744,8 +15114,8 @@
         },
         {
           "id": "trig-acute-end-2-part-3-length",
-          "label": "同じ正弦を二回かけた部分を、二乗の記号で表そう。",
-          "prompt": "同じ正弦を二回かけた部分を、二乗の記号で表そう。",
+          "label": "(1) で求めた BC=c\\sin A を BD=BC\\sin A に代入し、同じ正弦の積を二乗で表そう。",
+          "prompt": "(1) で求めた BC=c\\sin A を BD=BC\\sin A に代入し、同じ正弦の積を二乗で表そう。",
           "answerType": "formula",
           "choices": [
             "2c\\sin A",
