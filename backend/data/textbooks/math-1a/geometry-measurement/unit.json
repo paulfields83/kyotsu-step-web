@@ -2274,7 +2274,7 @@
             },
             {
               "type": "text",
-              "text": " では、左端のどの角度の行を使いますか。"
+              "text": " を表で求めよう。"
             }
           ]
         },
@@ -2703,7 +2703,7 @@
             },
             {
               "type": "text",
-              "text": " はどの列で調べますか。"
+              "text": " を満たす角を表で探そう。"
             }
           ]
         },
@@ -4184,15 +4184,6 @@
             {
               "type": "text",
               "text": " に接する直角辺、つまり底辺です。"
-            },
-            {
-              "type": "text",
-              "text": "斜辺",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "と底辺を結ぶ三角比を選びましょう。"
             }
           ]
         },
@@ -4431,7 +4422,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "表から "
+              "text": "三角比の表で、"
             },
             {
               "type": "math",
@@ -4439,7 +4430,7 @@
             },
             {
               "type": "text",
-              "text": " の値を読み取り、代入しましょう。"
+              "text": " の値を確認できます。"
             }
           ]
         },
@@ -4636,6 +4627,11 @@
           "id": "trig-acute-cable-4-followup-heading",
           "type": "heading",
           "text": "分かっている辺から高さを求める"
+        },
+        {
+          "id": "trig-acute-cable-4-cosine-recap-figure-review",
+          "type": "figure",
+          "figureId": "trig-acute-cable-4-diagram"
         },
         {
           "id": "trig-acute-cable-4-cosine-recap",
@@ -5642,6 +5638,11 @@
               "text": " です。"
             }
           ]
+        },
+        {
+          "id": "gm-r07-q5-b45-figure-review",
+          "type": "figure",
+          "figureId": "gm-r07-q5-b2"
         },
         {
           "id": "gm-r07-q5-b45",
@@ -7032,16 +7033,6 @@
           ]
         },
         {
-          "id": "trig-relations-7-square-identity",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\sin^2 A+\\cos^2 A=1"
-            }
-          ]
-        },
-        {
           "id": "trig-relations-7-power-notation",
           "type": "paragraph",
           "parts": [
@@ -7120,6 +7111,16 @@
             {
               "type": "choice",
               "itemId": "trig-relations-7-square-relation"
+            }
+          ]
+        },
+        {
+          "id": "trig-relations-7-square-identity",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin^2 A+\\cos^2 A=1"
             }
           ]
         },
@@ -7299,6 +7300,11 @@
           ]
         },
         {
+          "id": "trig-relations-7-tangent-proof-intro-figure-review",
+          "type": "figure",
+          "figureId": "trig-relations-guide-7-triangle"
+        },
+        {
           "id": "trig-relations-7-tangent-proof-intro",
           "type": "paragraph",
           "parts": [
@@ -7398,16 +7404,6 @@
           ]
         },
         {
-          "id": "trig-relations-7-tangent-identity",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\tan A=\\dfrac{\\sin A}{\\cos A}"
-            }
-          ]
-        },
-        {
           "id": "trig-relations-7-tangent-relation-prompt",
           "type": "paragraph",
           "parts": [
@@ -7452,6 +7448,16 @@
             {
               "type": "choice",
               "itemId": "trig-relations-7-tangent-relation"
+            }
+          ]
+        },
+        {
+          "id": "trig-relations-7-tangent-identity",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\tan A=\\dfrac{\\sin A}{\\cos A}"
             }
           ]
         },
@@ -8585,6 +8591,11 @@
               "itemId": "trig-complement-9-other-angle"
             }
           ]
+        },
+        {
+          "id": "trig-complement-9-complement-definition-figure-review",
+          "type": "figure",
+          "figureId": "trig-complement-guide-9-triangle"
         },
         {
           "id": "trig-complement-9-complement-definition",
@@ -13209,32 +13220,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "分母にある "
-            },
-            {
-              "type": "math",
-              "latex": "\\sqrt2"
-            },
-            {
-              "type": "text",
-              "text": " をなくすため、"
-            },
-            {
-              "type": "text",
-              "text": "分子と分母",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "に同じ "
-            },
-            {
-              "type": "math",
-              "latex": "\\sqrt2"
-            },
-            {
-              "type": "text",
-              "text": " をかけよう。このように値を変えず分母の根号をなくすことを、分母の有理化といいます。"
+              "text": "分母と分子に同じ数をかけ、分数の値を変えずに分母の根号をなくすことを、分母の有理化といいます。"
             }
           ]
         },
@@ -16886,6 +16872,11 @@
           ]
         },
         {
+          "id": "gm-r07-q10-b28-figure-review",
+          "type": "figure",
+          "figureId": "gm-r07-q10-b18"
+        },
+        {
           "id": "gm-r07-q10-b28",
           "type": "paragraph",
           "parts": [
@@ -18399,7 +18390,8 @@
               "type": "math",
               "latex": "\\tan(180^\\circ-\\theta)=\\dfrac{y}{-x}"
             }
-          ]
+          ],
+          "derivationId": "gm-r07-q11-b37"
         },
         {
           "id": "gm-r07-q11-b38",
@@ -18407,9 +18399,10 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\dfrac{y}{-x}=-\\dfrac{y}{x}=-\\tan\\theta"
+              "latex": "=-\\dfrac{y}{x}=-\\tan\\theta"
             }
-          ]
+          ],
+          "derivationId": "gm-r07-q11-b37"
         },
         {
           "id": "gm-r07-q11-b39",
@@ -18428,6 +18421,11 @@
               "text": " です。"
             }
           ]
+        },
+        {
+          "id": "gm-r07-q11-b40-figure-review",
+          "type": "figure",
+          "figureId": "gm-r07-q11-b10"
         },
         {
           "id": "gm-r07-q11-b40",
@@ -20177,6 +20175,11 @@
           ]
         },
         {
+          "id": "gm-r07-q12-b53-figure-review",
+          "type": "figure",
+          "figureId": "gm-r07-q12-b28"
+        },
+        {
           "id": "gm-r07-q12-b53",
           "type": "paragraph",
           "parts": [
@@ -20569,9 +20572,10 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}+1=\\dfrac1{\\cos^2\\theta}"
+              "latex": "\\dfrac{1}{\\cos^2\\theta}=\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}+1"
             }
-          ]
+          ],
+          "derivationId": "gm-r07-q12-b82"
         },
         {
           "id": "gm-r07-q12-b83",
@@ -20579,29 +20583,26 @@
           "parts": [
             {
               "type": "math",
-              "latex": "1+\\tan^2\\theta=\\dfrac1{\\cos^2\\theta}"
+              "latex": "=1+\\tan^2\\theta"
             }
-          ]
+          ],
+          "derivationId": "gm-r07-q12-b82"
         },
         {
           "id": "gm-r07-q12-b84",
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "\\sin\\theta/\\cos\\theta"
-            },
-            {
               "type": "text",
-              "text": " が "
+              "text": "右辺の "
             },
             {
               "type": "math",
-              "latex": "\\tan\\theta"
+              "latex": "\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}"
             },
             {
               "type": "text",
-              "text": " なので、一つ目の式の分数を "
+              "text": " を "
             },
             {
               "type": "math",
@@ -25133,6 +25134,11 @@
           ]
         },
         {
+          "id": "gm-r07-end5-b10-figure-review",
+          "type": "figure",
+          "figureId": "gm-r07-end5-b2"
+        },
+        {
           "id": "gm-r07-end5-b10",
           "type": "paragraph",
           "parts": [
@@ -27994,6 +28000,11 @@
           ]
         },
         {
+          "id": "c3-18-2-two-cases",
+          "type": "figure",
+          "figureId": "c3-18-2-circumcircles"
+        },
+        {
           "id": "c3-18-2-geometry",
           "type": "paragraph",
           "parts": [
@@ -28050,11 +28061,6 @@
               "text": " になります。"
             }
           ]
-        },
-        {
-          "id": "c3-18-2-two-cases",
-          "type": "figure",
-          "figureId": "c3-18-2-circumcircles"
         },
         {
           "id": "c3-18-2-conclusion",
@@ -28479,7 +28485,12 @@
           "id": "c2-hanako",
           "type": "dialogue",
           "speaker": "hanako",
-          "text": "角の範囲は分かったね。長さの分かっている辺から、角 B も求められるかな。"
+          "text": "角 A が 135° だと、残りの二つの角を合わせても 45° なんだね。"
+        },
+        {
+          "id": "c2-opposite-pair-figure-review",
+          "type": "figure",
+          "figureId": "c2-given-triangle"
         },
         {
           "id": "c2-opposite-pair",
@@ -28555,7 +28566,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\sin B=\\frac{4\\sin135^\\circ}{4\\sqrt2}=\\frac12"
+              "latex": "\\begin{aligned}\\sin B&=\\frac{4\\sin135^\\circ}{4\\sqrt2}\\\\&=\\frac{4\\cdot(\\sqrt2/2)}{4\\sqrt2}=\\frac12\\end{aligned}"
             }
           ]
         },
@@ -29310,15 +29321,7 @@
             },
             {
               "type": "text",
-              "text": " に向かう方向を横軸の正の向きにします。この図では "
-            },
-            {
-              "type": "math",
-              "latex": "H"
-            },
-            {
-              "type": "text",
-              "text": " が "
+              "text": " に向かう方向を横軸の正の向きにします。角 "
             },
             {
               "type": "math",
@@ -29326,7 +29329,39 @@
             },
             {
               "type": "text",
-              "text": " の右側にあるので、"
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "60^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " なので、垂足 "
+            },
+            {
+              "type": "math",
+              "latex": "H"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " から "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " に向かう半直線上にあります。したがって、"
             },
             {
               "type": "math",
@@ -29381,7 +29416,7 @@
             },
             {
               "type": "text",
-              "text": " に接する直角辺を図で見つけ、余弦の分子に入れましょう。"
+              "text": " に接する直角辺を考え、余弦の分子に入れましょう。"
             }
           ]
         },
@@ -29464,7 +29499,7 @@
             },
             {
               "type": "text",
-              "text": " の向かい側にある直角辺を図で確かめ、その辺を正弦の分子に入れましょう。"
+              "text": " の向かい側にある直角辺を考え、その辺を正弦の分子に入れましょう。"
             }
           ]
         },
@@ -32657,6 +32692,11 @@
           ]
         },
         {
+          "id": "c7-24-1-t01-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c7-24-1-triangle"
+        },
+        {
           "id": "c7-24-1-t01-prompt",
           "type": "paragraph",
           "parts": [
@@ -33197,6 +33237,11 @@
               "text": "残りの辺の長さと角の大きさを求めましょう。"
             }
           ]
+        },
+        {
+          "id": "c7-24-2-t01-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c7-24-2-triangle"
         },
         {
           "id": "c7-24-2-t01-prompt",
@@ -43159,6 +43204,11 @@
           "derivationId": "c12-27-t08-blank"
         },
         {
+          "id": "c12-27-t11-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c12-27-triangle"
+        },
+        {
           "id": "c12-27-t11-prompt",
           "type": "paragraph",
           "parts": [
@@ -43173,7 +43223,12 @@
             },
             {
               "type": "text",
-              "text": " OAH で、三平方の定理を高さの平方について解こう。"
+              "text": " OAH",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": " で、三平方の定理を高さの平方について解こう。"
             }
           ]
         },
@@ -45276,6 +45331,11 @@
           "derivationId": "c15-end-2-t04-blank"
         },
         {
+          "id": "c15-end-2-t04-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c15-end-2-triangle"
+        },
+        {
           "id": "c15-end-2-t06-prompt",
           "type": "paragraph",
           "parts": [
@@ -46206,12 +46266,26 @@
           "derivationId": "c15-end-3-t11-blank"
         },
         {
+          "id": "c15-end-3-t14-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c15-end-3-triangle"
+        },
+        {
           "id": "c15-end-3-t14-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "同じ四面体を、今度は三角形 BDE を底面として見る。"
+              "text": "同じ四面体を、今度は"
+            },
+            {
+              "type": "text",
+              "text": "三角形 BDE",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": " を底面として見る。"
             }
           ],
           "derivationId": "c15-end-3-t11-blank"
@@ -47342,12 +47416,22 @@
           "derivationId": "c16-a-1-t04-blank"
         },
         {
+          "id": "c16-a-1-t11-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c16-a-1-triangle"
+        },
+        {
           "id": "c16-a-1-t11-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三角形 CBH に戻り、先ほどの正接の比に求めた二辺を入れよう。"
+              "text": "三角形 CBH",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": " に戻り、先ほどの正接の比に求めた二辺を入れよう。"
             }
           ],
           "derivationId": "c16-a-1-t04-blank",
@@ -47619,12 +47703,26 @@
           "derivationId": "c16-a-2-t04-blank"
         },
         {
+          "id": "c16-a-2-t07-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c16-a-2-triangle"
+        },
+        {
           "id": "c16-a-2-t07-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "次は三角形 CAD に移る。頂点 A で角 CAD をはさむ二辺の組を選ぼう。"
+              "text": "次は"
+            },
+            {
+              "type": "text",
+              "text": "三角形 CAD",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": " に移る。頂点 A で角 CAD をはさむ二辺の組を選ぼう。"
             }
           ]
         },
@@ -48182,7 +48280,16 @@
           "parts": [
             {
               "type": "text",
-              "text": "今度は高さを含む三角形 BPH を見る。PH は地面に垂直で、BH は地面上の線分。"
+              "text": "今度は高さを含む"
+            },
+            {
+              "type": "text",
+              "text": "三角形 BPH",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": " を見る。PH は地面に垂直で、BH は地面上の線分。"
             }
           ]
         },
@@ -48213,6 +48320,11 @@
             }
           ],
           "derivationId": "c16-a-3-t06-blank"
+        },
+        {
+          "id": "c16-a-3-t06-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c16-a-3-triangle"
         },
         {
           "id": "c16-a-3-t07-prompt",
@@ -52396,34 +52508,46 @@
           ]
         },
         {
+          "id": "c17-b-6-t02-derive-row",
+          "type": "formula",
+          "derivationId": "c17-b-6-t02",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC^2=\\square",
+              "holeIds": [
+                "c17-b-6-t02-derive"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t02-substitute-row",
+          "type": "formula",
+          "derivationId": "c17-b-6-t02",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "=\\square",
+              "holeIds": [
+                "c17-b-6-t02-substitute"
+              ]
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t02-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t02-derive"
-            },
-            {
-              "type": "math",
-              "latex": "="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t02-substitute"
-            },
-            {
-              "type": "math",
-              "latex": "="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t02"
+              "latex": "=\\square",
+              "holeIds": [
+                "c17-b-6-t02"
+              ]
             }
-          ]
+          ],
+          "derivationId": "c17-b-6-t02"
         },
         {
           "id": "c17-b-6-t03-prompt",
@@ -52468,12 +52592,22 @@
           ]
         },
         {
+          "id": "c17-b-6-t03-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c17-b-6-triangle"
+        },
+        {
           "id": "c17-b-6-t04-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三角形 ADC では角をはさむ辺が 7 と 10 になる。"
+              "text": "三角形 ADC",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": " では角をはさむ辺が 7 と 10 になる。"
             },
             {
               "type": "text",
@@ -52487,34 +52621,46 @@
           ]
         },
         {
+          "id": "c17-b-6-t04-derive-row",
+          "type": "formula",
+          "derivationId": "c17-b-6-t04",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC^2=\\square",
+              "holeIds": [
+                "c17-b-6-t04-derive"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c17-b-6-t04-substitute-row",
+          "type": "formula",
+          "derivationId": "c17-b-6-t04",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "=\\square",
+              "holeIds": [
+                "c17-b-6-t04-substitute"
+              ]
+            }
+          ]
+        },
+        {
           "id": "c17-b-6-t04-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t04-derive"
-            },
-            {
-              "type": "math",
-              "latex": "="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t04-substitute"
-            },
-            {
-              "type": "math",
-              "latex": "="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t04"
+              "latex": "=\\square",
+              "holeIds": [
+                "c17-b-6-t04"
+              ]
             }
-          ]
+          ],
+          "derivationId": "c17-b-6-t04"
         },
         {
           "id": "c17-b-6-t05-prompt",
@@ -53074,12 +53220,22 @@
           ]
         },
         {
+          "id": "c17-b-7-t04-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c17-b-7-triangle"
+        },
+        {
           "id": "c17-b-7-t04-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三角形 OBC に移る。30° をはさむ OB と OC を用いた"
+              "text": "三角形 OBC",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": " に移る。30° をはさむ OB と OC を用いた"
             },
             {
               "type": "text",
@@ -53480,6 +53636,11 @@
           ]
         },
         {
+          "id": "c17-b-7-t11-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c17-b-7-triangle"
+        },
+        {
           "id": "c17-b-7-t11-prompt",
           "type": "paragraph",
           "parts": [
@@ -53780,12 +53941,26 @@
           ]
         },
         {
+          "id": "c17-b-7-t15-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c17-b-7-triangle"
+        },
+        {
           "id": "c17-b-7-t15-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "今度は面 ABC を底面にします。底面積 "
+              "text": "今度は"
+            },
+            {
+              "type": "text",
+              "text": "面 ABC",
+              "emphasis": "strong"
+            },
+            {
+              "type": "text",
+              "text": " を底面にします。底面積 "
             },
             {
               "type": "math",
@@ -54699,7 +54874,21 @@
             "AB^2+BC^2+2AB\\cdot BC\\cos\\theta",
             "AB^2+BC^2-AB\\cdot BC\\cos\\theta"
           ],
-          "hints": []
+          "hints": [],
+          "choiceMathLines": {
+            "AB^2+BC^2-2AB\\cdot BC\\cos\\theta": [
+              "AB^2+BC^2",
+              "{}-2AB\\cdot BC\\cos\\theta"
+            ],
+            "AB^2+BC^2+2AB\\cdot BC\\cos\\theta": [
+              "AB^2+BC^2",
+              "{}+2AB\\cdot BC\\cos\\theta"
+            ],
+            "AB^2+BC^2-AB\\cdot BC\\cos\\theta": [
+              "AB^2+BC^2",
+              "{}-AB\\cdot BC\\cos\\theta"
+            ]
+          }
         },
         {
           "id": "c17-b-6-t02-substitute",
@@ -54711,7 +54900,21 @@
             "4^2+7^2-2\\cdot4\\cdot7\\cos\\theta",
             "4+5-2\\cdot4\\cdot5\\cos\\theta"
           ],
-          "hints": []
+          "hints": [],
+          "choiceMathLines": {
+            "4^2+5^2-2\\cdot4\\cdot5\\cos\\theta": [
+              "4^2+5^2",
+              "{}-2\\cdot4\\cdot5\\cos\\theta"
+            ],
+            "4^2+7^2-2\\cdot4\\cdot7\\cos\\theta": [
+              "4^2+7^2",
+              "{}-2\\cdot4\\cdot7\\cos\\theta"
+            ],
+            "4+5-2\\cdot4\\cdot5\\cos\\theta": [
+              "4+5",
+              "{}-2\\cdot4\\cdot5\\cos\\theta"
+            ]
+          }
         },
         {
           "id": "c17-b-6-t04-derive",
@@ -54723,7 +54926,23 @@
             "CD^2+DA^2+2CD\\cdot DA\\cos\\angle ADC",
             "CD^2+DA^2-2CD\\cdot DA\\cos\\theta"
           ],
-          "hints": []
+          "hints": [],
+          "choiceMathLines": {
+            "CD^2+DA^2-2CD\\cdot DA\\cos\\angle ADC": [
+              "CD^2+DA^2",
+              "{}-2CD\\cdot DA",
+              "{}\\cdot\\cos\\angle ADC"
+            ],
+            "CD^2+DA^2+2CD\\cdot DA\\cos\\angle ADC": [
+              "CD^2+DA^2",
+              "{}+2CD\\cdot DA",
+              "{}\\cdot\\cos\\angle ADC"
+            ],
+            "CD^2+DA^2-2CD\\cdot DA\\cos\\theta": [
+              "CD^2+DA^2",
+              "{}-2CD\\cdot DA\\cos\\theta"
+            ]
+          }
         },
         {
           "id": "c17-b-6-t04-substitute",
@@ -54735,7 +54954,21 @@
             "7^2+10^2-2\\cdot7\\cdot10\\cos\\theta",
             "7^2+10^2+2\\cdot7\\cdot10\\sin\\theta"
           ],
-          "hints": []
+          "hints": [],
+          "choiceMathLines": {
+            "7^2+10^2+2\\cdot7\\cdot10\\cos\\theta": [
+              "7^2+10^2",
+              "{}+2\\cdot7\\cdot10\\cos\\theta"
+            ],
+            "7^2+10^2-2\\cdot7\\cdot10\\cos\\theta": [
+              "7^2+10^2",
+              "{}-2\\cdot7\\cdot10\\cos\\theta"
+            ],
+            "7^2+10^2+2\\cdot7\\cdot10\\sin\\theta": [
+              "7^2+10^2",
+              "{}+2\\cdot7\\cdot10\\sin\\theta"
+            ]
+          }
         },
         {
           "id": "c17-b-6-t05-rearrange",
