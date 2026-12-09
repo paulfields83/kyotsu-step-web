@@ -6019,13 +6019,22 @@
         "\\sin A": "見る角が変わると対辺と底辺が入れ替わります。底辺を斜辺で割る比はどれかな。"
       }
     },
-    "trig-acute-end-2-part-2-length": {
+    "trig-acute-end-2-part-2-product-trig": {
       "validator": "exact",
-      "answer": "c\\sin A\\cos A",
+      "answer": "\\cos A",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "c\\cos A": "かける線分は AB＝c ではなく BC です。(1) で求めた式を使おう。",
-        "\\dfrac{c\\sin A}{\\cos A}": "CD＝BC sin∠CBD では、二つの量をかけます。余角の式に直しても積のままです。"
+        "\\sin A": "角 CBD は 90°−A です。正弦を余角の関係で書き換えよう。",
+        "\\tan A": "角 CBD は 90°−A です。正弦を余角の関係で書き換えよう。"
+      }
+    },
+    "trig-acute-end-2-part-2-product-bc": {
+      "validator": "exact",
+      "answer": "c\\sin A",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "c\\cos A": "(1) では、角 A の対辺 BC と斜辺 AB の比を使いました。",
+        "\\dfrac{c}{\\sin A}": "(1) の式では、斜辺の長さ c をかけて BC を求めました。"
       }
     },
     "trig-acute-end-2-part-3-ratio": {
@@ -6055,13 +6064,22 @@
         "\\tan A": "余弦と余角の比は分母が同じ斜辺です。底辺を分母とする正接ではありません。"
       }
     },
-    "trig-acute-end-2-part-3-length": {
+    "trig-acute-end-2-part-3-product-trig": {
       "validator": "exact",
-      "answer": "c\\sin^2 A",
+      "answer": "\\sin A",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "2c\\sin A": "ここは足し算ではありません。sin A を同じ sin A にかけています。",
-        "c^2\\sin^2 A": "c は一回だけかけています。二乗するのは sin A です。"
+        "\\cos A": "90°−A の余弦を、角 A の三角比に書き換えよう。",
+        "\\tan A": "90°−A の余弦を、角 A の三角比に書き換えよう。"
+      }
+    },
+    "trig-acute-end-2-part-3-product-bc": {
+      "validator": "exact",
+      "answer": "c\\sin A",
+      "acceptedAnswers": [],
+      "wrongReasons": {
+        "c\\cos A": "(1) では、角 A の対辺 BC と斜辺 AB の比を使いました。",
+        "\\dfrac{c}{\\sin A}": "(1) の式では、斜辺の長さ c をかけて BC を求めました。"
       }
     },
     "trig-acute-end-3-target-rays": {

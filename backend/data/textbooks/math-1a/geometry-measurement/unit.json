@@ -11266,7 +11266,64 @@
           "parts": [
             {
               "type": "text",
-              "text": "余角の関係を使い、(1) で求めた "
+              "text": "余角の関係を使ったあと、(1) で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の式を代入しよう。"
+            }
+          ]
+        },
+        {
+          "id": "trig-acute-end-2-part-2-product-start",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CD=BC\\sin\\angle CBD"
+            }
+          ],
+          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation"
+        },
+        {
+          "id": "trig-acute-end-2-part-2-product-trig-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "=BC\\,\\square",
+              "holeIds": [
+                "trig-acute-end-2-part-2-product-trig"
+              ]
+            }
+          ],
+          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation"
+        },
+        {
+          "id": "trig-acute-end-2-part-2-product-bc-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "=\\square\\,\\cos A",
+              "holeIds": [
+                "trig-acute-end-2-part-2-product-bc"
+              ]
+            }
+          ],
+          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation"
+        },
+        {
+          "id": "trig-acute-end-2-part-2-conclusion",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "(1) で求めた "
             },
             {
               "type": "math",
@@ -11274,27 +11331,8 @@
             },
             {
               "type": "text",
-              "text": " を代入しよう。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-2-length-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\begin{aligned}CD&=BC\\sin\\angle CBD\\\\&=BC\\cos A\\\\&=(c\\sin A)\\cos A\\\\&=\\square\\end{aligned}",
-              "holeIds": [
-                "trig-acute-end-2-part-2-length"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-2-conclusion",
-          "type": "paragraph",
-          "parts": [
+              "text": " を代入しました。"
+            },
             {
               "type": "text",
               "text": "(2) "
@@ -11615,6 +11653,63 @@
           "parts": [
             {
               "type": "text",
+              "text": "余角の関係を使ったあと、(1) で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の式を代入しよう。"
+            }
+          ]
+        },
+        {
+          "id": "trig-acute-end-2-part-3-product-start",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BD=BC\\cos(90^\\circ-A)"
+            }
+          ],
+          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation"
+        },
+        {
+          "id": "trig-acute-end-2-part-3-product-trig-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "=BC\\,\\square",
+              "holeIds": [
+                "trig-acute-end-2-part-3-product-trig"
+              ]
+            }
+          ],
+          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation"
+        },
+        {
+          "id": "trig-acute-end-2-part-3-product-bc-blank",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "=\\square\\,\\times\\sin A",
+              "holeIds": [
+                "trig-acute-end-2-part-3-product-bc"
+              ]
+            }
+          ],
+          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation"
+        },
+        {
+          "id": "trig-acute-end-2-part-3-conclusion",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
               "text": "(1) で求めた "
             },
             {
@@ -11623,35 +11718,8 @@
             },
             {
               "type": "text",
-              "text": " を "
+              "text": " を代入しました。"
             },
-            {
-              "type": "math",
-              "latex": "BD=BC\\sin A"
-            },
-            {
-              "type": "text",
-              "text": " に代入し、同じ正弦の積を二乗で表そう。"
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-3-length-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\begin{aligned}BD&=BC\\cos(90^\\circ-A)\\\\&=BC\\sin A\\\\&=(c\\sin A)\\times\\sin A\\\\&=\\square\\end{aligned}",
-              "holeIds": [
-                "trig-acute-end-2-part-3-length"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-3-conclusion",
-          "type": "paragraph",
-          "parts": [
             {
               "type": "text",
               "text": "(3) "
@@ -15065,14 +15133,26 @@
           "retryOnWrong": true
         },
         {
-          "id": "trig-acute-end-2-part-2-length",
-          "label": "余角の関係を使い、(1) で求めた BC=c\\sin A を代入しよう。",
-          "prompt": "余角の関係を使い、(1) で求めた BC=c\\sin A を代入しよう。",
+          "id": "trig-acute-end-2-part-2-product-trig",
+          "label": "余角の関係を使って、空欄を A の三角比で表そう。",
+          "prompt": "余角の関係を使って、空欄を A の三角比で表そう。",
+          "answerType": "formula",
+          "choices": [
+            "\\cos A",
+            "\\sin A",
+            "\\tan A"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "trig-acute-end-2-part-2-product-bc",
+          "label": "(1) で求めた BC の式を代入しよう。",
+          "prompt": "(1) で求めた BC の式を代入しよう。",
           "answerType": "formula",
           "choices": [
             "c\\cos A",
-            "c\\sin A\\cos A",
-            "\\dfrac{c\\sin A}{\\cos A}"
+            "\\dfrac{c}{\\sin A}",
+            "c\\sin A"
           ],
           "retryOnWrong": true
         },
@@ -15113,14 +15193,26 @@
           "retryOnWrong": true
         },
         {
-          "id": "trig-acute-end-2-part-3-length",
-          "label": "(1) で求めた BC=c\\sin A を BD=BC\\sin A に代入し、同じ正弦の積を二乗で表そう。",
-          "prompt": "(1) で求めた BC=c\\sin A を BD=BC\\sin A に代入し、同じ正弦の積を二乗で表そう。",
+          "id": "trig-acute-end-2-part-3-product-trig",
+          "label": "余角の関係を使って、空欄を A の三角比で表そう。",
+          "prompt": "余角の関係を使って、空欄を A の三角比で表そう。",
           "answerType": "formula",
           "choices": [
-            "2c\\sin A",
-            "c^2\\sin^2 A",
-            "c\\sin^2 A"
+            "\\cos A",
+            "\\sin A",
+            "\\tan A"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "trig-acute-end-2-part-3-product-bc",
+          "label": "(1) で求めた BC の式を代入しよう。",
+          "prompt": "(1) で求めた BC の式を代入しよう。",
+          "answerType": "formula",
+          "choices": [
+            "c\\cos A",
+            "\\dfrac{c}{\\sin A}",
+            "c\\sin A"
           ],
           "retryOnWrong": true
         },
