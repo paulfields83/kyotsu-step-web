@@ -126,6 +126,12 @@
   border-radius: 0;
 }
 
+@media (max-width: 380px) {
+  .geometry-derivation:has(.geometry-slot-math--multiline) {
+    padding-inline: 0;
+  }
+}
+
 .geometry-current-instruction {
   margin: 0;
   font-size: .9rem;
@@ -162,7 +168,8 @@
   -webkit-box-decoration-break: clone;
 }
 
-.geometry-slot-math [data-geometry-filled-slot] .fbox {
+.geometry-slot-math [data-geometry-filled-slot] .fbox,
+.geometry-practice-formula .fbox {
   border-color: #265e96;
   box-shadow: inset 0 0 0 1px #265e96;
 }

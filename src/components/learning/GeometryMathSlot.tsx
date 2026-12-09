@@ -7,11 +7,13 @@ type GeometryMathSlotProps = {
   latex: string
   holeIds: string[]
   answers?: Record<string, TextbookAnswerRecord>
+  answerLines?: Readonly<Record<string, readonly string[]>>
+  hasMultilineAnswers?: boolean
   label: string
   onOpen: (itemId: string) => void
 }
 
-export function GeometryMathSlot({ latex, holeIds, answers, label, onOpen }: GeometryMathSlotProps) {
+export function GeometryMathSlot({ latex, holeIds, answers, answerLines, hasMultilineAnswers, label, onOpen }: GeometryMathSlotProps) {
   const pendingId = holeIds.find((id) => !answers?.[id]?.resolved)
   const formula = useRef<HTMLSpanElement>(null)
   const [area, setArea] = useState<{ left: number; top: number; width: number; height: number } | null>(null)
@@ -22,9 +24,13 @@ export function GeometryMathSlot({ latex, holeIds, answers, label, onOpen }: Geo
       if (!answer) continue
       const value = answer.value.trim()
       const unwrapped = value.match(/^\$\$?(.+?)\$\$?$/su)?.[1] ?? value.match(/^\\\((.*)\\\)$/su)?.[1] ?? value
-      mathAnswers[id] = { ...answer, value: unwrapped }
+      const lines = answerLines?.[id]
+      mathAnswers[id] = { ...answer, value: lines && lines.length > 1
+        ? String.raw`\begin{aligned}&${lines.join(String.raw`\\&`)}\end{aligned}`
+        : unwrapped }
     }
-    const filled = fillResolvedMathHoles(latex, holeIds, mathAnswers, (value, state) => {
+    const template = hasMultilineAnswers ? latex.replace(/=(?=\\square)/g, String.raw`=\nobreak`) : latex
+    const filled = fillResolvedMathHoles(template, holeIds, mathAnswers, (value, state) => {
       if (state === 'resolved') return String.raw`\htmlData{geometry-filled-slot=1}{\boxed{${value}}}`
       if (state === 'waiting') return value
       return String.raw`\htmlData{geometry-active-slot=1}{\boxed{${value}}}`
@@ -37,7 +43,7 @@ export function GeometryMathSlot({ latex, holeIds, answers, label, onOpen }: Geo
         (context.attributes['data-geometry-active-slot'] === '1' ||
           context.attributes['data-geometry-filled-slot'] === '1'),
     })
-  }, [latex, holeIds, answers])
+  }, [latex, holeIds, answers, answerLines, hasMultilineAnswers])
 
   useLayoutEffect(() => {
     const host = formula.current
@@ -62,7 +68,8 @@ export function GeometryMathSlot({ latex, holeIds, answers, label, onOpen }: Geo
     return () => { disposed = true; observer?.disconnect() }
   }, [html, pendingId])
 
-  return <span className="geometry-slot-math" ref={formula} data-testid={pendingId ? undefined : `textbook-math-filled-${holeIds[0]}`}>
+  return <span className={`geometry-slot-math${hasMultilineAnswers ? ' geometry-slot-math--multiline' : ''}`}
+    ref={formula} data-testid={pendingId ? undefined : `textbook-math-filled-${holeIds[0]}`}>
     <span dangerouslySetInnerHTML={{ __html: html }} />
     {pendingId && area && <button type="button" className="geometry-slot-hit-area" style={area} aria-label={label}
       data-testid={`textbook-math-item-${pendingId}`} onClick={() => onOpen(pendingId)} />}

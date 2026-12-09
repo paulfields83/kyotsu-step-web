@@ -295,7 +295,14 @@ function renderPart(
     const holeIds = part.holeIds ?? []
     if (!holeIds.length) return <ReadableMath latex={emphasize(part.latex)} />
     if (unitId === geometryMeasurementUnitId) {
+      const layouts = section.items.filter((item) => item.choiceMathLines && holeIds.includes(item.id))
+      const answerLines = layouts.length ? Object.fromEntries(layouts.flatMap((item) => {
+        const value = progress?.answers[item.id]?.value
+        const lines = value && item.choiceMathLines?.[value]
+        return lines ? [[item.id, lines]] : []
+      })) : undefined
       return <GeometryMathSlot latex={emphasize(part.latex)} holeIds={holeIds} answers={progress?.answers}
+        answerLines={answerLines} hasMultilineAnswers={layouts.length > 0}
         label={text('式の空欄を解答する', '回答公式中的空格')} onOpen={onOpen} />
     }
     const latexWithAnswers = fillResolvedMathHoles(part.latex, holeIds, progress?.answers)
@@ -758,11 +765,14 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         {isGeometryMeasurement && ids.map((id) => {
           const record = progress?.answers[id]
           if (!record?.resolved || record.isFirstCorrect) return null
+          const wrongLines = record.firstValue && section.items.find((item) => item.id === id)?.choiceMathLines?.[record.firstValue]
           return (
             <div className="geometry-inline-feedback" role="status" key={id} data-testid={`answer-reveal-${id}`}>
               <p>
                 <strong>{text('不正解', '回答错误')}</strong>
-                {record.firstValue && <span>{text('選んだ答え ', '你选的答案 ')}<GuidedChoiceValue value={record.firstValue} /></span>}
+                {record.firstValue && <span>{text('選んだ答え ', '你选的答案 ')}{wrongLines ? (
+                  <span className="numbers-zip-choice-lines">{wrongLines.map((line, index) => <ReadableMath key={index} latex={line} />)}</span>
+                ) : <GuidedChoiceValue value={record.firstValue} />}</span>}
               </p>
               {record.wrongReason && <p>{text('ヒント：', '提示：')}<MathText value={record.wrongReason} /></p>}
             </div>

@@ -9,6 +9,7 @@ import { ProgressBar } from '../components/ui/Primitives'
 import type { PracticeAnswerResult, PublicPracticeBlank, PublicPracticeQuestion } from '../domain/practice'
 import { practiceRepository } from '../repositories/practiceRepository'
 import { useI18n } from '../i18n/runtime'
+import './geometry-measurement-reading.css'
 
 type BlankState = PracticeAnswerResult & {
   selectedLabel: string
@@ -81,6 +82,16 @@ function markerValue(part: string) {
   return match?.[1]
 }
 
+function geometryFormulaPrompt(prompt: string, formulaTemplate: string) {
+  const trailingAnswer = prompt.match(/^([\s\S]*?)\s*【[^】]+】\s*$/)
+  if (!trailingAnswer) return prompt
+
+  const instruction = trailingAnswer[1].trim()
+  const formulaPrefix = formulaTemplate.replace(/(?:□|\\square)\s*$/, '')
+  const mathOnly = instruction.match(/^\$([^$]+)\$$/)?.[1]
+  return mathOnly?.replace(/\s+/g, '') === formulaPrefix.replace(/\s+/g, '') ? '' : instruction
+}
+
 function PracticeBlankLine({
   questionId,
   blank,
@@ -107,7 +118,12 @@ function PracticeBlankLine({
   const { text } = useI18n()
   const [submitError, setSubmitError] = useState('')
   const [hintCount, setHintCount] = useState(0)
-  const parts = promptParts(blank.prompt)
+  const formulaTemplate = revealCorrectFormula
+    ? blank.formulaTemplate?.replaceAll('□', '\\square ')
+    : blank.formulaTemplate
+  const parts = promptParts(revealCorrectFormula && formulaTemplate
+    ? geometryFormulaPrompt(blank.prompt, formulaTemplate)
+    : blank.prompt)
   const hasInteractiveMarker = parts.some((part) => markerValue(part) === currentMarker)
   const resolvedPrompt = parts.map((part) => {
     const marker = markerValue(part)
@@ -121,9 +137,17 @@ function PracticeBlankLine({
   const formulaValue = answer?.resolved
     ? answer.correct ? answer.selectedLabel : revealCorrectFormula ? correctLabels[0] : undefined
     : undefined
-  const formulaTemplate = revealCorrectFormula
-    ? blank.formulaTemplate?.replaceAll('□', '\\square ')
-    : blank.formulaTemplate
+  const filledFormula = formulaTemplate && fillResolvedMathHoles(formulaTemplate, [blank.id], formulaValue
+    ? { [blank.id]: { resolved: true, value: formulaValue.replace(/^\$|\$$/g, '') } }
+    : undefined, (value, state) => revealCorrectFormula && state === 'resolved'
+    ? String.raw`\boxed{${value}}`
+    : value)
+  const inlineGeometryAnswer = <span className="geometry-filled-answer" data-testid={`practice-blank-resolved-${blank.id}`}>
+    <MathText value={formulaValue ?? correctLabels.join('、')} />
+  </span>
+  const explanation = revealCorrectFormula && answer?.explanation?.trim() === formulaValue?.trim()
+    ? undefined
+    : answer?.explanation
 
   const choose = async (optionId: string) => {
     if (busy || answer?.resolved) return
@@ -143,11 +167,10 @@ function PracticeBlankLine({
   return (
     <div className={`practice-blank-block${!answer?.resolved ? ' practice-blank-block--active' : ''}`}>
       <div className="practice-blank-line">
-        {formulaTemplate && (
-          <div data-testid={`practice-formula-${blank.id}`}>
-            <MathText value={'$' + fillResolvedMathHoles(formulaTemplate, [blank.id], formulaValue
-              ? { [blank.id]: { resolved: true, value: formulaValue.replace(/^\$|\$$/g, '') } }
-              : undefined) + '$'} />
+        {filledFormula && (
+          <div className={revealCorrectFormula ? 'geometry-practice-formula' : undefined}
+            data-testid={`practice-formula-${blank.id}`}>
+            <MathText value={'$' + filledFormula + '$'} />
           </div>
         )}
         {parts.map((part, index) => {
@@ -159,6 +182,7 @@ function PracticeBlankLine({
               ? <strong key={`${blank.id}-ref-${index}`} className="practice-substituted-value"><MathText value={substituted} /></strong>
               : <span key={`${blank.id}-ref-${index}`}>{part}</span>
           }
+          if (revealCorrectFormula && answer?.resolved) return <span key={`${blank.id}-current-${index}`}>{inlineGeometryAnswer}</span>
           return answer?.resolved ? (
             <span key={`${blank.id}-current-${index}`} className="practice-answer-pair">
               <span data-testid={`practice-blank-resolved-${blank.id}`}
@@ -188,7 +212,9 @@ function PracticeBlankLine({
         })}
         {/* ZIP authored practice prompts often contain no 【①】 marker.
             Use the SAME existing inline-answer button, not a new UI style. */}
-        {!hasInteractiveMarker && (answer?.resolved ? (
+        {!hasInteractiveMarker && !(revealCorrectFormula && formulaTemplate) && (answer?.resolved && revealCorrectFormula
+          ? inlineGeometryAnswer
+          : answer?.resolved ? (
           <span className="practice-answer-pair">
             <span className={`reading-inline-answer${answer.correct ? '' : ' reading-inline-answer--wrong'}`}
               data-testid={`practice-blank-resolved-${blank.id}`}>
@@ -214,10 +240,27 @@ function PracticeBlankLine({
         ))}
       </div>
 
-      {answer?.resolved && answer.correct && continuous ? (
-        answer.explanation && (
+      {answer?.resolved && !answer.correct && revealCorrectFormula ? (
+        <>
+          <div className="geometry-inline-feedback" role="status" data-testid={`practice-answer-feedback-${blank.id}`}>
+            <p>
+              <strong>{text('不正解', '回答错误')}</strong>
+              <span data-testid={`practice-selected-answer-${blank.id}`}>
+                {text('選んだ答え ', '你选的答案 ')}<MathText value={answer.selectedLabel} />
+              </span>
+            </p>
+            {answer.wrongReason && <p>{text('ヒント：', '提示：')}<MathText value={answer.wrongReason} /></p>}
+          </div>
+          {explanation && (
+            <p className="practice-reading-continuation" data-testid={`practice-explanation-${blank.id}`}>
+              <MathText value={explanation} />
+            </p>
+          )}
+        </>
+      ) : answer?.resolved && answer.correct && continuous ? (
+        explanation && (
           <p className="practice-reading-continuation" data-testid={`practice-explanation-${blank.id}`}>
-            <MathText value={answer.explanation} />
+            <MathText value={explanation} />
           </p>
         )
       ) : answer?.resolved ? (

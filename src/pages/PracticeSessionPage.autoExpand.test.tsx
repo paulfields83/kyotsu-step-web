@@ -179,3 +179,37 @@ it('for opted-in geometry, retries in place and resumes only correct answers unt
   expect(screen.queryByRole('group', { name: '第二の空欄【②】' })).toBeNull()
   expect(window.localStorage.getItem('kyotsu-geometry-guided-practice:practice-auto-open:r7')).toBeNull()
 })
+
+it('fills the geometry formula once and retains wrong feedback below when a printed marker has an older number', async () => {
+  window.localStorage.clear()
+  const prompt = '$AB^2=$【⑥】'
+  vi.mocked(practiceRepository.getQuestion).mockResolvedValue({
+    ...question, majorUnit: 'geometry-measurement',
+    blanks: [{
+      ...question.blanks[0], prompt, formulaTemplate: 'AB^2=□',
+      options: [{ id: 'option-1', label: '9' }, { id: 'option-2', label: '3' }],
+    }, question.blanks[1]],
+  })
+  vi.mocked(practiceRepository.submitAnswer).mockResolvedValue({
+    correct: false, resolved: true, selectedOptionIds: ['option-2'], correctOptionIds: ['option-1'],
+    wrongReason: '長さを二乗しよう。', explanation: '9',
+  })
+  render(
+    <MemoryRouter initialEntries={['/practice/session/practice-auto-open']}>
+      <Routes><Route path="/practice/session/:questionId" element={<PracticeSessionPage />} /></Routes>
+    </MemoryRouter>,
+  )
+
+  const choices = await screen.findByRole('group', { name: prompt })
+  expect(screen.queryByText('【⑥】')).toBeNull()
+  expect(within(choices).queryByText('長さを二乗しよう。')).toBeNull()
+  fireEvent.click(within(choices).getByText('3'))
+
+  const feedback = await screen.findByTestId('practice-answer-feedback-blank-1')
+  expect(feedback.textContent).toContain('選んだ答え 3')
+  expect(feedback.textContent).toContain('長さを二乗しよう。')
+  const formula = screen.getByTestId('practice-formula-blank-1')
+  expect(formula.querySelector('annotation')?.textContent?.trim()).toBe(String.raw`AB^2=\boxed{9}`)
+  expect(screen.queryByTestId('practice-explanation-blank-1')).toBeNull()
+  expect(screen.getByRole('group', { name: '第二の空欄【②】' })).toBeTruthy()
+})
