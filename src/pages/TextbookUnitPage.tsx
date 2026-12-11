@@ -402,6 +402,20 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     }
   }
 
+  const restartPropertiesProblem = (itemIds: string[]) => {
+    useAppStore.setState((state) => {
+      const record = state.textbookProgress[unit.unitId]
+      if (!record) return state
+      const answers = { ...record.answers }
+      for (const id of itemIds) delete answers[id]
+      const next = { ...record, answers, updatedAt: Date.now(), completedAt: undefined }
+      return { textbookProgress: { ...state.textbookProgress, [unit.unitId]: next } }
+    })
+    setActiveItemId(null)
+    setHintCounts((current) => Object.fromEntries(Object.entries(current).filter(([id]) => !itemIds.includes(id))))
+    setSubmitError('')
+  }
+
   const renderInlineChoicePanel = (visibleParts: TextbookReadingPart[], showWrongBelow: boolean) => {
     const ids = [...new Set(visibleParts.flatMap((part) => {
       if (part.type === 'choice') return [part.itemId]
@@ -1011,6 +1025,14 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     if (!visibleGroup.length) return null
     const groupIndex = groups.indexOf(group)
     const groupItemIds = readingGroupItemIds(group)
+    const propertiesProgress = unit.unitId === 'math-1a-geometric-properties'
+      && groupItemIds.filter((id) => id.startsWith('properties-'))
+    const restartProperties = propertiesProgress && propertiesProgress.some((id) => progress?.answers[id]) && (
+      <button type="button" className="text-button" data-testid={`restart-properties-${group[0]?.id}`}
+        disabled={submittingItemId !== null} onClick={() => restartPropertiesProblem(propertiesProgress)}>
+        {text('この問題を最初から', '重做本题')}
+      </button>
+    )
     const completed = groupItemIds.length > 0 && groupItemIds.every((itemId) => progress?.answers[itemId]?.resolved)
     const topic = group[0]
     const opening = visibleGroup[0]
@@ -1038,7 +1060,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
               {topic.text.replace(/^\d+(?:\.\d+)?\s+/u, '')}
             </button>
           </h4>
-          <div id={panelId} hidden={!open}>{open && renderExampleSequence(visibleGroup.slice(1))}</div>
+          <div id={panelId} hidden={!open}>{open && <>{renderExampleSequence(visibleGroup.slice(1))}{restartProperties}</>}</div>
         </section>
       )
     }
@@ -1056,6 +1078,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         {isGeometryExtension ? renderExtensionSequence(mathVisibleGroup, isBlockVisible)
           : isGeometryMeasurement ? renderGeometrySequence(subproblem ? visibleGroup.slice(1) : visibleGroup)
             : renderExampleSequence(visibleGroup)}
+        {restartProperties}
         {isGeometryMeasurement && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
           <p className="geometry-source-note" key={note.id}>{note.text}</p>
         ))}

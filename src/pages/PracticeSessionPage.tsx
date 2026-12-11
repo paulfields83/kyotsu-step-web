@@ -103,6 +103,8 @@ function PracticeBlankLine({
   resolvedLabelsByMarker,
   continuous,
   revealCorrectFormula,
+  inlineRetry,
+  collapseWrongChoice,
 }: {
   questionId: string
   blank: PublicPracticeBlank
@@ -114,10 +116,13 @@ function PracticeBlankLine({
   resolvedLabelsByMarker: Record<string, string>
   continuous: boolean
   revealCorrectFormula: boolean
+  inlineRetry: boolean
+  collapseWrongChoice: boolean
 }) {
   const { text } = useI18n()
   const [submitError, setSubmitError] = useState('')
   const [hintCount, setHintCount] = useState(0)
+  const [choicesOpen, setChoicesOpen] = useState(false)
   const formulaTemplate = revealCorrectFormula
     ? blank.formulaTemplate?.replaceAll('□', '\\square ')
     : blank.formulaTemplate
@@ -145,9 +150,13 @@ function PracticeBlankLine({
   const inlineGeometryAnswer = <span className="geometry-filled-answer" data-testid={`practice-blank-resolved-${blank.id}`}>
     <MathText value={formulaValue ?? correctLabels.join('、')} />
   </span>
-  const explanation = revealCorrectFormula && answer?.explanation?.trim() === formulaValue?.trim()
+  const inlineTrigger = <button type="button" className="reading-inline-blank" aria-expanded={choicesOpen}
+    aria-controls={`practice-options-${blank.id}`} onClick={() => setChoicesOpen(!choicesOpen)}>
+    {answer ? text('もう一度', '重试') : text('選択', '选择')}
+  </button>
+  const explanation = (revealCorrectFormula || inlineRetry) && answer?.explanation?.trim() === formulaValue?.trim()
     ? undefined
-    : answer?.explanation
+    : answer?.explanation?.trim()
 
   const choose = async (optionId: string) => {
     if (busy || answer?.resolved) return
@@ -158,6 +167,7 @@ function PracticeBlankLine({
     try {
       const result = await practiceRepository.submitAnswer(questionId, blank.id, [optionId])
       onAnswered(blank.id, { ...result, selectedLabel: selected.label })
+      if (inlineRetry && (result.correct || collapseWrongChoice)) setChoicesOpen(false)
     } catch {
       onBusyChange(null)
       setSubmitError(text('解答を送信できませんでした。もう一度お試しください。', '提交失败，请重试。'))
@@ -182,7 +192,8 @@ function PracticeBlankLine({
               ? <strong key={`${blank.id}-ref-${index}`} className="practice-substituted-value"><MathText value={substituted} /></strong>
               : <span key={`${blank.id}-ref-${index}`}>{part}</span>
           }
-          if (revealCorrectFormula && answer?.resolved) return <span key={`${blank.id}-current-${index}`}>{inlineGeometryAnswer}</span>
+          if ((revealCorrectFormula || inlineRetry) && answer?.resolved) return <span key={`${blank.id}-current-${index}`}>{inlineGeometryAnswer}</span>
+          if (inlineRetry) return <span key={`${blank.id}-current-${index}`}>{inlineTrigger}</span>
           return answer?.resolved ? (
             <span key={`${blank.id}-current-${index}`} className="practice-answer-pair">
               <span data-testid={`practice-blank-resolved-${blank.id}`}
@@ -239,6 +250,9 @@ function PracticeBlankLine({
           </span>
         ))}
       </div>
+      {inlineRetry && !choicesOpen && answer && !answer.correct && !answer.resolved && (
+        <p className="practice-inline-error" role="status">{text('もう一度考えてみよう。', '再试一次。')}</p>
+      )}
 
       {answer?.resolved && !answer.correct && revealCorrectFormula ? (
         <>
@@ -285,8 +299,8 @@ function PracticeBlankLine({
             </div>
           )}
         </div>
-      ) : (
-        <div className="reading-inline-choice-panel">
+      ) : (!inlineRetry || choicesOpen) && (
+        <div className="reading-inline-choice-panel" id={`practice-options-${blank.id}`}>
           {!continuous && <div className="reading-inline-choice-panel__head">
             <strong><MathText value={resolvedPrompt} /></strong>
           </div>}
@@ -345,6 +359,8 @@ function PracticeSession({ questionId }: { questionId: string }) {
   const [loadError, setLoadError] = useState(false)
   const [answers, setAnswers] = useState<Record<string, BlankState>>({})
   const [busyBlankId, setBusyBlankId] = useState<string | null>(null)
+  const [openReviews, setOpenReviews] = useState<string[]>([])
+  const [attempt, setAttempt] = useState(0)
 
   useEffect(() => {
     let current = true
@@ -424,6 +440,8 @@ function PracticeSession({ questionId }: { questionId: string }) {
       else window.localStorage.removeItem(key)
     } catch { /* Session reset still works. */ }
     setAnswers({})
+    setOpenReviews([])
+    setAttempt((value) => value + 1)
   }
   const assets = [...(question.assets ?? []), ...completionAssets]
   const tableImages = question.referenceTable?.flatMap((id) => {
@@ -431,7 +449,19 @@ function PracticeSession({ questionId }: { questionId: string }) {
     return image ? [image] : []
   }) ?? []
   const hasGuidedMath = ['geometry-measurement', 'geometric-properties'].includes(question.majorUnit)
+  const inlineRetry = question.majorUnit === 'geometric-properties' && question.interaction.retryUntilCorrect === true
+  const collapseWrongChoice = inlineRetry && question.questionId.startsWith('math-geo-practice-practice-')
   const continuous = question.interaction.solutionStyle === 'continuous'
+  const guidedParts = (question.guidedParts ?? []).map((part, index, parts) => {
+    const start = question.solutionSteps.findIndex((step) => step.id === part.firstStepId)
+    const end = parts[index + 1]
+      ? question.solutionSteps.findIndex((step) => step.id === parts[index + 1].firstStepId)
+      : question.solutionSteps.length
+    return { ...part, steps: question.solutionSteps.slice(start, end) }
+  })
+  const activePart = guidedParts.find((part) => part.steps.some((step) => step.blankIds.some((id) => !answers[id]?.resolved)))
+  const visiblePart = activePart ?? guidedParts.at(-1)
+  const recall = guidedParts.filter((part) => part.id === activePart?.uses || openReviews.includes(part.id))
   const explanation = fullExplanation && (hasGuidedMath
     ? fullExplanation.split('\n').map((line, index) => <p key={index}><MathText value={line} /></p>)
     : <p>{fullExplanation}</p>)
@@ -451,7 +481,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
       </header>
 
       <ProgressBar label={text('空欄の進み具合', '填空进度')} value={completedCount} max={orderedBlankIds.length} />
-      {keepProgress && completedCount > 0 && (
+      {keepProgress && (completedCount > 0 || (inlineRetry && Object.keys(answers).length > 0)) && (
         <button type="button" className="v2-secondary-action" disabled={busyBlankId !== null} onClick={restartReviewedPractice}>
           {text('この問題を最初から', '重做本题')}
         </button>
@@ -464,8 +494,34 @@ function PracticeSession({ questionId }: { questionId: string }) {
 
       <section>
         <h2 className="solution-heading">{text('連続解答', '连续解答')}</h2>
+        {recall.map((part) => {
+          const lastId = part.steps.at(-1)?.blankIds.at(-1) ?? ''
+          const result = answers[lastId]?.explanation?.trim()
+          return <details key={part.id} className="practice-full-explanation" open={openReviews.includes(part.id)}
+            data-testid={`properties-recall-${part.id}`} onToggle={(event) => {
+              const open = event.currentTarget.open
+              setOpenReviews((current) => open === current.includes(part.id) ? current
+                : open ? [...current, part.id] : current.filter((id) => id !== part.id))
+            }}>
+            <summary><MathText value={part.title} />{text(' の求め方', '的推导')}{result && <> · <MathText value={result.split('\n').at(-1) ?? ''} /></>}</summary>
+            {part.steps.map((step) => <div key={step.id}>
+              <ContentRenderer blocks={step.content} assets={assets} mathInText />
+              {step.blankIds.map((id) => {
+                const answer = answers[id]
+                const blank = blankById.get(id)
+                if (!answer?.resolved || !blank) return null
+                return <div key={id}>
+                  <p><MathText value={blank.prompt.replace(/【[^】]+】/, () => answer.selectedLabel)} /></p>
+                  {answer.explanation?.trim() && <p><MathText value={answer.explanation} /></p>}
+                </div>
+              })}
+            </div>)}
+          </details>
+        })}
+        {visiblePart && <h3><MathText value={visiblePart.title} /></h3>}
         <div className={`learning-flow learning-flow--practice${continuous ? ' learning-flow--continuous' : ''}`}>
           {question.solutionSteps.map((step, stepIndex) => {
+            if (visiblePart && !visiblePart.steps.includes(step)) return null
             const stepIndexes = step.blankIds.map((blankId) => orderedBlankIds.indexOf(blankId)).filter((index) => index >= 0)
             const firstStepIndex = Math.min(...stepIndexes)
             if (firstUnresolvedIndex >= 0 && firstStepIndex > firstUnresolvedIndex) return null
@@ -486,7 +542,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
                   if (firstUnresolvedIndex >= 0 && blankIndex > firstUnresolvedIndex) return null
                   return (
                     <PracticeBlankLine
-                      key={blankId}
+                      key={`${blankId}-${attempt}`}
                       questionId={question.questionId}
                       blank={blank}
                       answer={answers[blankId]}
@@ -495,6 +551,8 @@ function PracticeSession({ questionId }: { questionId: string }) {
                       resolvedLabelsByMarker={resolvedLabelsByMarker}
                       continuous={continuous}
                       revealCorrectFormula={isGeometryMeasurement}
+                      inlineRetry={inlineRetry}
+                      collapseWrongChoice={collapseWrongChoice}
                       onBusyChange={setBusyBlankId}
                       onAnswered={handleAnswered}
                     />

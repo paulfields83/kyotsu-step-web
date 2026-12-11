@@ -77,6 +77,7 @@ export type PublicPracticeQuestion = PracticeQuestionSummary & {
   blanks: PublicPracticeBlank[]
   assets?: Array<QuestionAsset & { caption?: string }>
   referenceTable?: string[]
+  guidedParts?: Array<{ id: string; title: string; firstStepId: string; uses?: string }>
   interaction: {
     reveal: 'sequential'
     options: 'inline-expand'
