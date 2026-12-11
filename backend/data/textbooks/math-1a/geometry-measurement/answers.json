@@ -548,14 +548,6 @@
         "5\\sqrt3": "有理化で掛ける根号は、もとの分母と同じ。"
       }
     },
-    "gm-r07-end2-end2-sine-from-square": {
-      "validator": "exact",
-      "answer": "\\sin^2\\theta=1-\\cos^2\\theta",
-      "wrongReasons": {
-        "\\sin^2\\theta=1+\\cos^2\\theta": "二つの二乗の和が 1 です。正弦だけを左辺に残しましょう。",
-        "\\sin^2\\theta=(1-\\cos\\theta)^2": "二乗されるのは余弦だけです。移項しても二乗の範囲は変わりません。"
-      }
-    },
     "gm-r07-end2-end2-sine-square-value": {
       "validator": "exact",
       "answer": "\\dfrac59",
@@ -570,14 +562,6 @@
       "wrongReasons": {
         "-\\dfrac{\\sqrt5}{3}": "余弦の符号が負でも、正弦の符号は縦座標で決まります。半円は $x$ 軸の上側です。",
         "\\dfrac59": "これは正弦の二乗です。正弦そのものは平方根を取って求めます。"
-      }
-    },
-    "gm-r07-end2-end2-tangent-substitute": {
-      "validator": "exact",
-      "answer": "\\dfrac{\\sqrt5}{3}\\div\\left(-\\dfrac23\\right)",
-      "wrongReasons": {
-        "-\\dfrac23\\div\\dfrac{\\sqrt5}{3}": "正接は縦座標に対応する値を、横座標に対応する値で割ります。",
-        "\\dfrac{\\sqrt5}{3}\\div\\dfrac23": "分数の位置は合っています。題で与えられた余弦の符号を保ちましょう。"
       }
     },
     "gm-r07-end2-end2-tangent-value": {
@@ -1125,15 +1109,6 @@
         "a^2-b^2-c^2": "まず両辺に余弦を含む項の反対符号の項を加え、次に両辺から a の平方を引いてみよう。",
         "b^2+c^2+a^2": "左辺から右辺に移した a の平方の符号を確かめよう。",
         "b^2-c^2-a^2": "もとの式で b の平方と c の平方は同じ側にありました。二つを結ぶ符号を確かめよう。"
-      }
-    },
-    "c5-21-1-divide": {
-      "validator": "exact",
-      "answer": "2bc",
-      "wrongReasons": {
-        "bc": "左辺の余弦にかかる係数には、二辺の積のほかにも数が付いています。",
-        "2ab": "角 A をはさむ二辺は、図のどの辺ですか。",
-        "2(b+c)": "左辺で余弦にかかる二つの長さは、和と積のどちらで結ばれていますか。"
       }
     },
     "c5-21-1-numerator": {
@@ -2951,38 +2926,6 @@
         "3\\sqrt3": "底面積を 3 で割った後、高さも掛ける。"
       }
     },
-    "gm-r07-q5-q5-tangent-ratio": {
-      "validator": "exact",
-      "answer": "正接",
-      "wrongReasons": {
-        "正弦": "正弦の分母は斜辺です。今回は斜辺を使わず、二つの直角辺を比べます。",
-        "余弦": "余弦は底辺を斜辺で割った比です。この問題では対辺と底辺の二つを結ぶ比を使いたいです。"
-      }
-    },
-    "gm-r07-q5-q5-known-leg": {
-      "validator": "exact",
-      "answer": "底辺",
-      "wrongReasons": {
-        "対辺": "BC は角 B の頂点から出る辺です。対辺はその角の頂点を通りません。",
-        "斜辺": "BC は直角の頂点 C を通ります。斜辺は直角 C の向かいにあります。"
-      }
-    },
-    "gm-r07-q5-q5-distance-expression": {
-      "validator": "exact",
-      "answer": "BC\\tan76^\\circ",
-      "wrongReasons": {
-        "\\dfrac{BC}{\\tan76^\\circ}": "元の式の右辺は CA を BC で割っています。分母の BC を消すため、両辺に BC をかけましょう。",
-        "BC\\tan14^\\circ": "14° は屋上の水平線から測る俯角です。ここでは三角形の B の内角を基準にした式を使っています。"
-      }
-    },
-    "gm-r07-q5-q5-roof-angle": {
-      "validator": "exact",
-      "answer": "90^\\circ-14^\\circ",
-      "wrongReasons": {
-        "14^\\circ": "14° は水平線から視線 BA までの角です。求めたいのは、そこから鉛直な BC までに残る角です。",
-        "180^\\circ-14^\\circ": "屋上の水平線と鉛直な BC は直角をつくります。この二本の間の大きさから 14° を引きましょう。"
-      }
-    },
     "gm-r07-q5-q5-roof-angle-value": {
       "validator": "exact",
       "answer": "76^\\circ",
@@ -3005,14 +2948,6 @@
       "wrongReasons": {
         "60.1": "小数第1位まで表すときは、その一つ右の小数第2位を見ます。60.162 のその桁を確かめましょう。",
         "60.16": "これは小数第2位までを残した値です。60.162 のまま、小数第1位まで四捨五入しましょう。"
-      }
-    },
-    "gm-r07-q5-q5-tangent-numerator": {
-      "validator": "exact",
-      "answer": "CA",
-      "wrongReasons": {
-        "BC": "BC は角 B に接する底辺なので、すでに分母にあります。角 B に向かい合う辺を見ましょう。",
-        "BA": "BA は直角 C の向かいにある斜辺です。正接の分子に入るのはもう一方の直角辺です。"
       }
     },
     "gm-r07-q5-q5-table-value": {
@@ -3039,14 +2974,6 @@
         "90^\\circ": "直角は垂線と x 軸が交わる H にあります。いま求める角の頂点は O です。"
       }
     },
-    "gm-r07-q10-q10-sine-135": {
-      "validator": "exact",
-      "answer": "\\dfrac{1}{\\sqrt2}",
-      "wrongReasons": {
-        "\\dfrac{\\sqrt2}{1}": "正弦の分母は半径です。縦の座標をどちらに置くか確かめましょう。",
-        "1": "1 は縦の座標そのものです。正弦はその座標を半径で割った比です。"
-      }
-    },
     "gm-r07-q10-q10-point-135": {
       "validator": "exact",
       "answer": "(-1,1)",
@@ -3069,22 +2996,6 @@
       "wrongReasons": {
         "\\dfrac{x}{y}": "二つの直角辺を使う点は合っています。角に接する直角辺が分母です。",
         "\\dfrac{y}{r}": "この式の分母は斜辺です。正接では二つの直角辺だけを使いましょう。"
-      }
-    },
-    "gm-r07-q10-q10-tangent-135": {
-      "validator": "exact",
-      "answer": "-1",
-      "wrongReasons": {
-        "1": "分子の縦の座標と分母の横の座標は、符号が反対です。",
-        "0": "P は x 軸上にないので縦の座標は 0 ではありません。縦の座標を横の座標で割りましょう。"
-      }
-    },
-    "gm-r07-q10-q10-cosine-135": {
-      "validator": "exact",
-      "answer": "-\\dfrac{1}{\\sqrt2}",
-      "wrongReasons": {
-        "\\dfrac{1}{\\sqrt2}": "水平な辺の長さは正ですが、余弦には横の座標を使います。P が原点の左にあることを確認しましょう。",
-        "-1": "−1 は横の座標そのものです。余弦はその座標を半径で割ります。"
       }
     },
     "gm-r07-q10-q10-pythagoras-135-leg": {
@@ -3111,14 +3022,6 @@
         "\\dfrac{r}{y}": "使う二つの量は合っています。斜辺を分母に置いて、比の順番を見直しましょう。"
       }
     },
-    "gm-r07-q10-q10-tangent-150": {
-      "validator": "exact",
-      "answer": "-\\dfrac1{\\sqrt3}",
-      "wrongReasons": {
-        "\\dfrac1{\\sqrt3}": "横の座標が負なので、縦の座標をそれで割った商の符号を考えましょう。",
-        "-\\sqrt3": "縦を横で割るのが正接です。分子と分母が入れ替わっていないか確かめましょう。"
-      }
-    },
     "gm-r07-q10-q10-point-150": {
       "validator": "exact",
       "answer": "(-\\sqrt3,1)",
@@ -3133,22 +3036,6 @@
       "wrongReasons": {
         "60^\\circ": "60° はこの直角三角形のもう一つの鋭角です。正の x 軸から負の x 軸までの角と、150° の差を見ましょう。",
         "150^\\circ": "150° は正の x 軸から測った角です。負の x 軸の側に残る部分を求めます。"
-      }
-    },
-    "gm-r07-q10-q10-cosine-150": {
-      "validator": "exact",
-      "answer": "-\\dfrac{\\sqrt3}{2}",
-      "wrongReasons": {
-        "\\dfrac{\\sqrt3}{2}": "辺の長さは正ですが、余弦の分子は座標です。原点の左向きにどの符号がつくか見ましょう。",
-        "-\\dfrac12": "1 は縦の座標です。余弦の分子には、横の座標を符号つきで入れます。"
-      }
-    },
-    "gm-r07-q10-q10-sine-150": {
-      "validator": "exact",
-      "answer": "\\dfrac12",
-      "wrongReasons": {
-        "\\dfrac{\\sqrt3}{2}": "正弦には横の長さではなく縦の座標を使います。P の y 座標を確認しましょう。",
-        "2": "分母は半径の 2 です。縦の座標を半径で割る順番を確かめましょう。"
       }
     },
     "gm-r07-q11-q11-sine-155": {
@@ -3319,14 +3206,6 @@
         "$y$ 軸上だけにある": "$y$ 軸上にある半円の点の高さは 1 です。いま引いた水平線の高さと比べましょう。"
       }
     },
-    "gm-r07-q12-q12-tan-right-value": {
-      "validator": "exact",
-      "answer": "\\dfrac{3\\sqrt7}{7}",
-      "wrongReasons": {
-        "3\\sqrt7": "有理化では分子にも分母にも同じ数を掛けます。分母は $\\sqrt7$ に $\\sqrt7$ を掛けた値です。",
-        "\\dfrac{\\sqrt7}{7}": "有理化をしても、もとの分子の 3 は残ります。分子に何を掛けるか確かめましょう。"
-      }
-    },
     "gm-r07-q12-q12-left-horizontal-sign": {
       "validator": "exact",
       "answer": "x<0",
@@ -3469,14 +3348,6 @@
       "wrongReasons": {
         "-\\dfrac{3\\sqrt{10}}{10}": "負の数を二つ掛けています。積の符号を確かめましょう。",
         "\\dfrac{\\sqrt{10}}{10}": "符号は合っています。もう一方の因数の絶対値は 3 なので、分子を何倍するか考えましょう。"
-      }
-    },
-    "gm-r07-q13-q13-pick-identity": {
-      "validator": "exact",
-      "answer": "1+\\tan^2\\theta=\\dfrac1{\\cos^2\\theta}",
-      "wrongReasons": {
-        "\\sin^2\\theta+\\cos^2\\theta=1": "正弦はまだ分かりません。分かっている正接が入った関係を探しましょう。",
-        "\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}": "この式にも正接と余弦はありますが、正弦も残っています。二つの三角比だけで表せる式を見直しましょう。"
       }
     },
     "gm-r07-q13-q13-isolate-sine": {
@@ -3719,14 +3590,6 @@
         "補角の正弦の符号が反対になる": "半円を左右に折ると、正弦に使う点の高さは変わるでしょうか。"
       }
     },
-    "gm-r07-end1-end1-cosine-proof-basis": {
-      "validator": "exact",
-      "answer": "補角の余弦が互いに反対の数になる",
-      "wrongReasons": {
-        "補角の余弦は同じ値になる": "余弦では横座標を比べます。同じなのは高さと横の位置のどちらか、半円を折って考えましょう。",
-        "余角では正弦と余弦が入れ替わる": "$A+B$ と $C$ を足して作る角を確認しましょう。"
-      }
-    },
     "gm-r07-end3-end3-negative-cos-angle": {
       "validator": "exact",
       "answer": "150^\\circ",
@@ -3775,22 +3638,6 @@
         "45^\\circ,135^\\circ": "二乗の式の候補を元の式に戻して比べましょう。同じ符号の組では元の等式が成り立ちません。"
       }
     },
-    "gm-r07-end4-end4-retain-original-sign": {
-      "validator": "exact",
-      "answer": "$\\cos\\theta\\le0$",
-      "wrongReasons": {
-        "$\\cos\\theta\\ge0$": "正弦と同じ値になるのは余弦そのものではなく、余弦の相反数です。",
-        "$\\cos\\theta=0$ だけ": "$\\sin\\theta$ には正の値もあります。0 の場合だけに絞れません。"
-      }
-    },
-    "gm-r07-end4-end4-eliminate-sine": {
-      "validator": "exact",
-      "answer": "(-\\cos\\theta)^2+\\cos^2\\theta=1",
-      "wrongReasons": {
-        "-\\cos^2\\theta+\\cos^2\\theta=1": "正弦を置き換えた $-\\cos\\theta$ 全体が二乗されます。かっこを付けましょう。",
-        "(\\sin\\theta)^2+(-\\cos\\theta)^2=1": "正弦を消すためには、左辺の正弦の位置に右辺を入れます。"
-      }
-    },
     "gm-r07-end4-end4-cos-square-half": {
       "validator": "exact",
       "answer": "\\dfrac12",
@@ -3798,19 +3645,6 @@
         "1": "同じ二乗が二つあります。まとめた後で両辺を同じ数で割りましょう。",
         "0": "$(-\\cos\\theta)^2$ も正の二乗です。二項は打ち消し合いません。"
       }
-    },
-    "gm-r07-q6-q6-bracketing-pair": {
-      "validator": "exact",
-      "answer": "$11^\\circ$ と $12^\\circ$",
-      "wrongReasons": {
-        "10^\\circ$ と $11^\\circ": "10° と 11° の正接は、どちらも 0.2000 より小さい値です。片方は 0.2000 より大きい行を探しましょう。",
-        "12^\\circ$ と $13^\\circ": "12° と 13° の正接は、どちらも 0.2000 より大きい値です。片方は 0.2000 より小さい行を探しましょう。",
-        "$10^\\circ$ と $11^\\circ$": "10° と 11° の正接は、どちらも 0.2000 より小さい値です。片方は 0.2000 より大きい行を探しましょう。",
-        "$12^\\circ$ と $13^\\circ$": "12° と 13° の正接は、どちらも 0.2000 より大きい値です。片方は 0.2000 より小さい行を探しましょう。"
-      },
-      "acceptedAnswers": [
-        "11^\\circ$ と $12^\\circ"
-      ]
     },
     "gm-r07-q6-q6-nearest-angle": {
       "validator": "exact",
@@ -3828,28 +3662,12 @@
         "\\angle ACB": "C の角は水平な AC と鉛直な BC の間の直角です。坂道そのものを表す斜めの辺を一方に含む角を探しましょう。"
       }
     },
-    "gm-r07-q6-q6-tangent-expression": {
-      "validator": "exact",
-      "answer": "\\dfrac{BC}{AC}",
-      "wrongReasons": {
-        "\\dfrac{AC}{BC}": "AC は角 A に接する直角辺なので、底辺です。正接では、角 A の向かいの辺を上に置きます。",
-        "\\dfrac{BC}{AB}": "AB は直角 C の向かいにある斜辺です。正接の分母に置くのは、角 A に接する直角辺です。"
-      }
-    },
     "gm-r07-q6-q6-grade-distance": {
       "validator": "exact",
       "answer": "水平方向の長さ",
       "wrongReasons": {
         "坂道に沿った斜めの長さ": "坂道を実際に進む斜めの長さは、標識の説明には出てきません。100 m がどの向きの距離と説明されているか確かめましょう。",
         "鉛直方向に高くなる長さ": "高くなる分は 20 m と説明されています。100 m はその 20 m に対する基準の距離です。"
-      }
-    },
-    "gm-r07-q6-q6-tangent-ratio": {
-      "validator": "exact",
-      "answer": "正接",
-      "wrongReasons": {
-        "正弦": "正弦は対辺と斜辺の比です。斜辺 AB の長さは分からないので、直角をはさむ、長さが分かっている二辺を結ぶ比を探しましょう。",
-        "余弦": "余弦は底辺と斜辺の比です。ここで使いたいのは、底辺 AC と高さ BC の二辺です。"
       }
     },
     "gm-r07-end5-end5-angle-two": {
@@ -4781,24 +4599,6 @@
         "12\\sqrt3": "BH は 12 ではない。先に求めた実際の水平距離を入れよう。"
       }
     },
-    "c3-18-1-opposite-side": {
-      "validator": "exact",
-      "answer": "AB",
-      "wrongReasons": {
-        "AC": "頂点 C を通らない辺を探そう。",
-        "BC": "頂点 C を通らない辺を探そう。",
-        "OC": "三角形の三辺から選ぼう。"
-      }
-    },
-    "c3-18-1-diameter-equation": {
-      "validator": "exact",
-      "answer": "2R=\\frac{\\sqrt5}{\\sin30^\\circ}",
-      "wrongReasons": {
-        "R=\\frac{\\sqrt5}{\\sin30^\\circ}": "辺の長さを正弦で割った値は、外接円の直径だったね。",
-        "2R=\\sqrt5\\sin30^\\circ": "正弦定理では、辺の長さを何で割っているかな。",
-        "2R=\\frac{\\sin30^\\circ}{\\sqrt5}": "分子に入るのは辺の長さだね。"
-      }
-    },
     "c3-18-1-diameter-value": {
       "validator": "exact",
       "answer": "2\\sqrt5",
@@ -4903,31 +4703,13 @@
         "50^\\circ": "50° は (3) の式の角度です。いま求める (1) の角度を見直しましょう。"
       }
     },
-    "trig-acute-table-2-part-1-column": {
-      "validator": "exact",
-      "answer": "正弦",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "余弦": "余弦の見出しは cos θ です。式の記号と同じ見出しを探しましょう。",
-        "正接": "正接の見出しは tan θ です。式の記号と表の見出しを比べ直しましょう。"
-      }
-    },
     "trig-acute-table-2-part-1-value": {
       "validator": "exact",
       "answer": "0.8910",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "0.4540": "角度の行は合っています。0.4540 は余弦の列です。同じ行の正弦の見出しの下を見ましょう。",
-        "0.7660": "正弦の列は合っています。0.7660 は 50° の行です。左端で (1) の角度を確かめましょう。"
-      }
-    },
-    "trig-acute-table-2-part-2-cell": {
-      "validator": "exact",
-      "answer": "20°の行・余弦の列",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "63°の行・余弦の列": "余弦の列は合っています。(1) で選んだ行から、(2) の式にある角度の行に移りましょう。",
-        "20°の行・正弦の列": "角度の行は合っています。見出しを横にたどり、(2) の式と同じ記号を探しましょう。"
+        "0.4540": "角度の行は合っています。0.4540 はcosの列です。同じ行のsinの見出しの下を見ましょう。",
+        "0.7660": "sinの列は合っています。0.7660 は 50° の行です。左端で (1) の角度を確かめましょう。"
       }
     },
     "trig-acute-table-2-part-2-value": {
@@ -4935,17 +4717,8 @@
       "answer": "0.9397",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "0.4540": "0.4540 は余弦の列にありますが、63° の行の値です。左端で (2) の角度を確かめましょう。",
-        "0.3420": "20° の行は合っています。0.3420 は正弦の値です。同じ行で式の記号に合う列を見ましょう。"
-      }
-    },
-    "trig-acute-table-2-part-3-cell": {
-      "validator": "exact",
-      "answer": "50°の行・正接の列",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "20°の行・正接の列": "正接の列は合っています。行も (3) の式にある角度で選び直しましょう。",
-        "50°の行・余弦の列": "角度の行は合っています。(2) の列から、(3) の式と同じ記号の見出しへ移りましょう。"
+        "0.4540": "0.4540 はcosの列にありますが、63° の行の値です。左端で (2) の角度を確かめましょう。",
+        "0.3420": "20° の行は合っています。0.3420 はsinの値です。同じ行で式の記号に合う列を見ましょう。"
       }
     },
     "trig-acute-table-2-part-3-value": {
@@ -4953,17 +4726,8 @@
       "answer": "1.1918",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "0.3640": "正接の列は合っています。0.3640 は 20° の行です。左端の角度から該当する行を探しましょう。",
-        "0.6428": "50° の行は合っています。0.6428 は余弦の値です。同じ行で (3) の記号に合う列を見ましょう。"
-      }
-    },
-    "trig-acute-table-3-part-1-column": {
-      "validator": "exact",
-      "answer": "正弦",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "余弦": "余弦の見出しには cos とあります。(1) の式で角 A の前にある記号と見比べましょう。",
-        "正接": "正接の見出しには tan とあります。(1) の式の左辺の記号を見直しましょう。"
+        "0.3640": "tanの列は合っています。0.3640 は 20° の行です。左端の角度から該当する行を探しましょう。",
+        "0.6428": "50° の行は合っています。0.6428 はcosの値です。同じ行で (3) の記号に合う列を見ましょう。"
       }
     },
     "trig-acute-table-3-part-1-lower": {
@@ -4972,7 +4736,7 @@
       "acceptedAnswers": [],
       "wrongReasons": {
         "0.3907": "同じ列ですが、0.3907 は 0.39 より大きい側です。小さい側の値だけを見ましょう。",
-        "0.1392": "0.39 より小さい値です。正弦の列に、0.39 より小さく、0.1392 より大きい値がないか確かめましょう。"
+        "0.1392": "0.39 より小さい値です。sinの列に、0.39 より小さく、0.1392 より大きい値がないか確かめましょう。"
       }
     },
     "trig-acute-table-3-part-1-upper": {
@@ -5016,17 +4780,8 @@
       "answer": "23^\\circ",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "22^\\circ": "22° の行の正弦は 0.3746 です。いま選んだ値がある行の左端を見ましょう。",
-        "57^\\circ": "57° の行の正弦は 0.8387 です。選んだ表の値を正弦の列で見つけ直しましょう。"
-      }
-    },
-    "trig-acute-table-3-part-2-column": {
-      "validator": "exact",
-      "answer": "余弦",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "正弦": "それは (1) で使った列です。(2) の式で角 A の前にある記号を見ましょう。",
-        "正接": "正接の見出しには tan とあります。(2) の式の記号と見比べましょう。"
+        "22^\\circ": "22° の行のsinは 0.3746 です。いま選んだ値がある行の左端を見ましょう。",
+        "57^\\circ": "57° の行のsinは 0.8387 です。選んだ表の値をsinの列で見つけ直しましょう。"
       }
     },
     "trig-acute-table-3-part-2-lower": {
@@ -5035,7 +4790,7 @@
       "acceptedAnswers": [],
       "wrongReasons": {
         "0.5446": "0.5446 は 0.53 より大きい数です。角度の大小ではなく、列の数値を比べましょう。",
-        "0.4245": "その値は正接の列にあります。0.53 と比べるのは余弦の列の値です。"
+        "0.4245": "その値はtanの列にあります。0.53 と比べるのはcosの列の値です。"
       }
     },
     "trig-acute-table-3-part-2-upper": {
@@ -5044,7 +4799,7 @@
       "acceptedAnswers": [],
       "wrongReasons": {
         "0.5299": "0.5299 は小さい側で選んだ値です。0.5300 を超える値を見ましょう。",
-        "0.9205": "余弦の列で 0.53 より大きい値です。角度が大きい行へたどると、0.53 にさらに近い値がないか確かめられます。"
+        "0.9205": "cosの列で 0.53 より大きい値です。角度が大きい行へたどると、0.53 にさらに近い値がないか確かめられます。"
       }
     },
     "trig-acute-table-3-part-2-lower-gap": {
@@ -5079,17 +4834,8 @@
       "answer": "58^\\circ",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "57^\\circ": "57° の行の余弦は 0.5446 です。比較で選んだ値の行を見直しましょう。",
-        "23^\\circ": "23° は (1) の結果です。いま選んだ余弦の値と同じ行の角度を見ましょう。"
-      }
-    },
-    "trig-acute-table-3-part-3-column": {
-      "validator": "exact",
-      "answer": "正接",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "正弦": "正弦の見出しには sin とあります。(3) の式で角 A の前にある記号を見ましょう。",
-        "余弦": "余弦は (2) の列です。ここでは (3) の式の記号に合う列に移りましょう。"
+        "57^\\circ": "57° の行のcosは 0.5446 です。比較で選んだ値の行を見直しましょう。",
+        "23^\\circ": "23° は (1) の結果です。いま選んだcosの値と同じ行の角度を見ましょう。"
       }
     },
     "trig-acute-table-3-part-3-lower": {
@@ -5098,7 +4844,7 @@
       "acceptedAnswers": [],
       "wrongReasons": {
         "0.1405": "0.1405 は 0.1400 より少し大きい数です。いまは小さい側の値を探しましょう。",
-        "0.1392": "0.1392 は 0.14 に近いですが、正弦の列の値です。正接の見出しの下で小さい側の値を探しましょう。"
+        "0.1392": "0.1392 は 0.14 に近いですが、sinの列の値です。tanの見出しの下で小さい側の値を探しましょう。"
       }
     },
     "trig-acute-table-3-part-3-upper": {
@@ -5107,7 +4853,7 @@
       "acceptedAnswers": [],
       "wrongReasons": {
         "0.1228": "その値は 0.14 より小さい側です。0.1400 を超える表の値を確かめましょう。",
-        "0.4040": "0.14 より大きい値です。正接の列で 0.14 を超え、さらに近い値がないか探しましょう。"
+        "0.4040": "0.14 より大きい値です。tanの列で 0.14 を超え、さらに近い値がないか探しましょう。"
       }
     },
     "trig-acute-table-3-part-3-lower-gap": {
@@ -5142,44 +4888,8 @@
       "answer": "8^\\circ",
       "acceptedAnswers": [],
       "wrongReasons": {
-        "7^\\circ": "7° の行の正接は 0.1228 です。選んだ値がある行を見直しましょう。",
-        "22^\\circ": "22° の行の正接は 0.4040 です。正接の列で選んだ値を探し、そこから左へたどりましょう。"
-      }
-    },
-    "trig-acute-cable-4-hypotenuse": {
-      "validator": "exact",
-      "answer": "AB",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "AC": "AC は直角の頂点 C を通る水平な辺です。斜辺は直角の向かいにあります。",
-        "BC": "BC は直角 C をつくる縦の辺です。直角の頂点を通らない辺を見ましょう。"
-      }
-    },
-    "trig-acute-cable-4-adjacent": {
-      "validator": "exact",
-      "answer": "底辺",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "対辺": "AC は角 A の頂点から出る辺です。角の向かいにある辺とは位置が違います。",
-        "斜辺": "AC は直角の頂点 C を通ります。斜辺と、角 A に接するもう一方の辺を区別しましょう。"
-      }
-    },
-    "trig-acute-cable-4-ratio": {
-      "validator": "exact",
-      "answer": "余弦",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "正弦": "正弦の分子は角 A の対辺 BC です。求めたい水平な辺 AC が分子になる比を探しましょう。",
-        "正接": "正接は二つの直角辺の比です。斜面の長さ AB を分母に使う比を選びましょう。"
-      }
-    },
-    "trig-acute-cable-4-length-expression": {
-      "validator": "exact",
-      "answer": "AB\\cos A",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "\\dfrac{AB}{\\cos A}": "元の式の右辺では AC を AB で割っています。分母の AB を消すため、両辺に AB をかけましょう。",
-        "AB\\sin A": "正弦から出る長さは、角 A の向かいにある BC です。水平距離を表す余弦の式に戻りましょう。"
+        "7^\\circ": "7° の行のtanは 0.1228 です。選んだ値がある行を見直しましょう。",
+        "22^\\circ": "22° の行のtanは 0.4040 です。tanの列で選んだ値を探し、そこから左へたどりましょう。"
       }
     },
     "trig-acute-cable-4-table-value": {
@@ -5614,15 +5324,6 @@
         "b^2": "b² で割ると左辺の底辺の項が 1 になります。右辺に書かれた項を見よう。"
       }
     },
-    "trig-relations-7-square-relation": {
-      "validator": "exact",
-      "answer": "\\sin^2 A+\\cos^2 A=1",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "\\sin A+\\cos A=1": "三平方の定理で二乗した量を比に直しました。どちらの三角比にも二乗が残ります。",
-        "\\sin^2 A-\\cos^2 A=1": "三平方の定理では二つの直角辺の二乗を足します。正弦と余弦の二乗も足します。"
-      }
-    },
     "trig-relations-7-cos-square-substitution": {
       "validator": "exact",
       "answer": "\\left(\\dfrac{2}{3}\\right)^2",
@@ -5783,33 +5484,6 @@
       "wrongReasons": {
         "180^\\circ-A": "A と B の和は、直角を引いたあとの 90° です。もとの式の右辺を見よう。",
         "\\dfrac{90^\\circ-A}{2}": "A を引くと、もう B だけが残ります。残りを二等分する必要はありません。"
-      }
-    },
-    "trig-complement-9-common-hypotenuse": {
-      "validator": "exact",
-      "answer": "AB",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "BC": "BC は直角の頂点 C に接しています。斜辺は直角の向かいにある辺です。",
-        "CA": "CA は直角をつくる二辺の一つです。角 C の向かいにある辺を探そう。"
-      }
-    },
-    "trig-complement-9-opposite-to-b": {
-      "validator": "exact",
-      "answer": "CA",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "BC": "BC は頂点 B に接する直角辺です。角 B の向かいにある辺を見よう。",
-        "AB": "AB は分母に入る斜辺です。分子には角 B の向かいの辺を使おう。"
-      }
-    },
-    "trig-complement-9-adjacent-to-b": {
-      "validator": "exact",
-      "answer": "BC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "CA": "CA は角 B の向かいにあります。角 B に接する直角辺を探そう。",
-        "AB": "AB は斜辺です。角 B に接する辺のうち、斜辺ではない方を見よう。"
       }
     },
     "trig-complement-9-part-1-complement": {
@@ -6080,33 +5754,6 @@
       "wrongReasons": {
         "c\\cos A": "(1) では、角 A の対辺 BC と斜辺 AB の比を使いました。",
         "\\dfrac{c}{\\sin A}": "(1) の式では、斜辺の長さ c をかけて BC を求めました。"
-      }
-    },
-    "trig-acute-end-3-target-rays": {
-      "validator": "exact",
-      "answer": "AB と AC",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "BA と BC": "その二辺は B で交わります。角の名前の真ん中にある点を見よう。",
-        "CA と CB": "その二辺がつくるのは C の直角です。点 A から出る二辺を選ぼう。"
-      }
-    },
-    "trig-acute-end-3-ratio-type": {
-      "validator": "exact",
-      "answer": "正弦",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "正接": "正接に斜辺は入りません。今は塔に沿う AB を使う比を探そう。",
-        "余弦": "BC は角 A の向かい側です。対辺と斜辺を使う比を選ぼう。"
-      }
-    },
-    "trig-acute-end-3-ratio-form": {
-      "validator": "exact",
-      "answer": "\\dfrac{BC}{AB}",
-      "acceptedAnswers": [],
-      "wrongReasons": {
-        "\\dfrac{AB}{BC}": "AB は斜辺です。正弦では斜辺が分母に入ります。",
-        "\\dfrac{BC}{AC}": "AC は地面に沿う直角辺です。直角の向かいにある辺を分母に置こう。"
       }
     },
     "trig-acute-end-3-ratio-value": {
@@ -6872,6 +6519,582 @@
       "wrongReasons": {
         "\\frac{250}{3\\cdot25\\sqrt{15}}": "まず 250 を 3 倍します。",
         "\\frac{25\\sqrt{15}}{3\\cdot250}": "求める h の分子は 3×250 です。"
+      }
+    },
+    "c5-21-1-cosine-fraction": {
+      "validator": "exact",
+      "answer": "\\frac{b^2+c^2-a^2}{2bc}",
+      "wrongReasons": {
+        "\\frac{b^2+c^2-a^2}{bc}": "cos A にかかっている係数は bc の 2 倍です。",
+        "\\frac{a^2-b^2-c^2}{2bc}": "割る前の式の右辺を、そのまま分子に置きます。"
+      }
+    },
+    "c3-18-1-diameter-rhs": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt5}{\\sin30^\\circ}",
+      "wrongReasons": {
+        "\\sqrt5\\sin30^\\circ": "正弦定理では、辺の長さを対応する角の sin で割ります。",
+        "\\frac{\\sin30^\\circ}{\\sqrt5}": "辺の長さを分子に置きます。"
+      }
+    },
+    "trig-sine-rule-intro-ratio": {
+      "validator": "exact",
+      "answer": "$\\frac{a}{2R}$",
+      "wrongReasons": {
+        "$\\frac{R}{a}$": "斜辺は半径ではなく直径 BD です。角 D の向かいの辺を分子に置こう。",
+        "$\\frac{2R}{a}$": "角 D の sin は対辺を斜辺で割った比です。斜辺 BD を分母に置こう。"
+      }
+    },
+    "trig-q19-1-numeric-ratio": {
+      "validator": "exact",
+      "answer": "\\frac{c}{\\sin60^\\circ}",
+      "wrongReasons": {
+        "\\frac{c}{\\sin45^\\circ}": "辺 c に対応するのは角 C です。",
+        "\\frac{\\sin60^\\circ}{c}": "辺の長さを分子に置きます。"
+      }
+    },
+    "trig-q19-1-isolate-c": {
+      "validator": "exact",
+      "answer": "\\frac{\\sin60^\\circ}{\\sin45^\\circ}",
+      "wrongReasons": {
+        "\\frac{\\sin45^\\circ}{\\sin60^\\circ}": "かける sin 60° を分子に置きます。",
+        "\\frac{1}{\\sin45^\\circ\\sin60^\\circ}": "sin 60° は割るのではなく、かける数です。"
+      }
+    },
+    "trig-q19-1-special-ratio": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt3/2}{\\sqrt2/2}",
+      "wrongReasons": {
+        "\\frac{\\sqrt2/2}{\\sqrt3/2}": "分子は sin 60°、分母は sin 45° です。",
+        "\\frac{1/2}{\\sqrt2/2}": "分子には sin 30° ではなく sin 60° の値を使います。"
+      }
+    },
+    "trig-q19-2-numeric-ratio": {
+      "validator": "exact",
+      "answer": "\\frac4{\\sin B}",
+      "wrongReasons": {
+        "\\frac{\\sin B}{4}": "正弦定理の比は辺の長さを分子に置きます。",
+        "\\frac4{\\sin135^\\circ}": "辺 b と向かい合うのは角 B です。"
+      }
+    },
+    "trig-q19-2-isolate-sine": {
+      "validator": "exact",
+      "answer": "\\frac{4\\sin135^\\circ}{4\\sqrt2}",
+      "wrongReasons": {
+        "\\frac{4\\sqrt2}{4\\sin135^\\circ}": "sin B と 4√2 を同じ側に集めてから、両辺を 4√2 で割ります。",
+        "\\frac{4}{4\\sqrt2\\sin135^\\circ}": "両辺に sin 135° をかけるので、sin 135° は分子に入ります。"
+      }
+    },
+    "trig-q19-2-supplement-sine": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt2}{2}",
+      "wrongReasons": {
+        "-\\frac{\\sqrt2}{2}": "補角どうしの sin の値は等しく、どちらも正です。",
+        "\\frac12": "135° の補角は 45° です。sin 45° の値を使います。"
+      }
+    },
+    "trig-acute-table-2-part-1-column-symbol": {
+      "validator": "exact",
+      "answer": "sin",
+      "wrongReasons": {
+        "cos": "式にある記号と表の列見出しを見比べよう。",
+        "tan": "式にある記号と表の列見出しを見比べよう。"
+      }
+    },
+    "trig-acute-table-2-part-2-column-symbol": {
+      "validator": "exact",
+      "answer": "cos",
+      "wrongReasons": {
+        "sin": "式にある記号と表の列見出しを見比べよう。",
+        "tan": "式にある記号と表の列見出しを見比べよう。"
+      }
+    },
+    "trig-acute-table-2-part-2-row-angle": {
+      "validator": "exact",
+      "answer": "20^\\circ",
+      "wrongReasons": {
+        "50^\\circ": "問題の式に書かれている角度と、表の左端を見比べよう。",
+        "63^\\circ": "問題の式に書かれている角度と、表の左端を見比べよう。"
+      }
+    },
+    "trig-acute-table-2-part-3-column-symbol": {
+      "validator": "exact",
+      "answer": "tan",
+      "wrongReasons": {
+        "sin": "式にある記号と表の列見出しを見比べよう。",
+        "cos": "式にある記号と表の列見出しを見比べよう。"
+      }
+    },
+    "trig-acute-table-2-part-3-row-angle": {
+      "validator": "exact",
+      "answer": "50^\\circ",
+      "wrongReasons": {
+        "20^\\circ": "問題の式に書かれている角度と、表の左端を見比べよう。",
+        "63^\\circ": "問題の式に書かれている角度と、表の左端を見比べよう。"
+      }
+    },
+    "trig-acute-table-3-part-1-column-symbol": {
+      "validator": "exact",
+      "answer": "sin",
+      "wrongReasons": {
+        "cos": "式にある記号と表の列見出しを見比べよう。",
+        "tan": "式にある記号と表の列見出しを見比べよう。"
+      }
+    },
+    "trig-acute-table-3-part-2-column-symbol": {
+      "validator": "exact",
+      "answer": "cos",
+      "wrongReasons": {
+        "sin": "式にある記号と表の列見出しを見比べよう。",
+        "tan": "式にある記号と表の列見出しを見比べよう。"
+      }
+    },
+    "trig-acute-table-3-part-3-column-symbol": {
+      "validator": "exact",
+      "answer": "tan",
+      "wrongReasons": {
+        "sin": "式にある記号と表の列見出しを見比べよう。",
+        "cos": "式にある記号と表の列見出しを見比べよう。"
+      }
+    },
+    "trig-acute-cable-4-formula-ratio": {
+      "validator": "exact",
+      "answer": "\\cos A",
+      "wrongReasons": {
+        "\\sin A": "sin A の分子は対辺 BC です。この式の分子は AC です。",
+        "\\tan A": "tan A は二つの直角辺の比です。この式の分母は斜辺 AB です。"
+      }
+    },
+    "trig-acute-cable-4-known-length": {
+      "validator": "exact",
+      "answer": "100",
+      "wrongReasons": {
+        "10": "10 は角度です。斜面を進んだ距離を入れよう。",
+        "98": "98 は求めたい水平距離の概算です。問題にある AB の長さを使おう。"
+      }
+    },
+    "trig-acute-cable-4-known-angle": {
+      "validator": "exact",
+      "answer": "10^\\circ",
+      "wrongReasons": {
+        "80^\\circ": "80° は角 A の余角です。斜面と水平面がつくる角を入れよう。",
+        "90^\\circ": "90° は角 C です。問題にある角 A の大きさを使おう。"
+      }
+    },
+    "trig-acute-cable-4-sine-definition": {
+      "validator": "exact",
+      "answer": "\\dfrac{a}{c}",
+      "wrongReasons": {
+        "\\dfrac{a}{b}": "sin の分母は斜辺 c です。",
+        "\\dfrac{c}{a}": "角 A の向かいの辺 a を分子に置こう。"
+      }
+    },
+    "trig-acute-cable-4-tangent-definition": {
+      "validator": "exact",
+      "answer": "\\dfrac{a}{b}",
+      "wrongReasons": {
+        "\\dfrac{a}{c}": "tan の分母は角 A の底辺 b です。",
+        "\\dfrac{b}{a}": "角 A の向かいの辺 a を分子に置こう。"
+      }
+    },
+    "gm-r07-q5-formula-ratio": {
+      "validator": "exact",
+      "answer": "\\tan76^\\circ",
+      "wrongReasons": {
+        "\\sin76^\\circ": "sin では斜辺を分母に置きます。BC は角 B に接する直角辺です。",
+        "\\cos76^\\circ": "cos の分子は角 B に接する直角辺です。この式の分子は対辺 CA です。"
+      }
+    },
+    "gm-r07-q5-ground-definition": {
+      "validator": "exact",
+      "answer": "\\dfrac{BC}{CA}",
+      "wrongReasons": {
+        "\\dfrac{CA}{BC}": "角 A の対辺 BC を分子に置こう。",
+        "\\dfrac{BC}{AB}": "角 A の tan の分母は斜辺 AB ではなく底辺 CA です。"
+      }
+    },
+    "gm-r07-q5-ground-length": {
+      "validator": "exact",
+      "answer": "15",
+      "wrongReasons": {
+        "14": "14 は俯角の大きさです。校舎の高さ BC を入れよう。",
+        "60.2": "60.2 は求める水平距離の概算です。与えられた高さを入れよう。"
+      }
+    },
+    "gm-r07-q5-ground-tangent": {
+      "validator": "exact",
+      "answer": "0.2493",
+      "wrongReasons": {
+        "0.2419": "0.2419 は 14° の sin です。tan の列を見よう。",
+        "0.9703": "0.9703 は 14° の cos です。tan の列を見よう。"
+      }
+    },
+    "gm-r07-q6-formula-ratio": {
+      "validator": "exact",
+      "answer": "\\tan A",
+      "wrongReasons": {
+        "\\sin A": "sin の分母は斜辺 AB です。この式の分母は水平な AC です。",
+        "\\cos A": "cos は底辺と斜辺を比べます。この式の分子は対辺 BC です。"
+      }
+    },
+    "gm-r07-q6-table-lower": {
+      "validator": "exact",
+      "answer": "0.1944",
+      "wrongReasons": {
+        "0.2126": "0.2000 より小さい値のうち、差が一番小さいものを探そう。",
+        "0.1763": "0.2000 より小さい値のうち、差が一番小さいものを探そう。"
+      }
+    },
+    "gm-r07-q6-table-upper": {
+      "validator": "exact",
+      "answer": "0.2126",
+      "wrongReasons": {
+        "0.1944": "0.2000 より大きい値のうち、差が一番小さいものを探そう。",
+        "0.2309": "0.2000 より大きい値のうち、差が一番小さいものを探そう。"
+      }
+    },
+    "gm-r07-q6-table-lower-angle": {
+      "validator": "exact",
+      "answer": "11^\\circ",
+      "wrongReasons": {
+        "10^\\circ": "0.1944 の行を左端までたどろう。",
+        "12^\\circ": "0.1944 の行を左端までたどろう。"
+      }
+    },
+    "gm-r07-q6-table-upper-angle": {
+      "validator": "exact",
+      "answer": "12^\\circ",
+      "wrongReasons": {
+        "11^\\circ": "0.2126 の行を左端までたどろう。",
+        "13^\\circ": "0.2126 の行を左端までたどろう。"
+      }
+    },
+    "gm-r07-q6-gap-lower-value": {
+      "validator": "exact",
+      "answer": "0.1944",
+      "wrongReasons": {
+        "0.2126": "11° の行と tan の列の交点を見よう。",
+        "0.1763": "11° の行と tan の列の交点を見よう。"
+      }
+    },
+    "gm-r07-q6-gap-lower-result": {
+      "validator": "exact",
+      "answer": "0.0056",
+      "wrongReasons": {
+        "0.0126": "小数点の位置をそろえ、0.2000 から 0.1944 を引こう。",
+        "0.0156": "小数点の位置をそろえ、0.2000 から 0.1944 を引こう。"
+      }
+    },
+    "gm-r07-q6-gap-upper-value": {
+      "validator": "exact",
+      "answer": "0.2126",
+      "wrongReasons": {
+        "0.1944": "12° の行と tan の列の交点を見よう。",
+        "0.2309": "12° の行と tan の列の交点を見よう。"
+      }
+    },
+    "gm-r07-q6-gap-upper-result": {
+      "validator": "exact",
+      "answer": "0.0126",
+      "wrongReasons": {
+        "0.0056": "小数点の位置をそろえ、0.2126 から 0.2000 を引こう。",
+        "0.0216": "小数点の位置をそろえ、0.2126 から 0.2000 を引こう。"
+      }
+    },
+    "trig-acute-end-3-formula-ratio": {
+      "validator": "exact",
+      "answer": "\\sin\\angle BAC",
+      "wrongReasons": {
+        "\\cos\\angle BAC": "cos の分子は角 A に接する直角辺です。この式の分子は対辺 BC です。",
+        "\\tan\\angle BAC": "tan では斜辺 AB ではなく底辺 AC を分母に置きます。"
+      }
+    },
+    "trig-relations-7-square-a-ratio": {
+      "validator": "exact",
+      "answer": "\\dfrac{a}{c}",
+      "wrongReasons": {
+        "\\dfrac{a}{b}": "どの辺を分母に置くか、元の三角比の定義を確かめよう。",
+        "\\dfrac{c}{a}": "分子と分母を逆にせず、元の比をそのまま使おう。"
+      }
+    },
+    "trig-relations-7-square-b-ratio": {
+      "validator": "exact",
+      "answer": "\\dfrac{b}{c}",
+      "wrongReasons": {
+        "\\dfrac{b}{a}": "どの辺を分母に置くか、元の三角比の定義を確かめよう。",
+        "\\dfrac{c}{b}": "分子と分母を逆にせず、元の比をそのまま使おう。"
+      }
+    },
+    "trig-relations-7-square-sine": {
+      "validator": "exact",
+      "answer": "\\sin^2 A",
+      "wrongReasons": {
+        "\\sin A": "比全体を二乗しているので、sin A も二乗しよう。",
+        "\\cos^2 A": "a は角 A の対辺です。a/c が表す三角比を使おう。"
+      }
+    },
+    "trig-relations-7-square-cosine": {
+      "validator": "exact",
+      "answer": "\\cos^2 A",
+      "wrongReasons": {
+        "\\cos A": "比全体を二乗しているので、cos A も二乗しよう。",
+        "\\sin^2 A": "b は角 A に接する直角辺です。b/c が表す三角比を使おう。"
+      }
+    },
+    "trig-relations-7-quotient-numerator": {
+      "validator": "exact",
+      "answer": "\\dfrac{a}{c}",
+      "wrongReasons": {
+        "\\dfrac{a}{b}": "どの辺を分母に置くか、元の三角比の定義を確かめよう。",
+        "\\dfrac{c}{a}": "分子と分母を逆にせず、元の比をそのまま使おう。"
+      }
+    },
+    "trig-relations-7-quotient-denominator": {
+      "validator": "exact",
+      "answer": "\\dfrac{b}{c}",
+      "wrongReasons": {
+        "\\dfrac{b}{a}": "どの辺を分母に置くか、元の三角比の定義を確かめよう。",
+        "\\dfrac{c}{b}": "分子と分母を逆にせず、元の比をそのまま使おう。"
+      }
+    },
+    "trig-relations-7-quotient-simplified": {
+      "validator": "exact",
+      "answer": "\\dfrac{a}{b}",
+      "wrongReasons": {
+        "\\dfrac{a}{c}": "どの辺を分母に置くか、元の三角比の定義を確かめよう。",
+        "\\dfrac{b}{a}": "分子と分母を逆にせず、元の比をそのまま使おう。"
+      }
+    },
+    "trig-relations-7-quotient-function": {
+      "validator": "exact",
+      "answer": "\\tan A",
+      "wrongReasons": {
+        "\\sin A": "sin の分母は斜辺 c です。a/b の分母は b です。",
+        "\\cos A": "cos は隣辺 b と斜辺 c を比べます。a/b は二つの直角辺の比です。"
+      }
+    },
+    "trig-relations-7-plus-one-quotient": {
+      "validator": "exact",
+      "answer": "\\tan^2 A",
+      "wrongReasons": {
+        "\\tan A": "分子と分母が二乗なので、商も二乗になっています。",
+        "\\sin^2 A": "cos² A で割る部分も式に含めよう。"
+      }
+    },
+    "trig-relations-7-plus-one-same-ratio": {
+      "validator": "exact",
+      "answer": "1",
+      "wrongReasons": {
+        "0": "同じ正の数どうしを割ると 1 になります。",
+        "\\cos^2 A": "分子と分母が同じなので約分できます。"
+      }
+    },
+    "trig-relations-7-plus-one-cosine-sub": {
+      "validator": "exact",
+      "answer": "\\dfrac23",
+      "wrongReasons": {
+        "\\dfrac32": "これは与えられた cos A の逆数です。まず元の値を代入しよう。",
+        "\\dfrac49": "これは cos A を二乗した値です。かっこの中に入れるのは二乗する前の値です。"
+      }
+    },
+    "trig-relations-7-plus-one-tan-square": {
+      "validator": "exact",
+      "answer": "\\dfrac54",
+      "wrongReasons": {
+        "\\dfrac94": "9/4 は逆数の項です。そこから 1 を引こう。",
+        "\\dfrac49": "4/9 は cos² A です。逆数を取ってから 1 を引こう。"
+      }
+    },
+    "trig-relations-7-plus-one-tan-value": {
+      "validator": "exact",
+      "answer": "\\dfrac{\\sqrt5}{2}",
+      "wrongReasons": {
+        "-\\dfrac{\\sqrt5}{2}": "鋭角の tan は正です。正の平方根を選ぼう。",
+        "\\dfrac54": "これは tan² A の値です。平方根を取ろう。"
+      }
+    },
+    "trig-relations-7-plus-one-tan-factor": {
+      "validator": "exact",
+      "answer": "\\dfrac{\\sqrt5}{2}",
+      "wrongReasons": {
+        "\\dfrac54": "5/4 は tan² A です。求めた tan A を使おう。",
+        "\\dfrac23": "2/3 は cos A です。ここには求めた tan A を入れよう。"
+      }
+    },
+    "trig-relations-7-plus-one-cos-factor": {
+      "validator": "exact",
+      "answer": "\\dfrac23",
+      "wrongReasons": {
+        "\\dfrac{\\sqrt5}{2}": "これは tan A です。問題で与えられた cos A を使おう。",
+        "\\dfrac32": "これは cos A の逆数です。元の値を使おう。"
+      }
+    },
+    "trig-relations-7-plus-one-sine-product": {
+      "validator": "exact",
+      "answer": "\\dfrac{\\sqrt5}{3}",
+      "wrongReasons": {
+        "\\dfrac{\\sqrt5}{6}": "分母だけでなく分子どうしもかけよう。",
+        "\\dfrac{\\sqrt5}{2}": "これは tan A です。cos A をかけよう。"
+      }
+    },
+    "trig-complement-9-right-angle-c": {
+      "validator": "exact",
+      "answer": "90^\\circ",
+      "wrongReasons": {
+        "180^\\circ": "180° は三角形の三つの内角を合わせた大きさです。",
+        "45^\\circ": "点 C の四角い印は直角を表しています。"
+      }
+    },
+    "trig-complement-9-sine-b-side-ratio": {
+      "validator": "exact",
+      "answer": "\\dfrac{CA}{AB}",
+      "wrongReasons": {
+        "\\dfrac{BC}{AB}": "BC は角 B に接する直角辺です。角 B の向かいにある CA を分子に置こう。",
+        "\\dfrac{AB}{CA}": "sin は対辺を斜辺で割った比です。斜辺 AB を分母に置こう。"
+      }
+    },
+    "trig-complement-9-same-as-cosine-a": {
+      "validator": "exact",
+      "answer": "\\cos A",
+      "wrongReasons": {
+        "\\sin A": "b は角 A に接する直角辺です。sin では角 A の向かいの辺を分子に置きます。",
+        "\\tan A": "tan の分母は斜辺 c ではなく、角 A に接する直角辺です。"
+      }
+    },
+    "trig-complement-9-cosine-b-side-ratio": {
+      "validator": "exact",
+      "answer": "\\dfrac{BC}{AB}",
+      "wrongReasons": {
+        "\\dfrac{CA}{AB}": "CA は角 B に対する対辺です。角 B に接する直角辺 BC を使おう。",
+        "\\dfrac{AB}{BC}": "cos では、B に接する直角辺を分子、斜辺を分母に置こう。"
+      }
+    },
+    "trig-complement-9-same-as-sine-a": {
+      "validator": "exact",
+      "answer": "\\sin A",
+      "wrongReasons": {
+        "\\cos A": "a は角 A の対辺です。cos の分子は A に接する直角辺です。",
+        "\\tan A": "tan の分母は斜辺 c ではなく、角 A に接する直角辺です。"
+      }
+    },
+    "gm-r07-q10-answer-triple-135": {
+      "validator": "exact",
+      "answer": "\\left(\\frac{1}{\\sqrt{2}},-\\frac{1}{\\sqrt{2}},-1\\right)",
+      "wrongReasons": {
+        "\\left(\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}},1\\right)": "点 P は原点の左にあります。横の座標の符号を確認しましょう。",
+        "\\left(-\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}},-1\\right)": "正弦には縦、余弦には横の座標を使います。順番を見直しましょう。"
+      }
+    },
+    "gm-r07-q10-answer-triple-150": {
+      "validator": "exact",
+      "answer": "\\left(\\frac12,-\\frac{\\sqrt{3}}2,-\\frac{1}{\\sqrt{3}}\\right)",
+      "wrongReasons": {
+        "\\left(\\frac12,\\frac{\\sqrt{3}}2,\\frac{1}{\\sqrt{3}}\\right)": "横の座標が負なので、余弦と正接の符号を確認しましょう。",
+        "\\left(\\frac{\\sqrt{3}}2,-\\frac12,-\\sqrt{3}\\right)": "正弦には縦、余弦には横の座標を使います。正接の分子は縦の座標です。"
+      }
+    },
+    "gm-r07-q11-reflected-horizontal-coordinate": {
+      "validator": "exact",
+      "answer": "-x",
+      "wrongReasons": {
+        "x": "左右が入れ替わるので、原点から見た横の向きも変わります。",
+        "-y": "横の位置が反対になります。横の座標に使う文字を確かめましょう。"
+      }
+    },
+    "gm-r07-q11-reflected-general-angle": {
+      "validator": "exact",
+      "answer": "180^\\circ-\\theta",
+      "wrongReasons": {
+        "90^\\circ-\\theta": "正の $x$ 軸と負の $x$ 軸は一直線です。",
+        "180^\\circ+\\theta": "点は上半円にあります。求める角は $180^\\circ$ を超えません。"
+      }
+    },
+    "gm-r07-end1-cosine-supplement": {
+      "validator": "exact",
+      "answer": "180^\\circ-C",
+      "wrongReasons": {
+        "90^\\circ-C": "三つの内角の和を思い出しましょう。",
+        "180^\\circ+C": "三つの内角の和から $C$ を引きましょう。"
+      }
+    },
+    "gm-r07-end1-cosine-opposite": {
+      "validator": "exact",
+      "answer": "-\\cos C",
+      "wrongReasons": {
+        "\\cos C": "補角を表す点では横の座標の符号が反対になります。",
+        "\\sin C": "ここで使うのは、和が $180^\\circ$ になる補角の関係です。"
+      }
+    },
+    "gm-r07-q12-unit-circle-equation": {
+      "validator": "exact",
+      "answer": "1",
+      "wrongReasons": {
+        "0": "原点からの距離は 0 ではなく半径です。",
+        "2": "単位円の半径は 1 です。半径の二乗を求めましょう。"
+      }
+    },
+    "gm-r07-q12-cosine-right-value": {
+      "validator": "exact",
+      "answer": "\\dfrac{\\sqrt7}{4}",
+      "wrongReasons": {
+        "-\\dfrac{\\sqrt7}{4}": "右側の点の横の座標は正です。",
+        "\\dfrac7{16}": "その値は余弦の二乗です。平方根を取りましょう。"
+      }
+    },
+    "gm-r07-q12-cosine-left-value": {
+      "validator": "exact",
+      "answer": "-\\dfrac{\\sqrt7}{4}",
+      "wrongReasons": {
+        "\\dfrac{\\sqrt7}{4}": "左側の点の横の座標は負です。",
+        "-\\dfrac7{16}": "絶対値は余弦の二乗ではなく、その平方根です。"
+      }
+    },
+    "gm-r07-q13-select-identity-left-side": {
+      "validator": "exact",
+      "answer": "1+\\tan^2\\theta",
+      "wrongReasons": {
+        "1-\\tan^2\\theta": "三角比の二乗の和から作る式です。左辺の符号に注意しましょう。",
+        "1+\\sin^2\\theta": "この場面で分かっている正接を使います。"
+      }
+    },
+    "gm-r07-end2-sine-square-right-side": {
+      "validator": "exact",
+      "answer": "1-\\cos^2\\theta",
+      "wrongReasons": {
+        "1+\\cos^2\\theta": "二つの二乗の和が 1 になる式から、余弦の二乗を移項しましょう。",
+        "(1-\\cos\\theta)^2": "移項で、二乗が掛かる範囲は変わりません。"
+      }
+    },
+    "gm-r07-end4-cosine-comparison": {
+      "validator": "exact",
+      "answer": "\\le",
+      "wrongReasons": {
+        "\\ge": "余弦は正弦の相反数なので、大小関係の向きに注意しましょう。",
+        "=": "正弦が正になる場合もあります。余弦が 0 になる場合だけに絞れません。"
+      }
+    },
+    "gm-r07-end4-cosine-bound": {
+      "validator": "exact",
+      "answer": "0",
+      "wrongReasons": {
+        "1": "正か負かの境目を表す数を選びましょう。",
+        "-1": "上半円で正弦の符号を判断するときの境目を思い出しましょう。"
+      }
+    },
+    "gm-r07-end4-identity-value": {
+      "validator": "exact",
+      "answer": "1",
+      "wrongReasons": {
+        "0": "上半円の半径 1 を二乗した値です。",
+        "2": "二乗して足すのは座標です。その和は半径の二乗になります。"
+      }
+    },
+    "gm-r07-end4-substituted-sine-square": {
+      "validator": "exact",
+      "answer": "(-\\cos\\theta)^2",
+      "wrongReasons": {
+        "-\\cos^2\\theta": "$-\\cos\\theta$ 全体が二乗されます。かっこの付け方を確かめましょう。",
+        "-\\cos\\theta": "置き換えたあとも、元の正弦に掛かっていた二乗を残しましょう。"
       }
     }
   }
