@@ -88,6 +88,12 @@ export const PracticeQuestionSchema = z.object({
   completionContent: z.array(PracticeContentBlockSchema).min(1).optional(),
   assets: z.array(AssetSchema.extend({ caption: z.string().optional() })).optional(),
   referenceTable: z.array(IdSchema).length(2).optional(),
+  guidedParts: z.array(z.object({
+    id: IdSchema,
+    title: z.string().min(1),
+    firstStepId: IdSchema,
+    uses: IdSchema.optional(),
+  })).min(2).optional(),
   interaction: z.object({
     reveal: z.literal('sequential'),
     options: z.literal('inline-expand'),

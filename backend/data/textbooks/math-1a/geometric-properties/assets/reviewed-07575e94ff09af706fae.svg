@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 28 286 287" width="286" height="287" role="img" aria-labelledby="title description">
+  <title id="title">弧 AB を強調した原題の図</title>
+  <desc id="description">円周上の左の点 A と下の点 B を両端とする弧を強調。上の点 C に角 α、左端の点 A に55度、右端の点 E に33度が示されている。</desc>
+  <circle cx="184" cy="163" r="121" fill="none" stroke="#40566d" stroke-width="2"/>
+  <path d="M 67.1230 194.3171 L 173.4542 42.4604 L 165.0714 282.5103 L 300.8770 194.3171 Z" fill="none" stroke="#40566d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 67.1230 194.3171 A 121 121 0 0 0 165.0714 282.5103" fill="none" stroke="#087e76" stroke-width="5" stroke-linecap="round"/>
+  <g fill="none" stroke="#3f546a" stroke-width="2">
+    <path d="M 80.8888 174.6575 A 24 24 0 0 1 91.1230 194.3171"/>
+    <path d="M 159.6883 62.1201 A 24 24 0 0 0 172.6166 66.4458"/>
+    <path d="M 276.8770 194.3171 A 24 24 0 0 0 280.7489 207.3884"/>
+  </g>
+  <g fill="#284763">
+    <circle cx="67.1230" cy="194.3171" r="2.5"/>
+    <circle cx="165.0714" cy="282.5103" r="2.5"/>
+    <circle cx="173.4542" cy="42.4604" r="2.5"/>
+    <circle cx="168.1512" cy="194.3171" r="2.5"/>
+    <circle cx="300.8770" cy="194.3171" r="2.5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="550" fill="#233b54" text-anchor="middle">
+    <text x="54" y="203">A</text>
+    <text x="165" y="305">B</text>
+    <text x="186" y="42">C</text>
+    <text x="179" y="214">D</text>
+    <text x="314" y="201">E</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="550" fill="#233b54" text-anchor="middle">
+    <text x="111" y="185">55°</text>
+    <text x="153" y="91">α</text>
+    <text x="240" y="216">33°</text>
+  </g>
+</svg>
