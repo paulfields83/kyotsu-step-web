@@ -265,22 +265,6 @@
         "鈍角三角形": "最大角の余弦の分子は41−36>0である。"
       }
     },
-    "math-trig-c18-r2-cases": {
-      "validator": "exact",
-      "answer": "二つの因子それぞれが0になる場合",
-      "wrongReasons": {
-        "後ろの因子が0になる場合だけ": "前の因子が0、すなわちa=bでも元の積は0になる。",
-        "両方の因子が同時に0の場合だけ": "積が0になるには少なくとも一方が0ならよい。"
-      }
-    },
-    "math-trig-c18-r2-sides": {
-      "validator": "exact",
-      "answer": "$a^2+b^2=c^2$",
-      "wrongReasons": {
-        "$a+b=c$": "元の正弦が二乗されているので辺も二乗になる。",
-        "$a^2-b^2=c^2$": "左辺の加法は置換後も加法のままである。"
-      }
-    },
     "math-trig-c13-r2-height": {
       "validator": "exact",
       "answer": "$h=c\\sin A$",
@@ -7095,6 +7079,30 @@
       "wrongReasons": {
         "-\\cos^2\\theta": "$-\\cos\\theta$ 全体が二乗されます。かっこの付け方を確かめましょう。",
         "-\\cos\\theta": "置き換えたあとも、元の正弦に掛かっていた二乗を残しましょう。"
+      }
+    },
+    "c7-24-2-b-square-substitution": {
+      "validator": "exact",
+      "answer": "(\\sqrt3-1)^2",
+      "wrongReasons": {
+        "\\sqrt3-1": "辺 b の長さ全体を二乗しましょう。",
+        "\\left(\\sqrt3\\right)^2-1^2": "差の二乗では、差全体を括弧に入れてから二乗しましょう。"
+      }
+    },
+    "c7-24-2-c-square-substitution": {
+      "validator": "exact",
+      "answer": "6+(4-2\\sqrt3)-(6-2\\sqrt3)",
+      "wrongReasons": {
+        "6+(4-2\\sqrt3)+(6-2\\sqrt3)": "余弦の項は最後に引きます。",
+        "6+(4-2\\sqrt3)-6-2\\sqrt3": "最後は積の結果全体を引くので、括弧でくくりましょう。"
+      }
+    },
+    "c9-end-3-cosine-a-substitution": {
+      "validator": "exact",
+      "answer": "\\frac{-2(\\sqrt3-1)}{2\\sqrt2(\\sqrt3-1)}",
+      "wrongReasons": {
+        "\\frac{-2(\\sqrt3-1)}{\\sqrt2(\\sqrt3-1)}": "余弦定理の分母は、角 A をはさむ二辺の積の 2 倍です。",
+        "\\frac{2(\\sqrt3-1)}{2\\sqrt2(\\sqrt3-1)}": "角 A の余弦の分子には、先ほど求めた負の符号も入ります。"
       }
     }
   }

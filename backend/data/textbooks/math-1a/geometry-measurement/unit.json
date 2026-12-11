@@ -32052,12 +32052,24 @@
           "parts": [
             {
               "type": "text",
-              "text": "解の公式に代入し、二つの候補を選びましょう。"
+              "text": "解の公式を使って、この二次方程式を解こう。"
             }
           ],
           "hideAfter": [
             "c7-24-1-t15"
-          ]
+          ],
+          "derivationId": "c7-24-1-t15-blank"
+        },
+        {
+          "id": "c7-24-1-quadratic-formula-substitution",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "c=\\frac{\\sqrt6\\pm\\sqrt{(-\\sqrt6)^2-4\\cdot1\\cdot(-3)}}{2\\cdot1}"
+            }
+          ],
+          "derivationId": "c7-24-1-t15-blank"
         },
         {
           "id": "c7-24-1-t15-blank",
@@ -32287,26 +32299,16 @@
           ]
         },
         {
-          "id": "c7-24-2-t04-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "b の平方を展開しましょう。二つの項の積も必要です。"
-            }
-          ]
-        },
-        {
           "id": "c7-24-2-t04-blank",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "b^2=(\\sqrt3-1)^2="
-            },
-            {
-              "type": "choice",
-              "itemId": "c7-24-2-t04"
+              "latex": "b^2=\\square=\\square",
+              "holeIds": [
+                "c7-24-2-b-square-substitution",
+                "c7-24-2-t04"
+              ]
             }
           ]
         },
@@ -32338,6 +32340,20 @@
           ]
         },
         {
+          "id": "c7-24-2-t06-calculation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "c^2=\\square",
+              "holeIds": [
+                "c7-24-2-c-square-substitution"
+              ]
+            }
+          ],
+          "derivationId": "c7-24-2-c-square-chain"
+        },
+        {
           "id": "c7-24-2-t06-prompt",
           "type": "paragraph",
           "parts": [
@@ -32354,17 +32370,8 @@
               "type": "text",
               "text": "に注意して整理しましょう。"
             }
-          ]
-        },
-        {
-          "id": "c7-24-2-t06-calculation",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\begin{aligned}c^2&=6+(4-2\\sqrt3)\\\\&\\quad{}-(6-2\\sqrt3)\\end{aligned}"
-            }
-          ]
+          ],
+          "derivationId": "c7-24-2-c-square-chain"
         },
         {
           "id": "c7-24-2-t06-blank",
@@ -32372,13 +32379,13 @@
           "parts": [
             {
               "type": "math",
-              "latex": "c^2="
-            },
-            {
-              "type": "choice",
-              "itemId": "c7-24-2-t06"
+              "latex": "=\\square",
+              "holeIds": [
+                "c7-24-2-t06"
+              ]
             }
-          ]
+          ],
+          "derivationId": "c7-24-2-c-square-chain"
         },
         {
           "id": "c7-24-2-t07-prompt",
@@ -32668,315 +32675,6 @@
           "figureId": "c7-24-2-triangle"
         },
         {
-          "id": "trig-c18-topic",
-          "type": "topic",
-          "text": "3.18 三角形の形状を条件式から読む"
-        },
-        {
-          "id": "trig-c18-source",
-          "type": "note",
-          "text": "深進数学Ⅰ 教科書ガイド 新規著述の導入・原ガイド参照 155,156頁（p.155 / PDF 157）"
-        },
-        {
-          "id": "trig-c18-r2-p1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角と辺を含む条件から、三角形の形を調べます。正弦・余弦を、対応する辺で表しましょう。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-p2",
-          "type": "marker",
-          "kind": "example",
-          "text": "割る前に零になる場合を残す"
-        },
-        {
-          "id": "trig-c18-r2-p3",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "条件 "
-            },
-            {
-              "type": "math",
-              "latex": "a\\cos A=b\\cos B"
-            },
-            {
-              "type": "text",
-              "text": " に余弦定理を代入します。両辺に正の "
-            },
-            {
-              "type": "math",
-              "latex": "2abc"
-            },
-            {
-              "type": "text",
-              "text": " を掛けます。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-clear-denominators",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\begin{aligned}a^2(b^2+c^2-a^2)\\\\&=b^2(c^2+a^2-b^2)\\end{aligned}"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-cancel",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "両辺の "
-            },
-            {
-              "type": "math",
-              "latex": "a^2b^2"
-            },
-            {
-              "type": "text",
-              "text": " を消し、残りを左辺に集めます。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-collect",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "c^2(a^2-b^2)-(a^4-b^4)=0"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-p4",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "平方の差を使って、共通の因子をくくります。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-square-difference",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "a^4-b^4=(a^2-b^2)(a^2+b^2)"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-factored",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "(a^2-b^2)(c^2-a^2-b^2)=0"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-case-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "積が 0 になる場合を、どう分けますか。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-case-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "choice",
-              "itemId": "math-trig-c18-r2-cases"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-isosceles",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "二等辺三角形",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "　"
-            },
-            {
-              "type": "math",
-              "latex": "a^2-b^2=0"
-            },
-            {
-              "type": "text",
-              "text": " なら、辺の長さは正なので "
-            },
-            {
-              "type": "math",
-              "latex": "a=b"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-right",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "直角三角形",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "　"
-            },
-            {
-              "type": "math",
-              "latex": "c^2=a^2+b^2"
-            },
-            {
-              "type": "text",
-              "text": " なら、三平方の定理の逆から "
-            },
-            {
-              "type": "math",
-              "latex": "C=90^\\circ"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-division-warning",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "0 になる可能性がある式では、そのまま割れません。",
-              "emphasis": "strong"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-division-reason",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "a^2-b^2"
-            },
-            {
-              "type": "text",
-              "text": " で割ると、二等辺三角形の場合が抜け落ちます。二つの条件が両方成り立つ場合もあります。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-p5",
-          "type": "marker",
-          "kind": "check",
-          "text": "正弦の条件でも同じ流れを使う"
-        },
-        {
-          "id": "trig-c18-r2-p6",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "正弦定理を使い、条件式の三つの正弦を辺と外接円の半径で表します。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-sine-condition",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\sin^2 A+\\sin^2 B=\\sin^2 C"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-sine-substitution",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\frac{a^2}{4R^2}+\\frac{b^2}{4R^2}=\\frac{c^2}{4R^2}"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-sine-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "両辺に正の "
-            },
-            {
-              "type": "math",
-              "latex": "4R^2"
-            },
-            {
-              "type": "text",
-              "text": " を掛けると、どの等式が残りますか。"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-sine-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "choice",
-              "itemId": "math-trig-c18-r2-sides"
-            }
-          ]
-        },
-        {
-          "id": "trig-c18-r2-sine-result",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三平方の定理の逆から "
-            },
-            {
-              "type": "math",
-              "latex": "C=90^\\circ"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ]
-        },
-        {
           "id": "trig-l-trig-rsh01-01-topic",
           "type": "topic",
           "text": "3.19 参考・三角形の形状 問1 証明",
@@ -33225,7 +32923,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\begin{aligned}a^2(b^2+c^2-a^2)\\\\=b^2(c^2+a^2-b^2)\\end{aligned}"
+              "latex": "\\mathord{a^2(b^2+c^2-a^2)}\\allowbreak\\mathord{\\;=b^2(c^2+a^2-b^2)}"
             }
           ]
         },
@@ -35052,22 +34750,26 @@
           ]
         },
         {
-          "id": "c9-end-3-t04-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 A の余弦は、今の分子を、角 A をはさむ二辺の積の 2 倍で割った値。共通因子を約分しよう。"
-            }
-          ]
-        },
-        {
           "id": "c9-end-3-t04-calculation",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\cos A=\\frac{-2(\\sqrt3-1)}{2\\sqrt2(\\sqrt3-1)}"
+              "latex": "\\cos A=\\square",
+              "holeIds": [
+                "c9-end-3-cosine-a-substitution"
+              ]
+            }
+          ],
+          "derivationId": "c9-end-3-t04-calculation"
+        },
+        {
+          "id": "c9-end-3-t04-prompt",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "分子と分母に共通する因子を約分しよう。"
             }
           ],
           "derivationId": "c9-end-3-t04-calculation"
@@ -36377,30 +36079,6 @@
           ]
         },
         {
-          "id": "math-trig-c18-r2-cases",
-          "label": "1",
-          "prompt": "因数分解から場合分けを保つ",
-          "answerType": "text",
-          "choices": [
-            "両方の因子が同時に0の場合だけ",
-            "二つの因子それぞれが0になる場合",
-            "後ろの因子が0になる場合だけ"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "math-trig-c18-r2-sides",
-          "label": "2",
-          "prompt": "正弦条件を辺の条件へ転移する",
-          "answerType": "text",
-          "choices": [
-            "$a^2-b^2=c^2$",
-            "$a^2+b^2=c^2$",
-            "$a+b=c$"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "c9-end-3-t01",
           "label": "まず角 A と角 B の余弦を求める。三辺の長さから余弦を表す定理を選ぼう。",
           "prompt": "まず角 A と角 B の余弦を求める。三辺の長さから余弦を表す定理を選ぼう。",
@@ -36443,8 +36121,8 @@
         },
         {
           "id": "c9-end-3-t04",
-          "label": "角 A の余弦は、今の分子を、角 A をはさむ二辺の積の 2 倍で割った値。共通因子を約分しよう。",
-          "prompt": "角 A の余弦は、今の分子を、角 A をはさむ二辺の積の 2 倍で割った値。共通因子を約分しよう。",
+          "label": "分子と分母に共通する因子を約分しよう。",
+          "prompt": "分子と分母に共通する因子を約分しよう。",
           "answerType": "formula",
           "choices": [
             "-\\frac1{\\sqrt2}",
@@ -38424,8 +38102,8 @@
         },
         {
           "id": "c7-24-1-t15",
-          "label": "解の公式に代入し、二つの候補を選びましょう。",
-          "prompt": "解の公式に代入し、二つの候補を選びましょう。",
+          "label": "計算を整理し、二つの候補を選びましょう。",
+          "prompt": "計算を整理し、二つの候補を選びましょう。",
           "answerType": "formula",
           "choices": [
             "\\frac{\\sqrt6\\pm3\\sqrt2}{2}",
@@ -39216,6 +38894,56 @@
             "\\frac{\\sqrt2}{2}"
           ],
           "hints": []
+        },
+        {
+          "id": "c7-24-2-b-square-substitution",
+          "label": "辺 b の長さを代入して、平方を表す式を選ぼう。",
+          "prompt": "辺 b の長さを代入して、平方を表す式を選ぼう。",
+          "answerType": "formula",
+          "choices": [
+            "\\sqrt3-1",
+            "(\\sqrt3-1)^2",
+            "\\left(\\sqrt3\\right)^2-1^2"
+          ],
+          "hints": []
+        },
+        {
+          "id": "c7-24-2-c-square-substitution",
+          "label": "辺の平方と余弦の項を代入した式を、まとめて選ぼう。",
+          "prompt": "辺の平方と余弦の項を代入した式を、まとめて選ぼう。",
+          "answerType": "formula",
+          "choices": [
+            "6+(4-2\\sqrt3)+(6-2\\sqrt3)",
+            "6+(4-2\\sqrt3)-(6-2\\sqrt3)",
+            "6+(4-2\\sqrt3)-6-2\\sqrt3"
+          ],
+          "hints": [],
+          "choiceMathLines": {
+            "6+(4-2\\sqrt3)+(6-2\\sqrt3)": [
+              "6+(4-2\\sqrt3)",
+              "\\quad{}+(6-2\\sqrt3)"
+            ],
+            "6+(4-2\\sqrt3)-(6-2\\sqrt3)": [
+              "6+(4-2\\sqrt3)",
+              "\\quad{}-(6-2\\sqrt3)"
+            ],
+            "6+(4-2\\sqrt3)-6-2\\sqrt3": [
+              "6+(4-2\\sqrt3)",
+              "\\quad{}-6-2\\sqrt3"
+            ]
+          }
+        },
+        {
+          "id": "c9-end-3-cosine-a-substitution",
+          "label": "求めた分子と辺 b、c を使い、等号の右辺を選ぼう。",
+          "prompt": "求めた分子と辺 b、c を使い、等号の右辺を選ぼう。",
+          "answerType": "formula",
+          "choices": [
+            "\\frac{-2(\\sqrt3-1)}{2\\sqrt2(\\sqrt3-1)}",
+            "\\frac{-2(\\sqrt3-1)}{\\sqrt2(\\sqrt3-1)}",
+            "\\frac{2(\\sqrt3-1)}{2\\sqrt2(\\sqrt3-1)}"
+          ],
+          "hints": []
         }
       ],
       "knowledgeGroups": [
@@ -39283,7 +39011,6 @@
             "trig-l-trig-q22-01-topic",
             "trig-l-trig-q22-02-topic",
             "trig-l-trig-q23-01-topic",
-            "trig-c18-topic",
             "trig-l-trig-rsh01-01-topic",
             "trig-l-trig-rsh02-01-topic",
             "trig-l-trig-s3e05-01-topic"
