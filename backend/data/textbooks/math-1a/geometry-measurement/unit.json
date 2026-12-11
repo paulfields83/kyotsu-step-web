@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometry-measurement",
-  "revision": 10,
+  "revision": 11,
   "status": "published",
   "subject": "math-1a",
   "title": "数学I 図形と計量（改订版2）",
@@ -39244,8 +39244,8 @@
         },
         {
           "id": "c12-27-triangle",
-          "src": "assets/gm-review-7d5977b4be75290382c813fa.png",
-          "alt": "底面は正三角形 ABC。頂点 O から底面の平面に下ろした垂線が OH。H と A、B、C を結ぶ。",
+          "src": "assets/geometry-q27-tetrahedron.svg",
+          "alt": "正三角形 ABC を底面とする三角錐 OABC。OA、OB、OC は 4、AB、BC、CA は 6。頂点 O から底面に垂線 OH を下ろし、底面の中心に垂足 H を示す。",
           "overlays": []
         },
         {
@@ -39590,142 +39590,63 @@
           "parts": [
             {
               "type": "text",
-              "text": "三角形の面積は、底辺と高さを掛けて半分にしたもの。図のように点 C から底辺に"
+              "text": "三角形の面積は、底辺と高さの積の半分です。図のように、"
             },
-            {
-              "type": "text",
-              "text": "垂線を下ろ",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "し、垂足を H とする。まず、できた直角三角形から高さを求めよう。"
-            }
-          ]
-        },
-        {
-          "id": "c10-25-1-t01-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "図で水平な辺 c を"
-            },
-            {
-              "type": "text",
-              "text": "底辺",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "にする。"
-            }
-          ]
-        },
-        {
-          "id": "c10-25-1-t01-prompt-current-instruction",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "両端の文字で表すとどの線分か。"
-            }
-          ],
-          "hideAfter": [
-            "c10-25-1-t01"
-          ]
-        },
-        {
-          "id": "c10-25-1-t01-blank",
-          "type": "formula",
-          "parts": [
             {
               "type": "math",
-              "latex": "c="
-            },
-            {
-              "type": "choice",
-              "itemId": "c10-25-1-t01"
-            }
-          ]
-        },
-        {
-          "id": "c10-25-1-t02-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 B は"
+              "latex": "AB=c"
             },
             {
               "type": "text",
-              "text": "底辺",
-              "emphasis": "strong"
+              "text": " を底辺に取り、頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "C"
             },
             {
               "type": "text",
-              "text": "ともう一つの辺の間にある。"
-            }
-          ]
-        },
-        {
-          "id": "c10-25-1-t02-prompt-current-instruction",
-          "type": "paragraph",
-          "parts": [
+              "text": " から垂線を下ろして、垂足を "
+            },
             {
-              "type": "text",
-              "text": "高さを出すときに使うもう一つの辺はどれか。"
-            }
-          ],
-          "hideAfter": [
-            "c10-25-1-t02"
-          ]
-        },
-        {
-          "id": "c10-25-1-t02-blank",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "choice",
-              "itemId": "c10-25-1-t02"
-            }
-          ]
-        },
-        {
-          "id": "c10-25-1-t09-prompt",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "直角三角形",
-              "emphasis": "strong"
+              "type": "math",
+              "latex": "H"
             },
             {
               "type": "text",
-              "text": " BHC を見よう。H は辺 AB 上にあるので、角 CBH は角 B と同じ。"
-            }
-          ]
-        },
-        {
-          "id": "c10-25-1-t09-prompt-current-instruction",
-          "type": "paragraph",
-          "parts": [
+              "text": " とします。高さは "
+            },
+            {
+              "type": "math",
+              "latex": "CH"
+            },
             {
               "type": "text",
-              "text": "角 B の向かい側にある辺はどれか。"
-            }
-          ],
-          "hideAfter": [
-            "c10-25-1-t09"
-          ]
-        },
-        {
-          "id": "c10-25-1-t09-blank",
-          "type": "formula",
-          "parts": [
+              "text": " です。直角三角形 "
+            },
             {
-              "type": "choice",
-              "itemId": "c10-25-1-t09"
+              "type": "math",
+              "latex": "BHC"
+            },
+            {
+              "type": "text",
+              "text": " の斜辺は "
+            },
+            {
+              "type": "math",
+              "latex": "BC=a"
+            },
+            {
+              "type": "text",
+              "text": " で、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle CBH=\\angle B"
+            },
+            {
+              "type": "text",
+              "text": " です。"
             }
           ]
         },
@@ -46357,7 +46278,7 @@
             },
             {
               "type": "text",
-              "text": "の右辺を完成させよう。角 C をはさむ二辺の積に、係数と余弦を掛ける。項の前の符号も選ぼう。"
+              "text": "を使って、等号の右辺全体を選ぼう。"
             }
           ]
         },
@@ -46367,11 +46288,11 @@
           "parts": [
             {
               "type": "math",
-              "latex": "4^2=x^2+8^2"
+              "latex": "4^2="
             },
             {
               "type": "choice",
-              "itemId": "c16-a-2-t04"
+              "itemId": "c16-a-2-t04-rhs"
             }
           ],
           "derivationId": "c16-a-2-t04-blank"
@@ -47896,48 +47817,6 @@
           ]
         },
         {
-          "id": "c10-25-1-t01",
-          "label": "図で水平な辺 c を底辺にする。両端の文字で表すとどの線分か。",
-          "prompt": "図で水平な辺 c を底辺にする。両端の文字で表すとどの線分か。",
-          "answerType": "formula",
-          "choices": [
-            "AB",
-            "AC",
-            "BC",
-            "CH"
-          ],
-          "hints": [],
-          "retryOnWrong": true
-        },
-        {
-          "id": "c10-25-1-t02",
-          "label": "角 B は底辺ともう一つの辺の間にある。高さを出すときに使うもう一つの辺はどれか。",
-          "prompt": "角 B は底辺ともう一つの辺の間にある。高さを出すときに使うもう一つの辺はどれか。",
-          "answerType": "formula",
-          "choices": [
-            "BC",
-            "AC",
-            "AB",
-            "CH"
-          ],
-          "hints": [],
-          "retryOnWrong": true
-        },
-        {
-          "id": "c10-25-1-t09",
-          "label": "直角三角形 BHC を見よう。H は辺 AB 上にあるので、角 CBH は角 B と同じ。角 B の向かい側にある辺はどれか。",
-          "prompt": "直角三角形 BHC を見よう。H は辺 AB 上にあるので、角 CBH は角 B と同じ。角 B の向かい側にある辺はどれか。",
-          "answerType": "formula",
-          "choices": [
-            "CH",
-            "BH",
-            "BC",
-            "AB"
-          ],
-          "hints": [],
-          "retryOnWrong": true
-        },
-        {
           "id": "c10-25-1-t10",
           "label": "正弦は、注目している角の対辺の長さを斜辺の長さで割ったもの。直角三角形 BHC の二辺を使って表そう。",
           "prompt": "正弦は、注目している角の対辺の長さを斜辺の長さで割ったもの。直角三角形 BHC の二辺を使って表そう。",
@@ -48568,18 +48447,36 @@
           "retryOnWrong": true
         },
         {
-          "id": "c16-a-2-t04",
-          "label": "余弦定理の右辺を完成させよう。角 C をはさむ二辺の積に、係数と余弦を掛ける。項の前の符号も選ぼう。",
-          "prompt": "余弦定理の右辺を完成させよう。角 C をはさむ二辺の積に、係数と余弦を掛ける。項の前の符号も選ぼう。",
+          "id": "c16-a-2-t04-rhs",
+          "label": "余弦定理を使って、等号の右辺全体を選ぼう。",
+          "prompt": "余弦定理を使って、等号の右辺全体を選ぼう。",
           "answerType": "formula",
           "choices": [
-            "-16x\\cos\\angle ACB",
-            "+16x\\cos\\angle ACB",
-            "-8x\\cos\\angle ACB",
-            "-16x\\sin\\angle ACB"
+            "x^2+8^2-16x\\cos\\angle ACB",
+            "x^2+8^2+16x\\cos\\angle ACB",
+            "x^2+8^2-8x\\cos\\angle ACB",
+            "x^2+8^2-16x\\sin\\angle ACB"
           ],
           "hints": [],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "choiceMathLines": {
+            "x^2+8^2-16x\\cos\\angle ACB": [
+              "x^2+8^2",
+              "\\quad{}-16x\\cos\\angle ACB"
+            ],
+            "x^2+8^2+16x\\cos\\angle ACB": [
+              "x^2+8^2",
+              "\\quad{}+16x\\cos\\angle ACB"
+            ],
+            "x^2+8^2-8x\\cos\\angle ACB": [
+              "x^2+8^2",
+              "\\quad{}-8x\\cos\\angle ACB"
+            ],
+            "x^2+8^2-16x\\sin\\angle ACB": [
+              "x^2+8^2",
+              "\\quad{}-16x\\sin\\angle ACB"
+            ]
+          }
         },
         {
           "id": "c16-a-2-t05",
