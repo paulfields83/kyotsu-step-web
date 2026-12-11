@@ -7,6 +7,29 @@
   font-size: 1.15rem;
 }
 
+.textbook-reading-flow--measurement .geometry-problem-stem {
+  display: grid;
+  gap: .3rem;
+  min-width: 0;
+  margin-block: .25rem .65rem;
+  padding: .85rem clamp(.65rem, 2.5vw, 1.1rem);
+  border: 1px solid #ccd6df;
+  border-radius: .65rem;
+  background: #f2f6fa;
+  line-height: 1.7;
+}
+
+.geometry-problem-stem__number {
+  color: var(--color-primary);
+  font-size: .9rem;
+}
+
+.geometry-problem-stem__row {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
 .textbook-reading-flow--measurement .geometry-source-note {
   margin-block-start: .65rem;
   color: var(--v2-muted, var(--color-muted));

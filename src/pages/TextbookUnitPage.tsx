@@ -19,7 +19,7 @@ import { KnowledgePointGrid } from '../components/learning/KnowledgePointGrid'
 import { useAppStore } from '../stores/useAppStore'
 import { isNumbersZipUnit } from '../domain/numbersZip'
 import { useI18n } from '../i18n/runtime'
-import { geometryComparablePrompt, geometryInstructionText, geometryMeasurementUnitId, geometryReadingBlocks, geometrySourceNotes } from '../domain/geometryMeasurementReading'
+import { geometryComparablePrompt, geometryInstructionText, geometryMeasurementUnitId, geometryProblemStatementNumber, geometryProblemStatementRows, geometryReadingBlocks, geometrySourceNotes, isGeometryProblemStatement } from '../domain/geometryMeasurementReading'
 import './geometry-measurement-reading.css'
 
 const sineCosineRepeatedHeadings = new Set([
@@ -1041,6 +1041,42 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       : undefined
     const continuesProblem = subproblem !== undefined
       && sineCosineSubproblem(visibleGroups[visibleIndex - 1]?.[0]?.id)?.problemId === subproblem.problemId
+    const geometryBody = isGeometryExtension ? mathVisibleGroup : subproblem ? visibleGroup.slice(1) : visibleGroup
+    const statementBlocks = isGeometryMeasurement && topic?.type === 'topic' && topic.role === 'application'
+      ? visibleGroup.filter(isGeometryProblemStatement) : []
+    const renderGeometryBody = (blocks: TextbookReadingBlock[]) => isGeometryExtension
+      ? renderExtensionSequence(blocks, isBlockVisible)
+      : renderGeometrySequence(blocks)
+    const renderGeometryProblem = () => {
+      const first = statementBlocks[0]
+      if (!first) return renderGeometryBody(geometryBody)
+      const firstIndex = geometryBody.indexOf(first)
+      const rows = statementBlocks.flatMap((block) => block.type === 'paragraph' || block.type === 'formula'
+        ? geometryProblemStatementRows(block.parts).map((parts) => ({ blockId: block.id, parts }))
+        : [])
+      const hasNumberedRows = rows.some(({ parts }) => {
+        const firstPart = parts.find((part) => part.type !== 'text' || part.text.trim())
+        return firstPart && (firstPart.type === 'text' ? /^\s*[(（]\d+[)）]/u.test(firstPart.text)
+          : firstPart.type === 'math' && /^\(\d+\)\\;/u.test(firstPart.latex))
+      })
+      const number = geometryProblemStatementNumber(topic, hasNumberedRows)
+      return [
+        ...renderGeometryBody(geometryBody.slice(0, firstIndex)),
+        <div className="geometry-problem-stem" data-testid="geometry-problem-stem" data-stem-id={first.id} key={first.id}>
+          {number && <strong className="geometry-problem-stem__number">{number}</strong>}
+          {rows.map(({ blockId, parts }, rowIndex) => (
+            <p className="geometry-problem-stem__row" key={blockId + '-' + rowIndex}>
+              {parts.map((part, partIndex) => (
+                <span key={partIndex}>
+                  {renderPart(part, section, progress, setActiveItemId, text, emphasisScope, blockId, unit.unitId)}
+                </span>
+              ))}
+            </p>
+          ))}
+        </div>,
+        ...renderGeometryBody(geometryBody.slice(firstIndex + 1).filter((block) => !statementBlocks.includes(block))),
+      ]
+    }
     if (!isGeometryMeasurement && selectedKnowledge && topic?.type === 'topic' && topic.role === 'application') {
       const applicationId = expandedApplication?.knowledgeId === selectedKnowledge.id
         ? expandedApplication.topicId
@@ -1075,9 +1111,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
             </h5>
           </>
         )}
-        {isGeometryExtension ? renderExtensionSequence(mathVisibleGroup, isBlockVisible)
-          : isGeometryMeasurement ? renderGeometrySequence(subproblem ? visibleGroup.slice(1) : visibleGroup)
-            : renderExampleSequence(visibleGroup)}
+        {isGeometryMeasurement ? renderGeometryProblem() : renderExampleSequence(visibleGroup)}
         {restartProperties}
         {isGeometryMeasurement && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
           <p className="geometry-source-note" key={note.id}>{note.text}</p>

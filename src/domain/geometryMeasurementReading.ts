@@ -145,6 +145,64 @@ export function geometrySourceNotes(blocks: TextbookReadingBlock[]) {
   return blocks.filter(isSourceNote)
 }
 
+// These authored problems predate the stem/problem ID convention.
+const originalProblemStatementIds = new Set([
+  'gm-r07-q5-b1', 'gm-r07-q6-b1',
+  'gm-r07-q10-b1', 'gm-r07-q10-b2', 'gm-r07-q10-b38',
+  'gm-r07-q11-b1', 'gm-r07-q11-b2', 'gm-r07-q11-b44', 'gm-r07-q11-b56', 'gm-r07-q11-b74',
+  'gm-r07-q12-b1', 'gm-r07-q13-b1',
+  'gm-r07-q14-b1', 'gm-r07-q14-b3', 'gm-r07-q14-b20', 'gm-r07-q14-b31', 'gm-r07-q14-b38',
+  'gm-r07-q15-b1', 'gm-r07-q15-b2', 'gm-r07-q15-b19',
+  'gm-r07-q16-b1', 'gm-r07-q16-b3', 'gm-r07-q16-b15',
+  'gm-r07-end1-b1', 'gm-r07-end1-b2', 'gm-r07-end1-b10',
+  'gm-r07-end2-b1', 'gm-r07-end3-b1', 'gm-r07-end4-b1', 'gm-r07-end5-b1',
+  'trig-l-trig-q17-01-r2-p2',
+])
+
+export function isGeometryProblemStatement(block: TextbookReadingBlock) {
+  return (block.type === 'paragraph' || block.type === 'formula')
+    && (/(?:-(?:stem|problem)(?:-\d+)?(?:-context-\d+)?|^trig-acute-table-[23]-expressions)$/u.test(block.id)
+      || originalProblemStatementIds.has(block.id))
+    && block.parts.every((part) => part.type !== 'choice' && (part.type !== 'math' || !part.holeIds?.length))
+}
+
+export function geometryProblemStatementRows(parts: TextbookReadingPart[]): TextbookReadingPart[][] {
+  const rows: TextbookReadingPart[][] = []
+  let row: TextbookReadingPart[] = []
+  const endRow = () => {
+    if (row.some((part) => part.type !== 'text' || part.text.trim())) rows.push(row)
+    row = []
+  }
+
+  for (const part of parts) {
+    if (part.type === 'text') {
+      let start = 0
+      // A number inside a cross-reference such as 問26(1) stays inline.
+      for (const marker of part.text.matchAll(/(?:^|[\s、。])(?=[(（]\d+[)）])/gu)) {
+        const index = marker.index + marker[0].length
+        if (index > start) row.push({ ...part, text: part.text.slice(start, index) })
+        endRow()
+        start = index
+      }
+      if (start < part.text.length) row.push({ ...part, text: part.text.slice(start) })
+      continue
+    }
+    if (part.type === 'math' && /^\(\d+\)\\;/u.test(part.latex)) endRow()
+    row.push(part)
+  }
+  endRow()
+  return rows
+}
+
+export function geometryProblemStatementNumber(topic: TextbookReadingBlock, hasNumberedRows: boolean) {
+  if (topic.type !== 'topic') return ''
+  const title = topic.text.replace(/^\d+(?:\.\d+)?\s+/u, '')
+    .replace(/^章末問題([AB])(?=\s)/u, '章末問題 $1')
+    .replace(/\s+(?:単問(?:・.*)?|証明)$/u, '')
+  if (!title.includes('問')) return ''
+  return hasNumberedRows ? title.replace(/\s+\(\d+\)$/u, '') : title
+}
+
 export function geometryReadingBlocks(blocks: TextbookReadingBlock[]) {
   const topic = blocks[0]
   if (topic?.type !== 'topic') return blocks
