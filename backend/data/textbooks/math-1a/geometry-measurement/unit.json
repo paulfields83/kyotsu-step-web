@@ -19375,7 +19375,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\begin{aligned}\\text{右}\\quad&\\cos\\theta=\\frac{\\sqrt7}{4},\\quad\\tan\\theta=\\frac{3\\sqrt7}{7}\\\\[4pt]\\text{左}\\quad&\\cos\\theta=-\\frac{\\sqrt7}{4},\\quad\\tan\\theta=-\\frac{3\\sqrt7}{7}\\end{aligned}"
+              "latex": "\\begin{aligned}\\text{右}\\quad&\\cos\\theta=\\frac{\\sqrt7}{4},\\\\&\\tan\\theta=\\frac{3\\sqrt7}{7}\\\\[4pt]\\text{左}\\quad&\\cos\\theta=-\\frac{\\sqrt7}{4},\\\\&\\tan\\theta=-\\frac{3\\sqrt7}{7}\\end{aligned}"
             }
           ]
         },
@@ -23089,7 +23089,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\begin{aligned}\\cos\\theta=\\frac{\\sqrt3}{2}&\\quad\\Rightarrow\\quad\\theta=\\square\\\\\\cos\\theta=-\\frac{\\sqrt3}{2}&\\quad\\Rightarrow\\quad\\theta=\\square\\end{aligned}",
+              "latex": "\\begin{aligned}\\cos\\theta=\\frac{\\sqrt3}{2}&\\;\\Rightarrow\\;\\theta=\\square\\\\\\cos\\theta=-\\frac{\\sqrt3}{2}&\\;\\Rightarrow\\;\\theta=\\square\\end{aligned}",
               "holeIds": [
                 "gm-r07-end3-end3-positive-cos-angle",
                 "gm-r07-end3-end3-negative-cos-angle"
@@ -23222,7 +23222,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\begin{aligned}\\sin^2\\theta+\\cos^2\\theta&=\\square\\\\&=\\square+\\cos^2\\theta\\end{aligned}",
+              "latex": "\\begin{aligned}&\\sin^2\\theta+\\cos^2\\theta\\\\&=\\square\\\\&=\\square+\\cos^2\\theta\\end{aligned}",
               "holeIds": [
                 "gm-r07-end4-identity-value",
                 "gm-r07-end4-substituted-sine-square"
@@ -44383,11 +44383,10 @@
           "parts": [
             {
               "type": "math",
-              "latex": "EB^2=BD^2+DE^2"
-            },
-            {
-              "type": "choice",
-              "itemId": "c15-end-3-t17"
+              "latex": "\\begin{aligned}EB^2&=BD^2+DE^2\\\\&\\quad\\square\\end{aligned}",
+              "holeIds": [
+                "c15-end-3-t17"
+              ]
             }
           ],
           "derivationId": "c15-end-3-t17-blank"
@@ -45215,11 +45214,10 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AB^2=AC^2+BC^2"
-            },
-            {
-              "type": "choice",
-              "itemId": "c15-end-4-t11"
+              "latex": "\\begin{aligned}AB^2&=AC^2+BC^2\\\\&\\quad\\square\\end{aligned}",
+              "holeIds": [
+                "c15-end-4-t11"
+              ]
             }
           ],
           "derivationId": "c15-end-4-t10-blank"
@@ -51632,23 +51630,11 @@
           "parts": [
             {
               "type": "math",
-              "latex": "S=S_{ABC}+S_{ADC}"
-            },
-            {
-              "type": "math",
-              "latex": "="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t11-substitute"
-            },
-            {
-              "type": "math",
-              "latex": "="
-            },
-            {
-              "type": "choice",
-              "itemId": "c17-b-6-t11"
+              "latex": "\\begin{aligned}S&=S_{ABC}+S_{ADC}\\\\&=\\square\\\\&=\\square\\end{aligned}",
+              "holeIds": [
+                "c17-b-6-t11-substitute",
+                "c17-b-6-t11"
+              ]
             }
           ]
         },
