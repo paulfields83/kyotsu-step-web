@@ -261,3 +261,9 @@
 .textbook-reading-flow--measurement .reading-formula-line:has(.geometry-slot-hit-area) {
   padding-block: .9rem;
 }
+
+@media (max-width: 360px) {
+  .textbook-reading-flow--measurement .geometry-formula-line--narrow {
+    font-size: .9375rem;
+  }
+}
