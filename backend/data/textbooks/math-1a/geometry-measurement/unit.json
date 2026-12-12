@@ -767,7 +767,8 @@
               "type": "choice",
               "itemId": "trig-acute-shared-angle"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-right-angle-dialogue",
@@ -808,7 +809,8 @@
               "type": "choice",
               "itemId": "trig-acute-right-angle"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-similarity-dialogue",
@@ -857,7 +859,8 @@
               "type": "math",
               "latex": "\\triangle ABC\\sim\\triangle AB'C'"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-acute-figure-correspondence",
@@ -946,7 +949,8 @@
               "type": "text",
               "text": " です。"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-acute-scale-prompt",
@@ -991,7 +995,8 @@
               "type": "math",
               "latex": "AB'=k\\cdot AB"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-acute-scale-leg-setup",
@@ -1015,7 +1020,8 @@
               "type": "choice",
               "itemId": "trig-acute-scale-leg"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "trig-acute-invariance-prompt",
@@ -1052,7 +1058,8 @@
               "type": "choice",
               "itemId": "trig-acute-cancel-scale"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "trig-acute-invariance",
@@ -1168,7 +1175,8 @@
               "type": "math",
               "latex": "\\sin A=\\dfrac{\\text{対辺}}{\\text{斜辺}}"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-acute-cosine-definition",
@@ -1182,7 +1190,8 @@
               "type": "math",
               "latex": "\\cos A=\\dfrac{\\text{底辺}}{\\text{斜辺}}"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-acute-tangent-definition",
@@ -1196,7 +1205,8 @@
               "type": "math",
               "latex": "\\tan A=\\dfrac{\\text{対辺}}{\\text{底辺}}"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-acute-apply",
@@ -1249,7 +1259,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-sine-blank"
+          "derivationId": "trig-acute-sine-blank",
+          "equationNumber": "11"
         },
         {
           "id": "trig-acute-sine-calculate",
@@ -1264,7 +1275,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-sine-blank"
+          "derivationId": "trig-acute-sine-blank",
+          "equationNumber": "11"
         },
         {
           "id": "trig-acute-figure-cosine",
@@ -1294,7 +1306,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-cosine-blank"
+          "derivationId": "trig-acute-cosine-blank",
+          "equationNumber": "12"
         },
         {
           "id": "trig-acute-cosine-calculate",
@@ -1309,7 +1322,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-cosine-blank"
+          "derivationId": "trig-acute-cosine-blank",
+          "equationNumber": "12"
         },
         {
           "id": "trig-acute-figure-tangent",
@@ -1339,7 +1353,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-tangent-blank"
+          "derivationId": "trig-acute-tangent-blank",
+          "equationNumber": "13"
         },
         {
           "id": "trig-acute-tangent-calculate",
@@ -1354,7 +1369,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-tangent-blank"
+          "derivationId": "trig-acute-tangent-blank",
+          "equationNumber": "13"
         },
         {
           "id": "trig-acute-conclusion",
@@ -1541,7 +1557,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-2-sine-blank"
+          "derivationId": "trig-acute-2-sine-blank",
+          "equationNumber": "14"
         },
         {
           "id": "trig-acute-2-sine-calculate",
@@ -1556,7 +1573,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-2-sine-blank"
+          "derivationId": "trig-acute-2-sine-blank",
+          "equationNumber": "14"
         },
         {
           "id": "trig-acute-2-figure-cosine",
@@ -1586,7 +1604,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-2-cosine-blank"
+          "derivationId": "trig-acute-2-cosine-blank",
+          "equationNumber": "15"
         },
         {
           "id": "trig-acute-2-cosine-calculate",
@@ -1601,7 +1620,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-2-cosine-blank"
+          "derivationId": "trig-acute-2-cosine-blank",
+          "equationNumber": "15"
         },
         {
           "id": "trig-acute-2-figure-tangent",
@@ -1631,7 +1651,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-2-tangent-blank"
+          "derivationId": "trig-acute-2-tangent-blank",
+          "equationNumber": "16"
         },
         {
           "id": "trig-acute-2-tangent-calculate",
@@ -1646,7 +1667,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-2-tangent-blank"
+          "derivationId": "trig-acute-2-tangent-blank",
+          "equationNumber": "16"
         },
         {
           "id": "trig-acute-2-conclusion",
@@ -1832,7 +1854,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-3-sine-blank"
+          "derivationId": "trig-acute-3-sine-blank",
+          "equationNumber": "17"
         },
         {
           "id": "trig-acute-3-sine-calculate",
@@ -1847,7 +1870,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-3-sine-blank"
+          "derivationId": "trig-acute-3-sine-blank",
+          "equationNumber": "17"
         },
         {
           "id": "trig-acute-3-figure-cosine",
@@ -1877,7 +1901,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-3-cosine-blank"
+          "derivationId": "trig-acute-3-cosine-blank",
+          "equationNumber": "18"
         },
         {
           "id": "trig-acute-3-cosine-calculate",
@@ -1892,7 +1917,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-3-cosine-blank"
+          "derivationId": "trig-acute-3-cosine-blank",
+          "equationNumber": "18"
         },
         {
           "id": "trig-acute-3-figure-tangent",
@@ -1922,7 +1948,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-3-tangent-blank"
+          "derivationId": "trig-acute-3-tangent-blank",
+          "equationNumber": "19"
         },
         {
           "id": "trig-acute-3-tangent-calculate",
@@ -1937,7 +1964,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-3-tangent-blank"
+          "derivationId": "trig-acute-3-tangent-blank",
+          "equationNumber": "19"
         },
         {
           "id": "trig-acute-3-conclusion",
@@ -2366,7 +2394,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-2-part-1-value"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-table-2-part-1-conclusion",
@@ -2489,7 +2518,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-2-part-2-value"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-l-trig-q02-03-topic",
@@ -2602,7 +2632,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-2-part-3-value"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-acute-table-2-conclusion",
@@ -2812,7 +2843,8 @@
                 "trig-acute-table-3-part-1-upper"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-table-3-part-1-precision",
@@ -2865,7 +2897,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-1-lower-gap"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-table-3-part-1-upper-gap-prompt",
@@ -2892,7 +2925,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-1-upper-gap"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-acute-table-3-part-1-nearest-prompt",
@@ -2977,7 +3011,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-1-angle"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-acute-table-3-part-1-conclusion",
@@ -3119,7 +3154,8 @@
                 "trig-acute-table-3-part-2-upper"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-acute-table-3-part-2-precision",
@@ -3160,7 +3196,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-2-lower-gap"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "trig-acute-table-3-part-2-upper-gap-prompt",
@@ -3187,7 +3224,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-2-upper-gap"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "trig-acute-table-3-part-2-nearest-prompt",
@@ -3254,7 +3292,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-2-angle"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-acute-table-3-part-2-conclusion",
@@ -3410,7 +3449,8 @@
                 "trig-acute-table-3-part-3-upper"
               ]
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-acute-table-3-part-3-precision",
@@ -3451,7 +3491,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-3-lower-gap"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-acute-table-3-part-3-upper-gap-prompt",
@@ -3478,7 +3519,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-3-upper-gap"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "trig-acute-table-3-part-3-nearest-prompt",
@@ -3545,7 +3587,8 @@
               "type": "choice",
               "itemId": "trig-acute-table-3-part-3-angle"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "trig-acute-table-3-part-3-conclusion",
@@ -3858,7 +3901,8 @@
                 "trig-acute-cable-4-formula-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-cable-4-length-explanation",
@@ -3894,7 +3938,8 @@
               "type": "math",
               "latex": "AC=AB\\cos A"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-cable-4-length-substitution",
@@ -3908,7 +3953,8 @@
                 "trig-acute-cable-4-known-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-acute-cable-4-table-introduction",
@@ -3990,7 +4036,8 @@
               "type": "choice",
               "itemId": "trig-acute-cable-4-table-value"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-acute-cable-4-calculation-introduction",
@@ -4010,7 +4057,8 @@
               "type": "math",
               "latex": "100\\times0.9848=98.48"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-acute-cable-4-distance-before-rounding",
@@ -4020,7 +4068,8 @@
               "type": "math",
               "latex": "AC=98.48\\,\\mathrm m"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "trig-acute-cable-4-rounding-guide",
@@ -4083,7 +4132,8 @@
               "type": "math",
               "latex": "\\,\\mathrm m"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "trig-acute-cable-4-conclusion",
@@ -4218,7 +4268,8 @@
                 "trig-acute-cable-4-sine-definition"
               ]
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-acute-cable-4-sine-multiply",
@@ -4250,7 +4301,8 @@
               "type": "choice",
               "itemId": "trig-acute-cable-4-followup-sine"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-acute-cable-4-tangent-recap",
@@ -4273,7 +4325,8 @@
                 "trig-acute-cable-4-tangent-definition"
               ]
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-acute-cable-4-tangent-multiply",
@@ -4305,7 +4358,8 @@
               "type": "choice",
               "itemId": "trig-acute-cable-4-followup-tangent"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "trig-acute-cable-4-finish",
@@ -4606,7 +4660,8 @@
                 "gm-r07-q5-q5-roof-angle-value"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q5-b18",
@@ -4658,7 +4713,8 @@
                 "gm-r07-q5-formula-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q5-multiply",
@@ -4686,7 +4742,8 @@
               "type": "math",
               "latex": "CA=BC\\tan76^\\circ"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q5-substitute",
@@ -4714,7 +4771,8 @@
               "type": "math",
               "latex": "CA=15\\tan76^\\circ"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q5-b37",
@@ -4808,7 +4866,7 @@
         },
         {
           "id": "gm-r07-q5-b40",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -4817,7 +4875,8 @@
                 "gm-r07-q5-q5-table-value"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q5-b41",
@@ -4827,7 +4886,8 @@
               "type": "math",
               "latex": "15\\times4.0108=60.162"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-q5-b42",
@@ -4857,7 +4917,7 @@
         },
         {
           "id": "gm-r07-q5-b43",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -4866,7 +4926,8 @@
                 "gm-r07-q5-q5-rounded-distance"
               ]
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "gm-r07-q5-b44",
@@ -4990,7 +5051,7 @@
         },
         {
           "id": "gm-r07-q5-b47",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -4999,7 +5060,8 @@
                 "gm-r07-q5-q5-ground-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "gm-r07-q5-b49",
@@ -5072,7 +5134,8 @@
                 "gm-r07-q5-ground-definition"
               ]
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "gm-r07-q5-ground-table",
@@ -5129,7 +5192,8 @@
                 "gm-r07-q5-ground-tangent"
               ]
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "gm-r07-q5-b53",
@@ -5458,7 +5522,8 @@
                 "gm-r07-q6-formula-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q6-b26",
@@ -5490,7 +5555,8 @@
               "type": "math",
               "latex": "\\tan A=\\dfrac{20}{100}=0.20"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q6-b28",
@@ -5580,7 +5646,8 @@
                 "gm-r07-q6-table-upper"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q6-bracket-angles",
@@ -5660,7 +5727,8 @@
                 "gm-r07-q6-gap-lower-result"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q6-b38",
@@ -5688,7 +5756,8 @@
                 "gm-r07-q6-gap-upper-result"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q6-b40",
@@ -5722,7 +5791,7 @@
         },
         {
           "id": "gm-r07-q6-b41",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -5731,7 +5800,8 @@
                 "gm-r07-q6-q6-nearest-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-q6-b42",
@@ -6194,7 +6264,8 @@
               "type": "math",
               "latex": "a^2+b^2=c^2"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-relations-7-normalize-blank",
@@ -6239,7 +6310,8 @@
               "latex": "1=\\dfrac{a^2}{c^2}+\\dfrac{b^2}{c^2}"
             }
           ],
-          "derivationId": "trig-relations-7-square-chain"
+          "derivationId": "trig-relations-7-square-chain",
+          "equationNumber": "2"
         },
         {
           "id": "trig-relations-7-ratios-squared",
@@ -6254,7 +6326,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-square-chain"
+          "derivationId": "trig-relations-7-square-chain",
+          "equationNumber": "2"
         },
         {
           "id": "trig-relations-7-squares-from-trig",
@@ -6269,7 +6342,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-square-chain"
+          "derivationId": "trig-relations-7-square-chain",
+          "equationNumber": "2"
         },
         {
           "id": "trig-relations-7-power-notation",
@@ -6347,7 +6421,8 @@
               "type": "math",
               "latex": "=1"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-relations-7-subtract-square",
@@ -6357,7 +6432,8 @@
               "type": "math",
               "latex": "\\sin^2 A=1-\\left(\\dfrac{2}{3}\\right)^2=1-\\dfrac{4}{9}"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-relations-7-sin-square-prompt",
@@ -6384,7 +6460,8 @@
               "type": "choice",
               "itemId": "trig-relations-7-sin-square"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-relations-7-sin-sign-blank",
@@ -6490,7 +6567,8 @@
               "type": "choice",
               "itemId": "trig-relations-7-sin-value"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "trig-relations-7-tangent-proof-intro-figure-review",
@@ -6540,7 +6618,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-quotient-chain"
+          "derivationId": "trig-relations-7-quotient-chain",
+          "equationNumber": "7"
         },
         {
           "id": "trig-relations-7-cancel-hypotenuse",
@@ -6554,7 +6633,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-quotient-chain"
+          "derivationId": "trig-relations-7-quotient-chain",
+          "equationNumber": "7"
         },
         {
           "id": "trig-relations-7-quotient-tangent",
@@ -6568,7 +6648,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-quotient-chain"
+          "derivationId": "trig-relations-7-quotient-chain",
+          "equationNumber": "7"
         },
         {
           "id": "trig-relations-7-tangent-relation-prompt",
@@ -6616,7 +6697,8 @@
               "type": "choice",
               "itemId": "trig-relations-7-tangent-relation"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-relations-7-tangent-identity",
@@ -6626,7 +6708,8 @@
               "type": "math",
               "latex": "\\tan A=\\dfrac{\\sin A}{\\cos A}"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-relations-7-tangent-substitution-prompt",
@@ -6660,7 +6743,8 @@
                 "trig-relations-7-tangent-substitution"
               ]
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-relations-7-tangent-value-prompt",
@@ -6687,7 +6771,8 @@
               "type": "choice",
               "itemId": "trig-relations-7-tangent-value"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "trig-relations-7-conclusion",
@@ -6776,7 +6861,8 @@
               "latex": "\\dfrac{\\sin^2 A}{\\cos^2 A}+\\dfrac{\\cos^2 A}{\\cos^2 A}=\\dfrac{1}{\\cos^2 A}"
             }
           ],
-          "derivationId": "trig-relations-7-plus-one-proof-chain"
+          "derivationId": "trig-relations-7-plus-one-proof-chain",
+          "equationNumber": "12"
         },
         {
           "id": "trig-relations-7-plus-one-simplify",
@@ -6791,7 +6877,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-plus-one-proof-chain"
+          "derivationId": "trig-relations-7-plus-one-proof-chain",
+          "equationNumber": "12"
         },
         {
           "id": "trig-relations-7-plus-one-identity",
@@ -6802,7 +6889,8 @@
               "latex": "1+\\tan^2 A=\\dfrac{1}{\\cos^2 A}"
             }
           ],
-          "derivationId": "trig-relations-7-plus-one-proof-chain"
+          "derivationId": "trig-relations-7-plus-one-proof-chain",
+          "equationNumber": "12"
         },
         {
           "id": "trig-relations-7-plus-one-apply",
@@ -6831,7 +6919,8 @@
               "latex": "\\tan^2 A=\\dfrac{1}{\\cos^2 A}-1"
             }
           ],
-          "derivationId": "trig-relations-7-plus-one-tan-chain"
+          "derivationId": "trig-relations-7-plus-one-tan-chain",
+          "equationNumber": "13"
         },
         {
           "id": "trig-relations-7-plus-one-tangent-sub",
@@ -6846,7 +6935,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-plus-one-tan-chain"
+          "derivationId": "trig-relations-7-plus-one-tan-chain",
+          "equationNumber": "13"
         },
         {
           "id": "trig-relations-7-plus-one-sign",
@@ -6875,7 +6965,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-plus-one-tan-chain"
+          "derivationId": "trig-relations-7-plus-one-tan-chain",
+          "equationNumber": "13"
         },
         {
           "id": "trig-relations-7-plus-one-sine",
@@ -6886,7 +6977,8 @@
               "latex": "\\sin A=\\tan A\\cos A"
             }
           ],
-          "derivationId": "trig-relations-7-plus-one-sine-chain"
+          "derivationId": "trig-relations-7-plus-one-sine-chain",
+          "equationNumber": "14"
         },
         {
           "id": "trig-relations-7-plus-one-sine-substitution",
@@ -6902,7 +6994,8 @@
               ]
             }
           ],
-          "derivationId": "trig-relations-7-plus-one-sine-chain"
+          "derivationId": "trig-relations-7-plus-one-sine-chain",
+          "equationNumber": "14"
         },
         {
           "id": "trig-c05-topic",
@@ -7263,7 +7356,8 @@
               ]
             }
           ],
-          "derivationId": "trig-complement-9-acute-angle-sum-chain"
+          "derivationId": "trig-complement-9-acute-angle-sum-chain",
+          "equationNumber": "1"
         },
         {
           "id": "trig-complement-9-two-acute-angles",
@@ -7277,7 +7371,8 @@
               ]
             }
           ],
-          "derivationId": "trig-complement-9-acute-angle-sum-chain"
+          "derivationId": "trig-complement-9-acute-angle-sum-chain",
+          "equationNumber": "1"
         },
         {
           "id": "trig-complement-9-other-angle-prompt",
@@ -7322,7 +7417,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-other-angle"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-complement-9-complement-definition-figure-review",
@@ -7422,7 +7518,8 @@
                 "trig-complement-9-same-as-cosine-a"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-complement-9-sine-complement-rule",
@@ -7432,7 +7529,8 @@
               "type": "math",
               "latex": "\\sin(90^\\circ-A)=\\cos A"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-complement-9-cosine-sine-shared-sides",
@@ -7460,7 +7558,8 @@
                 "trig-complement-9-same-as-sine-a"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-complement-9-cosine-complement-rule",
@@ -7470,7 +7569,8 @@
               "type": "math",
               "latex": "\\cos(90^\\circ-A)=\\sin A"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "trig-complement-9-part-1-return",
@@ -7548,7 +7648,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-part-1-complement"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "trig-complement-9-part-1-range",
@@ -7590,7 +7691,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-part-1-rule"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-complement-9-part-1-conclusion",
@@ -7727,7 +7829,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-part-2-complement"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-complement-9-part-2-range",
@@ -7769,7 +7872,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-part-2-rule"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-complement-9-part-2-conclusion",
@@ -7927,7 +8031,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-tan-a-ratio"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "trig-complement-9-tan-a-sides",
@@ -8011,7 +8116,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-tan-b-ratio"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "trig-complement-9-tangent-swapped-legs",
@@ -8055,7 +8161,8 @@
               "type": "math",
               "latex": "\\tan A=\\dfrac{a}{b}"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "trig-complement-9-tan-b-proof-ratio",
@@ -8065,7 +8172,8 @@
               "type": "math",
               "latex": "\\tan B=\\dfrac{b}{a}=\\dfrac{1}{\\tan A}"
             }
-          ]
+          ],
+          "equationNumber": "14"
         },
         {
           "id": "trig-complement-9-tangent-domain",
@@ -8105,7 +8213,8 @@
               "type": "math",
               "latex": "\\tan(90^\\circ-A)=\\dfrac{1}{\\tan A}"
             }
-          ]
+          ],
+          "equationNumber": "15"
         },
         {
           "id": "trig-complement-9-part-3-complement-prompt",
@@ -8141,7 +8250,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-part-3-complement"
             }
-          ]
+          ],
+          "equationNumber": "16"
         },
         {
           "id": "trig-complement-9-part-3-range",
@@ -8183,7 +8293,8 @@
               "type": "choice",
               "itemId": "trig-complement-9-part-3-rule"
             }
-          ]
+          ],
+          "equationNumber": "17"
         },
         {
           "id": "trig-complement-9-part-3-conclusion",
@@ -8415,7 +8526,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-end-1-large-denominator-blank"
+          "derivationId": "trig-acute-end-1-large-denominator-blank",
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-end-1-large-ratio-sides",
@@ -8470,7 +8582,8 @@
               "latex": "\\dfrac{1}{5}=\\dfrac{x}{AC}"
             }
           ],
-          "derivationId": "trig-acute-end-1-large-denominator-blank"
+          "derivationId": "trig-acute-end-1-large-denominator-blank",
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-end-1-large-length-prompt",
@@ -8511,7 +8624,8 @@
               "itemId": "trig-acute-end-1-large-length"
             }
           ],
-          "derivationId": "trig-acute-end-1-large-denominator-blank"
+          "derivationId": "trig-acute-end-1-large-denominator-blank",
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-end-1-diagram-small-angle",
@@ -8628,7 +8742,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-end-1-small-denominator-blank"
+          "derivationId": "trig-acute-end-1-small-denominator-blank",
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-end-1-small-ratio-sides",
@@ -8683,7 +8798,8 @@
               "latex": "\\dfrac{2}{3}=\\dfrac{x}{DC}"
             }
           ],
-          "derivationId": "trig-acute-end-1-small-denominator-blank"
+          "derivationId": "trig-acute-end-1-small-denominator-blank",
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-end-1-small-length-prompt",
@@ -8724,7 +8840,8 @@
               "itemId": "trig-acute-end-1-small-length"
             }
           ],
-          "derivationId": "trig-acute-end-1-small-denominator-blank"
+          "derivationId": "trig-acute-end-1-small-denominator-blank",
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-end-1-diagram-collinear",
@@ -8761,7 +8878,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-1-base-difference"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-acute-end-1-base-difference-rule",
@@ -8835,7 +8953,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-1-height-equation"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-acute-end-1-height-value-blank",
@@ -8848,7 +8967,8 @@
                 "trig-acute-end-1-height-value"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-acute-end-1-conclusion",
@@ -9058,7 +9178,8 @@
                 "trig-acute-end-2-part-1-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-end-2-part-1-rearrange-guide",
@@ -9136,7 +9257,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-2-part-1-length"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-end-2-part-1-conclusion",
@@ -9453,7 +9575,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-2-part-2-ratio"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-acute-end-2-part-2-rearrange-prompt",
@@ -9497,7 +9620,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-2-part-2-rearrange"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-acute-end-2-diagram-angle",
@@ -9672,7 +9796,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-2-part-2-complement"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-acute-end-2-part-2-complement-confirmed",
@@ -9743,7 +9868,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-2-part-2-rule"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "trig-acute-end-2-part-2-length-prompt",
@@ -9772,7 +9898,8 @@
               "latex": "CD=BC\\sin\\angle CBD"
             }
           ],
-          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation"
+          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation",
+          "equationNumber": "7"
         },
         {
           "id": "trig-acute-end-2-part-2-product-trig-blank",
@@ -9786,7 +9913,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation"
+          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation",
+          "equationNumber": "7"
         },
         {
           "id": "trig-acute-end-2-part-2-product-bc-blank",
@@ -9800,7 +9928,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation"
+          "derivationId": "trig-acute-end-2-part-2-substitute-bc-derivation",
+          "equationNumber": "7"
         },
         {
           "id": "trig-acute-end-2-part-2-conclusion",
@@ -10045,7 +10174,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-2-part-3-ratio"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-acute-end-2-part-3-rearrange-prompt",
@@ -10089,7 +10219,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-2-part-3-rearrange"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-acute-end-2-part-3-rule-prompt",
@@ -10130,7 +10261,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-2-part-3-rule"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-acute-end-2-part-3-length-prompt",
@@ -10159,7 +10291,8 @@
               "latex": "BD=BC\\cos(90^\\circ-A)"
             }
           ],
-          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation"
+          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation",
+          "equationNumber": "11"
         },
         {
           "id": "trig-acute-end-2-part-3-product-trig-blank",
@@ -10173,7 +10306,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation"
+          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation",
+          "equationNumber": "11"
         },
         {
           "id": "trig-acute-end-2-part-3-product-bc-blank",
@@ -10187,7 +10321,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation"
+          "derivationId": "trig-acute-end-2-part-3-substitute-bc-derivation",
+          "equationNumber": "11"
         },
         {
           "id": "trig-acute-end-2-part-3-conclusion",
@@ -10348,7 +10483,8 @@
                 "trig-acute-end-3-formula-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-end-3-sine-substitution",
@@ -10358,7 +10494,8 @@
               "type": "math",
               "latex": "\\sin\\angle BAC=\\dfrac{58.2}{58.4}"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-end-3-ratio-value-prompt",
@@ -10387,7 +10524,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-3-ratio-value"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-acute-end-3-table-opening",
@@ -10538,7 +10676,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-3-lower-difference"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-acute-end-3-upper-difference-prompt",
@@ -10565,7 +10704,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-3-upper-difference"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-acute-end-3-comparison-rule",
@@ -10842,7 +10982,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-square-relation"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-acute-end-4-square-relation-rearranged",
@@ -10852,7 +10993,8 @@
               "type": "math",
               "latex": "\\sin^2 A=1-\\cos^2 A"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-acute-end-4-cos-square-substitution-prompt",
@@ -10880,7 +11022,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-cos-square-substitution"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-acute-end-4-cos-square-calculation",
@@ -10890,7 +11033,8 @@
               "type": "math",
               "latex": "\\left(\\dfrac{1}{3}\\right)^2=\\dfrac{1}{9}"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-acute-end-4-sine-square-prompt",
@@ -10914,7 +11058,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-sine-square"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-acute-end-4-sine-sign-blank",
@@ -11016,7 +11161,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-sine-value"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "trig-acute-end-4-part-1-conclusion",
@@ -11136,7 +11282,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-tangent-rule"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "trig-acute-end-4-tangent-substitution-explanation",
@@ -11189,7 +11336,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-tangent-value"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-acute-end-4-part-2-conclusion",
@@ -11298,7 +11446,8 @@
               "type": "choice",
               "itemId": "trig-relations-8-square-relation"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-relations-8-reciprocal-rule",
@@ -11368,7 +11517,8 @@
               "type": "choice",
               "itemId": "trig-relations-8-tan-square-substitution"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-relations-8-tan-square-computed",
@@ -11378,7 +11528,8 @@
               "type": "math",
               "latex": "\\left(\\dfrac{4}{3}\\right)^2=\\dfrac{16}{9}"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-relations-8-reciprocal-cos-square-prompt",
@@ -11402,7 +11553,8 @@
               "type": "choice",
               "itemId": "trig-relations-8-reciprocal-cos-square"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-relations-8-reciprocal-transition",
@@ -11448,7 +11600,8 @@
               "type": "choice",
               "itemId": "trig-relations-8-cos-square"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "trig-relations-8-cos-sign-blank",
@@ -11550,7 +11703,8 @@
               "type": "choice",
               "itemId": "trig-relations-8-cos-value"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "trig-relations-8-sine-transition",
@@ -11570,7 +11724,8 @@
               "type": "math",
               "latex": "\\tan A=\\dfrac{\\sin A}{\\cos A}"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "trig-relations-8-sine-relation-prompt",
@@ -11597,7 +11752,8 @@
               "type": "choice",
               "itemId": "trig-relations-8-sine-relation"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-relations-8-sine-rearranged",
@@ -11650,7 +11806,8 @@
               "type": "choice",
               "itemId": "trig-relations-8-sine-substitution"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-relations-8-sine-value-prompt",
@@ -11682,7 +11839,8 @@
               "type": "choice",
               "itemId": "trig-relations-8-sine-value"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-relations-8-conclusion",
@@ -11828,7 +11986,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-complement-cosine-rule"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-acute-end-4-complement-cosine-confirmation",
@@ -11877,7 +12036,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-complement-cosine-value"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-acute-end-4-part-3-conclusion",
@@ -12010,7 +12170,8 @@
               "type": "choice",
               "itemId": "trig-acute-end-4-complement-tangent-rule"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "trig-acute-end-4-tangent-nonzero",
@@ -12050,7 +12211,8 @@
                 "trig-acute-end-4-reciprocal-substitution"
               ]
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "trig-acute-end-4-rationalization-explanation",
@@ -12088,7 +12250,8 @@
               "itemId": "trig-acute-end-4-rationalizing-factor"
             }
           ],
-          "derivationId": "trig-acute-end-4-rationalizing-chain"
+          "derivationId": "trig-acute-end-4-rationalizing-chain",
+          "equationNumber": "13"
         },
         {
           "id": "trig-acute-end-4-rationalizing-product",
@@ -12099,7 +12262,8 @@
               "latex": "\\phantom{\\dfrac{1}{2\\sqrt2}\\times\\dfrac{\\sqrt2}{\\sqrt2}}=\\dfrac{\\sqrt2}{2\\sqrt2\\cdot\\sqrt2}"
             }
           ],
-          "derivationId": "trig-acute-end-4-rationalizing-chain"
+          "derivationId": "trig-acute-end-4-rationalizing-chain",
+          "equationNumber": "13"
         },
         {
           "id": "trig-acute-end-4-rationalized-value-prompt",
@@ -12124,7 +12288,8 @@
               ]
             }
           ],
-          "derivationId": "trig-acute-end-4-rationalizing-chain"
+          "derivationId": "trig-acute-end-4-rationalizing-chain",
+          "equationNumber": "13"
         },
         {
           "id": "trig-acute-end-4-part-4-conclusion",
@@ -15448,7 +15613,7 @@
         },
         {
           "id": "gm-r07-q10-b7",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -15457,7 +15622,8 @@
                 "gm-r07-q10-q10-ref-135"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q10-b9",
@@ -15550,7 +15716,7 @@
         },
         {
           "id": "gm-r07-q10-b12",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -15559,7 +15725,8 @@
                 "gm-r07-q10-q10-pythagoras-135-hypotenuse"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q10-b13",
@@ -15610,7 +15777,7 @@
         },
         {
           "id": "gm-r07-q10-b14",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -15619,7 +15786,8 @@
                 "gm-r07-q10-q10-pythagoras-135-leg"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q10-b15",
@@ -15668,7 +15836,7 @@
         },
         {
           "id": "gm-r07-q10-b17",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -15677,7 +15845,8 @@
                 "gm-r07-q10-q10-point-135"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q10-b19",
@@ -15801,7 +15970,7 @@
         },
         {
           "id": "gm-r07-q10-b22",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -15810,7 +15979,8 @@
                 "gm-r07-q10-q10-sine-coordinate-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q10-b23",
@@ -15846,7 +16016,7 @@
         },
         {
           "id": "gm-r07-q10-b24",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -15855,7 +16025,8 @@
                 "gm-r07-q10-q10-cosine-coordinate-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-q10-b25",
@@ -15891,7 +16062,7 @@
         },
         {
           "id": "gm-r07-q10-b26",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -15900,7 +16071,8 @@
                 "gm-r07-q10-q10-tangent-coordinate-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "gm-r07-q10-b27",
@@ -15988,7 +16160,8 @@
                 "gm-r07-q10-answer-triple-135"
               ]
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-l-trig-q10-02-topic",
@@ -16077,7 +16250,7 @@
         },
         {
           "id": "gm-r07-q10-b43",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -16086,7 +16259,8 @@
                 "gm-r07-q10-q10-ref-150"
               ]
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "gm-r07-q10-b45",
@@ -16179,7 +16353,7 @@
         },
         {
           "id": "gm-r07-q10-b48",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -16188,7 +16362,8 @@
                 "gm-r07-q10-q10-point-150"
               ]
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "gm-r07-q10-b50",
@@ -16242,7 +16417,8 @@
                 "gm-r07-q10-answer-triple-150"
               ]
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "gm-r07-q10-b61",
@@ -16643,7 +16819,7 @@
         },
         {
           "id": "gm-r07-q11-b8",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -16652,7 +16828,8 @@
                 "gm-r07-q11-q11-supplement-155"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q11-b9",
@@ -16872,7 +17049,7 @@
         },
         {
           "id": "gm-r07-q11-b19",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -16881,7 +17058,8 @@
                 "gm-r07-q11-q11-reflected-point"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q11-b21",
@@ -16950,7 +17128,8 @@
                 "gm-r07-q11-reflected-horizontal-coordinate"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q11-reflected-angle-guide",
@@ -17008,7 +17187,8 @@
                 "gm-r07-q11-reflected-general-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q11-reflected-angle-boundary",
@@ -17093,7 +17273,7 @@
         },
         {
           "id": "gm-r07-q11-b25",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17102,7 +17282,8 @@
                 "gm-r07-q11-q11-supplement-sine-coordinate"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q11-b26",
@@ -17127,7 +17308,7 @@
         },
         {
           "id": "gm-r07-q11-b27",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17136,7 +17317,8 @@
                 "gm-r07-q11-q11-supplement-sine-identity"
               ]
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-q11-b28",
@@ -17157,7 +17339,7 @@
         },
         {
           "id": "gm-r07-q11-b29",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17166,7 +17348,8 @@
                 "gm-r07-q11-q11-supplement-cosine-coordinate"
               ]
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "gm-r07-q11-b30",
@@ -17191,7 +17374,7 @@
         },
         {
           "id": "gm-r07-q11-b31",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17200,7 +17383,8 @@
                 "gm-r07-q11-q11-supplement-cosine-identity"
               ]
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "gm-r07-q11-b32",
@@ -17261,7 +17445,7 @@
         },
         {
           "id": "gm-r07-q11-b35",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17270,7 +17454,8 @@
                 "gm-r07-q11-q11-tangent-exclusion"
               ]
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "gm-r07-q11-b36",
@@ -17344,7 +17529,8 @@
               "latex": "\\tan(180^\\circ-\\theta)=\\dfrac{y}{-x}"
             }
           ],
-          "derivationId": "gm-r07-q11-b37"
+          "derivationId": "gm-r07-q11-b37",
+          "equationNumber": "10"
         },
         {
           "id": "gm-r07-q11-b38",
@@ -17355,7 +17541,8 @@
               "latex": "=-\\dfrac{y}{x}=-\\tan\\theta"
             }
           ],
-          "derivationId": "gm-r07-q11-b37"
+          "derivationId": "gm-r07-q11-b37",
+          "equationNumber": "10"
         },
         {
           "id": "gm-r07-q11-b39",
@@ -17413,7 +17600,7 @@
         },
         {
           "id": "gm-r07-q11-b42",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17422,7 +17609,8 @@
                 "gm-r07-q11-q11-sine-155"
               ]
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "gm-r07-q11-b43",
@@ -17513,7 +17701,7 @@
         },
         {
           "id": "gm-r07-q11-b47",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17522,7 +17710,8 @@
                 "gm-r07-q11-q11-supplement-144"
               ]
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "gm-r07-q11-b49",
@@ -17624,7 +17813,7 @@
         },
         {
           "id": "gm-r07-q11-b52",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17633,7 +17822,8 @@
                 "gm-r07-q11-q11-cosine-144-horizontal"
               ]
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "gm-r07-q11-b53",
@@ -17696,7 +17886,7 @@
         },
         {
           "id": "gm-r07-q11-b54",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17705,7 +17895,8 @@
                 "gm-r07-q11-q11-cosine-144"
               ]
             }
-          ]
+          ],
+          "equationNumber": "14"
         },
         {
           "id": "gm-r07-q11-b55",
@@ -17795,7 +17986,7 @@
         },
         {
           "id": "gm-r07-q11-b59",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17804,7 +17995,8 @@
                 "gm-r07-q11-q11-supplement-172"
               ]
             }
-          ]
+          ],
+          "equationNumber": "15"
         },
         {
           "id": "gm-r07-q11-b61",
@@ -17911,7 +18103,7 @@
         },
         {
           "id": "gm-r07-q11-b64",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17920,7 +18112,8 @@
                 "gm-r07-q11-q11-tangent-172-y-coordinate"
               ]
             }
-          ]
+          ],
+          "equationNumber": "16"
         },
         {
           "id": "gm-r07-q11-b65",
@@ -17950,7 +18143,7 @@
         },
         {
           "id": "gm-r07-q11-b66",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17959,7 +18152,8 @@
                 "gm-r07-q11-q11-tangent-172-x-coordinate"
               ]
             }
-          ]
+          ],
+          "equationNumber": "17"
         },
         {
           "id": "gm-r07-q11-b67",
@@ -17984,7 +18178,7 @@
         },
         {
           "id": "gm-r07-q11-b68",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -17994,7 +18188,8 @@
               ]
             }
           ],
-          "derivationId": "gm-r07-q11-b68"
+          "derivationId": "gm-r07-q11-b68",
+          "equationNumber": "18"
         },
         {
           "id": "gm-r07-q11-b69",
@@ -18020,7 +18215,7 @@
         },
         {
           "id": "gm-r07-q11-b70",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -18030,7 +18225,8 @@
               ]
             }
           ],
-          "derivationId": "gm-r07-q11-b68"
+          "derivationId": "gm-r07-q11-b68",
+          "equationNumber": "18"
         },
         {
           "id": "gm-r07-q11-b71",
@@ -18081,7 +18277,7 @@
         },
         {
           "id": "gm-r07-q11-b72",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -18090,7 +18286,8 @@
                 "gm-r07-q11-q11-tangent-172"
               ]
             }
-          ]
+          ],
+          "equationNumber": "19"
         },
         {
           "id": "gm-r07-q11-b73",
@@ -18181,7 +18378,7 @@
         },
         {
           "id": "gm-r07-q11-b77",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -18190,7 +18387,8 @@
                 "gm-r07-q11-q11-supplement-105"
               ]
             }
-          ]
+          ],
+          "equationNumber": "20"
         },
         {
           "id": "gm-r07-q11-b78",
@@ -18212,7 +18410,7 @@
         },
         {
           "id": "gm-r07-q11-b79",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -18221,7 +18419,8 @@
                 "gm-r07-q11-q11-sine-105"
               ]
             }
-          ]
+          ],
+          "equationNumber": "21"
         },
         {
           "id": "gm-r07-q11-b80",
@@ -18566,7 +18765,8 @@
                 "gm-r07-q12-unit-circle-equation"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q12-b19",
@@ -18629,13 +18829,14 @@
         },
         {
           "id": "gm-r07-q12-b21",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "choice",
               "itemId": "gm-r07-q12-q12-square-identity"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q12-b22",
@@ -18672,7 +18873,8 @@
               "latex": "\\cos^2\\theta=1-\\sin^2\\theta"
             }
           ],
-          "derivationId": "gm-r07-q12-b23"
+          "derivationId": "gm-r07-q12-b23",
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q12-b24",
@@ -18694,7 +18896,7 @@
         },
         {
           "id": "gm-r07-q12-b25",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -18704,7 +18906,8 @@
               ]
             }
           ],
-          "derivationId": "gm-r07-q12-b23"
+          "derivationId": "gm-r07-q12-b23",
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q12-b26",
@@ -18726,7 +18929,7 @@
         },
         {
           "id": "gm-r07-q12-b27",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -18735,7 +18938,8 @@
                 "gm-r07-q12-q12-cos-magnitude"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q12-b29",
@@ -18959,7 +19163,7 @@
         },
         {
           "id": "gm-r07-q12-b44",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -18968,7 +19172,8 @@
                 "gm-r07-q12-q12-right-horizontal-sign"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q12-b45",
@@ -18993,7 +19198,7 @@
         },
         {
           "id": "gm-r07-q12-b46",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -19002,7 +19207,8 @@
                 "gm-r07-q12-q12-left-horizontal-sign"
               ]
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-q12-b47",
@@ -19076,7 +19282,8 @@
                 "gm-r07-q12-cosine-left-value"
               ]
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "gm-r07-q12-right-tangent-intro",
@@ -19103,7 +19310,7 @@
         },
         {
           "id": "gm-r07-q12-b51",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -19112,7 +19319,8 @@
                 "gm-r07-q12-q12-tan-quotient"
               ]
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "gm-r07-q12-b52",
@@ -19315,7 +19523,8 @@
               "type": "math",
               "latex": "\\frac34\\div\\frac{\\sqrt7}{4}=\\frac{3\\sqrt7}{7}"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "gm-r07-q12-b70",
@@ -19350,7 +19559,7 @@
         },
         {
           "id": "gm-r07-q12-b71",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -19359,7 +19568,8 @@
                 "gm-r07-q12-q12-tan-left-value"
               ]
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "gm-r07-q12-b72",
@@ -19379,7 +19589,8 @@
               "type": "math",
               "latex": "\\begin{aligned}\\text{右}\\quad&\\cos\\theta=\\frac{\\sqrt7}{4},\\\\&\\tan\\theta=\\frac{3\\sqrt7}{7}\\\\[4pt]\\text{左}\\quad&\\cos\\theta=-\\frac{\\sqrt7}{4},\\\\&\\tan\\theta=-\\frac{3\\sqrt7}{7}\\end{aligned}"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "gm-r07-q12-b80",
@@ -19491,7 +19702,8 @@
                 "gm-r07-q13-select-identity-left-side"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q13-b8",
@@ -19509,7 +19721,7 @@
         },
         {
           "id": "gm-r07-q13-b9",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -19518,7 +19730,8 @@
                 "gm-r07-q13-q13-reciprocal-number"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q13-b10",
@@ -19549,7 +19762,7 @@
         },
         {
           "id": "gm-r07-q13-b11",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -19558,7 +19771,8 @@
                 "gm-r07-q13-q13-invert-cos-square"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q13-b12",
@@ -19715,7 +19929,7 @@
         },
         {
           "id": "gm-r07-q13-b21",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -19724,17 +19938,19 @@
                 "gm-r07-q13-q13-cos-negative-root"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q13-b22",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
               "latex": "\\cos\\theta=-\\sqrt{\\dfrac1{10}}=-\\dfrac{\\sqrt{10}}{10}"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q13-b23",
@@ -19754,7 +19970,8 @@
               "type": "math",
               "latex": "\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-q13-b25",
@@ -19771,7 +19988,7 @@
         },
         {
           "id": "gm-r07-q13-b26",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -19780,7 +19997,8 @@
                 "gm-r07-q13-q13-isolate-sine"
               ]
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "gm-r07-q13-b27",
@@ -19812,7 +20030,7 @@
         },
         {
           "id": "gm-r07-q13-b28",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -19821,7 +20039,8 @@
                 "gm-r07-q13-q13-sine-product"
               ]
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "gm-r07-q13-b29",
@@ -19841,7 +20060,8 @@
               "type": "math",
               "latex": "\\cos\\theta=-\\dfrac{\\sqrt{10}}{10}"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "gm-r07-q13-b31",
@@ -19851,7 +20071,8 @@
               "type": "math",
               "latex": "\\sin\\theta=\\dfrac{3\\sqrt{10}}{10}"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "gm-r07-q13-b32",
@@ -20237,7 +20458,7 @@
         },
         {
           "id": "gm-r07-q14-b5",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20246,7 +20467,8 @@
                 "gm-r07-q14-q14-one-horizontal"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q14-b7",
@@ -20370,7 +20592,7 @@
         },
         {
           "id": "gm-r07-q14-b16",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20379,7 +20601,8 @@
                 "gm-r07-q14-q14-one-right-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q14-b17",
@@ -20435,7 +20658,7 @@
         },
         {
           "id": "gm-r07-q14-b18",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20444,7 +20667,8 @@
                 "gm-r07-q14-q14-one-left-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q14-b19",
@@ -20525,7 +20749,7 @@
         },
         {
           "id": "gm-r07-q14-b22",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20534,7 +20758,8 @@
                 "gm-r07-q14-q14-two-vertical"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q14-b24",
@@ -20614,7 +20839,7 @@
         },
         {
           "id": "gm-r07-q14-b27",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20623,7 +20848,8 @@
                 "gm-r07-q14-q14-two-reference-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q14-b28",
@@ -20658,7 +20884,7 @@
         },
         {
           "id": "gm-r07-q14-b29",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20667,7 +20893,8 @@
                 "gm-r07-q14-q14-two-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-q14-b30",
@@ -20788,7 +21015,7 @@
         },
         {
           "id": "gm-r07-q14-b34",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20797,7 +21024,8 @@
                 "gm-r07-q14-q14-three-right-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "gm-r07-q14-b35",
@@ -20814,7 +21042,7 @@
         },
         {
           "id": "gm-r07-q14-b36",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20823,7 +21051,8 @@
                 "gm-r07-q14-q14-three-left-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "gm-r07-q14-b37",
@@ -20910,7 +21139,7 @@
         },
         {
           "id": "gm-r07-q14-b40",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20919,7 +21148,8 @@
                 "gm-r07-q14-q14-four-vertical"
               ]
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "gm-r07-q14-b41",
@@ -20946,7 +21176,7 @@
         },
         {
           "id": "gm-r07-q14-b42",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -20955,7 +21185,8 @@
                 "gm-r07-q14-q14-four-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "gm-r07-q14-b43",
@@ -21088,7 +21319,7 @@
         },
         {
           "id": "gm-r07-q15-b5",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -21097,7 +21328,8 @@
                 "gm-r07-q15-q15-tangent-line"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q15-b6",
@@ -21250,7 +21482,7 @@
         },
         {
           "id": "gm-r07-q15-b8",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -21259,7 +21491,8 @@
                 "gm-r07-q15-q15-line-slope-at-intersection"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q15-b9",
@@ -21306,7 +21539,7 @@
         },
         {
           "id": "gm-r07-q15-b10",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -21315,7 +21548,8 @@
                 "gm-r07-q15-q15-tangent-as-height"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q15-b11",
@@ -21362,7 +21596,7 @@
         },
         {
           "id": "gm-r07-q15-b12",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -21371,7 +21605,8 @@
                 "gm-r07-q15-q15-one-t-point"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q15-b14",
@@ -21443,7 +21678,7 @@
         },
         {
           "id": "gm-r07-q15-b17",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -21452,7 +21687,8 @@
                 "gm-r07-q15-q15-one-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q15-b18",
@@ -21538,7 +21774,7 @@
         },
         {
           "id": "gm-r07-q15-b21",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -21547,7 +21783,8 @@
                 "gm-r07-q15-q15-two-t-point"
               ]
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-q15-b23",
@@ -21692,7 +21929,7 @@
         },
         {
           "id": "gm-r07-q15-b32",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -21701,7 +21938,8 @@
                 "gm-r07-q15-q15-two-reference-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "gm-r07-q15-b33",
@@ -21734,7 +21972,7 @@
         },
         {
           "id": "gm-r07-q15-b34",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -21743,7 +21981,8 @@
                 "gm-r07-q15-q15-two-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "gm-r07-q15-b35",
@@ -22098,7 +22337,7 @@
         },
         {
           "id": "gm-r07-q16-b5",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -22107,7 +22346,8 @@
                 "gm-r07-q16-q16-one-slope"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-q16-b7",
@@ -22217,7 +22457,7 @@
         },
         {
           "id": "gm-r07-q16-b10",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -22226,7 +22466,8 @@
                 "gm-r07-q16-q16-slope-angle-relation"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-q16-b11",
@@ -22303,7 +22544,7 @@
         },
         {
           "id": "gm-r07-q16-b13",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -22312,7 +22553,8 @@
                 "gm-r07-q16-q16-one-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-q16-b14",
@@ -22381,7 +22623,7 @@
         },
         {
           "id": "gm-r07-q16-b17",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -22390,7 +22632,8 @@
                 "gm-r07-q16-q16-two-slope"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-q16-b19",
@@ -22465,7 +22708,7 @@
         },
         {
           "id": "gm-r07-q16-b25",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -22474,7 +22717,8 @@
                 "gm-r07-q16-q16-two-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-q16-b26",
@@ -22643,7 +22887,7 @@
         },
         {
           "id": "gm-r07-end1-b4",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -22652,7 +22896,8 @@
                 "gm-r07-end1-end1-triangle-interior-angle-total"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-end1-b5",
@@ -22710,7 +22955,7 @@
               ]
             }
           ],
-          "equationNumber": "①"
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-end1-b7",
@@ -22718,7 +22963,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①より、"
+              "text": "式(2)より、"
             },
             {
               "type": "math",
@@ -22810,7 +23055,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①を使います。"
+              "text": "式(2)を使います。"
             },
             {
               "type": "text",
@@ -22830,7 +23075,8 @@
                 "gm-r07-end1-cosine-opposite"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-end1-b13",
@@ -22915,7 +23161,8 @@
                 "gm-r07-end2-end2-sine-square-value"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-end2-b6",
@@ -22938,7 +23185,8 @@
                 "gm-r07-end2-end2-choose-sine-sign"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-end2-b8",
@@ -22977,7 +23225,8 @@
                 "gm-r07-end2-end2-tangent-value"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-end2-b12",
@@ -23079,7 +23328,8 @@
                 "gm-r07-end3-end3-isolate-cos-square"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-end3-b5",
@@ -23092,7 +23342,8 @@
                 "gm-r07-end3-end3-keep-both-cos-roots"
               ]
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-end3-b7",
@@ -23106,7 +23357,8 @@
                 "gm-r07-end3-end3-negative-cos-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-end3-b11",
@@ -23186,7 +23438,7 @@
               "latex": "\\sin\\theta=-\\cos\\theta"
             }
           ],
-          "equationNumber": "①"
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-end4-b2",
@@ -23194,7 +23446,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①で符号を考えます。"
+              "text": "式(1)で符号を考えます。"
             },
             {
               "type": "text",
@@ -23223,7 +23475,7 @@
               ]
             }
           ],
-          "equationNumber": "②"
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-end4-b4",
@@ -23231,7 +23483,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①を使います。"
+              "text": "式(1)を使います。"
             },
             {
               "type": "text",
@@ -23259,7 +23511,8 @@
                 "gm-r07-end4-substituted-sine-square"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "gm-r07-end4-b6",
@@ -23269,7 +23522,8 @@
               "type": "math",
               "latex": "2\\cos^2\\theta=1"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "gm-r07-end4-b7",
@@ -23282,7 +23536,8 @@
                 "gm-r07-end4-end4-cos-square-half"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "gm-r07-end4-square-root-sign",
@@ -23290,7 +23545,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式②を使って、平方根の符号を決めましょう。"
+              "text": "式(2)を使って、平方根の符号を決めましょう。"
             }
           ]
         },
@@ -23305,7 +23560,8 @@
                 "gm-r07-end4-end4-choose-negative-cos"
               ]
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "gm-r07-end4-b11",
@@ -23318,7 +23574,8 @@
                 "gm-r07-end4-end4-verify-original-angle"
               ]
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "gm-r07-end4-b13",
@@ -23502,13 +23759,14 @@
         },
         {
           "id": "gm-r07-end5-b5",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "choice",
               "itemId": "gm-r07-end5-end5-line-slope-to-angle"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "gm-r07-end5-b6",
@@ -23650,13 +23908,14 @@
         },
         {
           "id": "gm-r07-end5-b11",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "choice",
               "itemId": "gm-r07-end5-end5-difference-between-lines"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "gm-r07-end5-b13",
@@ -26050,7 +26309,8 @@
                 "trig-sine-rule-intro-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "trig-sine-rule-intro-same-chord",
@@ -26104,7 +26364,8 @@
               "type": "math",
               "latex": "\\sin A=\\sin\\angle BDC=\\frac{a}{2R}"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "trig-sine-rule-intro-right-case",
@@ -26201,7 +26462,8 @@
               "type": "math",
               "latex": "2R=\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-sine-rule-intro-return",
@@ -26229,7 +26491,8 @@
               "type": "math",
               "latex": "\\begin{aligned}2R&=\\frac{6}{\\sin 30^\\circ}=12\\\\ R&=6\\end{aligned}"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-l-trig-q17-01-topic",
@@ -26517,7 +26780,8 @@
                 "c3-18-1-diameter-rhs"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c3-18-1-calculation-heading",
@@ -26550,7 +26814,8 @@
               "type": "choice",
               "itemId": "c3-18-1-diameter-value"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c3-18-1-radius-heading",
@@ -26588,7 +26853,8 @@
               "type": "choice",
               "itemId": "c3-18-1-radius-value"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c3-18-1-conclusion",
@@ -26748,7 +27014,8 @@
               "type": "choice",
               "itemId": "c3-18-2-sine-formula"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c3-18-2-compute-heading",
@@ -26806,7 +27073,8 @@
               "type": "choice",
               "itemId": "c3-18-2-computed-sine"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c3-18-2-angle-heading",
@@ -26882,7 +27150,8 @@
               "type": "choice",
               "itemId": "c3-18-2-angle-selection"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c3-18-2-explanation-heading",
@@ -26897,7 +27166,8 @@
               "type": "math",
               "latex": "\\sin45^\\circ=\\sin135^\\circ=\\frac{\\sqrt2}{2}"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c3-18-2-two-cases",
@@ -27089,7 +27359,8 @@
               "type": "choice",
               "itemId": "textbook-angle-b"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "question-figure-solved",
@@ -27158,7 +27429,8 @@
               "type": "math",
               "latex": "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=2R"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "application-heading",
@@ -27188,7 +27460,8 @@
               "type": "choice",
               "itemId": "textbook-sine-ratio"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "calculate-1",
@@ -27201,7 +27474,8 @@
                 "trig-q19-1-numeric-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "calculate-2-1",
@@ -27215,7 +27489,8 @@
               ]
             }
           ],
-          "derivationId": "calculate-2-1"
+          "derivationId": "calculate-2-1",
+          "equationNumber": "5"
         },
         {
           "id": "calculate-2-2",
@@ -27229,7 +27504,8 @@
               ]
             }
           ],
-          "derivationId": "calculate-2-1"
+          "derivationId": "calculate-2-1",
+          "equationNumber": "5"
         },
         {
           "id": "trig-q19-1-final",
@@ -27240,7 +27516,8 @@
               "latex": "=3\\sqrt6"
             }
           ],
-          "derivationId": "calculate-2-1"
+          "derivationId": "calculate-2-1",
+          "equationNumber": "5"
         },
         {
           "id": "conclusion",
@@ -27350,7 +27627,8 @@
               "type": "math",
               "latex": "B+C=180^\\circ-135^\\circ=45^\\circ"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c2-positive-interior",
@@ -27394,7 +27672,8 @@
               "type": "choice",
               "itemId": "c2-t1-angle-range"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c2-ratio-heading",
@@ -27446,7 +27725,8 @@
               "type": "choice",
               "itemId": "c2-t2-sine-ratio"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c2-substitution",
@@ -27459,7 +27739,8 @@
                 "trig-q19-2-numeric-ratio"
               ]
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c2-substitution-detail",
@@ -27491,7 +27772,8 @@
               ]
             }
           ],
-          "derivationId": "c2-sine-evaluation"
+          "derivationId": "c2-sine-evaluation",
+          "equationNumber": "10"
         },
         {
           "id": "trig-q19-2-supplement-reminder",
@@ -27520,7 +27802,8 @@
               ]
             }
           ],
-          "derivationId": "c2-sine-evaluation"
+          "derivationId": "c2-sine-evaluation",
+          "equationNumber": "10"
         },
         {
           "id": "trig-q19-2-sine-result",
@@ -27531,7 +27814,8 @@
               "latex": "=\\frac12"
             }
           ],
-          "derivationId": "c2-sine-evaluation"
+          "derivationId": "c2-sine-evaluation",
+          "equationNumber": "10"
         },
         {
           "id": "c2-result-heading",
@@ -27578,7 +27862,8 @@
               "type": "math",
               "latex": "\\sin30^\\circ=\\sin150^\\circ=\\frac12"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c2-compare-range",
@@ -27610,7 +27895,8 @@
               "type": "choice",
               "itemId": "c2-t3-angle-selection"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "trig-c11-topic",
@@ -28266,7 +28552,8 @@
               "type": "choice",
               "itemId": "c4-20-pythagoras"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c4-20-projection-heading",
@@ -28415,7 +28702,8 @@
               ]
             }
           ],
-          "derivationId": "c4-20-cosine-ratio-blank"
+          "derivationId": "c4-20-cosine-ratio-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c4-20-horizontal-prompt",
@@ -28457,7 +28745,8 @@
               "itemId": "c4-20-horizontal-coordinate"
             }
           ],
-          "derivationId": "c4-20-cosine-ratio-blank"
+          "derivationId": "c4-20-cosine-ratio-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c4-20-sine-ratio-prompt",
@@ -28497,7 +28786,8 @@
                 "c4-20-sine-numerator"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c4-20-height-prompt",
@@ -28540,7 +28830,8 @@
               "type": "choice",
               "itemId": "c4-20-height"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c4-20-difference-figure",
@@ -28625,7 +28916,8 @@
               "type": "choice",
               "itemId": "c4-20-coordinate-difference"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c4-20-distance-prompt",
@@ -28673,7 +28965,8 @@
               "type": "choice",
               "itemId": "c4-20-horizontal-distance"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c4-20-obtuse",
@@ -28786,7 +29079,8 @@
               "latex": "{}+CH^2"
             }
           ],
-          "derivationId": "c4-20-vertical-square-blank"
+          "derivationId": "c4-20-vertical-square-blank",
+          "equationNumber": "7"
         },
         {
           "id": "c4-20-horizontal-square-prompt",
@@ -28828,7 +29122,8 @@
               "itemId": "c4-20-horizontal-square"
             }
           ],
-          "derivationId": "c4-20-vertical-square-blank"
+          "derivationId": "c4-20-vertical-square-blank",
+          "equationNumber": "7"
         },
         {
           "id": "c4-20-single-product-prompt",
@@ -28876,7 +29171,8 @@
               "type": "choice",
               "itemId": "c4-20-single-product"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c4-20-cross-term-prompt",
@@ -28914,7 +29210,8 @@
               "latex": "(a-c\\cos B)^2"
             }
           ],
-          "derivationId": "c4-20-cross-term-chain"
+          "derivationId": "c4-20-cross-term-chain",
+          "equationNumber": "9"
         },
         {
           "id": "c4-20-cross-term-blank",
@@ -28933,7 +29230,8 @@
               "latex": "{}+(-c\\cos B)^2"
             }
           ],
-          "derivationId": "c4-20-cross-term-chain"
+          "derivationId": "c4-20-cross-term-chain",
+          "equationNumber": "9"
         },
         {
           "id": "c4-20-last-square-prompt",
@@ -28965,7 +29263,8 @@
               "type": "choice",
               "itemId": "c4-20-last-square"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c4-20-factor-prompt",
@@ -29002,7 +29301,8 @@
               "latex": "c^2\\sin^2 B+c^2\\cos^2 B"
             }
           ],
-          "derivationId": "c4-20-factor-chain"
+          "derivationId": "c4-20-factor-chain",
+          "equationNumber": "11"
         },
         {
           "id": "c4-20-factor-blank",
@@ -29021,7 +29321,8 @@
               "latex": ")"
             }
           ],
-          "derivationId": "c4-20-factor-chain"
+          "derivationId": "c4-20-factor-chain",
+          "equationNumber": "11"
         },
         {
           "id": "c4-20-identity-prompt",
@@ -29045,7 +29346,8 @@
               "type": "choice",
               "itemId": "c4-20-trig-identity"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "c4-20-law-intro",
@@ -29065,7 +29367,8 @@
               "type": "math",
               "latex": "b^2=a^2+c^2-2ac\\cos B"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "c4-20-law-name",
@@ -29158,7 +29461,8 @@
               "type": "choice",
               "itemId": "c4-20-square-sum-substitution"
             }
-          ]
+          ],
+          "equationNumber": "14"
         },
         {
           "id": "c4-20-cosine-substitution-prompt",
@@ -29199,7 +29503,8 @@
               "type": "choice",
               "itemId": "c4-20-cosine-substitution"
             }
-          ]
+          ],
+          "equationNumber": "15"
         },
         {
           "id": "c4-20-cosine-value-prompt",
@@ -29244,7 +29549,8 @@
               "type": "choice",
               "itemId": "c4-20-cosine-value"
             }
-          ]
+          ],
+          "equationNumber": "16"
         },
         {
           "id": "c4-20-signed-product-prompt",
@@ -29284,7 +29590,8 @@
               "type": "choice",
               "itemId": "c4-20-signed-product"
             }
-          ]
+          ],
+          "equationNumber": "17"
         },
         {
           "id": "c4-20-square-a-prompt",
@@ -29309,7 +29616,8 @@
               "itemId": "c4-20-square-a"
             }
           ],
-          "derivationId": "c4-20-square-sum-chain"
+          "derivationId": "c4-20-square-sum-chain",
+          "equationNumber": "18"
         },
         {
           "id": "c4-20-square-c-blank",
@@ -29324,7 +29632,8 @@
               "itemId": "c4-20-square-c"
             }
           ],
-          "derivationId": "c4-20-square-sum-chain"
+          "derivationId": "c4-20-square-sum-chain",
+          "equationNumber": "18"
         },
         {
           "id": "c4-20-sum-blank",
@@ -29339,7 +29648,8 @@
               "itemId": "c4-20-sum"
             }
           ],
-          "derivationId": "c4-20-square-sum-chain"
+          "derivationId": "c4-20-square-sum-chain",
+          "equationNumber": "18"
         },
         {
           "id": "c4-20-square-prompt",
@@ -29363,7 +29673,8 @@
               "type": "choice",
               "itemId": "c4-20-square"
             }
-          ]
+          ],
+          "equationNumber": "19"
         },
         {
           "id": "c4-20-length-prompt",
@@ -29404,7 +29715,8 @@
               "type": "choice",
               "itemId": "c4-20-length"
             }
-          ]
+          ],
+          "equationNumber": "20"
         },
         {
           "id": "c4-20-conclusion",
@@ -29525,7 +29837,8 @@
               "type": "choice",
               "itemId": "c5-21-1-opposite"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c5-21-1-theorem-prompt",
@@ -29599,7 +29912,8 @@
               "itemId": "c5-21-1-signed-term"
             }
           ],
-          "derivationId": "c5-21-1-signed-term-blank"
+          "derivationId": "c5-21-1-signed-term-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c5-21-1-transpose-prompt",
@@ -29633,7 +29947,8 @@
               "itemId": "c5-21-1-transpose"
             }
           ],
-          "derivationId": "c5-21-1-signed-term-blank"
+          "derivationId": "c5-21-1-signed-term-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c5-21-1-divide-prompt",
@@ -29687,7 +30002,8 @@
               ]
             }
           ],
-          "derivationId": "c5-21-1-signed-term-blank"
+          "derivationId": "c5-21-1-signed-term-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c5-21-1-meaning",
@@ -29728,7 +30044,8 @@
               ]
             }
           ],
-          "derivationId": "c5-21-1-numerator-blank"
+          "derivationId": "c5-21-1-numerator-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c5-21-1-denominator-prompt",
@@ -29764,7 +30081,8 @@
               ]
             }
           ],
-          "derivationId": "c5-21-1-numerator-blank"
+          "derivationId": "c5-21-1-numerator-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c5-21-1-radical-square-prompt",
@@ -29793,7 +30111,8 @@
               "itemId": "c5-21-1-radical-square"
             }
           ],
-          "derivationId": "c5-21-1-numerator-blank"
+          "derivationId": "c5-21-1-numerator-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c5-21-1-numerator-value-prompt",
@@ -29822,7 +30141,8 @@
               "itemId": "c5-21-1-numerator-value"
             }
           ],
-          "derivationId": "c5-21-1-numerator-blank"
+          "derivationId": "c5-21-1-numerator-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c5-21-1-denominator-value-prompt",
@@ -29851,7 +30171,8 @@
               "itemId": "c5-21-1-denominator-value"
             }
           ],
-          "derivationId": "c5-21-1-numerator-blank"
+          "derivationId": "c5-21-1-numerator-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c5-21-1-cancel-prompt",
@@ -29889,7 +30210,8 @@
               "itemId": "c5-21-1-cancel"
             }
           ],
-          "derivationId": "c5-21-1-numerator-blank"
+          "derivationId": "c5-21-1-numerator-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c5-21-1-rationalize-prompt",
@@ -29935,7 +30257,8 @@
               "itemId": "c5-21-1-rationalize"
             }
           ],
-          "derivationId": "c5-21-1-numerator-blank"
+          "derivationId": "c5-21-1-numerator-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c5-21-1-angle-prompt",
@@ -29967,7 +30290,8 @@
               "type": "choice",
               "itemId": "c5-21-1-angle"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "trig-l-trig-q21-02-topic",
@@ -30053,7 +30377,8 @@
                 "c5-21-2-recall"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c5-21-2-numerator-prompt",
@@ -30089,7 +30414,8 @@
               ]
             }
           ],
-          "derivationId": "c5-21-2-numerator-blank"
+          "derivationId": "c5-21-2-numerator-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c5-21-2-denominator-prompt",
@@ -30125,7 +30451,8 @@
               ]
             }
           ],
-          "derivationId": "c5-21-2-numerator-blank"
+          "derivationId": "c5-21-2-numerator-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c5-21-2-radical-square-prompt",
@@ -30154,7 +30481,8 @@
               "itemId": "c5-21-2-radical-square"
             }
           ],
-          "derivationId": "c5-21-2-numerator-blank"
+          "derivationId": "c5-21-2-numerator-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c5-21-2-numerator-value-prompt",
@@ -30183,7 +30511,8 @@
               "itemId": "c5-21-2-numerator-value"
             }
           ],
-          "derivationId": "c5-21-2-numerator-blank"
+          "derivationId": "c5-21-2-numerator-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c5-21-2-denominator-value-prompt",
@@ -30212,7 +30541,8 @@
               "itemId": "c5-21-2-denominator-value"
             }
           ],
-          "derivationId": "c5-21-2-numerator-blank"
+          "derivationId": "c5-21-2-numerator-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c5-21-2-cancel-prompt",
@@ -30246,7 +30576,8 @@
               "itemId": "c5-21-2-cancel"
             }
           ],
-          "derivationId": "c5-21-2-numerator-blank"
+          "derivationId": "c5-21-2-numerator-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c5-21-2-rationalized",
@@ -30297,7 +30628,8 @@
               "type": "choice",
               "itemId": "c5-21-2-angle"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c5-21-2-finish",
@@ -30555,7 +30887,8 @@
                 "c6-22-1-t11"
               ]
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c6-22-1-denominator",
@@ -30600,7 +30933,8 @@
               "type": "math",
               "latex": "0"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c6-22-1-sign-prompt",
@@ -30657,7 +30991,8 @@
               "type": "text",
               "text": "鋭角"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c6-22-1-rule-right",
@@ -30671,7 +31006,8 @@
               "type": "text",
               "text": "直角"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c6-22-1-rule-obtuse",
@@ -30685,7 +31021,8 @@
               "type": "text",
               "text": "鈍角"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c6-22-1-squares",
@@ -30709,7 +31046,8 @@
               "type": "choice",
               "itemId": "c6-22-1-t14-substitution"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c6-22-1-t14-substitution-compute",
@@ -30733,7 +31071,8 @@
               "type": "choice",
               "itemId": "c6-22-1-t14"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c6-22-1-opposite",
@@ -30757,7 +31096,8 @@
               "type": "choice",
               "itemId": "c6-22-1-t15-substitution"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c6-22-1-t15-substitution-compute",
@@ -30781,7 +31121,8 @@
               "type": "choice",
               "itemId": "c6-22-1-t15"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c6-22-1-comparison",
@@ -30818,7 +31159,8 @@
               "type": "math",
               "latex": "16"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c6-22-1-cosine-sign",
@@ -30846,7 +31188,8 @@
               "type": "math",
               "latex": "0"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c6-22-1-classification",
@@ -30883,7 +31226,8 @@
               "type": "choice",
               "itemId": "c6-22-1-t18"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "c6-22-1-figure",
@@ -31000,7 +31344,8 @@
               "type": "text",
               "text": "を比較"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "c6-22-2-adjacent",
@@ -31024,7 +31369,8 @@
               "type": "choice",
               "itemId": "c6-22-2-t22-substitution"
             }
-          ]
+          ],
+          "equationNumber": "14"
         },
         {
           "id": "c6-22-2-t22-substitution-compute",
@@ -31048,7 +31394,8 @@
               "type": "choice",
               "itemId": "c6-22-2-t22"
             }
-          ]
+          ],
+          "equationNumber": "15"
         },
         {
           "id": "c6-22-2-opposite",
@@ -31072,7 +31419,8 @@
               "type": "choice",
               "itemId": "c6-22-2-t23-substitution"
             }
-          ]
+          ],
+          "equationNumber": "16"
         },
         {
           "id": "c6-22-2-t23-substitution-compute",
@@ -31096,7 +31444,8 @@
               "type": "choice",
               "itemId": "c6-22-2-t23"
             }
-          ]
+          ],
+          "equationNumber": "17"
         },
         {
           "id": "c6-22-2-compare",
@@ -31133,7 +31482,8 @@
               "type": "math",
               "latex": "36"
             }
-          ]
+          ],
+          "equationNumber": "18"
         },
         {
           "id": "c6-22-2-classify",
@@ -31169,7 +31519,8 @@
               "type": "choice",
               "itemId": "c6-22-2-t25"
             }
-          ]
+          ],
+          "equationNumber": "19"
         },
         {
           "id": "c6-22-2-figure",
@@ -31396,7 +31747,8 @@
               "type": "text",
               "text": "を比較"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c6-23-adjacent",
@@ -31420,7 +31772,8 @@
               "type": "choice",
               "itemId": "c6-23-t34-substitution"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c6-23-t34-substitution-compute",
@@ -31444,7 +31797,8 @@
               "type": "choice",
               "itemId": "c6-23-t34"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c6-23-opposite",
@@ -31468,7 +31822,8 @@
               "type": "choice",
               "itemId": "c6-23-t35-substitution"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c6-23-t35-substitution-compute",
@@ -31492,7 +31847,8 @@
               "type": "choice",
               "itemId": "c6-23-t35"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c6-23-compare",
@@ -31520,7 +31876,8 @@
               "type": "math",
               "latex": "81"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c6-23-classify-angle",
@@ -31557,7 +31914,8 @@
               "type": "choice",
               "itemId": "c6-23-t37"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c6-23-classify-triangle",
@@ -31590,7 +31948,8 @@
               "type": "choice",
               "itemId": "c6-23-t38"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c6-23-conclusion",
@@ -31690,7 +32049,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t01"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c7-24-1-t02-prompt",
@@ -31726,7 +32086,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t02"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c7-24-1-t03-prompt",
@@ -31786,7 +32147,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t04"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c7-24-1-t05-prompt",
@@ -31813,7 +32175,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t05"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c7-24-1-t06-prompt",
@@ -31840,7 +32203,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t06"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c7-24-1-t07-prompt",
@@ -31867,7 +32231,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t07"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c7-24-1-t08-prompt",
@@ -31894,7 +32259,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t08"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c7-24-1-t09-prompt",
@@ -31931,7 +32297,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t09"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c7-24-1-t10-prompt",
@@ -31958,7 +32325,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t10"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c7-24-1-t11-prompt",
@@ -31985,7 +32353,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t11"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c7-24-1-t12-prompt",
@@ -32012,7 +32381,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t12"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c7-24-1-t13-prompt",
@@ -32039,7 +32409,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t13"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "c7-24-1-t14-prompt",
@@ -32066,7 +32437,8 @@
               "type": "choice",
               "itemId": "c7-24-1-t14"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "c7-24-1-t15-prompt",
@@ -32091,7 +32463,8 @@
               "latex": "c=\\frac{\\sqrt6\\pm\\sqrt{(-\\sqrt6)^2-4\\cdot1\\cdot(-3)}}{2\\cdot1}"
             }
           ],
-          "derivationId": "c7-24-1-t15-blank"
+          "derivationId": "c7-24-1-t15-blank",
+          "equationNumber": "14"
         },
         {
           "id": "c7-24-1-t15-blank",
@@ -32106,7 +32479,8 @@
               "itemId": "c7-24-1-t15"
             }
           ],
-          "derivationId": "c7-24-1-t15-blank"
+          "derivationId": "c7-24-1-t15-blank",
+          "equationNumber": "14"
         },
         {
           "id": "c7-24-1-t16-prompt",
@@ -32146,7 +32520,8 @@
               "itemId": "c7-24-1-t16"
             }
           ],
-          "derivationId": "c7-24-1-t15-blank"
+          "derivationId": "c7-24-1-t15-blank",
+          "equationNumber": "14"
         },
         {
           "id": "c7-24-1-result",
@@ -32156,7 +32531,8 @@
               "type": "math",
               "latex": "a=\\sqrt6,\\quad c=\\frac{\\sqrt6+3\\sqrt2}{2},\\quad B=60^\\circ"
             }
-          ]
+          ],
+          "equationNumber": "15"
         },
         {
           "id": "c7-24-1-explanation",
@@ -32291,7 +32667,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t02"
             }
-          ]
+          ],
+          "equationNumber": "16"
         },
         {
           "id": "c7-24-2-t03-prompt",
@@ -32318,7 +32695,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t03"
             }
-          ]
+          ],
+          "equationNumber": "17"
         },
         {
           "id": "c7-24-2-t04-blank",
@@ -32332,7 +32710,8 @@
                 "c7-24-2-t04"
               ]
             }
-          ]
+          ],
+          "equationNumber": "18"
         },
         {
           "id": "c7-24-2-t05-prompt",
@@ -32359,7 +32738,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t05"
             }
-          ]
+          ],
+          "equationNumber": "19"
         },
         {
           "id": "c7-24-2-t06-calculation",
@@ -32373,7 +32753,8 @@
               ]
             }
           ],
-          "derivationId": "c7-24-2-c-square-chain"
+          "derivationId": "c7-24-2-c-square-chain",
+          "equationNumber": "20"
         },
         {
           "id": "c7-24-2-t06-prompt",
@@ -32407,7 +32788,8 @@
               ]
             }
           ],
-          "derivationId": "c7-24-2-c-square-chain"
+          "derivationId": "c7-24-2-c-square-chain",
+          "equationNumber": "20"
         },
         {
           "id": "c7-24-2-t07-prompt",
@@ -32434,7 +32816,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t07"
             }
-          ]
+          ],
+          "equationNumber": "21"
         },
         {
           "id": "c7-24-2-t08-prompt",
@@ -32470,7 +32853,8 @@
                 "c7-24-2-t08"
               ]
             }
-          ]
+          ],
+          "equationNumber": "22"
         },
         {
           "id": "c7-24-2-t09-prompt",
@@ -32497,7 +32881,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t09"
             }
-          ]
+          ],
+          "equationNumber": "23"
         },
         {
           "id": "c7-24-2-t10-prompt",
@@ -32524,7 +32909,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t10"
             }
-          ]
+          ],
+          "equationNumber": "24"
         },
         {
           "id": "c7-24-2-t11-prompt",
@@ -32551,7 +32937,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t11"
             }
-          ]
+          ],
+          "equationNumber": "25"
         },
         {
           "id": "c7-24-2-t12-prompt",
@@ -32597,7 +32984,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t12"
             }
-          ]
+          ],
+          "equationNumber": "26"
         },
         {
           "id": "c7-24-2-t13-prompt",
@@ -32643,7 +33031,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t13"
             }
-          ]
+          ],
+          "equationNumber": "27"
         },
         {
           "id": "c7-24-2-t14-prompt",
@@ -32679,7 +33068,8 @@
               "type": "choice",
               "itemId": "c7-24-2-t14"
             }
-          ]
+          ],
+          "equationNumber": "28"
         },
         {
           "id": "c7-24-2-result",
@@ -32689,7 +33079,8 @@
               "type": "math",
               "latex": "c=2,\\quad A=120^\\circ,\\quad B=15^\\circ"
             }
-          ]
+          ],
+          "equationNumber": "29"
         },
         {
           "id": "c7-24-2-figure",
@@ -32776,7 +33167,8 @@
               "type": "math",
               "latex": "\\cos A=\\frac{N_A}{2bc}"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c8-shape-1-t02-blank",
@@ -32790,7 +33182,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t02"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c8-shape-1-t03-prompt",
@@ -32819,7 +33212,8 @@
               "type": "math",
               "latex": "\\cos B=\\frac{N_B}{2ca}"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c8-shape-1-t03-blank",
@@ -32833,7 +33227,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t03"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c8-shape-1-t04-prompt",
@@ -32853,7 +33248,8 @@
               "type": "math",
               "latex": "a\\cdot\\frac{N_A}{2bc}=b\\cdot\\frac{N_B}{2ca}"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c8-shape-1-t04-blank",
@@ -32900,7 +33296,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t05"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c8-shape-1-t06-prompt",
@@ -32927,7 +33324,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t06"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c8-shape-1-t07-prompt",
@@ -32947,7 +33345,8 @@
               "type": "math",
               "latex": "\\mathord{a^2(b^2+c^2-a^2)}\\allowbreak\\mathord{\\;=b^2(c^2+a^2-b^2)}"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c8-shape-1-t07-blank",
@@ -32981,7 +33380,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t08"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c8-shape-1-t09-prompt",
@@ -33001,7 +33401,8 @@
               "type": "math",
               "latex": "\\begin{gathered}(a^2-b^2)(c^2-a^2-b^2)\\\\=0\\end{gathered}"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c8-shape-1-t09-blank",
@@ -33015,7 +33416,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t09"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c8-shape-1-t10-prompt",
@@ -33077,7 +33479,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t11"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "c8-shape-1-t12-prompt",
@@ -33106,7 +33509,8 @@
               "type": "math",
               "latex": "c^2-a^2-b^2=0"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "c8-shape-1-t12-blank",
@@ -33120,7 +33524,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t12"
             }
-          ]
+          ],
+          "equationNumber": "14"
         },
         {
           "id": "c8-shape-1-t13-prompt",
@@ -33177,7 +33582,8 @@
               "type": "choice",
               "itemId": "c8-shape-1-t14"
             }
-          ]
+          ],
+          "equationNumber": "15"
         },
         {
           "id": "c8-shape-1-result",
@@ -33187,7 +33593,8 @@
               "type": "math",
               "latex": "\\begin{gathered}BC=CA\\\\\\text{または}\\quad C=90^\\circ\\end{gathered}"
             }
-          ]
+          ],
+          "equationNumber": "16"
         },
         {
           "id": "c8-shape-1-explanation",
@@ -33323,7 +33730,8 @@
               "type": "choice",
               "itemId": "c8-shape-2-t02"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c8-shape-2-t03-prompt",
@@ -33347,7 +33755,8 @@
               "type": "choice",
               "itemId": "c8-shape-2-t03"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c8-shape-2-t04-prompt",
@@ -33380,7 +33789,8 @@
               "type": "choice",
               "itemId": "c8-shape-2-t04"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c8-shape-2-t05-prompt",
@@ -33417,7 +33827,8 @@
               "type": "choice",
               "itemId": "c8-shape-2-t05"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c8-shape-2-t06-prompt",
@@ -33450,7 +33861,8 @@
               "type": "choice",
               "itemId": "c8-shape-2-t06"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c8-shape-2-t07-prompt",
@@ -33507,7 +33919,8 @@
               "type": "choice",
               "itemId": "c8-shape-2-t08"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c8-shape-2-t09-prompt",
@@ -33537,7 +33950,8 @@
               "type": "math",
               "latex": "C=90^\\circ"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c8-shape-2-explanation",
@@ -33672,7 +34086,8 @@
               "type": "math",
               "latex": "AC^2=3^2+6^2"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c9-end-1-t02-blank",
@@ -33686,7 +34101,8 @@
               "type": "choice",
               "itemId": "c9-end-1-t02"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c9-end-1-t03-prompt",
@@ -33715,7 +34131,8 @@
               "type": "math",
               "latex": "\\theta=\\angle ACH"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c9-end-1-t03-ratio-blank",
@@ -33730,7 +34147,8 @@
               "itemId": "c9-end-1-t03-ratio"
             }
           ],
-          "derivationId": "c9-end-1-t03-ratio-blank"
+          "derivationId": "c9-end-1-t03-ratio-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c9-end-1-t03-ratio-compute",
@@ -33756,7 +34174,8 @@
               "itemId": "c9-end-1-t03"
             }
           ],
-          "derivationId": "c9-end-1-t03-ratio-blank"
+          "derivationId": "c9-end-1-t03-ratio-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c9-end-1-t04-prompt",
@@ -33780,7 +34199,8 @@
               "type": "choice",
               "itemId": "c9-end-1-t04"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c9-end-1-t05-prompt",
@@ -33805,7 +34225,8 @@
               "type": "math",
               "latex": "\\sin(180^\\circ-\\theta)=\\sin\\theta"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c9-end-1-t05-blank",
@@ -33819,7 +34240,8 @@
               "type": "choice",
               "itemId": "c9-end-1-t05"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "trig-l-trig-s3e01-02-topic",
@@ -33919,7 +34341,8 @@
               "type": "choice",
               "itemId": "c9-end-1-t06"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c9-end-1-t07-prompt",
@@ -33944,7 +34367,8 @@
               "type": "math",
               "latex": "AB^2=9^2+6^2"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c9-end-1-t07-blank",
@@ -33958,7 +34382,8 @@
               "type": "choice",
               "itemId": "c9-end-1-t07"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c9-end-1-t08-prompt",
@@ -34012,7 +34437,8 @@
               "itemId": "c9-end-1-t09-substitution"
             }
           ],
-          "derivationId": "c9-end-1-t09-substitution-blank"
+          "derivationId": "c9-end-1-t09-substitution-blank",
+          "equationNumber": "11"
         },
         {
           "id": "c9-end-1-t09-substitution-compute",
@@ -34039,7 +34465,7 @@
             }
           ],
           "derivationId": "c9-end-1-t09-substitution-blank",
-          "equationNumber": "①"
+          "equationNumber": "11"
         },
         {
           "id": "c9-end-1-t10-prompt",
@@ -34064,7 +34490,8 @@
               "itemId": "c9-end-1-t10-substitution"
             }
           ],
-          "derivationId": "c9-end-1-t10-substitution-blank"
+          "derivationId": "c9-end-1-t10-substitution-blank",
+          "equationNumber": "12"
         },
         {
           "id": "c9-end-1-t10-substitution-compute",
@@ -34090,7 +34517,8 @@
               "itemId": "c9-end-1-t10"
             }
           ],
-          "derivationId": "c9-end-1-t10-substitution-blank"
+          "derivationId": "c9-end-1-t10-substitution-blank",
+          "equationNumber": "12"
         },
         {
           "id": "trig-l-trig-s3e01-03-topic",
@@ -34194,7 +34622,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "対辺を外接円の直径で割ります。前の小問の式①を使いましょう。"
+              "text": "対辺を外接円の直径で割ります。前の小問の式(11)を使いましょう。"
             }
           ]
         },
@@ -34210,7 +34638,8 @@
               "type": "choice",
               "itemId": "c9-end-1-t12-substitution"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "c9-end-1-t12-simplified-prompt",
@@ -34234,7 +34663,8 @@
               "type": "choice",
               "itemId": "c9-end-1-t12-simplified"
             }
-          ]
+          ],
+          "equationNumber": "14"
         },
         {
           "id": "c9-end-1-rationalize",
@@ -34266,7 +34696,8 @@
               "type": "choice",
               "itemId": "c9-end-1-t12"
             }
-          ]
+          ],
+          "equationNumber": "15"
         },
         {
           "id": "trig-l-trig-s3e02-01-topic",
@@ -34361,7 +34792,8 @@
               "type": "math",
               "latex": "\\cos B=\\frac{N}{2\\cdot6\\cdot8}"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c9-end-2-t02-blank",
@@ -34375,7 +34807,8 @@
               "type": "choice",
               "itemId": "c9-end-2-t02"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c9-end-2-t03-prompt",
@@ -34402,7 +34835,8 @@
               "type": "choice",
               "itemId": "c9-end-2-t03"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "trig-l-trig-s3e02-02-topic",
@@ -34485,7 +34919,8 @@
               "type": "choice",
               "itemId": "c9-end-2-t04"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c9-end-2-t05-prompt",
@@ -34522,7 +34957,8 @@
               "type": "choice",
               "itemId": "c9-end-2-t05"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c9-end-2-t06-prompt",
@@ -34568,7 +35004,8 @@
               "type": "choice",
               "itemId": "c9-end-2-t06"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c9-end-2-t07-prompt",
@@ -34592,7 +35029,8 @@
               "type": "choice",
               "itemId": "c9-end-2-t07"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c9-end-2-t08-prompt",
@@ -34616,7 +35054,8 @@
               "type": "choice",
               "itemId": "c9-end-2-t08"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c9-end-2-result",
@@ -34626,7 +35065,8 @@
               "type": "math",
               "latex": "\\cos B=\\frac78,\\quad AM=\\sqrt{10}"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-l-trig-s3e03-01-topic",
@@ -34724,7 +35164,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t02"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c9-end-3-t03-prompt",
@@ -34770,7 +35211,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t03"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c9-end-3-t04-calculation",
@@ -34784,7 +35226,8 @@
               ]
             }
           ],
-          "derivationId": "c9-end-3-t04-calculation"
+          "derivationId": "c9-end-3-t04-calculation",
+          "equationNumber": "3"
         },
         {
           "id": "c9-end-3-t04-prompt",
@@ -34810,7 +35253,8 @@
               "itemId": "c9-end-3-t04"
             }
           ],
-          "derivationId": "c9-end-3-t04-calculation"
+          "derivationId": "c9-end-3-t04-calculation",
+          "equationNumber": "3"
         },
         {
           "id": "c9-end-3-t05-prompt",
@@ -34839,7 +35283,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t05"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c9-end-3-t06-prompt",
@@ -34876,7 +35321,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t06"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c9-end-3-t07-prompt",
@@ -34900,7 +35346,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t07"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c9-end-3-t08-prompt",
@@ -34933,7 +35380,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t08"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c9-end-3-t09-prompt",
@@ -34957,7 +35405,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t09"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c9-end-3-t10-prompt",
@@ -34990,7 +35439,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t10"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c9-end-3-t11-prompt",
@@ -35052,7 +35502,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t12"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c9-end-3-t13-prompt",
@@ -35077,7 +35528,8 @@
               "type": "math",
               "latex": "2R=\\frac{2}{\\sin135^\\circ}"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c9-end-3-t13-blank",
@@ -35091,7 +35543,8 @@
               "type": "choice",
               "itemId": "c9-end-3-t13"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "c9-end-3-result",
@@ -35101,7 +35554,8 @@
               "type": "math",
               "latex": "\\begin{gathered}A=135^\\circ,\\quad B=30^\\circ\\\\C=15^\\circ,\\quad R=\\sqrt2\\end{gathered}"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "trig-l-trig-s3e04-01-topic",
@@ -35167,7 +35621,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t01"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c9-end-4-t02-prompt",
@@ -35233,7 +35688,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t03"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c9-end-4-t04-prompt",
@@ -35257,7 +35713,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t04"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c9-end-4-t05-prompt",
@@ -35284,7 +35741,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t05"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c9-end-4-t06-prompt",
@@ -35321,7 +35779,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t06"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c9-end-4-t07-prompt",
@@ -35354,7 +35813,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t07"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c9-end-4-t08-prompt",
@@ -35391,7 +35851,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t08"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c9-end-4-t09-prompt",
@@ -35428,7 +35889,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t09"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c9-end-4-t10-prompt",
@@ -35448,7 +35910,8 @@
               "type": "math",
               "latex": "4=2+c^2-2c"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c9-end-4-t10-blank",
@@ -35458,7 +35921,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t10"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c9-end-4-t11-prompt",
@@ -35495,7 +35959,8 @@
               "type": "choice",
               "itemId": "c9-end-4-t11"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c9-end-4-t12-prompt",
@@ -35520,7 +35985,8 @@
               "itemId": "c9-end-4-t12"
             }
           ],
-          "derivationId": "c9-end-4-t12-blank"
+          "derivationId": "c9-end-4-t12-blank",
+          "equationNumber": "12"
         },
         {
           "id": "c9-end-4-t13-prompt",
@@ -35546,7 +36012,8 @@
               "itemId": "c9-end-4-t13"
             }
           ],
-          "derivationId": "c9-end-4-t12-blank"
+          "derivationId": "c9-end-4-t12-blank",
+          "equationNumber": "12"
         },
         {
           "id": "c9-end-4-result",
@@ -35556,7 +36023,8 @@
               "type": "math",
               "latex": "\\begin{gathered}A=45^\\circ,\\quad b=\\sqrt2\\\\c=1+\\sqrt3\\end{gathered}"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "trig-l-trig-s3e05-01-topic",
@@ -35642,7 +36110,8 @@
               "type": "choice",
               "itemId": "c9-end-5-t01"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c9-end-5-sine-values",
@@ -35653,7 +36122,7 @@
               "latex": "\\sin A=5t,\\quad\\sin B=3t,\\quad\\sin C=7t"
             }
           ],
-          "equationNumber": "①"
+          "equationNumber": "2"
         },
         {
           "id": "c9-end-5-t02-prompt",
@@ -35661,7 +36130,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①の三つの正弦を辺に結びつけます。"
+              "text": "式(2)の三つの正弦を辺に結びつけます。"
             },
             {
               "type": "text",
@@ -35697,7 +36166,7 @@
               "latex": "a:b:c=\\sin A:\\sin B:\\sin C"
             }
           ],
-          "equationNumber": "②"
+          "equationNumber": "3"
         },
         {
           "id": "c9-end-5-t03-prompt",
@@ -35705,7 +36174,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①を式②に代入します。共通の倍率は比に影響しません。"
+              "text": "式(2)を式(3)に代入します。共通の倍率は比に影響しません。"
             }
           ]
         },
@@ -35734,7 +36203,8 @@
               "type": "choice",
               "itemId": "c9-end-5-t03"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c9-end-5-t04-prompt",
@@ -35826,7 +36296,8 @@
               "type": "choice",
               "itemId": "c9-end-5-t07-substitution"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c9-end-5-t07-substitution-compute",
@@ -35850,7 +36321,8 @@
               "type": "choice",
               "itemId": "c9-end-5-t07"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c9-end-5-t08-prompt",
@@ -35874,7 +36346,8 @@
               "type": "choice",
               "itemId": "c9-end-5-t08-substitution"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c9-end-5-t08-substitution-compute",
@@ -35898,7 +36371,8 @@
               "type": "choice",
               "itemId": "c9-end-5-t08"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c9-end-5-t09-prompt",
@@ -35934,7 +36408,8 @@
               "type": "choice",
               "itemId": "c9-end-5-t09"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c9-end-5-t10-prompt",
@@ -35967,7 +36442,8 @@
               "type": "choice",
               "itemId": "c9-end-5-t10"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c9-end-5-result",
@@ -39747,7 +40223,8 @@
               "itemId": "c10-25-1-t10"
             }
           ],
-          "derivationId": "c10-25-1-t10-blank"
+          "derivationId": "c10-25-1-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c10-25-1-t11-prompt",
@@ -39785,7 +40262,8 @@
               "itemId": "c10-25-1-t11"
             }
           ],
-          "derivationId": "c10-25-1-t10-blank"
+          "derivationId": "c10-25-1-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c10-25-1-t04-prompt",
@@ -39814,7 +40292,8 @@
               "itemId": "c10-25-1-t04"
             }
           ],
-          "derivationId": "c10-25-1-t10-blank"
+          "derivationId": "c10-25-1-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c10-25-1-t05-prompt",
@@ -39852,7 +40331,8 @@
               "itemId": "c10-25-1-t05"
             }
           ],
-          "derivationId": "c10-25-1-t10-blank"
+          "derivationId": "c10-25-1-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c10-25-1-t03-prompt",
@@ -39887,7 +40367,8 @@
               "itemId": "c10-25-1-t03"
             }
           ],
-          "derivationId": "c10-25-1-t10-blank"
+          "derivationId": "c10-25-1-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c10-25-1-t06-prompt",
@@ -39927,7 +40408,8 @@
               "itemId": "c10-25-1-t06"
             }
           ],
-          "derivationId": "c10-25-1-t10-blank"
+          "derivationId": "c10-25-1-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c10-25-1-t07-prompt",
@@ -39967,7 +40449,8 @@
               "itemId": "c10-25-1-t07"
             }
           ],
-          "derivationId": "c10-25-1-t10-blank"
+          "derivationId": "c10-25-1-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c10-25-1-t08-prompt",
@@ -39996,7 +40479,8 @@
               "itemId": "c10-25-1-t08"
             }
           ],
-          "derivationId": "c10-25-1-t10-blank"
+          "derivationId": "c10-25-1-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c10-25-1-result",
@@ -40099,7 +40583,8 @@
               "type": "choice",
               "itemId": "c10-25-2-t02"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c10-25-2-t03-prompt",
@@ -40137,7 +40622,8 @@
               "itemId": "c10-25-2-t03"
             }
           ],
-          "derivationId": "c10-25-2-t03-blank"
+          "derivationId": "c10-25-2-t03-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c10-25-2-t04-prompt",
@@ -40182,7 +40668,8 @@
               "itemId": "c10-25-2-t04"
             }
           ],
-          "derivationId": "c10-25-2-t03-blank"
+          "derivationId": "c10-25-2-t03-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c10-25-2-t05-prompt",
@@ -40227,7 +40714,8 @@
               "itemId": "c10-25-2-t05"
             }
           ],
-          "derivationId": "c10-25-2-t03-blank"
+          "derivationId": "c10-25-2-t03-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c10-25-2-t06-prompt",
@@ -40272,7 +40760,8 @@
               "itemId": "c10-25-2-t06"
             }
           ],
-          "derivationId": "c10-25-2-t03-blank"
+          "derivationId": "c10-25-2-t03-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c10-25-2-t07-prompt",
@@ -40298,7 +40787,8 @@
               "itemId": "c10-25-2-t07"
             }
           ],
-          "derivationId": "c10-25-2-t03-blank"
+          "derivationId": "c10-25-2-t03-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c10-25-2-t08-prompt",
@@ -40327,7 +40817,8 @@
               "itemId": "c10-25-2-t08"
             }
           ],
-          "derivationId": "c10-25-2-t03-blank"
+          "derivationId": "c10-25-2-t03-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c10-25-2-result",
@@ -40441,7 +40932,8 @@
               "itemId": "c11-26-1-t01"
             }
           ],
-          "derivationId": "c11-26-1-t01-blank"
+          "derivationId": "c11-26-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c11-26-1-t02-prompt",
@@ -40486,7 +40978,8 @@
               "itemId": "c11-26-1-t02"
             }
           ],
-          "derivationId": "c11-26-1-t01-blank"
+          "derivationId": "c11-26-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c11-26-1-t03-prompt",
@@ -40512,7 +41005,8 @@
               "itemId": "c11-26-1-t03"
             }
           ],
-          "derivationId": "c11-26-1-t01-blank"
+          "derivationId": "c11-26-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c11-26-1-t04-prompt",
@@ -40550,7 +41044,8 @@
               "itemId": "c11-26-1-t04"
             }
           ],
-          "derivationId": "c11-26-1-t01-blank"
+          "derivationId": "c11-26-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c11-26-1-t05-prompt",
@@ -40597,7 +41092,8 @@
               "itemId": "c11-26-1-t05"
             }
           ],
-          "derivationId": "c11-26-1-t05-blank"
+          "derivationId": "c11-26-1-t05-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c11-26-1-t06-prompt",
@@ -40637,7 +41133,8 @@
               "itemId": "c11-26-1-t06"
             }
           ],
-          "derivationId": "c11-26-1-t05-blank"
+          "derivationId": "c11-26-1-t05-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c11-26-1-t07-prompt",
@@ -40702,7 +41199,8 @@
               "itemId": "c11-26-1-t08"
             }
           ],
-          "derivationId": "c11-26-1-t05-blank"
+          "derivationId": "c11-26-1-t05-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c11-26-1-t09-prompt",
@@ -40727,7 +41225,8 @@
               "itemId": "c11-26-1-t09"
             }
           ],
-          "derivationId": "c11-26-1-t09-blank"
+          "derivationId": "c11-26-1-t09-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c11-26-1-t10-prompt",
@@ -40753,7 +41252,8 @@
               "itemId": "c11-26-1-t10"
             }
           ],
-          "derivationId": "c11-26-1-t09-blank"
+          "derivationId": "c11-26-1-t09-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c11-26-1-t11-prompt",
@@ -40779,7 +41279,8 @@
               "itemId": "c11-26-1-t11"
             }
           ],
-          "derivationId": "c11-26-1-t09-blank"
+          "derivationId": "c11-26-1-t09-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c11-26-1-t12-prompt",
@@ -40808,7 +41309,8 @@
               "itemId": "c11-26-1-t12"
             }
           ],
-          "derivationId": "c11-26-1-t09-blank"
+          "derivationId": "c11-26-1-t09-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c11-26-1-result",
@@ -40884,7 +41386,8 @@
               "itemId": "c11-26-2-t01"
             }
           ],
-          "derivationId": "c11-26-2-t01-blank"
+          "derivationId": "c11-26-2-t01-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c11-26-2-t02-prompt",
@@ -40933,7 +41436,8 @@
               "itemId": "c11-26-2-t02"
             }
           ],
-          "derivationId": "c11-26-2-t01-blank"
+          "derivationId": "c11-26-2-t01-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c11-26-2-t03-prompt",
@@ -40968,7 +41472,8 @@
               "itemId": "c11-26-2-t03"
             }
           ],
-          "derivationId": "c11-26-2-t01-blank"
+          "derivationId": "c11-26-2-t01-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c11-26-2-t04-prompt",
@@ -41006,7 +41511,8 @@
               "itemId": "c11-26-2-t04"
             }
           ],
-          "derivationId": "c11-26-2-t01-blank"
+          "derivationId": "c11-26-2-t01-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c11-26-2-t05-prompt",
@@ -41040,7 +41546,8 @@
               "itemId": "c11-26-2-t05"
             }
           ],
-          "derivationId": "c11-26-2-t01-blank"
+          "derivationId": "c11-26-2-t01-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c11-26-2-t06-prompt",
@@ -41087,7 +41594,8 @@
               "itemId": "c11-26-2-t06"
             }
           ],
-          "derivationId": "c11-26-2-t06-blank"
+          "derivationId": "c11-26-2-t06-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c11-26-2-t07-prompt",
@@ -41127,7 +41635,8 @@
               "itemId": "c11-26-2-t07"
             }
           ],
-          "derivationId": "c11-26-2-t06-blank"
+          "derivationId": "c11-26-2-t06-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c11-26-2-t08-prompt",
@@ -41203,7 +41712,8 @@
               "itemId": "c11-26-2-t09"
             }
           ],
-          "derivationId": "c11-26-2-t06-blank"
+          "derivationId": "c11-26-2-t06-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c11-26-2-t10-prompt",
@@ -41228,7 +41738,8 @@
               "itemId": "c11-26-2-t10"
             }
           ],
-          "derivationId": "c11-26-2-t10-blank"
+          "derivationId": "c11-26-2-t10-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c11-26-2-t11-prompt",
@@ -41268,7 +41779,8 @@
               "itemId": "c11-26-2-t11"
             }
           ],
-          "derivationId": "c11-26-2-t10-blank"
+          "derivationId": "c11-26-2-t10-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c11-26-2-t12-prompt",
@@ -41290,7 +41802,8 @@
               "latex": "12\\cdot\\frac{\\sqrt{15}}8"
             }
           ],
-          "derivationId": "c11-26-2-t10-blank"
+          "derivationId": "c11-26-2-t10-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c11-26-2-t12-blank",
@@ -41305,7 +41818,8 @@
               "itemId": "c11-26-2-t12"
             }
           ],
-          "derivationId": "c11-26-2-t10-blank"
+          "derivationId": "c11-26-2-t10-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c11-26-2-result",
@@ -41662,7 +42176,8 @@
               "type": "choice",
               "itemId": "c12-27-t02"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c12-27-t03-prompt",
@@ -41748,7 +42263,8 @@
               "type": "choice",
               "itemId": "c12-27-t05"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c12-27-t06-prompt",
@@ -41827,7 +42343,8 @@
               "type": "choice",
               "itemId": "c12-27-t07"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c12-27-t08-prompt",
@@ -41861,7 +42378,8 @@
               "itemId": "c12-27-t08"
             }
           ],
-          "derivationId": "c12-27-t08-blank"
+          "derivationId": "c12-27-t08-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c12-27-t09-prompt",
@@ -41890,7 +42408,8 @@
               "itemId": "c12-27-t09"
             }
           ],
-          "derivationId": "c12-27-t08-blank"
+          "derivationId": "c12-27-t08-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c12-27-t10-prompt",
@@ -41912,7 +42431,8 @@
               "latex": "\\frac{6}{2\\sin60^\\circ}"
             }
           ],
-          "derivationId": "c12-27-t08-blank"
+          "derivationId": "c12-27-t08-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c12-27-t10-blank",
@@ -41927,7 +42447,8 @@
               "itemId": "c12-27-t10"
             }
           ],
-          "derivationId": "c12-27-t08-blank"
+          "derivationId": "c12-27-t08-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c12-27-t11-prompt-figure-review",
@@ -41971,7 +42492,8 @@
               "itemId": "c12-27-t11"
             }
           ],
-          "derivationId": "c12-27-t11-blank"
+          "derivationId": "c12-27-t11-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c12-27-t12-prompt",
@@ -42011,7 +42533,8 @@
               "itemId": "c12-27-t12"
             }
           ],
-          "derivationId": "c12-27-t11-blank"
+          "derivationId": "c12-27-t11-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c12-27-t13-prompt",
@@ -42045,7 +42568,8 @@
               "itemId": "c12-27-t13"
             }
           ],
-          "derivationId": "c12-27-t11-blank"
+          "derivationId": "c12-27-t11-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c12-27-t14-prompt",
@@ -42085,7 +42609,8 @@
               "itemId": "c12-27-t14"
             }
           ],
-          "derivationId": "c12-27-t11-blank"
+          "derivationId": "c12-27-t11-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c12-27-t15-prompt",
@@ -42115,7 +42640,8 @@
               "itemId": "c12-27-t15"
             }
           ],
-          "derivationId": "c12-27-t15-blank"
+          "derivationId": "c12-27-t15-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c12-27-t16-prompt",
@@ -42146,7 +42672,8 @@
               "latex": "\\frac12\\cdot6\\cdot6\\cdot\\frac{\\sqrt3}{2}"
             }
           ],
-          "derivationId": "c12-27-t15-blank"
+          "derivationId": "c12-27-t15-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c12-27-t16-blank",
@@ -42161,7 +42688,8 @@
               "itemId": "c12-27-t16"
             }
           ],
-          "derivationId": "c12-27-t15-blank"
+          "derivationId": "c12-27-t15-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c12-27-t17-prompt",
@@ -42192,7 +42720,8 @@
               "itemId": "c12-27-t17"
             }
           ],
-          "derivationId": "c12-27-t15-blank"
+          "derivationId": "c12-27-t15-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c12-27-t18-prompt",
@@ -42226,7 +42755,8 @@
               "itemId": "c12-27-t18"
             }
           ],
-          "derivationId": "c12-27-t15-blank"
+          "derivationId": "c12-27-t15-blank",
+          "equationNumber": "6"
         },
         {
           "id": "c12-27-result",
@@ -42790,7 +43320,8 @@
               "itemId": "c14-heron-1-t01"
             }
           ],
-          "derivationId": "c14-heron-1-t01-blank"
+          "derivationId": "c14-heron-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c14-heron-1-t02-prompt",
@@ -42828,7 +43359,8 @@
               "itemId": "c14-heron-1-t02"
             }
           ],
-          "derivationId": "c14-heron-1-t01-blank"
+          "derivationId": "c14-heron-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c14-heron-1-t03-prompt",
@@ -42863,7 +43395,8 @@
               "itemId": "c14-heron-1-t03"
             }
           ],
-          "derivationId": "c14-heron-1-t01-blank"
+          "derivationId": "c14-heron-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c14-heron-1-t04-prompt",
@@ -42898,7 +43431,8 @@
               "itemId": "c14-heron-1-t04"
             }
           ],
-          "derivationId": "c14-heron-1-t01-blank"
+          "derivationId": "c14-heron-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c14-heron-1-t05-prompt",
@@ -42933,7 +43467,8 @@
               "itemId": "c14-heron-1-t05"
             }
           ],
-          "derivationId": "c14-heron-1-t01-blank"
+          "derivationId": "c14-heron-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c14-heron-1-t06-prompt",
@@ -42967,7 +43502,8 @@
               "itemId": "c14-heron-1-t06"
             }
           ],
-          "derivationId": "c14-heron-1-t06-blank"
+          "derivationId": "c14-heron-1-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c14-heron-1-t07-prompt",
@@ -42996,7 +43532,8 @@
               "itemId": "c14-heron-1-t07"
             }
           ],
-          "derivationId": "c14-heron-1-t06-blank"
+          "derivationId": "c14-heron-1-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c14-heron-1-t08-prompt",
@@ -43036,7 +43573,8 @@
               "itemId": "c14-heron-1-t08"
             }
           ],
-          "derivationId": "c14-heron-1-t06-blank"
+          "derivationId": "c14-heron-1-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c14-heron-1-result",
@@ -43216,7 +43754,8 @@
               "itemId": "c13-incircle-1-t02"
             }
           ],
-          "derivationId": "c13-incircle-1-t02-blank"
+          "derivationId": "c13-incircle-1-t02-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c13-incircle-1-t03-prompt",
@@ -43242,7 +43781,8 @@
               "itemId": "c13-incircle-1-t03"
             }
           ],
-          "derivationId": "c13-incircle-1-t02-blank"
+          "derivationId": "c13-incircle-1-t02-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c13-incircle-1-t04-prompt",
@@ -43267,7 +43807,8 @@
               "itemId": "c13-incircle-1-t04"
             }
           ],
-          "derivationId": "c13-incircle-1-t04-blank"
+          "derivationId": "c13-incircle-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c13-incircle-1-t05-prompt",
@@ -43305,7 +43846,8 @@
               "itemId": "c13-incircle-1-t05"
             }
           ],
-          "derivationId": "c13-incircle-1-t04-blank"
+          "derivationId": "c13-incircle-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c13-incircle-1-t06-prompt",
@@ -43336,7 +43878,8 @@
               "itemId": "c13-incircle-1-t06"
             }
           ],
-          "derivationId": "c13-incircle-1-t04-blank"
+          "derivationId": "c13-incircle-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c13-incircle-1-t07-prompt",
@@ -43374,7 +43917,8 @@
               "itemId": "c13-incircle-1-t07"
             }
           ],
-          "derivationId": "c13-incircle-1-t04-blank"
+          "derivationId": "c13-incircle-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c13-incircle-1-result",
@@ -43476,7 +44020,8 @@
               "itemId": "c15-end-1-t01"
             }
           ],
-          "derivationId": "c15-end-1-t01-blank"
+          "derivationId": "c15-end-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-1-t02-prompt",
@@ -43525,7 +44070,8 @@
               "itemId": "c15-end-1-t02"
             }
           ],
-          "derivationId": "c15-end-1-t01-blank"
+          "derivationId": "c15-end-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-1-t03-prompt",
@@ -43551,7 +44097,8 @@
               "itemId": "c15-end-1-t03"
             }
           ],
-          "derivationId": "c15-end-1-t01-blank"
+          "derivationId": "c15-end-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-1-t04-prompt",
@@ -43577,7 +44124,8 @@
               "itemId": "c15-end-1-t04"
             }
           ],
-          "derivationId": "c15-end-1-t01-blank"
+          "derivationId": "c15-end-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-1-t05-prompt",
@@ -43617,7 +44165,8 @@
               "itemId": "c15-end-1-t05"
             }
           ],
-          "derivationId": "c15-end-1-t01-blank"
+          "derivationId": "c15-end-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "trig-l-trig-s4e01-02-topic",
@@ -43693,7 +44242,8 @@
               "itemId": "c15-end-1-t06"
             }
           ],
-          "derivationId": "c15-end-1-t06-blank"
+          "derivationId": "c15-end-1-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-1-t07-prompt",
@@ -43742,7 +44292,8 @@
               "itemId": "c15-end-1-t07"
             }
           ],
-          "derivationId": "c15-end-1-t06-blank"
+          "derivationId": "c15-end-1-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-1-t08-prompt",
@@ -43768,7 +44319,8 @@
               "itemId": "c15-end-1-t08"
             }
           ],
-          "derivationId": "c15-end-1-t06-blank"
+          "derivationId": "c15-end-1-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-1-t09-prompt",
@@ -43808,7 +44360,8 @@
               "itemId": "c15-end-1-t09"
             }
           ],
-          "derivationId": "c15-end-1-t06-blank"
+          "derivationId": "c15-end-1-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-1-result",
@@ -43819,7 +44372,8 @@
               "latex": "S=2R^2\\sin A\\sin B\\sin C"
             }
           ],
-          "derivationId": "c15-end-1-t06-blank"
+          "derivationId": "c15-end-1-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-1-explanation",
@@ -43932,7 +44486,8 @@
               "itemId": "c15-end-2-t01"
             }
           ],
-          "derivationId": "c15-end-2-t01-blank"
+          "derivationId": "c15-end-2-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-2-t02-prompt",
@@ -43958,7 +44513,8 @@
               "itemId": "c15-end-2-t02"
             }
           ],
-          "derivationId": "c15-end-2-t01-blank"
+          "derivationId": "c15-end-2-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-2-t03-prompt",
@@ -44003,7 +44559,8 @@
               "itemId": "c15-end-2-t03"
             }
           ],
-          "derivationId": "c15-end-2-t01-blank"
+          "derivationId": "c15-end-2-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-2-t04-prompt",
@@ -44028,7 +44585,8 @@
               "itemId": "c15-end-2-t04"
             }
           ],
-          "derivationId": "c15-end-2-t04-blank"
+          "derivationId": "c15-end-2-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-2-t05-prompt",
@@ -44054,7 +44612,8 @@
               "itemId": "c15-end-2-t05"
             }
           ],
-          "derivationId": "c15-end-2-t04-blank"
+          "derivationId": "c15-end-2-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-2-t04-prompt-figure-review",
@@ -44088,7 +44647,8 @@
               "itemId": "c15-end-2-t06"
             }
           ],
-          "derivationId": "c15-end-2-t04-blank"
+          "derivationId": "c15-end-2-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c15-end-2-t07-prompt",
@@ -44114,7 +44674,8 @@
               "itemId": "c15-end-2-t07"
             }
           ],
-          "derivationId": "c15-end-2-t04-blank"
+          "derivationId": "c15-end-2-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c15-end-2-t08-prompt",
@@ -44149,7 +44710,8 @@
               "itemId": "c15-end-2-t08"
             }
           ],
-          "derivationId": "c15-end-2-t04-blank"
+          "derivationId": "c15-end-2-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c15-end-2-t09-prompt",
@@ -44175,7 +44737,8 @@
               "itemId": "c15-end-2-t09"
             }
           ],
-          "derivationId": "c15-end-2-t04-blank"
+          "derivationId": "c15-end-2-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c15-end-2-t10-prompt",
@@ -44201,7 +44764,8 @@
               "itemId": "c15-end-2-t10"
             }
           ],
-          "derivationId": "c15-end-2-t04-blank"
+          "derivationId": "c15-end-2-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c15-end-2-result",
@@ -44212,7 +44776,8 @@
               "latex": "S=\\frac12ab\\sin\\theta"
             }
           ],
-          "derivationId": "c15-end-2-t04-blank"
+          "derivationId": "c15-end-2-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "trig-l-trig-s4e03-01-topic",
@@ -44301,7 +44866,8 @@
               "itemId": "c15-end-3-t01"
             }
           ],
-          "derivationId": "c15-end-3-t01-blank"
+          "derivationId": "c15-end-3-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-3-t02-prompt",
@@ -44327,7 +44893,8 @@
               "itemId": "c15-end-3-t02"
             }
           ],
-          "derivationId": "c15-end-3-t01-blank"
+          "derivationId": "c15-end-3-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-3-t03-prompt",
@@ -44376,7 +44943,8 @@
               "itemId": "c15-end-3-t03"
             }
           ],
-          "derivationId": "c15-end-3-t01-blank"
+          "derivationId": "c15-end-3-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-3-t16-prompt-figure-review",
@@ -44459,7 +45027,8 @@
               ]
             }
           ],
-          "derivationId": "c15-end-3-t17-blank"
+          "derivationId": "c15-end-3-t17-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-3-t18-prompt",
@@ -44508,7 +45077,8 @@
               "itemId": "c15-end-3-t18"
             }
           ],
-          "derivationId": "c15-end-3-t17-blank"
+          "derivationId": "c15-end-3-t17-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-3-t19-prompt",
@@ -44534,7 +45104,8 @@
               "itemId": "c15-end-3-t19"
             }
           ],
-          "derivationId": "c15-end-3-t17-blank"
+          "derivationId": "c15-end-3-t17-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-3-t20-prompt",
@@ -44574,7 +45145,8 @@
               "itemId": "c15-end-3-t20"
             }
           ],
-          "derivationId": "c15-end-3-t17-blank"
+          "derivationId": "c15-end-3-t17-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-3-t21-prompt",
@@ -44623,7 +45195,8 @@
               "itemId": "c15-end-3-t21"
             }
           ],
-          "derivationId": "c15-end-3-t17-blank"
+          "derivationId": "c15-end-3-t17-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-3-t06-prompt",
@@ -44645,7 +45218,8 @@
               "latex": "\\cos\\angle BDE=\\frac{5+10-13}{2\\sqrt5\\sqrt{10}}"
             }
           ],
-          "derivationId": "c15-end-3-t17-blank"
+          "derivationId": "c15-end-3-t17-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c15-end-3-t06-blank",
@@ -44660,7 +45234,8 @@
               "itemId": "c15-end-3-t06"
             }
           ],
-          "derivationId": "c15-end-3-t17-blank"
+          "derivationId": "c15-end-3-t17-blank",
+          "equationNumber": "2"
         },
         {
           "id": "trig-l-trig-s4e03-02-topic",
@@ -44727,7 +45302,8 @@
               "itemId": "c15-end-3-t07"
             }
           ],
-          "derivationId": "c15-end-3-t07-blank"
+          "derivationId": "c15-end-3-t07-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c15-end-3-t08-prompt",
@@ -44762,7 +45338,8 @@
               "itemId": "c15-end-3-t08"
             }
           ],
-          "derivationId": "c15-end-3-t07-blank"
+          "derivationId": "c15-end-3-t07-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c15-end-3-t09-prompt",
@@ -44788,7 +45365,8 @@
               "itemId": "c15-end-3-t09"
             }
           ],
-          "derivationId": "c15-end-3-t07-blank"
+          "derivationId": "c15-end-3-t07-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c15-end-3-t10-prompt",
@@ -44817,7 +45395,8 @@
               "itemId": "c15-end-3-t10"
             }
           ],
-          "derivationId": "c15-end-3-t07-blank"
+          "derivationId": "c15-end-3-t07-blank",
+          "equationNumber": "3"
         },
         {
           "id": "trig-l-trig-s4e03-03-topic",
@@ -44906,7 +45485,8 @@
               "itemId": "c15-end-3-t11"
             }
           ],
-          "derivationId": "c15-end-3-t11-blank"
+          "derivationId": "c15-end-3-t11-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c15-end-3-t12-prompt",
@@ -44955,7 +45535,8 @@
               "itemId": "c15-end-3-t12"
             }
           ],
-          "derivationId": "c15-end-3-t11-blank"
+          "derivationId": "c15-end-3-t11-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c15-end-3-t13-prompt",
@@ -44993,7 +45574,8 @@
               "itemId": "c15-end-3-t13"
             }
           ],
-          "derivationId": "c15-end-3-t11-blank"
+          "derivationId": "c15-end-3-t11-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c15-end-3-t14-prompt-figure-review",
@@ -45056,7 +45638,8 @@
               "itemId": "c15-end-3-t14"
             }
           ],
-          "derivationId": "c15-end-3-t11-blank"
+          "derivationId": "c15-end-3-t11-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c15-end-3-t15-prompt",
@@ -45082,7 +45665,8 @@
               "itemId": "c15-end-3-t15"
             }
           ],
-          "derivationId": "c15-end-3-t11-blank"
+          "derivationId": "c15-end-3-t11-blank",
+          "equationNumber": "5"
         },
         {
           "id": "c15-end-3-result",
@@ -45242,7 +45826,8 @@
               "itemId": "c15-end-4-t10"
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-4-t11-prompt",
@@ -45290,7 +45875,8 @@
               ]
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-4-t12-prompt",
@@ -45316,7 +45902,8 @@
               "itemId": "c15-end-4-t12"
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-4-t03-prompt",
@@ -45345,7 +45932,8 @@
               "itemId": "c15-end-4-t03"
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-4-t04-prompt",
@@ -45380,7 +45968,8 @@
               "itemId": "c15-end-4-t04"
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-4-t05-prompt",
@@ -45420,7 +46009,8 @@
               "itemId": "c15-end-4-t05"
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-4-t06-prompt",
@@ -45446,7 +46036,8 @@
               "itemId": "c15-end-4-t06"
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-4-t07-prompt",
@@ -45481,7 +46072,8 @@
               "itemId": "c15-end-4-t07"
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c15-end-4-result",
@@ -45492,7 +46084,8 @@
               "latex": "AB=20\\sqrt{19}\\,\\mathrm{m}"
             }
           ],
-          "derivationId": "c15-end-4-t10-blank"
+          "derivationId": "c15-end-4-t10-blank",
+          "equationNumber": "1"
         },
         {
           "id": "trig-c19-topic",
@@ -45810,7 +46403,8 @@
               "itemId": "c16-a-1-t01"
             }
           ],
-          "derivationId": "c16-a-1-t01-blank"
+          "derivationId": "c16-a-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-1-t02-prompt",
@@ -45850,7 +46444,8 @@
               "itemId": "c16-a-1-t02"
             }
           ],
-          "derivationId": "c16-a-1-t01-blank"
+          "derivationId": "c16-a-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-1-t03-prompt",
@@ -45876,7 +46471,8 @@
               "itemId": "c16-a-1-t03"
             }
           ],
-          "derivationId": "c16-a-1-t01-blank"
+          "derivationId": "c16-a-1-t01-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-1-t04-prompt",
@@ -45910,7 +46506,8 @@
               "itemId": "c16-a-1-t04"
             }
           ],
-          "derivationId": "c16-a-1-t04-blank"
+          "derivationId": "c16-a-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-1-t05-prompt",
@@ -45945,7 +46542,8 @@
               "itemId": "c16-a-1-t05"
             }
           ],
-          "derivationId": "c16-a-1-t04-blank"
+          "derivationId": "c16-a-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-1-t06-prompt",
@@ -45994,7 +46592,8 @@
               "itemId": "c16-a-1-t06"
             }
           ],
-          "derivationId": "c16-a-1-t04-blank"
+          "derivationId": "c16-a-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-1-t07-prompt",
@@ -46032,7 +46631,8 @@
               "itemId": "c16-a-1-t07"
             }
           ],
-          "derivationId": "c16-a-1-t04-blank"
+          "derivationId": "c16-a-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-1-t08-prompt",
@@ -46067,7 +46667,8 @@
               "itemId": "c16-a-1-t08"
             }
           ],
-          "derivationId": "c16-a-1-t04-blank"
+          "derivationId": "c16-a-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-1-t09-prompt",
@@ -46102,7 +46703,8 @@
               "itemId": "c16-a-1-t09"
             }
           ],
-          "derivationId": "c16-a-1-t04-blank"
+          "derivationId": "c16-a-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-1-t10-prompt",
@@ -46142,7 +46744,8 @@
               "itemId": "c16-a-1-t10"
             }
           ],
-          "derivationId": "c16-a-1-t04-blank"
+          "derivationId": "c16-a-1-t04-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-1-t11-prompt-figure-review",
@@ -46181,7 +46784,8 @@
               "itemId": "c16-a-1-t11"
             }
           ],
-          "derivationId": "c16-a-1-t04-blank"
+          "derivationId": "c16-a-1-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c16-a-1-result",
@@ -46271,7 +46875,8 @@
               "type": "choice",
               "itemId": "c16-a-2-t01"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-2-equal-cosines",
@@ -46282,7 +46887,7 @@
               "latex": "\\cos\\angle ACB=\\cos\\angle CAD"
             }
           ],
-          "equationNumber": "①"
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-2-t02-prompt",
@@ -46374,7 +46979,8 @@
               "itemId": "c16-a-2-t04-rhs"
             }
           ],
-          "derivationId": "c16-a-2-t04-blank"
+          "derivationId": "c16-a-2-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c16-a-2-t05-prompt",
@@ -46414,7 +47020,8 @@
               "itemId": "c16-a-2-t05"
             }
           ],
-          "derivationId": "c16-a-2-t04-blank"
+          "derivationId": "c16-a-2-t04-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c16-a-2-t06-prompt",
@@ -46441,7 +47048,7 @@
             }
           ],
           "derivationId": "c16-a-2-t04-blank",
-          "equationNumber": "②"
+          "equationNumber": "3"
         },
         {
           "id": "c16-a-2-t07-prompt-figure-review",
@@ -46525,7 +47132,8 @@
               "itemId": "c16-a-2-t09"
             }
           ],
-          "derivationId": "c16-a-2-t09-blank"
+          "derivationId": "c16-a-2-t09-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c16-a-2-t10-prompt",
@@ -46560,7 +47168,8 @@
               "itemId": "c16-a-2-t10"
             }
           ],
-          "derivationId": "c16-a-2-t09-blank"
+          "derivationId": "c16-a-2-t09-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c16-a-2-t11-prompt",
@@ -46595,7 +47204,8 @@
               "itemId": "c16-a-2-t11"
             }
           ],
-          "derivationId": "c16-a-2-t09-blank"
+          "derivationId": "c16-a-2-t09-blank",
+          "equationNumber": "4"
         },
         {
           "id": "c16-a-2-t12-prompt",
@@ -46622,7 +47232,7 @@
             }
           ],
           "derivationId": "c16-a-2-t09-blank",
-          "equationNumber": "③"
+          "equationNumber": "4"
         },
         {
           "id": "c16-a-2-t13-prompt",
@@ -46630,7 +47240,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①に式②と式③を代入します。"
+              "text": "式(2)に式(3)と式(4)を代入します。"
             },
             {
               "type": "math",
@@ -46659,7 +47269,8 @@
               "latex": "\\frac{x^2+48}{16x}=\\frac{x^2+28}{12x}"
             }
           ],
-          "derivationId": "c16-a-2-t13-calculation"
+          "derivationId": "c16-a-2-t13-calculation",
+          "equationNumber": "5"
         },
         {
           "id": "c16-a-2-t13-blank",
@@ -46670,7 +47281,8 @@
               "itemId": "c16-a-2-t13"
             }
           ],
-          "derivationId": "c16-a-2-t13-calculation"
+          "derivationId": "c16-a-2-t13-calculation",
+          "equationNumber": "5"
         },
         {
           "id": "c16-a-2-t14-prompt",
@@ -46699,7 +47311,8 @@
               "itemId": "c16-a-2-t14"
             }
           ],
-          "derivationId": "c16-a-2-t13-calculation"
+          "derivationId": "c16-a-2-t13-calculation",
+          "equationNumber": "5"
         },
         {
           "id": "c16-a-2-t15-prompt",
@@ -46748,7 +47361,8 @@
               "itemId": "c16-a-2-t15"
             }
           ],
-          "derivationId": "c16-a-2-t13-calculation"
+          "derivationId": "c16-a-2-t13-calculation",
+          "equationNumber": "5"
         },
         {
           "id": "c16-a-2-result",
@@ -46923,7 +47537,8 @@
               "itemId": "c16-a-3-t02"
             }
           ],
-          "derivationId": "c16-a-3-t02-blank"
+          "derivationId": "c16-a-3-t02-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-3-t03-prompt",
@@ -46958,7 +47573,8 @@
               "itemId": "c16-a-3-t03"
             }
           ],
-          "derivationId": "c16-a-3-t02-blank"
+          "derivationId": "c16-a-3-t02-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-3-t04-prompt",
@@ -46984,7 +47600,8 @@
               "itemId": "c16-a-3-t04"
             }
           ],
-          "derivationId": "c16-a-3-t02-blank"
+          "derivationId": "c16-a-3-t02-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-3-t05-prompt",
@@ -47015,7 +47632,8 @@
               "latex": "BH=12\\sin45^\\circ"
             }
           ],
-          "derivationId": "c16-a-3-t02-blank"
+          "derivationId": "c16-a-3-t02-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-3-t05-blank",
@@ -47030,7 +47648,8 @@
               "itemId": "c16-a-3-t05"
             }
           ],
-          "derivationId": "c16-a-3-t02-blank"
+          "derivationId": "c16-a-3-t02-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c16-a-3-t06-prompt",
@@ -47077,7 +47696,8 @@
               "itemId": "c16-a-3-t06"
             }
           ],
-          "derivationId": "c16-a-3-t06-blank"
+          "derivationId": "c16-a-3-t06-blank",
+          "equationNumber": "2"
         },
         {
           "id": "c16-a-3-t06-prompt-figure-review",
@@ -47117,7 +47737,8 @@
               "itemId": "c16-a-3-t07"
             }
           ],
-          "derivationId": "c16-a-3-t06-blank"
+          "derivationId": "c16-a-3-t06-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c16-a-3-t08-prompt",
@@ -47157,7 +47778,8 @@
               "itemId": "c16-a-3-t08"
             }
           ],
-          "derivationId": "c16-a-3-t06-blank"
+          "derivationId": "c16-a-3-t06-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c16-a-3-t09-prompt",
@@ -47186,7 +47808,8 @@
               "itemId": "c16-a-3-t09"
             }
           ],
-          "derivationId": "c16-a-3-t06-blank"
+          "derivationId": "c16-a-3-t06-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c16-a-3-t10-prompt",
@@ -47217,7 +47840,8 @@
               "itemId": "c16-a-3-t10"
             }
           ],
-          "derivationId": "c16-a-3-t06-blank"
+          "derivationId": "c16-a-3-t06-blank",
+          "equationNumber": "3"
         },
         {
           "id": "c16-a-3-result",
@@ -47228,7 +47852,8 @@
               "latex": "PH=6\\sqrt6\\,\\mathrm{m}"
             }
           ],
-          "derivationId": "c16-a-3-t06-blank"
+          "derivationId": "c16-a-3-t06-blank",
+          "equationNumber": "3"
         },
         {
           "id": "trig-c20-topic",
@@ -47627,7 +48252,8 @@
               "itemId": "c17-b-4-t03"
             }
           ],
-          "derivationId": "c17-b-4-t03-blank"
+          "derivationId": "c17-b-4-t03-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c17-b-4-t04-prompt",
@@ -47653,7 +48279,8 @@
               "itemId": "c17-b-4-t04"
             }
           ],
-          "derivationId": "c17-b-4-t03-blank"
+          "derivationId": "c17-b-4-t03-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c17-b-4-t05-prompt",
@@ -47679,7 +48306,8 @@
               "itemId": "c17-b-4-t05"
             }
           ],
-          "derivationId": "c17-b-4-t03-blank"
+          "derivationId": "c17-b-4-t03-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c17-b-4-t06-prompt",
@@ -47719,7 +48347,8 @@
               "itemId": "c17-b-4-t06"
             }
           ],
-          "derivationId": "c17-b-4-t03-blank"
+          "derivationId": "c17-b-4-t03-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c17-b-4-t07-prompt",
@@ -47764,7 +48393,8 @@
               "itemId": "c17-b-4-t07"
             }
           ],
-          "derivationId": "c17-b-4-t03-blank"
+          "derivationId": "c17-b-4-t03-blank",
+          "equationNumber": "1"
         },
         {
           "id": "c17-b-4-result",
@@ -50562,7 +51192,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t01"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c17-b-5-t02-prompt",
@@ -50610,7 +51241,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t02"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c17-b-5-t03-prompt",
@@ -50659,7 +51291,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t03"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c17-b-5-t04-prompt",
@@ -50704,7 +51337,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t04"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c17-b-5-t05-prompt",
@@ -50770,7 +51404,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t06"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c17-b-5-t07-prompt",
@@ -50830,7 +51465,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t07-sub-cos-b"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c17-b-5-t07-rearrange",
@@ -50854,7 +51490,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t07"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c17-b-5-t08-prompt",
@@ -50881,7 +51518,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t08"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "c17-b-5-t09-prompt",
@@ -50917,7 +51555,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t09"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "trig-l-trig-cb05-02-topic",
@@ -51011,7 +51650,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t10"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "c17-b-5-t11-prompt",
@@ -51052,7 +51692,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t11"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c17-b-5-t12-prompt",
@@ -51092,7 +51733,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t12"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "c17-b-5-t13-prompt",
@@ -51124,7 +51766,8 @@
               "type": "choice",
               "itemId": "c17-b-5-t13"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "c17-b-5-explanation",
@@ -51207,7 +51850,8 @@
               "type": "math",
               "latex": "\\angle ABC+\\angle ADC=180^\\circ"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c17-b-6-t01-blank",
@@ -51221,7 +51865,8 @@
               "type": "choice",
               "itemId": "c17-b-6-t01"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c17-b-6-t02-prompt",
@@ -51253,7 +51898,8 @@
                 "c17-b-6-t02-derive"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c17-b-6-t02-substitute-row",
@@ -51267,7 +51913,8 @@
                 "c17-b-6-t02-substitute"
               ]
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c17-b-6-t02-blank",
@@ -51282,7 +51929,7 @@
             }
           ],
           "derivationId": "c17-b-6-t02",
-          "equationNumber": "①"
+          "equationNumber": "3"
         },
         {
           "id": "c17-b-6-t03-prompt",
@@ -51324,7 +51971,8 @@
               "type": "choice",
               "itemId": "c17-b-6-t03"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c17-b-6-t03-prompt-figure-review",
@@ -51367,7 +52015,8 @@
                 "c17-b-6-t04-derive"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c17-b-6-t04-substitute-row",
@@ -51381,7 +52030,8 @@
                 "c17-b-6-t04-substitute"
               ]
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c17-b-6-t04-blank",
@@ -51396,7 +52046,7 @@
             }
           ],
           "derivationId": "c17-b-6-t04",
-          "equationNumber": "②"
+          "equationNumber": "5"
         },
         {
           "id": "c17-b-6-t05-prompt",
@@ -51404,7 +52054,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①と式②で得た二つの "
+              "text": "式(3)と式(5)で得た二つの "
             },
             {
               "type": "math",
@@ -51433,7 +52083,8 @@
               "latex": "41-40\\cos\\theta=149+140\\cos\\theta"
             }
           ],
-          "derivationId": "c17-b-6-t05-calculation"
+          "derivationId": "c17-b-6-t05-calculation",
+          "equationNumber": "6"
         },
         {
           "id": "c17-b-6-t05-rearrange-blank",
@@ -51448,7 +52099,8 @@
               "itemId": "c17-b-6-t05-rearrange"
             }
           ],
-          "derivationId": "c17-b-6-t05-calculation"
+          "derivationId": "c17-b-6-t05-calculation",
+          "equationNumber": "6"
         },
         {
           "id": "c17-b-6-t05-blank",
@@ -51463,7 +52115,8 @@
               "itemId": "c17-b-6-t05"
             }
           ],
-          "derivationId": "c17-b-6-t05-calculation"
+          "derivationId": "c17-b-6-t05-calculation",
+          "equationNumber": "6"
         },
         {
           "id": "c17-b-6-t06-prompt",
@@ -51471,7 +52124,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "式①に、先ほど求めた "
+              "text": "式(3)に、先ほど求めた "
             },
             {
               "type": "math",
@@ -51503,7 +52156,8 @@
               "type": "choice",
               "itemId": "c17-b-6-t06"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c17-b-6-t07-prompt",
@@ -51540,7 +52194,8 @@
               "type": "choice",
               "itemId": "c17-b-6-t07"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-l-trig-cb06-02-topic",
@@ -51614,7 +52269,8 @@
               "type": "choice",
               "itemId": "c17-b-6-t08"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c17-b-6-t09-prompt",
@@ -51662,7 +52318,8 @@
               "type": "choice",
               "itemId": "c17-b-6-t09"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-l-trig-cb06-03-topic",
@@ -51729,7 +52386,8 @@
               "type": "choice",
               "itemId": "c17-b-6-t10"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c17-b-6-t11-prompt",
@@ -51753,7 +52411,8 @@
                 "c17-b-6-t11"
               ]
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "c17-b-6-t12-prompt",
@@ -51785,7 +52444,8 @@
               "type": "choice",
               "itemId": "c17-b-6-t12"
             }
-          ]
+          ],
+          "equationNumber": "13"
         },
         {
           "id": "c17-b-6-explanation",
@@ -51885,7 +52545,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t01"
             }
-          ]
+          ],
+          "equationNumber": "1"
         },
         {
           "id": "c17-b-7-t02-prompt",
@@ -51917,7 +52578,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t02"
             }
-          ]
+          ],
+          "equationNumber": "2"
         },
         {
           "id": "c17-b-7-t03-prompt",
@@ -51957,7 +52619,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t03"
             }
-          ]
+          ],
+          "equationNumber": "3"
         },
         {
           "id": "c17-b-7-t04-prompt-figure-review",
@@ -52000,7 +52663,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t04"
             }
-          ]
+          ],
+          "equationNumber": "4"
         },
         {
           "id": "c17-b-7-t05-prompt",
@@ -52032,7 +52696,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t05-substitute"
             }
-          ]
+          ],
+          "equationNumber": "5"
         },
         {
           "id": "c17-b-7-t05-simplify-blank",
@@ -52054,7 +52719,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t05-simplify"
             }
-          ]
+          ],
+          "equationNumber": "6"
         },
         {
           "id": "c17-b-7-t05-simplify",
@@ -52086,7 +52752,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t05"
             }
-          ]
+          ],
+          "equationNumber": "7"
         },
         {
           "id": "c17-b-7-t06-prompt",
@@ -52119,7 +52786,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t06"
             }
-          ]
+          ],
+          "equationNumber": "8"
         },
         {
           "id": "trig-l-trig-cb07-02-topic",
@@ -52193,7 +52861,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t07"
             }
-          ]
+          ],
+          "equationNumber": "9"
         },
         {
           "id": "c17-b-7-t08-prompt",
@@ -52242,7 +52911,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t08"
             }
-          ]
+          ],
+          "equationNumber": "10"
         },
         {
           "id": "trig-l-trig-cb07-03-topic",
@@ -52332,7 +53002,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t09"
             }
-          ]
+          ],
+          "equationNumber": "11"
         },
         {
           "id": "c17-b-7-t10-prompt",
@@ -52373,7 +53044,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t10"
             }
-          ]
+          ],
+          "equationNumber": "12"
         },
         {
           "id": "c17-b-7-t11-prompt-figure-review",
@@ -52412,7 +53084,8 @@
               "itemId": "c17-b-7-t11-derive"
             }
           ],
-          "derivationId": "c17-b-7-t11-derive-blank"
+          "derivationId": "c17-b-7-t11-derive-blank",
+          "equationNumber": "13"
         },
         {
           "id": "c17-b-7-t11-numerator-prompt",
@@ -52438,7 +53111,8 @@
               "itemId": "c17-b-7-t11-sub-numerator"
             }
           ],
-          "derivationId": "c17-b-7-t11-derive-blank"
+          "derivationId": "c17-b-7-t11-derive-blank",
+          "equationNumber": "13"
         },
         {
           "id": "c17-b-7-t11-denominator-prompt",
@@ -52464,7 +53138,8 @@
               "itemId": "c17-b-7-t11-sub-denominator"
             }
           ],
-          "derivationId": "c17-b-7-t11-derive-blank"
+          "derivationId": "c17-b-7-t11-derive-blank",
+          "equationNumber": "13"
         },
         {
           "id": "c17-b-7-t11-calculation",
@@ -52498,7 +53173,8 @@
               "itemId": "c17-b-7-t11"
             }
           ],
-          "derivationId": "c17-b-7-t11-derive-blank"
+          "derivationId": "c17-b-7-t11-derive-blank",
+          "equationNumber": "13"
         },
         {
           "id": "c17-b-7-t12-prompt",
@@ -52547,7 +53223,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t12"
             }
-          ]
+          ],
+          "equationNumber": "14"
         },
         {
           "id": "c17-b-7-t13-prompt-figure-review",
@@ -52592,7 +53269,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t13"
             }
-          ]
+          ],
+          "equationNumber": "15"
         },
         {
           "id": "trig-l-trig-cb07-04-topic",
@@ -52683,7 +53361,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t14"
             }
-          ]
+          ],
+          "equationNumber": "16"
         },
         {
           "id": "c17-b-7-t15-prompt-figure-review",
@@ -52737,7 +53416,8 @@
               "type": "choice",
               "itemId": "c17-b-7-t15"
             }
-          ]
+          ],
+          "equationNumber": "17"
         },
         {
           "id": "c17-b-7-t16-prompt",
@@ -52758,7 +53438,8 @@
               "latex": "250=\\frac{25\\sqrt{15}}3h"
             }
           ],
-          "derivationId": "c17-b-7-t16-equation"
+          "derivationId": "c17-b-7-t16-equation",
+          "equationNumber": "18"
         },
         {
           "id": "c17-b-7-t16-blank",
@@ -52781,7 +53462,8 @@
               "itemId": "c17-b-7-t16"
             }
           ],
-          "derivationId": "c17-b-7-t16-equation"
+          "derivationId": "c17-b-7-t16-equation",
+          "equationNumber": "18"
         },
         {
           "id": "c17-b-7-explanation",
