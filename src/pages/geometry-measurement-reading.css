@@ -1,3 +1,26 @@
+.textbook-reading-flow--measurement {
+  --geometry-formula-gap: .25rem;
+  --geometry-note-gap: .375rem;
+  --geometry-paragraph-gap: .5rem;
+}
+
+.textbook-reading-flow--measurement .reading-subsection {
+  gap: var(--geometry-paragraph-gap);
+}
+
+.textbook-reading-flow--measurement .reading-block-with-choice {
+  min-width: 0;
+  gap: var(--geometry-note-gap);
+}
+
+.textbook-reading-flow--measurement .reading-formula-line {
+  min-width: 0;
+  padding: var(--geometry-formula-gap) .125rem;
+  border: 0;
+  background: transparent;
+  line-height: 1.5;
+}
+
 .textbook-reading-flow--measurement .reading-subsection + .reading-subsection {
   margin-block-start: 1.5rem;
 }
@@ -69,10 +92,6 @@
   border-color: var(--v2-line, var(--color-line));
 }
 
-.textbook-reading-flow--geometry-extension .reading-subsection {
-  gap: .75rem;
-}
-
 .textbook-reading-flow--geometry-extension .reading-paragraph {
   line-height: 1.75;
 }
@@ -90,6 +109,25 @@
   margin: 0 0 .25rem;
   color: var(--color-primary);
   font-size: .9rem;
+}
+
+.geometry-equation-group--result {
+  display: grid;
+  gap: var(--geometry-note-gap);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.geometry-equation-group--result > h5 {
+  margin: 0;
+}
+
+@media (max-width: 390px) {
+  .textbook-reading-flow--measurement .geometry-equation-group--result .reading-formula-line {
+    font-size: clamp(.875rem, 4.5vw, 1.04rem);
+  }
 }
 
 .geometry-equation-row {
@@ -135,24 +173,12 @@
 
 .geometry-derivation {
   display: grid;
-  gap: .4rem;
+  gap: var(--geometry-formula-gap);
   min-width: 0;
-  padding: .6rem .75rem;
-  border: 1px solid var(--v2-border, var(--color-line));
-  border-radius: .65rem;
-  background: white;
 }
 
-.geometry-derivation .reading-formula-line {
-  padding: .3rem .2rem;
-  border: 0;
-  border-radius: 0;
-}
-
-@media (max-width: 380px) {
-  .geometry-derivation:has(.geometry-slot-math--multiline) {
-    padding-inline: 0;
-  }
+.geometry-derivation > .geometry-inline-feedback {
+  margin-block-start: calc(var(--geometry-note-gap) - var(--geometry-formula-gap));
 }
 
 .geometry-current-instruction {
@@ -181,6 +207,11 @@
 .geometry-inline-feedback strong {
   color: #9b292c;
   margin-inline-end: .6rem;
+}
+
+.geometry-feedback-position {
+  font-weight: 600;
+  margin-inline-end: .45rem;
 }
 
 .geometry-filled-answer {
