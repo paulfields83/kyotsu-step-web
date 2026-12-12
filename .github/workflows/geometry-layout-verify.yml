@@ -12,11 +12,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 773632c0e0b9f10f6fc8fa05556a385d4df25a51
+          ref: e52fd297adbfc36a06a017718c0f0039053b1467
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          ref: 3912652b91721b3b7afecbb470c14f88e1cace3f
+          ref: 3b99353fe9be208e47f98ffb197842dcf952f85b
           path: release-db
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -127,6 +127,46 @@ jobs:
             }
             read.push({width,topics,stems})
           }
+          await page.setViewportSize({width:320,height:900})
+          const pendingCases = [
+            ['s4-geometry-measurement','空間図形の角と距離',['c15-end-3-t17']],
+            ['s4-geometry-measurement','平面・空間の測量',['c15-end-4-t11']],
+            ['s5-geometry-measurement-review','平面図形の総合問題',['c17-b-6-t11-substitute','c17-b-6-t11']],
+          ]
+          let submitted = 0
+          for (const [section,name,ids] of pendingCases) {
+            const candidate = structuredClone(progress)
+            const record = candidate.state.textbookProgress[unitId]
+            delete record.completedAt
+            for (const id of ids) delete record.answers[id]
+            await page.evaluate(value => localStorage.setItem('kyotsu-step-store',JSON.stringify(value)), candidate)
+            await page.reload()
+            await page.goto(front+'/#/learning/textbook/'+unitId+'?target=math-'+unitId+'-'+section)
+            const button = page.getByTestId('knowledge-point-grid').getByRole('button',{name:new RegExp(name)})
+            if (await button.getAttribute('aria-pressed')!=='true') await button.click()
+            for (const id of ids) {
+              const blank = page.getByTestId('textbook-math-item-'+id)
+              await blank.waitFor()
+              const size = await blank.boundingBox()
+              assert.ok(size && size.width >= 43 && size.height >= 43, id+' click target')
+              await blank.click()
+              const item=unit.sections.flatMap(s=>s.items).find(a=>a.id===id)
+              const wrong=item.choices.findIndex(c=>c!==answers[id].answer)
+              assert.ok(wrong>=0)
+              const choice=page.getByTestId('textbook-choice-'+id+'-'+wrong)
+              await choice.click()
+              const feedback=page.getByTestId('answer-reveal-'+id)
+              await feedback.waitFor()
+              assert.match(await feedback.innerText(),/不正解/)
+              submitted++
+            }
+            await page.reload()
+            const again=page.getByTestId('knowledge-point-grid').getByRole('button',{name:new RegExp(name)})
+            if (await again.getAttribute('aria-pressed')!=='true') await again.click()
+            for (const id of ids) await page.getByTestId('answer-reveal-'+id).waitFor()
+          }
+          assert.equal(submitted,4)
+          console.log(JSON.stringify({narrowSubmitted:submitted,narrowRefreshes:pendingCases.length}))
           await browser.close()
           console.log(JSON.stringify({read,overflow,errors},null,2))
           assert.deepEqual(errors,[])
