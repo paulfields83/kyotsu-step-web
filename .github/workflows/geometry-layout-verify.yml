@@ -1,0 +1,135 @@
+name: Verify geometry layout candidate
+on:
+  push:
+    branches:
+      - work/geometry-layout-20261212-verify
+permissions:
+  contents: read
+jobs:
+  geometry-layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 773632c0e0b9f10f6fc8fa05556a385d4df25a51
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 3912652b91721b3b7afecbb470c14f88e1cace3f
+          path: release-db
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install -g pnpm@11.9.0
+      - run: pnpm install --frozen-lockfile
+      - run: npm install --prefix release-db/backend --no-audit --no-fund
+      - run: npm run --prefix release-db/backend check:textbooks
+      - run: pnpm run test
+      - run: pnpm run build
+        env:
+          VITE_API_BASE_URL: http://127.0.0.1:18787
+      - run: pnpm exec playwright install --with-deps chromium
+      - name: Check five units at four widths
+        run: |
+          cat > .geometry-layout-check.mjs <<'CHECK'
+          import assert from 'node:assert/strict'
+          import { readFileSync } from 'node:fs'
+          import { extname } from 'node:path'
+          import { Server } from 'node:http'
+          import { PassThrough, Readable } from 'node:stream'
+          import { chromium } from '@playwright/test'
+          
+          const answers = JSON.parse(readFileSync(new URL('./release-db/backend/data/textbooks/math-1a/geometry-measurement/answers.json', import.meta.url), 'utf8')).answers
+          let server
+          const listen = Server.prototype.listen
+          Server.prototype.listen = function () { server = this; return this }
+          try { await import('./release-db/backend/src/server.ts') }
+          finally { Server.prototype.listen = listen }
+          const handler = server.listeners('request')[0]
+          const host = 'http://127.0.0.1:18787'
+          const front = 'http://offline-geometry.test'
+          const unitId = 'math-1a-geometry-measurement'
+          async function api(method, url, data, headers = {}) {
+            const request = Object.assign(Readable.from(data ? [data] : []), { method, url, headers: { host: new URL(host).host, ...headers } })
+            const response = new PassThrough()
+            response.writeHead = (status, headers) => Object.assign(response, { status, headers })
+            const chunks = []
+            response.on('data', chunk => chunks.push(chunk))
+            const done = new Promise((resolve, reject) => {
+              response.on('end', () => resolve({ status: response.status, headers: response.headers, body: Buffer.concat(chunks) }))
+              response.on('error', reject)
+            })
+            await handler(request, response)
+            return done
+          }
+          const response = await api('GET', '/api/textbooks/' + unitId)
+          assert.equal(response.status, 200)
+          const unit = JSON.parse(response.body)
+          assert.equal(unit.sections.length, 5)
+          const now = Date.now()
+          const all = Object.fromEntries(unit.sections.flatMap(s => s.items).map(({id}) => {
+            const value = answers[id]?.answer
+            assert.equal(typeof value, 'string')
+            return [id, {itemId:id,value,firstValue:value,isFirstCorrect:true,resolved:true,attemptCount:1,firstAnsweredAt:now,lastAnsweredAt:now}]
+          }))
+          const progress = {version:1,state:{textbookProgress:{[unitId]:{unitId,unitRevision:unit.revision,startedAt:now,updatedAt:now,completedAt:now,answers:all}}}}
+          const browser = await chromium.launch({args:['--no-sandbox']})
+          const context = await browser.newContext({viewport:{width:320,height:900},serviceWorkers:'block'})
+          const errors = []
+          const types = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2','.woff':'font/woff','.svg':'image/svg+xml','.png':'image/png'}
+          await context.route('**/*',async route => {
+            const req=route.request()
+            const url=new URL(req.url())
+            if (url.origin===host) return route.fulfill(await api(req.method(),url.pathname+url.search,req.postDataBuffer(),req.headers()))
+            if (url.origin!==front) return route.abort()
+            const path = new URL('./dist'+(url.pathname==='/'?'/index.html':url.pathname),import.meta.url)
+            try {return route.fulfill({contentType:types[extname(path.pathname)]??'application/octet-stream',body:readFileSync(path)})} catch {return route.abort()}
+          })
+          await context.setOffline(true)
+          const page = await context.newPage()
+          page.on('pageerror', error => errors.push(error.message))
+          await page.goto(front)
+          await page.evaluate(data => localStorage.setItem('kyotsu-step-store',JSON.stringify(data)), progress)
+          const read = []
+          const overflow = []
+          for(const width of [320,390,430,1440]) {
+            await page.setViewportSize({width,height:900})
+            let topics = 0
+            let stems = 0
+            for (const section of unit.sections) {
+              const sectionKey = section.id
+              const target = 'math-'+unitId+'-'+sectionKey
+              await page.goto(front+'/#/learning/textbook/'+unitId+'?target='+target)
+              const grid=page.getByTestId('knowledge-point-grid')
+              await grid.waitFor()
+              const buttons=grid.getByRole('button')
+              const buttonCount=await buttons.count()
+              assert.ok(buttonCount>0,sectionKey)
+              for(let i=0;i<buttonCount;i++) {
+                const toggle=buttons.nth(i)
+                if(await toggle.getAttribute('aria-pressed')!=='true') await toggle.click()
+                const rows=page.locator('.textbook-reading-flow--measurement .reading-subsection')
+                await rows.first().waitFor()
+                await page.evaluate(() => document.fonts.ready)
+                const details=await rows.evaluateAll(els=>({
+                  stems:els.reduce((n,e)=>n+e.querySelectorAll('[data-testid="geometry-problem-stem"]').length,0),
+                  errors:els.reduce((n,e)=>n+e.querySelectorAll('.katex-error').length,0),
+                  scroll:els.flatMap(e=>[...e.querySelectorAll('.reading-formula-line')].filter(f=>f.clientWidth && f.scrollWidth-f.clientWidth>2).map(f=>({width:f.clientWidth,scroll:f.scrollWidth,equation:f.querySelector('annotation')?.textContent})))
+                }))
+                assert.equal(details.errors,0,sectionKey)
+                if(details.scroll.length) overflow.push({width,sectionKey,i,rows:details.scroll})
+                stems+=details.stems
+                topics++
+              }
+            }
+            read.push({width,topics,stems})
+          }
+          await browser.close()
+          console.log(JSON.stringify({read,overflow,errors},null,2))
+          assert.deepEqual(errors,[])
+          assert.deepEqual(overflow,[])
+          assert.ok(read.every(entry=>entry.stems===95),JSON.stringify(read))
+          CHECK
+          node --import ./release-db/backend/node_modules/tsx/dist/loader.mjs .geometry-layout-check.mjs
