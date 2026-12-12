@@ -264,6 +264,7 @@
 
 @media (max-width: 360px) {
   .textbook-reading-flow--measurement .geometry-formula-line--narrow {
-    font-size: .9375rem;
+    font-size: .9rem;
+    padding-inline: 0;
   }
 }
