@@ -467,16 +467,15 @@ function PracticeSession({ questionId }: { questionId: string }) {
     : <p>{fullExplanation}</p>)
 
   return (
-    <div className="page-stack learning-page">
+    <div className="page-stack learning-page practice-session-page">
       <header className="session-header">
         <div>
-          <p className="eyebrow">PRACTICE / BACKEND</p>
+          <p className="eyebrow">{text('問題練習', '练习')}</p>
           <h1>{question.title}</h1>
           {hasGuidedMath && !isGeometryMeasurement && <p>{question.source.label}</p>}
         </div>
         <div className="tag-row">
           <span className="status-badge">{question.knowledgeGroupTitle ?? question.subcategoryLabel ?? question.subcategory}</span>
-          <span className="status-badge">rev.{question.revision}</span>
         </div>
       </header>
 
@@ -488,7 +487,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
       )}
 
       <article className="question-paper">
-        <ContentRenderer blocks={question.stem} assets={assets} mathInText={hasGuidedMath} />
+        <ContentRenderer blocks={question.stem} assets={assets} mathInText={hasGuidedMath || question.majorUnit === 'sets-and-logic-zip'} />
       </article>
       {tableImages.length > 0 && <TrigonometryReferenceTable key={question.questionId} images={tableImages} />}
 

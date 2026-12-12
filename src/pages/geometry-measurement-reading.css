@@ -252,7 +252,7 @@
   outline-offset: 1px;
 }
 
-.geometry-derivation .reading-formula-line > span:only-child {
+.geometry-derivation .reading-formula-line > .geometry-math-content {
   display: inline-block;
   position: relative;
   left: var(--geometry-relation-shift, 0px);
@@ -266,5 +266,82 @@
   .textbook-reading-flow--measurement .geometry-formula-line--narrow {
     font-size: .9rem;
     padding-inline: 0;
+  }
+}
+
+
+.geometry-solution {
+  display: grid;
+  gap: var(--geometry-paragraph-gap);
+  min-width: 0;
+}
+
+.geometry-solution__label {
+  width: max-content;
+  margin: 0;
+  color: var(--color-primary);
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.geometry-derivation .reading-formula-line:has(.geometry-equation-number) {
+  position: relative;
+}
+
+.geometry-equation-number {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-end: var(--geometry-formula-gap);
+  font-size: .85em;
+  white-space: nowrap;
+  translate: 0 var(--geometry-number-offset, 0);
+}
+
+.geometry-equation-baseline {
+  display: inline-block;
+  width: 0;
+  height: 0;
+}
+
+.geometry-formula-line--number-below .geometry-equation-number {
+  position: static;
+  display: block;
+  width: max-content;
+  margin-inline-start: auto;
+}
+
+.textbook-page--geometry-focus .session-header {
+  padding-bottom: .35rem;
+}
+
+@media (max-width: 480px) {
+  .textbook-page--geometry-focus {
+    gap: .55rem;
+  }
+
+  .textbook-page--geometry-focus .knowledge-point-grid {
+    gap: .28rem;
+    margin-block-end: .55rem;
+  }
+
+  .textbook-page--geometry-focus .knowledge-point-grid button {
+    padding: .28rem .35rem;
+    min-height: 44px;
+  }
+
+  .textbook-reading-flow--measurement .numbers-zip-math-table th,
+  .textbook-reading-flow--measurement .numbers-zip-math-table td,
+  .practice-session-page .question-table-wrap:has(thead th:nth-child(4):last-child) :is(th, td) {
+    padding: .33rem .19rem;
+    text-align: center;
+  }
+
+  .textbook-reading-flow--measurement .numbers-zip-math-table {
+    margin-block: .25rem;
+  }
+
+  .practice-session-page .question-table-wrap:has(thead th:nth-child(4):last-child) table {
+    min-width: 0;
+    font-size: .79rem;
   }
 }

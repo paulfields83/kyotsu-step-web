@@ -544,7 +544,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     }
   }
 
-  const renderGeometryFeedback = (id: string) => {
+  const renderGeometryFeedback = (id: string, rowLabel?: string) => {
     const record = progress?.answers[id]
     if (!record?.resolved || record.isFirstCorrect) return null
     const item = section.items.find((candidate) => candidate.id === id)
@@ -555,7 +555,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       <div className="geometry-inline-feedback" role="status" key={id} data-testid={`answer-reveal-${id}`}>
         <p>
           <strong>{text('不正解', '回答错误')}</strong>
-          {position && <span className="geometry-feedback-position">{position}</span>}
+          {(rowLabel || position) && <span className="geometry-feedback-position">{[rowLabel, position].filter(Boolean).join('・')}</span>}
           {record.firstValue && <span>{text('選んだ答え ', '你选的答案 ')}{wrongLines ? (
             <span className="numbers-zip-choice-lines">{wrongLines.map((line, index) => <ReadableMath key={index} latex={line} />)}</span>
           ) : <GuidedChoiceValue value={record.firstValue} />}</span>}
@@ -565,7 +565,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     )
   }
 
-  const renderBlock = (block: TextbookReadingBlock, options?: { deferGeometryFeedback: true }) => {
+  const renderBlock = (block: TextbookReadingBlock, options?: { deferGeometryFeedback?: boolean; equationNumber?: string }) => {
     if (block.type === 'topic') {
       if (!knowledgeGroups) return <h3 className="reading-topic-title" key={block.id}>{block.text}</h3>
       const title = block.text.replace(/^\d+(?:\.\d+)?\s+/u, '')
@@ -798,9 +798,18 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         {showInstruction && <p className="geometry-current-instruction" data-testid={`geometry-instruction-${pending}`}><MathText value={instruction} /></p>}
         {block.type === 'formula'
           ? <div className={isGeometryMeasurement && narrowGeometryFormulaIds.has(block.id)
-            ? 'reading-formula-line geometry-formula-line--narrow' : 'reading-formula-line'}>{content}{block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}</div>
+            ? 'reading-formula-line geometry-formula-line--narrow' : 'reading-formula-line'}>
+            {isGeometryMeasurement ? <span className="geometry-math-content">
+              {content}{options?.equationNumber && <span className="geometry-equation-baseline" aria-hidden="true" />}
+            </span> : content}
+            {options?.equationNumber && <span className="geometry-equation-number">
+              {/^[①-⑳]$/u.test(options.equationNumber) ? options.equationNumber : `（${options.equationNumber}）`}
+              <span className="geometry-equation-baseline" aria-hidden="true" />
+            </span>}
+            {!isGeometryMeasurement && block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}
+          </div>
           : <p className="reading-paragraph">{content}</p>}
-        {isGeometryMeasurement && !options?.deferGeometryFeedback && ids.map(renderGeometryFeedback)}
+        {isGeometryMeasurement && !options?.deferGeometryFeedback && ids.map((id) => renderGeometryFeedback(id))}
         {renderInlineChoicePanel(answerParts, guidedDerivations.has(block.id))}
       </div>
     )
@@ -813,7 +822,13 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       const block = blocks[index]
       const id = 'derivationId' in block ? block.derivationId : undefined
       if (!id) {
-        content.push(renderBlock(block))
+        if (block.type === 'formula' && block.equationNumber) {
+          content.push(<GeometryDerivation id={block.id} key={block.id}>
+            {renderBlock(block, { equationNumber: block.equationNumber })}
+          </GeometryDerivation>)
+        } else {
+          content.push(renderBlock(block))
+        }
         index++
         continue
       }
@@ -824,9 +839,23 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         end++
       }
       const derivation = blocks.slice(index, end)
+      const formulaRows = derivation.filter((line) => line.type === 'formula')
+      const equationNumber = section.readingFlow.find((line) =>
+        line.type === 'formula' && line.derivationId === id && line.equationNumber)
+      const fractionStages = /^trig-acute-(?:[23]-)?(?:sine|cosine|tangent)-blank$/u.test(id)
       content.push(<GeometryDerivation id={id} key={block.id}>
-        {derivation.map((line) => renderBlock(line, { deferGeometryFeedback: true }))}
-        {readingGroupItemIds(derivation).map(renderGeometryFeedback)}
+        {derivation.map((line) => renderBlock(line, {
+          deferGeometryFeedback: true,
+          equationNumber: line === formulaRows.at(-1) && equationNumber?.type === 'formula'
+            ? equationNumber.equationNumber : undefined,
+        }))}
+        {readingGroupItemIds(derivation).map((itemId) => {
+          const row = formulaRows.findIndex((line) => blockItemIds(line).includes(itemId))
+          const label = fractionStages && row >= 0
+            ? row === 0 ? text('辺の比', '边长之比') : text('数値の代入', '数值代入')
+            : undefined
+          return renderGeometryFeedback(itemId, label)
+        })}
       </GeometryDerivation>)
       index = end
     }
@@ -1096,7 +1125,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
             </p>
           ))}
         </div>,
-        ...renderGeometryBody(geometryBody.slice(firstIndex + 1).filter((block) => !statementBlocks.includes(block))),
+        <div className="geometry-solution" key={first.id + '-solution'}>
+          <p className="geometry-solution__label">{text('解答', '解答')}</p>
+          {renderGeometryBody(geometryBody.slice(firstIndex + 1).filter((block) => !statementBlocks.includes(block)))}
+        </div>,
       ]
     }
     if (!isGeometryMeasurement && selectedKnowledge && topic?.type === 'topic' && topic.role === 'application') {
@@ -1494,6 +1526,7 @@ export function TextbookUnitPage() {
     ? progressForSection(groupedSection, progress)
     : textbookSectionProgress(unit, progress, currentSection.id))
   const focusedSection = Boolean(groupedSection || targetedSection || legacySection || crossParts)
+  const compactGeometry = unit.unitId === geometryMeasurementUnitId && focusedSection
   const targetSelected = Boolean(lessonTarget)
   const targetSummary = lessonTarget?.kind === 'unit' ? summary : sectionSummary
   const targetComplete = targetSummary.total > 0 && targetSummary.completed === targetSummary.total
@@ -1510,14 +1543,18 @@ export function TextbookUnitPage() {
       lesson={lessonTarget} rootUnit={unit}/>
   }
   return (
-    <div className="page-stack textbook-page">
+    <div className={`page-stack textbook-page${compactGeometry ? ' textbook-page--geometry-focus' : ''}`}>
       <header className="session-header">
         <div>
-          <p className="eyebrow">{unit.subject === 'math-1a' ? 'TEXTBOOK / MATH I・A' : 'TEXTBOOK / PHYSICS'}</p>
-          <h1>{targetMatch ? `${targetMatch.chapter.label}：${targetMatch.lesson.label}` : focusedSection ? `${conciseTextbookTitle(unit)}：${currentSection.title}` : unit.title}</h1>
+          {compactGeometry
+            ? <p className="eyebrow">{text('図形と計量', '图形与计量')}</p>
+            : <p className="eyebrow">{unit.subject === 'math-1a' ? 'TEXTBOOK / MATH I・A' : 'TEXTBOOK / PHYSICS'}</p>}
+          <h1>{compactGeometry ? currentSection.title
+            : targetMatch ? `${targetMatch.chapter.label}：${targetMatch.lesson.label}`
+              : focusedSection ? `${conciseTextbookTitle(unit)}：${currentSection.title}` : unit.title}</h1>
           {!targetSelected && !focusedSection && unit.subtitle && <p>{unit.subtitle}</p>}
         </div>
-        <StatusBadge>
+        {!compactGeometry && <StatusBadge>
           {unit.status === 'review'
             ? text('レビュー中（未承認）', '审核中（未批准）')
             : unit.unitId === 'math-sets'
@@ -1526,7 +1563,7 @@ export function TextbookUnitPage() {
                 ? text('教材', '教材')
                 : text('改訂版', '改订版')}
           {' · '}{text(`第 ${unit.revision} 版`, `第 ${unit.revision} 版`)}
-        </StatusBadge>
+        </StatusBadge>}
       </header>
 
       <ProgressBar
@@ -1580,10 +1617,10 @@ export function TextbookUnitPage() {
       })}
       {!crossParts && (
       <section className="textbook-section">
-        <header className="textbook-section-heading">
+        {!compactGeometry && <header className="textbook-section-heading">
           <div><span>{physicsPrefix && !focusedSection ? `${physicsPrefix}.${selectedSectionIndex + 1}` : currentSection.number}</span><div><h2>{currentSection.title}</h2>{currentSection.description && <p>{currentSection.description}</p>}</div></div>
           <strong>{sectionSummary.completed}/{sectionSummary.total}</strong>
-        </header>
+        </header>}
 
         {currentSection.readingFlow.length > 0
           ? <TextbookReadingFlow unit={unit} section={currentSection} progress={progress} requestedKnowledgeId={searchParams.get('knowledge')} />
