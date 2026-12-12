@@ -1,375 +1,1780 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-1a-geometric-properties-s1-main-b001": {
-      "validator": "normalized-text",
-      "answer": "相似",
-      "acceptedAnswers": []
+    "math-geo-c01-r2-difference": {
+      "validator": "exact",
+      "answer": "$BE-CE$",
+      "wrongReasons": {
+        "$BE+CE$": "延長した部分CEを除いてBCに戻す。",
+        "$CE-BE$": "BEの方が長いので、この差は負になってしまう。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b002": {
-      "validator": "normalized-text",
-      "answer": "外角の性質",
-      "acceptedAnswers": []
+    "math-geo-c01-r2-bases": {
+      "validator": "exact",
+      "answer": "$BD:DC$",
+      "wrongReasons": {
+        "$AB:AC$": "この段階では底辺をBDとDCに取っている。AB,ACの比は次の見方で得る。",
+        "$BD^2:DC^2$": "高さが共通の面積比は底辺比そのもの。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b003": {
-      "validator": "normalized-text",
-      "answer": "DE:BC",
-      "acceptedAnswers": []
+    "math-geo-c01-r2-length": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$4$": "4はDCに対応する2個分の長さ。",
+        "$15$": "内分の全体は比の和5個分である。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b004": {
-      "validator": "normalized-text",
-      "answer": "m:nに内分",
-      "acceptedAnswers": []
+    "math-geo-q01-r2-equal": {
+      "validator": "exact",
+      "answer": "$AQ=AC$",
+      "wrongReasons": {
+        "$CQ=AC$": "等しい角ACQとAQCの対辺はAQとAC。",
+        "$AB=AC$": "二等辺と分かったのはACQで、AB全体は使っていない。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b005": {
-      "validator": "normalized-text",
-      "answer": "内分点",
-      "acceptedAnswers": []
+    "math-geo-q01-r2-point": {
+      "validator": "exact",
+      "answer": "$E=E\\prime$",
+      "wrongReasons": {
+        "$E=C$": "Cでは外分比を作る分母が0になる。",
+        "$E=B$": "EはB,Cの外側にある設定。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b006": {
-      "validator": "number",
-      "answer": "1",
-      "acceptedAnswers": []
+    "math-geo-c02-r2-ratio": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "GAB側の対応辺ABはMNの2倍である。",
+        "$1:3$": "1:3はGM:AMであり、AG:GMではない。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b007": {
-      "validator": "number",
-      "answer": "2",
-      "acceptedAnswers": []
+    "math-geo-c02-r2-area": {
+      "validator": "exact",
+      "answer": "$8$",
+      "wrongReasons": {
+        "$12$": "重心の高さは半分でなく3分の1。",
+        "$16$": "16は高さをAG/AM=2/3と取り違えた値。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b008": {
-      "validator": "normalized-text",
-      "answer": "AC",
-      "acceptedAnswers": []
+    "math-geo-c03-r2-equal": {
+      "validator": "exact",
+      "answer": "$OA=OB=OC$",
+      "wrongReasons": {
+        "$OA+OB=OC$": "二つの等式をつないで距離の等しさを得る。",
+        "$OA=BC$": "中心から頂点への距離と辺の長さは別の量。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b009": {
-      "validator": "number",
-      "answer": "4",
-      "acceptedAnswers": []
+    "math-geo-c03-r2-radius": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$10$": "斜辺は円の直径に当たる。",
+        "$20$": "半径は直径の半分である。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b010": {
-      "validator": "number",
-      "answer": "6",
-      "acceptedAnswers": []
+    "math-geo-c04-r2-angle": {
+      "validator": "exact",
+      "answer": "$90^\\circ+A/2$",
+      "wrongReasons": {
+        "$90^\\circ-A/2$": "180−(180−A)/2を展開するとA/2は加わる。",
+        "$A/2$": "内心の角では三角形BICの内角和を使っている。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b011": {
-      "validator": "normalized-text",
-      "answer": "2:1",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b012": {
-      "validator": "number",
-      "answer": "4",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b013": {
-      "validator": "number",
-      "answer": "12",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b014": {
-      "validator": "normalized-text",
-      "answer": "外心",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b015": {
-      "validator": "normalized-text",
-      "answer": "内心",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b016": {
-      "validator": "normalized-text",
-      "answer": "垂心",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b017": {
-      "validator": "normalized-text",
-      "answer": "外心",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b018": {
-      "validator": "normalized-text",
-      "answer": "傍心",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b019": {
-      "validator": "normalized-text",
-      "answer": "外角の二等分線",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b020": {
-      "validator": "normalized-text",
-      "answer": "115°",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b021": {
-      "validator": "normalized-text",
-      "answer": "7:9",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b022": {
-      "validator": "normalized-text",
-      "answer": "7/2",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b023": {
-      "validator": "normalized-text",
-      "answer": "9/2",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b024": {
-      "validator": "normalized-text",
+    "math-geo-c21-r2-bisectors": {
+      "validator": "exact",
       "answer": "垂直二等分線",
-      "acceptedAnswers": []
+      "wrongReasons": {
+        "内角の二等分線": "確認した条件は辺の中点と垂直であり、角の二等分ではない。",
+        "中線": "中点を通るだけでなく垂直であることが決め手。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b025": {
-      "validator": "normalized-text",
-      "answer": "正三角形",
-      "acceptedAnswers": []
+    "math-geo-c22-r2-right": {
+      "validator": "exact",
+      "answer": "$B/2+(180^\\circ-B)/2=90^\\circ$",
+      "wrongReasons": {
+        "$B/2$": "外角の半分も間の角に加わる。",
+        "$180^\\circ-B$": "二等分線の間の角なので両方の半角を使う。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b026": {
-      "validator": "number",
-      "answer": "1",
-      "acceptedAnswers": []
+    "math-geo-c05-r2-product": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$0$": "各面積は正で、約分して1が残る。",
+        "$3$": "三つの比を足すのでなく掛けて約分する。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b027": {
-      "validator": "number",
-      "answer": "1",
-      "acceptedAnswers": []
+    "math-geo-c05-r2-third": {
+      "validator": "exact",
+      "answer": "$1/3$",
+      "wrongReasons": {
+        "$3$": "前二比の積は3なので、残りはその逆数。",
+        "$2/3$": "二つの比2と3/2の両方を掛けて使う。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b028": {
-      "validator": "normalized-text",
-      "answer": "一直線上",
-      "acceptedAnswers": []
+    "math-geo-c06-r2-product": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$h_A+h_B+h_C$": "距離を足すのでなく三つの比を掛けて約分する。",
+        "$0$": "各高さは頂点が直線上にないので正。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b029": {
-      "validator": "normalized-text",
-      "answer": "AF:FB=15:8",
-      "acceptedAnswers": []
+    "math-geo-c06-r2-position": {
+      "validator": "exact",
+      "answer": "延長上の点の個数の条件",
+      "wrongReasons": {
+        "三角形の内角和": "問題は角の和ではなく三点の配置。",
+        "辺の長さが等しい条件": "正三角形であることは必要ない。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b030": {
-      "validator": "normalized-text",
-      "answer": "統一",
-      "acceptedAnswers": []
+    "math-geo-c07-r2-range": {
+      "validator": "exact",
+      "answer": "$|b-c|<a<b+c$",
+      "wrongReasons": {
+        "$0<a<b+c$": "差より大きい条件も必要である。",
+        "$|b-c|\\le a\\le b+c$": "等号では三点が一直線になり三角形にならない。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b031": {
-      "validator": "normalized-text",
-      "answer": "1点で交わる",
-      "acceptedAnswers": []
+    "math-geo-c07-r2-possible": {
+      "validator": "exact",
+      "answer": "三角形を作れない",
+      "wrongReasons": {
+        "鈍角三角形を作る": "3+4=7が8より小さく、角の種類以前に成立しない。",
+        "直角三角形を作る": "三平方を調べる前に三角形の成立条件が必要。"
+      }
     },
-    "math-1a-geometric-properties-s1-main-b032": {
-      "validator": "normalized-text",
-      "answer": "一直線上",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b033": {
-      "validator": "normalized-text",
-      "answer": "大きい",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b034": {
-      "validator": "normalized-text",
-      "answer": "a+b",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b035": {
-      "validator": "normalized-text",
-      "answer": "2<x<8",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s1-main-b036": {
-      "validator": "normalized-text",
-      "answer": "∠C>∠B",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s2-main-b001": {
-      "validator": "normalized-text",
-      "answer": "等しい",
-      "acceptedAnswers": []
-    },
-    "math-1a-geometric-properties-s2-main-b002": {
-      "validator": "normalized-text",
+    "math-geo-c08-r2-multiple": {
+      "validator": "exact",
       "answer": "2倍",
-      "acceptedAnswers": []
+      "wrongReasons": {
+        "半分": "外角は離れた二内角の和で、二つの底角が等しい。",
+        "同じ大きさ": "外角には同じ底角が二つ加わる。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b003": {
-      "validator": "normalized-text",
-      "answer": "35°",
-      "acceptedAnswers": []
+    "math-geo-c08-r2-right": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "円周角は中心角の半分。",
+        "$45^\\circ$": "半円の中心角は180度なので半分は90度。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b004": {
-      "validator": "normalized-text",
-      "answer": "180°",
-      "acceptedAnswers": []
+    "math-geo-c10-r2-common": {
+      "validator": "exact",
+      "answer": "$OP$",
+      "wrongReasons": {
+        "$OA$": "OAは直角辺であり、斜辺ではない。",
+        "$AB$": "ABは比較している二つの三角形の共通辺ではない。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b005": {
-      "validator": "normalized-text",
-      "answer": "同一円周上",
-      "acceptedAnswers": []
+    "math-geo-c11-r2-equal": {
+      "validator": "exact",
+      "answer": "$\\angle BAT=\\angle BCA$",
+      "wrongReasons": {
+        "$\\angle BAT=\\angle BAC$": "同じなのはBACそのものではなく、90度から引いた角。",
+        "$\\angle BAT=90^\\circ$": "直角なのは接線と半径であり、接線と任意の弦ではない。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b006": {
-      "validator": "normalized-text",
-      "answer": "等しい",
-      "acceptedAnswers": []
+    "math-geo-c12-r2-product": {
+      "validator": "exact",
+      "answer": "$PA\\cdot PB=PC\\cdot PD$",
+      "wrongReasons": {
+        "$PA\\cdot PD=PC\\cdot PB$": "比例式の内項と外項の積を対応させる。",
+        "$PA+PB=PC+PD$": "相似から得た比例式は、積の等式へ変形される。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b007": {
-      "validator": "normalized-text",
-      "answer": "PC·PD",
-      "acceptedAnswers": []
+    "math-geo-c12-r2-distances": {
+      "validator": "exact",
+      "answer": "$2$ と $5$",
+      "wrongReasons": {
+        "$2$ と $3$": "遠い交点までは、近い部分2と円内部分3の和。",
+        "$3$ と $5$": "一方は共通の出発点から近い交点までの2。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b008": {
-      "validator": "normalized-text",
-      "answer": "PA·PB",
-      "acceptedAnswers": []
+    "math-geo-c13-r2-range": {
+      "validator": "exact",
+      "answer": "$R-r<d<R+r$",
+      "wrongReasons": {
+        "$0<d<R+r$": "小円が大円の内部に収まる範囲を除くため、差より大きい条件も必要。",
+        "$R-r\\le d\\le R+r$": "等号のときは接して一点だけ共有する。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b009": {
-      "validator": "number",
-      "answer": "4",
-      "acceptedAnswers": []
+    "math-geo-c14-r2-count": {
+      "validator": "exact",
+      "answer": "$5$ 個",
+      "wrongReasons": {
+        "$3$ 個": "内分の全体は3個分と2個分を合わせる。",
+        "$1$ 個": "差を使うのは外分の場合。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b010": {
-      "validator": "normalized-text",
-      "answer": "垂直",
-      "acceptedAnswers": []
+    "math-geo-c14-r2-difference": {
+      "validator": "exact",
+      "answer": "$1$ 個分",
+      "wrongReasons": {
+        "$5$ 個分": "外分の全体は和でなく3−2の差。",
+        "$2$ 個分": "2個分は外側の部分CBに対応する。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b011": {
-      "validator": "normalized-text",
-      "answer": "同一円周上",
-      "acceptedAnswers": []
+    "math-geo-q26-1-r2-ratio": {
+      "validator": "exact",
+      "answer": "$AC:CB=3:2$",
+      "wrongReasons": {
+        "$AC:CB=3:5$": "5個分はAB全体であり、CBは残りの2個分。",
+        "$AC:CB=2:3$": "CはA側から3個分に対応する点。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b012": {
-      "validator": "normalized-text",
-      "answer": "108°",
-      "acceptedAnswers": []
+    "math-geo-q26-2-r2-count": {
+      "validator": "exact",
+      "answer": "$2$ 個分",
+      "wrongReasons": {
+        "$4$ 個分": "外分では和3+1でなく差3−1を全体へ対応させる。",
+        "$3$ 個分": "3個分はACに対応する。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b013": {
-      "validator": "normalized-text",
-      "answer": "等しい",
-      "acceptedAnswers": []
+    "math-geo-q27-r2-segment": {
+      "validator": "exact",
+      "answer": "$BC=2/3$",
+      "wrongReasons": {
+        "$AC=2/3$": "ACはAB+BCであり、1より長い。",
+        "$BC=3/2$": "AB:BC=3:2なのでBCはABの2/3。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b014": {
-      "validator": "normalized-text",
-      "answer": "PB",
-      "acceptedAnswers": []
+    "math-geo-c15-r2-bisector": {
+      "validator": "exact",
+      "answer": "PQの垂直二等分線",
+      "wrongReasons": {
+        "PQそのもの": "交点R,SはP,Qから等距離だが、普通はPQ上にはない。",
+        "Pを通るPQへの垂線": "中点を通ることが必要で、端点Pを通る垂線ではない。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b015": {
-      "validator": "number",
-      "answer": "6",
-      "acceptedAnswers": []
+    "math-geo-s3e01-1-r2-equal": {
+      "validator": "exact",
+      "answer": "$\\angle PAR=\\angle QAR$",
+      "wrongReasons": {
+        "$\\angle APR=\\angle QAR$": "合同でPに対応するのはQで、Aではない。",
+        "$\\angle PRA=\\angle QAR$": "RとAは対応していない。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b016": {
-      "validator": "normalized-text",
-      "answer": "垂直二等分線",
-      "acceptedAnswers": []
+    "math-geo-s3e01-2-r2-parallel": {
+      "validator": "exact",
+      "answer": "$AR\\parallel PQ$",
+      "wrongReasons": {
+        "$AR\\parallel AP$": "ARとAPは隣り合う辺で、共通の頂点Aを持つ。",
+        "$AR\\perp PQ$": "ひし形の対辺は平行であり、垂直は対角線の関係。"
+      }
     },
-    "math-1a-geometric-properties-s3-main-b001": {
-      "validator": "normalized-text",
-      "answer": "垂直二等分線",
-      "acceptedAnswers": []
+    "math-geo-s3e02-o-r2-equal": {
+      "validator": "exact",
+      "answer": "$OA=OB=OC$",
+      "wrongReasons": {
+        "$OA+OB=OC$": "二つの等距離条件を等式としてつなぐ。",
+        "$OA=AB$": "頂点までの距離と辺の長さが等しいとは与えられていない。"
+      }
     },
-    "math-1a-geometric-properties-s3-main-b002": {
-      "validator": "normalized-text",
-      "answer": "角の二等分線",
-      "acceptedAnswers": []
+    "math-geo-s3e02-i-r2-distance": {
+      "validator": "exact",
+      "answer": "三辺までの垂直距離",
+      "wrongReasons": {
+        "三頂点までの距離": "三頂点まで等距離なのは外心の条件。",
+        "三辺そのものの長さ": "元の三角形の辺を等しくする作図ではない。"
+      }
     },
-    "math-1a-geometric-properties-s3-main-b003": {
-      "validator": "normalized-text",
-      "answer": "交点",
-      "acceptedAnswers": []
+    "math-geo-s3e03-r2-radius": {
+      "validator": "exact",
+      "answer": "$OT$",
+      "wrongReasons": {
+        "$OP$": "OPを半径にした円はℓと二点P,Qで交わり、接しない。",
+        "$OR$": "接点はℓ上のTであり、Rまでの距離ではない。"
+      }
     },
-    "math-1a-geometric-properties-s3-main-b004": {
-      "validator": "normalized-text",
-      "answer": "垂直二等分線",
-      "acceptedAnswers": []
+    "math-geo-s3e04-r2-angle": {
+      "validator": "exact",
+      "answer": "$60^\\circ$",
+      "wrongReasons": {
+        "$120^\\circ$": "120度は弧に対応する中心角であり、円周角は半分。",
+        "$30^\\circ$": "目的の頂点間は60度の中心角を二つ合わせた120度。"
+      }
     },
-    "math-1a-geometric-properties-s3-main-b005": {
-      "validator": "normalized-text",
-      "answer": "√(ab)",
-      "acceptedAnswers": []
+    "math-geo-c16-r2-plane": {
+      "validator": "exact",
+      "answer": "同じ平面上にあるという条件が足りない",
+      "wrongReasons": {
+        "長さが等しいという条件が足りない": "直線の長さで平行は定義しない。",
+        "どちらも水平という条件が足りない": "水平でなくても同じ平面上で交わらない二直線は平行。"
+      }
     },
-    "math-1a-geometric-properties-s3-main-b006": {
-      "validator": "normalized-text",
-      "answer": "二等分線",
-      "acceptedAnswers": []
+    "math-geo-q28-r2-lines": {
+      "validator": "exact",
+      "answer": "交わる二直線ℓ,m",
+      "wrongReasons": {
+        "互いに平行な二直線ℓ,m": "それは結論まで満たす例であり、反例にならない。",
+        "α上の二直線ℓ,m": "α上に含まれる直線は、ここでいうαに平行な直線とは区別する。"
+      }
     },
-    "math-1a-geometric-properties-s3-main-b007": {
-      "validator": "normalized-text",
-      "answer": "垂直二等分線",
-      "acceptedAnswers": []
+    "math-geo-c17-r2-edges": {
+      "validator": "exact",
+      "answer": "$e=nf/2$",
+      "wrongReasons": {
+        "$e=nf$": "同じ辺を両側の面から二回数えている。",
+        "$e=nf/n$": "重複の回数は面の辺数nではなく二面の2。"
+      }
     },
-    "math-1a-geometric-properties-s3-main-b008": {
-      "validator": "normalized-text",
-      "answer": "交点",
-      "acceptedAnswers": []
+    "math-geo-c17-r2-vertices": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$24$": "24は面ごとに重複して数えた頂点数。",
+        "$12$": "頂点では二回でなく四回ずつ数えている。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b001": {
-      "validator": "normalized-text",
-      "answer": "ねじれの位置",
-      "acceptedAnswers": []
+    "math-geo-q29-1-r2-vertices": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$12$": "面ごとの数には同じ頂点が三回含まれる。",
+        "$6$": "二回で割るのは辺の重複で、頂点は三回。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b002": {
-      "validator": "normalized-text",
-      "answer": "三垂線の定理",
-      "acceptedAnswers": []
+    "math-geo-q29-2-r2-euler": {
+      "validator": "exact",
+      "answer": "$8-12+6=2$",
+      "wrongReasons": {
+        "$8+12-6=14$": "式は頂点数−辺数+面数の順である。",
+        "$12-8+6=10$": "vとeの役割を入れ替えない。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b003": {
-      "validator": "normalized-text",
-      "answer": "垂直",
-      "acceptedAnswers": []
+    "math-geo-q29-3-r2-vertices": {
+      "validator": "exact",
+      "answer": "$24/4=6$",
+      "wrongReasons": {
+        "$24/3=8$": "3は一面の頂点数であり、一頂点に集まる面数は4。",
+        "$24/2=12$": "2で割るのは辺の共有数。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b004": {
-      "validator": "number",
+    "math-geo-q29-4-r2-edges": {
+      "validator": "exact",
+      "answer": "$30$",
+      "wrongReasons": {
+        "$60$": "60は共有された辺を二回ずつ数えている。",
+        "$12$": "12は面数であり、辺数ではない。"
+      }
+    },
+    "math-geo-q29-5-r2-vertices": {
+      "validator": "exact",
+      "answer": "$60/5=12$",
+      "wrongReasons": {
+        "$60/3=20$": "三角形の3と、頂点に集まる5面を区別する。",
+        "$60/2=30$": "2で割ると辺数になる。"
+      }
+    },
+    "math-geo-q30-1-r2-faces": {
+      "validator": "exact",
+      "answer": "$7$",
+      "wrongReasons": {
+        "$5$": "側面だけでなく上下の底面も数える。",
+        "$10$": "五角形の頂点数を面数にしない。"
+      }
+    },
+    "math-geo-q30-2-r2-euler": {
+      "validator": "exact",
+      "answer": "$5-8+5=2$",
+      "wrongReasons": {
+        "$5-4+5=6$": "辺数には側辺4本も含まれる。",
+        "$5-8+4=1$": "側面だけでなく底面1枚も含める。"
+      }
+    },
+    "math-geo-c18-r2-flat": {
+      "validator": "exact",
+      "answer": "角の和が360°となる平らな配置",
+      "wrongReasons": {
+        "角の和が180°となる": "正六角形の内角120度を三つ足す。",
+        "面の数が足りないだけ": "三枚は最小枚数を満たすが、角の和の条件を満たさない。"
+      }
+    },
+    "math-geo-c18-r2-faces": {
+      "validator": "exact",
+      "answer": "$8$",
+      "wrongReasons": {
+        "$4$": "f/4=2なのでfは8。",
+        "$12$": "面数と辺数を区別し、方程式f/4=2を解く。"
+      }
+    },
+    "math-geo-c19-r2-two": {
+      "validator": "exact",
+      "answer": "交わる二直線",
+      "wrongReasons": {
+        "平行な二直線": "平行な二本は同じ方向しか確認していない。",
+        "任意の一本の直線": "一方向だけでは平面内の他の方向が残る。"
+      }
+    },
+    "math-geo-c23-r2-directions": {
+      "validator": "exact",
+      "answer": "$OP$ と $PH$",
+      "wrongReasons": {
+        "$OH$ と $PH$": "OHへの垂直はこれから示す結論で、まだ使えない。",
+        "$OP$ と $\\ell$": "ℓが自分自身に垂直とはいえない。"
+      }
+    },
+    "math-geo-s4e01-1-r2-angle": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "CFが面の対角線でも、EFはその面全体に垂直である。",
+        "$0^\\circ$": "EFとCFは平行ではない。"
+      }
+    },
+    "math-geo-s4e01-2-r2-angle": {
+      "validator": "exact",
+      "answer": "$60^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "二本は同じ正方形の辺と対角線の組ではなく、正三角形ACFの辺である。",
+        "$90^\\circ$": "正方形の面が直角に交わっても、この二対角線が直角とは限らない。"
+      }
+    },
+    "math-geo-s4e01-3-r2-angle-name": {
+      "validator": "exact",
+      "answer": "$\\angle AHD$",
+      "wrongReasons": {
+        "$\\angle AHG$": "AHGは一方の平面内で交線との直角を見ており、二面角ではない。",
+        "$\\angle ADH$": "Dは交線HG上の点ではなく、二垂線の共通点でもない。"
+      }
+    },
+    "math-geo-s4e01-4-r2-plane": {
+      "validator": "exact",
+      "answer": "$DC\\perp\\text{平面}BFGC$",
+      "wrongReasons": {
+        "$DC\\parallel\\text{平面}BFGC$": "DCは平面内の交わる二方向に垂直である。",
+        "$DC\\subset\\text{平面}BFGC$": "DCはその平面内のBC,CGに同時に垂直で、平面内には含まれない。"
+      }
+    },
+    "math-geo-s4e02-1-r2-middle": {
+      "validator": "exact",
+      "answer": "$OM:OD=1:2$",
+      "wrongReasons": {
+        "$OM:OD=1:1$": "MはOD全体ではなく中点までの点。",
+        "$OM:OD=2:1$": "OMはODより短い。"
+      }
+    },
+    "math-geo-s4e02-2-r2-fraction": {
+      "validator": "exact",
+      "answer": "$2/3$",
+      "wrongReasons": {
+        "$2$": "2:1は部分どうしの比であり、全体BMは3個分。",
+        "$1/3$": "1個分はGMで、BGは2個分。"
+      }
+    },
+    "math-geo-c20-r2-sum": {
+      "validator": "exact",
+      "answer": "$h_1+h_2+h_3+h_4=H$",
+      "wrongReasons": {
+        "$h_1+h_2+h_3+h_4=4H$": "四つの小体積の和が元の一つの体積に等しい。",
+        "$h_1=h_2=h_3=h_4$": "点Pは任意で、各距離が等しいとは限らない。"
+      }
+    },
+    "math-geo-s4e03-r2-sum": {
+      "validator": "exact",
+      "answer": "$h+i+j+k=3V/S$",
+      "wrongReasons": {
+        "$h+i+j+k=V/(3S)$": "V=S(h+i+j+k)/3を解くと、3を掛けてSで割る。",
+        "$h=i=j=k$": "Pは任意の内部点なので、距離が一つずつ等しい必要はない。"
+      }
+    },
+    "math-geo-s4e04-r2-small": {
+      "validator": "exact",
+      "answer": "三角錐IDPQ",
+      "wrongReasons": {
+        "三角錐HDPQ": "切断面の先にある補助頂点はI。Hを使うと別の部分になる。",
+        "三角錐IDEG": "底面の大小はHEGとDPQに対応する。"
+      }
+    },
+    "math-geo-e01-a-r2-ratio": {
+      "validator": "exact",
+      "answer": "$CP:PD=9:4$",
+      "wrongReasons": {
+        "$CP:PD=4:9$": "既知の積4/9の逆数が残る比となる。",
+        "$CP:PD=3:2$": "二つの2/3をともに掛けて使う。"
+      }
+    },
+    "math-geo-e01-b-r2-sum": {
+      "validator": "exact",
+      "answer": "$PD+DQ$",
+      "wrongReasons": {
+        "$PD-DQ$": "PからQへはDを経由して進むため二つを足す。",
+        "$CD+DQ$": "CD全体にはCPも含まれ、PQより長くなる。"
+      }
+    },
+    "math-geo-e04-r2-sides": {
+      "validator": "exact",
+      "answer": "$PQ\\parallel SR$ かつ $PQ=SR$",
+      "wrongReasons": {
+        "$PQ\\perp SR$ かつ $PQ=SR$": "二本ともACに平行なので互いにも平行。",
+        "$PQ=QR$ かつ $SR=SP$": "示した等長はPQとSRであり、隣の辺の等しさではない。"
+      }
+    },
+    "math-geo-e05-r2-length": {
+      "validator": "exact",
+      "answer": "$EF=2\\times5/9=10/9$",
+      "wrongReasons": {
+        "$EF=2\\times9/5=18/5$": "EFはCE=5側の小さい三角形に対応する。",
+        "$EF=2+5/9$": "相似は和でなく倍率で長さを結ぶ。"
+      }
+    },
+    "math-geo-e08-1-r2-directions": {
+      "validator": "exact",
+      "answer": "$BD$ と $BE$",
+      "wrongReasons": {
+        "$CA$ と $CG$": "この二本は平面CGAの二方向で、最終対象のBDE内の二方向ではない。",
+        "$BD$ と $AG$": "AG自身を、自分が垂直であるべき平面内の方向として使えない。"
+      }
+    },
+    "math-geo-e08-2-r2-volume": {
+      "validator": "exact",
+      "answer": "$1/6=(1/3)(\\sqrt3/2)AP$",
+      "wrongReasons": {
+        "$1/6=(\\sqrt3/2)AP$": "四面体の体積には底面積×高さの1/3が必要。",
+        "$1/6=(1/3)(\\sqrt3/2)AG$": "高さは底面までのAPであり、立方体の対角線AG全体ではない。"
+      }
+    },
+    "math-geo-c09-r2-angle-compare": {
+      "validator": "exact",
+      "answer": "$\\angle ARB>\\angle AQB$",
+      "wrongReasons": {
+        "$\\angle ARB=\\angle AQB$": "二つの正の角RAQ,RBQを加えた分だけ、Rで見る角の方が大きくなる。",
+        "$\\angle ARB<\\angle AQB$": "Rは弦ABに近い側にあり、外角の和にはQの角に二つの正の角が加わる。"
+      }
+    },
+    "math-geo-c09-r2-opposite": {
+      "validator": "exact",
+      "answer": "$115^\\circ$",
+      "wrongReasons": {
+        "$65^\\circ$": "反対側の二つの円周角は一般に等しくなく、和が180度になる。",
+        "$130^\\circ$": "中心角への倍化ではなく、向かい合う円周角の和を使う。"
+      }
+    },
+    "properties-guide-2-guide-bc-sum": {
+      "validator": "exact",
+      "answer": "$BD+DC$",
+      "wrongReasons": {
+        "$BD+DE$": "$DE$ は点 $C$ を越えて $E$ まで続く線分です。",
+        "$BD+CE$": "$BD$ の終点と $CE$ の始点がつながっていません。"
+      }
+    },
+    "properties-guide-2-guide-be-sum": {
+      "validator": "exact",
+      "answer": "$BC+CE$",
+      "wrongReasons": {
+        "$BC-CE$": "$E$ は $C$ の先にあるので、$BE$ は $BC$ より長くなります。",
+        "$BD+CE$": "$D$ と $C$ の間の線分が抜けています。"
+      }
+    },
+    "properties-guide-2-guide-inner-ratio": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "$BD$ は $B$ 側の線分です。頂点 $A$ から $B$ への辺が対応します。",
+        "$AB:BC$": "比べるのは、二等分される角をはさむ二辺です。"
+      }
+    },
+    "properties-guide-2-guide-bd-length": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$2$": "$BD:DC$ の順に書いた比で、左側がどちらの線分に当たるか確かめましょう。",
+        "$6$": "$BD$ は辺 $BC$ の一部なので、$BC$ より短くなります。"
+      }
+    },
+    "properties-guide-2-guide-outer-ratio": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "先に書いたのは $B$ から $E$ までの距離です。その端点に対応する辺を先に書きましょう。",
+        "$BC:AC$": "辺 $BC$ は二等分される角の向かい側にあります。頂点 $A$ から出る二辺の比を使います。"
+      }
+    },
+    "properties-guide-2-guide-ce-length": {
+      "validator": "exact",
+      "answer": "$10$",
+      "wrongReasons": {
+        "$5$": "この値を $x$ に入れると、左辺の比は $2:1$ になります。",
+        "$15$": "この値を $x$ に入れると、左辺の比は $4:3$ になります。"
+      }
+    },
+    "properties-guide-2-guide-de-sum": {
+      "validator": "exact",
+      "answer": "$DC+CE$",
+      "wrongReasons": {
+        "$CE-DC$": "$C$ は $D$ と $E$ の間にあります。どちらの区間も通ります。",
+        "$BD+CE$": "$DE$ の始点は $D$ です。$D$ から $C$ へ進む区間を使いましょう。"
+      }
+    },
+    "properties-guide-3-guide-3-ba-sum": {
+      "validator": "exact",
+      "answer": "$BP+PA$",
+      "wrongReasons": {
+        "$AP-BP$": "$AP$ と $BP$ は、辺 $BA$ の異なる部分です。",
+        "$BP$": "$BP$ の終点は $P$ です。そこから $A$ までの部分も使います。"
+      }
+    },
+    "properties-guide-3-guide-3-bd-ratio": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "$BD$ は $B$ 側の線分です。頂点 $A$ から $B$ への辺を先に書きます。",
+        "$AB:BC$": "$BC$ は二等分線と交わる辺です。二等分される角をはさむ二辺を比べます。"
+      }
+    },
+    "properties-guide-3-guide-3-similar-ratio": {
+      "validator": "exact",
+      "answer": "$BP:BA$",
+      "wrongReasons": {
+        "$BA:BP$": "$BQ:BD$ は小さい方から大きい方の順です。右辺でもその順で比べます。",
+        "$BP:PA$": "$PA$ は三角形 $BAD$ の辺全体ではありません。大きい三角形の頂点 $B$ から始まる辺を使います。"
+      }
+    },
+    "properties-guide-3-guide-3-bq-length": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$\\frac{5}{4}$": "この値では $BQ$ が $BD$ の半分になります。$BP$ と $BA$ の比を確かめましょう。",
+        "$\\frac{5}{2}$": "この値は $BD$ の長さです。小さい三角形の対応する辺に直しましょう。"
+      }
+    },
+    "properties-guide-4-guide-4-height-ratio-needed": {
+      "validator": "exact",
+      "answer": "底辺 $BC$ に対する高さの比",
+      "wrongReasons": {
+        "辺 $AB$ と辺 $GB$ の長さの比": "面積の式で使うのは、底辺に垂直な向きに測った長さです。",
+        "二つの三角形の底辺の長さの比": "底辺は共通です。面積の違いに関わる、もう一方の長さを考えましょう。"
+      }
+    },
+    "properties-guide-4-guide-4-median-ratio": {
+      "validator": "exact",
+      "answer": "$3:1$",
+      "wrongReasons": {
+        "$2:1$": "$2:1$ の左側は $AG$ です。今、左側に置くのは中線全体の $AM$ です。",
+        "$1:3$": "左に置く $AM$ は中線全体です。右に置く $GM$ はその一部です。"
+      }
+    },
+    "properties-guide-4-guide-4-area-expression": {
+      "validator": "exact",
+      "answer": "$24\\cdot\\frac{1}{3}$",
+      "wrongReasons": {
+        "$24\\cdot\\frac{1}{2}$": "$AG$ と $GM$ の比ではなく、求めた二つの高さの比を使います。",
+        "$24\\cdot 3$": "点 $G$ の高さは点 $A$ の高さより小さいので、求める面積も $24$ より小さくなります。"
+      }
+    },
+    "properties-guide-5-guide-5-around-center": {
+      "validator": "exact",
+      "answer": "$\\angle COA$",
+      "wrongReasons": {
+        "$\\angle ACO$": "$\\angle ACO$ の頂点は $C$ です。点 $O$ を頂点とする角を探しましょう。",
+        "$\\angle AOB$": "$\\angle AOB$ は最初の項に入っています。まだ数えていない二つの半直線の間を見ましょう。"
+      }
+    },
+    "properties-guide-5-guide-5-equal-base-angle": {
+      "validator": "exact",
+      "answer": "$\\angle OCA$",
+      "wrongReasons": {
+        "$\\angle COA$": "$\\angle COA$ は頂点 $O$ の角です。底辺 $AC$ のもう一方の端にある角を使います。",
+        "$\\angle AOB$": "$\\angle AOB$ は三角形 $OAC$ の内角ではありません。"
+      }
+    },
+    "properties-guide-5-guide-5-target-angle": {
+      "validator": "exact",
+      "answer": "$360^\\circ-(80^\\circ+140^\\circ)$",
+      "wrongReasons": {
+        "$360^\\circ-(80^\\circ+20^\\circ)$": "$20^\\circ$ は頂点 $C$ の角です。点 $O$ を頂点とする $\\angle COA$ の値を使いましょう。",
+        "$180^\\circ-80^\\circ$": "ここでは、三角形の内角の和ではなく、点 $O$ のまわり一周の角を使います。"
+      }
+    },
+    "properties-guide-6-guide-6-small-angle-sum": {
+      "validator": "exact",
+      "answer": "$180^\\circ-140^\\circ$",
+      "wrongReasons": {
+        "$360^\\circ-140^\\circ$": "ここで使うのは、三角形 $IBC$ の内角の和です。",
+        "$\\frac{180^\\circ-140^\\circ}{2}$": "求めているのは頂点 $B$ と $C$ の角の和です。"
+      }
+    },
+    "properties-guide-6-guide-6-full-angle-sum": {
+      "validator": "exact",
+      "answer": "$2(\\angle IBC+\\angle ICB)$",
+      "wrongReasons": {
+        "$\\angle IBC+\\angle ICB$": "この式は三角形 $IBC$ の二つの角の和です。三角形 $ABC$ では頂点 $B$ と $C$ の角全体を使います。",
+        "$2\\angle IBC+\\angle ICB$": "頂点 $C$ の内角も、$CI$ で二等分されています。"
+      }
+    },
+    "properties-guide-6-guide-6-find-a": {
+      "validator": "exact",
+      "answer": "$180^\\circ-80^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-40^\\circ$": "$40^\\circ$ は三角形 $IBC$ の二つの角の和です。",
+        "$140^\\circ-80^\\circ$": "$140^\\circ$ は $\\angle BIC$ の大きさです。ここでは三角形 $ABC$ の内角の和を基準にします。"
+      }
+    },
+    "properties-guide-7-guide-7-read-concurrence": {
+      "validator": "exact",
+      "answer": "直線 $AP$、$BQ$、$CR$",
+      "wrongReasons": {
+        "直線 $AP$、$BQ$、$CQ$": "$CQ$ は辺 $CA$ 上にあります。頂点 $C$ から $X$ を通る直線をたどりましょう。",
+        "直線 $BP$、$BQ$、$CR$": "$BP$ は辺 $BC$ 上にあります。点 $P$ から $X$ を通って着く頂点を探しましょう。"
+      }
+    },
+    "properties-guide-7-guide-7-ceva-equation": {
+      "validator": "exact",
+      "answer": "$\\frac{5}{3}\\cdot x\\cdot\\frac{2}{1}=1$",
+      "wrongReasons": {
+        "$\\frac{5}{3}\\cdot x\\cdot\\frac{1}{2}=1$": "辺 $AB$ では $A$ から $R$ を通って $B$ へ進みます。$AR$ を分子に置きます。",
+        "$\\frac{3}{5}\\cdot x\\cdot\\frac{2}{1}=1$": "辺 $BC$ では $B$ から $P$ を通って $C$ へ進みます。$BP$ を分子に置きます。"
+      }
+    },
+    "properties-guide-7-guide-7-cq-qa-ratio": {
+      "validator": "exact",
+      "answer": "$3:10$",
+      "wrongReasons": {
+        "$10:3$": "$x$ に掛かっている数と、$x$ の値を区別しましょう。",
+        "$3:5$": "辺 $AB$ に対応する比も、$x$ に掛かっています。"
+      }
+    },
+    "properties-guide-8-guide-8-pc-length": {
+      "validator": "exact",
+      "answer": "$PB+BC$",
+      "wrongReasons": {
+        "$BC-PB$": "点 $B$ は $P$ と $C$ の間にあります。$B$ の手前と先の区間を両方通ります。",
+        "$BC$": "$BC$ は点 $B$ から始まる長さです。点 $P$ から $B$ までの区間も使います。"
+      }
+    },
+    "properties-guide-8-guide-8-menelaus-equation": {
+      "validator": "exact",
+      "answer": "$\\frac{1}{6}\\cdot\\frac{3}{2}\\cdot x=1$",
+      "wrongReasons": {
+        "$\\frac{1}{5}\\cdot\\frac{3}{2}\\cdot x=1$": "$5$ は $BC$ の長さです。辺 $BC$ に対応する分母は、交点 $P$ から $C$ までの長さです。",
+        "$\\frac{1}{6}\\cdot\\frac{2}{3}\\cdot x=1$": "辺 $CA$ は $C$ から $R$ を経て $A$ の順です。$CR$ を分子に置きます。"
+      }
+    },
+    "properties-guide-8-guide-8-aq-qb-ratio": {
+      "validator": "exact",
+      "answer": "$4:1$",
+      "wrongReasons": {
+        "$1:4$": "$x$ に掛かる数と、$x$ 自身の値を区別しましょう。",
+        "$2:1$": "$x$ の係数を求めるときは、分子同士、分母同士をそれぞれ掛けましょう。"
+      }
+    },
+    "properties-guide-9-guide-9-triangle": {
+      "validator": "exact",
+      "answer": "$\\triangle BCR$",
+      "wrongReasons": {
+        "$\\triangle ABC$": "$CR$ はこの三角形の辺ではありません。",
+        "$\\triangle ABP$": "辺 $CR$ がなく、$RX$ と $XC$ を辺の比として使えません。"
+      }
+    },
+    "properties-guide-9-guide-9-extension-ratio": {
+      "validator": "exact",
+      "answer": "$3:10$",
+      "wrongReasons": {
+        "$3:7$": "ここで必要なのは $RB$ との比ではなく、$AB$ との比です。",
+        "$10:3$": "$\\frac{10}{3}$ は既知の二つの比の積です。"
+      }
+    },
+    "properties-guide-9-guide-9-flip-last-ratio": {
+      "validator": "exact",
+      "answer": "$4:7$",
+      "wrongReasons": {
+        "$7:4$": "これは $CQ:QA$ の順の比です。",
+        "$3:7$": "これは辺 $AB$ 上の $AR:RB$ です。"
+      }
+    },
+    "properties-guide-10-guide-10-acute-pair": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "これは直角も含む三つの内角の和です。",
+        "$45^\\circ$": "二つの角の和を求めます。二角が等しいという条件もありません。"
+      }
+    },
+    "properties-guide-10-guide-10-hypotenuse": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$AC$": "$AC$ は頂点 $C$ に接しています。",
+        "$BC$": "$BC$ は直角をつくる一辺です。"
+      }
+    },
+    "properties-guide-11-guide-11-upper": {
+      "validator": "exact",
+      "answer": "$30$ より小さい",
+      "wrongReasons": {
+        "$30$ 以下": "$b=30$ のときは三辺が一直線に並びます。",
+        "$30$ より大きい": "$b$ が二辺の和を超えると、両端を結べません。"
+      }
+    },
+    "properties-guide-11-guide-11-apply": {
+      "validator": "exact",
+      "answer": "$6<b<30$",
+      "wrongReasons": {
+        "$6\\le b<30$": "$b=6$ では $12+6=18$ となり、三角形になりません。",
+        "$0<b<30$": "$12$ と $18$ の差も下限を決めます。"
+      }
+    },
+    "properties-guide-12-guide-12-double": {
+      "validator": "exact",
+      "answer": "$4<x+2<2x+4$",
+      "wrongReasons": {
+        "$4\\le x+2<2x+4$": "差との等号では三辺が一直線になります。",
+        "$2<x+2<2x+4$": "左端は $x$ と $x+4$ の差の絶対値です。"
+      }
+    },
+    "properties-guide-12-guide-12-combine": {
+      "validator": "exact",
+      "answer": "$x>2$",
+      "wrongReasons": {
+        "$x>-2$": "$4<x+2$ の条件も満たす必要があります。",
+        "$x\\ge2$": "$x=2$ では $2+4=6$ となり、三角形になりません。"
+      }
+    },
+    "properties-guide-end-1-guide-end-1-ratios": {
+      "validator": "exact",
+      "answer": "$AM:CM$",
+      "wrongReasons": {
+        "$CM:AM$": "$AE$ は $A$ 側なので、右辺も $A$ 側から書きます。",
+        "$AM:BC$": "ここで使う三角形は $AMC$ です。"
+      }
+    },
+    "properties-guide-end-1-guide-end-1-midpoint": {
+      "validator": "exact",
+      "answer": "$BM=CM$",
+      "wrongReasons": {
+        "$BM=AM$": "$AM$ は辺 $BC$ の一部ではありません。",
+        "$DM=EM$": "中点の条件から分かるのは辺 $BC$ 上の二つの長さです。"
+      }
+    },
+    "properties-guide-end-2-guide-end-2-inner-ratio": {
+      "validator": "exact",
+      "answer": "$AB:BD$",
+      "wrongReasons": {
+        "$AB:BC$": "ここで見る対辺は $AD$ で、頂点 $C$ はこの三角形にありません。",
+        "$BD:AB$": "$AI$ は $A$ 側の線分なので $AB$ が先です。"
+      }
+    },
+    "properties-guide-end-2-guide-end-2-first-area": {
+      "validator": "exact",
+      "answer": "$BC:BD$",
+      "wrongReasons": {
+        "$BD:BC$": "三角形 $ABC$ の底辺が先です。",
+        "$AB:AD$": "頂点 $A$ から同じ高さを取る底辺を比べます。"
+      }
+    },
+    "properties-guide-end-2-guide-end-2-telescope": {
+      "validator": "exact",
+      "answer": "$40:7$",
+      "wrongReasons": {
+        "$23:10$": "比をつなぐときは比の値を加えるのでなく掛けます。",
+        "$7:40$": "これは求める比と逆の順です。"
+      }
+    },
+    "properties-guide-end-3-guide-end-3-right": {
+      "validator": "exact",
+      "answer": "斜辺 $BC$ の中点",
+      "wrongReasons": {
+        "頂点 $A$": "頂点 $A$ から三頂点までの距離は等しくありません。",
+        "辺 $AB$ の中点": "対辺 $BC$ が直径です。"
+      }
+    },
+    "properties-guide-end-3-guide-end-3-positions": {
+      "validator": "exact",
+      "answer": "内部と外部",
+      "wrongReasons": {
+        "辺上と外部": "外心が辺上にあるのは、直径となる斜辺がある場合です。",
+        "外部と内部": "鈍角の対辺に対しては、外心と鈍角の頂点が反対側にあります。"
+      }
+    },
+    "properties-guide-end-4-guide-end-4-transversal": {
+      "validator": "exact",
+      "answer": "$RC$",
+      "wrongReasons": {
+        "$BQ$": "$BQ$ は点 $R$ を通りません。",
+        "$AC$": "$AC$ は $R$ と $X$ を通りません。"
+      }
+    },
+    "properties-guide-end-4-guide-end-4-common-base": {
+      "validator": "exact",
+      "answer": "$BX$",
+      "wrongReasons": {
+        "$BC$": "$BC$ は三角形 $XAB$ の辺ではありません。",
+        "$XA$": "$XA$ は三角形 $XBC$ の辺ではありません。"
+      }
+    },
+    "properties-guide-end-5-guide-end-5-inequality": {
+      "validator": "exact",
+      "answer": "$2<3x<2x+6$",
+      "wrongReasons": {
+        "$2\\le3x<2x+6$": "下限で三辺は一直線に並ぶので等号は入りません。",
+        "$2<3x<x+6$": "右端は二つの辺の和で、$x$ が二つあります。"
+      }
+    },
+    "properties-guide-end-5-guide-end-5-interval": {
+      "validator": "exact",
+      "answer": "$\\frac23<x<6$",
+      "wrongReasons": {
+        "$\\frac23<x$": "右側の不等式 $3x<2x+6$ も必要です。",
+        "$\\frac23\\le x\\le6$": "どちらの端でも辺の和に等しくなります。"
+      }
+    },
+    "properties-q13-1-circle-same-arc-angle": {
+      "validator": "exact",
+      "answer": "$\\angle DEB$",
+      "wrongReasons": {
+        "$\\angle CAD$": "点 A は弧 AB の端点だ。角の頂点は弧の端点ではない。",
+        "$\\angle CBE$": "点 B は弧 AB の端点だ。角の頂点は弧の端点ではない。",
+        "$\\angle ADB$": "頂点 D は円の内側にある。円周上の頂点を探そう。"
+      }
+    },
+    "properties-q13-1-circle-alpha": {
+      "validator": "exact",
+      "answer": "33",
+      "wrongReasons": {
+        "55": "55° は ∠CAD の大きさだ。∠DEB を見よう。",
+        "66": "同じ弧に対する円周角は等しい。",
+        "147": "図の ∠DEB の大きさを確かめよう。"
+      }
+    },
+    "properties-q13-1-circle-exterior-relation": {
+      "validator": "exact",
+      "answer": "$\\angle CAD+\\angle ACD$",
+      "wrongReasons": {
+        "$\\angle CAD+\\angle ADC$": "∠ADC は β に隣り合う内角だ。",
+        "$\\angle ACD+\\angle ADC$": "∠ADC は頂点 D の内角だ。β と隣り合っている。",
+        "$180^\\circ-\\angle CAD-\\angle ACD$": "この式で求まるのは頂点 D の内角だ。"
+      }
+    },
+    "properties-q13-1-circle-beta": {
+      "validator": "exact",
+      "answer": "88",
+      "wrongReasons": {
+        "22": "55° と 33° を足そう。",
+        "90": "図の見た目より、式の 55＋33 を確かめよう。",
+        "92": "92° は頂点 D の内角だ。外角の式を計算しよう。"
+      }
+    },
+    "properties-q13-2-circle-q13-2-equal-arc-angle": {
+      "validator": "exact",
+      "answer": "$\\angle ECD$",
+      "wrongReasons": {
+        "$\\angle ACD$": "∠ACD は 48° の角全体です。弧 ED の両端を見ましょう。",
+        "$\\angle BCE$": "この角の2辺は、円周上の B と E を通ります。弧 ED の両端はどこですか。",
+        "$\\angle BCA$": "この角の2辺は B と A を通ります。弧 ED の両端を確かめましょう。"
+      }
+    },
+    "properties-q13-2-circle-q13-2-half-angle": {
+      "validator": "exact",
+      "answer": "24",
+      "wrongReasons": {
+        "12": "48° を分けたのは2つの角です。何で割るか確かめましょう。",
+        "48": "48° は2つの角の和です。求めるのはそのうちの一方です。",
+        "96": "和から一方の角を求めます。かけ算と割り算のどちらを使いますか。"
+      }
+    },
+    "properties-q13-2-circle-q13-2-same-arc-angle": {
+      "validator": "exact",
+      "answer": "$\\angle ACE$",
+      "wrongReasons": {
+        "$\\angle ECD$": "この角の2辺は E と D を通ります。今は弧 AE に対する角を探しています。",
+        "$\\angle ACD$": "この角の2辺は A と D を通ります。弧 AE の両端に注目しましょう。",
+        "$\\angle BCA$": "この角が対する弧の両端は B と A です。弧 AE の両端とは異なります。"
+      }
+    },
+    "properties-q13-2-circle-q13-2-diameter-angle": {
+      "validator": "exact",
+      "answer": "$\\angle BCE$",
+      "wrongReasons": {
+        "$\\angle BCA$": "この角の2辺は B と A を通ります。直径の両端を確認しましょう。",
+        "$\\angle ACE$": "この角の2辺は A と E を通ります。直径 BE に対する円周角を探しましょう。",
+        "$\\angle BCD$": "この角の2辺は B と D を通ります。もう一方の端点を見直しましょう。"
+      }
+    },
+    "properties-q13-2-circle-q13-2-beta": {
+      "validator": "exact",
+      "answer": "66",
+      "wrongReasons": {
+        "42": "引くのは 48° ではなく、∠ACE=24° です。",
+        "90": "90° は ∠BCE 全体です。そこから ∠ACE を引きましょう。",
+        "114": "β は直角の一部です。24° を足すか引くか確かめましょう。"
+      }
+    },
+    "properties-q14-q14-1": {
+      "validator": "exact",
+      "answer": "∠AEC＋∠ACE",
+      "wrongReasons": {
+        "∠AEC−∠ACE": "外角は、離れた2つの内角の和だ。",
+        "∠BDC＋∠ACE": "三角形 ACE の内角を使おう。",
+        "180°−∠AEC−∠ACE": "その式は頂点 A の内角を求める式だ。"
+      }
+    },
+    "properties-q14-q14-2": {
+      "validator": "exact",
+      "answer": "∠BDC",
+      "wrongReasons": {
+        "∠AEC": "頂点 E の角は 45° だ。70° の角を見よう。",
+        "∠ACE": "頂点 C の角は 25° だ。70° の角を見よう。",
+        "∠BDE": "70° の角をつくる辺が、点 E と点 C のどちらに向かうか見よう。"
+      }
+    },
+    "properties-q14-q14-3": {
+      "validator": "exact",
+      "answer": "同じ側にある",
+      "wrongReasons": {
+        "反対側にある": "直線 BC で区切り、A と D がどちらにあるか見よう。",
+        "ともに直線上にある": "直線 BC をたどり、A と D がその線に重なるか見よう。",
+        "どちらか一方が直線上にある": "A と D を1点ずつ確認しよう。"
+      }
+    },
+    "properties-q15-1-q15-1-1": {
+      "validator": "exact",
+      "answer": "∠ABC",
+      "wrongReasons": {
+        "∠BAC": "この角の頂点は A です。D と向かい合う頂点を探しましょう。",
+        "∠ADC": "この角は頂点 D の内角です。D と向かい合う頂点を見ましょう。",
+        "∠BCA": "この角の頂点は C です。D と向かい合う頂点を探しましょう。"
+      }
+    },
+    "properties-q15-1-q15-1-2": {
+      "validator": "exact",
+      "answer": "110",
+      "wrongReasons": {
+        "70": "70° は 30° と 40° の和です。これを 180° から引きましょう。",
+        "140": "40° を引いたあと、30° も引きましょう。",
+        "150": "30° を引いたあと、40° も引きましょう。"
+      }
+    },
+    "properties-q15-2-q15-2-1": {
+      "validator": "exact",
+      "answer": "∠BAD",
+      "wrongReasons": {
+        "∠ADC": "この角の頂点は D です。C と向かい合う頂点を確かめましょう。",
+        "∠CDE": "この角の頂点は D です。C の外角と等しい内角を探しましょう。",
+        "∠BCD": "これは頂点 C の内角です。C と向かい合う頂点を見ましょう。"
+      }
+    },
+    "properties-q15-2-q15-2-2": {
+      "validator": "exact",
+      "answer": "35",
+      "wrongReasons": {
+        "65": "65° は頂点 D の角です。求めるのは頂点 E の角です。",
+        "100": "180° から 80° と 65° の両方を引きましょう。",
+        "115": "65° を引いたあと、80° も引きましょう。"
+      }
+    },
+    "properties-q16-q16-1": {
+      "validator": "exact",
+      "answer": "向かい合う内角 ∠APD と ∠AQD の和が180°",
+      "wrongReasons": {
+        "∠APD と ∠AQD は隣り合う": "P と Q は向かい合う頂点だ。",
+        "DP と DQ の長さが等しい": "垂直から分かるのは角の大きさだ。",
+        "A、P、Q は一直線上にある": "P と Q は A の異なる辺上にある。"
+      }
+    },
+    "properties-q16-q16-2": {
+      "validator": "exact",
+      "answer": "∠DAQ",
+      "wrongReasons": {
+        "∠PAQ": "∠PAQ の2辺は P と Q に向かう。",
+        "∠PAD": "∠PAD の2辺は P と D に向かう。",
+        "∠DQP": "∠DQP の頂点は Q だ。"
+      }
+    },
+    "properties-q16-q16-3": {
+      "validator": "exact",
+      "answer": "∠ACH",
+      "wrongReasons": {
+        "∠CAH": "∠CAH は90°から引く角だ。",
+        "∠APD": "∠APD は直角全体だ。",
+        "∠PDQ": "頂点 D の角ではなく、直角三角形 ACH の残りの鋭角を考えよう。"
+      }
+    },
+    "properties-q16-q16-4": {
+      "validator": "exact",
+      "answer": "一つの外角と向かい合う内角が等しい",
+      "wrongReasons": {
+        "P と C の内角が等しい": "∠APQ は P の外角だ。",
+        "四つの内角の和が360°になる": "これは四角形なら成り立つ。ここでは向かい合う角に関する条件を使う。",
+        "隣り合う内角の和が180°": "P と C は向かい合う頂点だ。"
+      }
+    },
+    "properties-q17-q17-1": {
+      "validator": "exact",
+      "answer": "AP",
+      "wrongReasons": {
+        "BR": "BR は B から接点までの長さだ。",
+        "CQ": "CQ は C から接点までの長さだ。",
+        "BC": "BC は辺全体の長さだ。"
+      }
+    },
+    "properties-q17-q17-2": {
+      "validator": "exact",
+      "answer": "3",
+      "wrongReasons": {
+        "4": "4 は AQ の長さだ。",
+        "7": "AC 全体から AQ を引こう。",
+        "11": "AC を AQ と CQ に分けよう。"
+      }
+    },
+    "properties-q17-q17-3": {
+      "validator": "exact",
+      "answer": "10",
+      "wrongReasons": {
+        "6": "6 は BP の長さだ。",
+        "13": "ここで使う BP は6だ。",
+        "9": "9 は BC の長さだ。"
+      }
+    },
+    "properties-q18-q18-1": {
+      "validator": "exact",
+      "answer": "AS",
+      "wrongReasons": {
+        "DS": "DS は D からの接線の長さだ。",
+        "BP": "BP は B からの接線の長さだ。",
+        "CQ": "CQ は C からの接線の長さだ。"
+      }
+    },
+    "properties-q18-q18-2": {
+      "validator": "exact",
+      "answer": "AS＋BQ＋CQ＋DS",
+      "wrongReasons": {
+        "AS＋BQ＋BQ＋DS": "CR と等しいのは、C からの CQ だ。",
+        "AS＋CQ＋CQ＋DS": "BP と等しいのは、B からの BQ だ。",
+        "AS＋BQ＋CQ＋AS": "DR と等しいのは、D からの DS だ。"
+      }
+    },
+    "properties-q18-q18-3": {
+      "validator": "exact",
+      "answer": "BC",
+      "wrongReasons": {
+        "AB": "Q がどの辺にあるか見よう。",
+        "CD": "CD の接点は R だ。",
+        "DA": "DA の接点は S だ。"
+      }
+    },
+    "properties-q19-right-q19-right-1": {
+      "validator": "exact",
+      "answer": "円 O の直径",
+      "wrongReasons": {
+        "円 O の半径": "A と B はどちらも円周上にある。",
+        "円 O の接線": "AB は円周と A、B の2点で交わる。",
+        "弧 AB": "AB は A と B を結ぶ線分だ。"
+      }
+    },
+    "properties-q19-right-q19-right-2": {
+      "validator": "exact",
+      "answer": "∠APB は半円に対する円周角だから",
+      "wrongReasons": {
+        "∠APB は中心角だから": "頂点 P は円周上にある。",
+        "P は接点だから": "接点は A だ。",
+        "∠APB と ∠BAT は隣り合うから": "2つの角の頂点は P と A だ。"
+      }
+    },
+    "properties-q19-obtuse-q19-obtuse-1": {
+      "validator": "exact",
+      "answer": "∠CAT と ∠APC",
+      "wrongReasons": {
+        "∠BAT と ∠APB": "ここでは ∠BAT は鈍角だ。",
+        "∠BAC と ∠BPC": "これらは BC を見込む角だ。",
+        "∠CAT と ∠BAC": "AC の両端を円周上の P から見た角を探そう。"
+      }
+    },
+    "properties-q19-obtuse-q19-obtuse-2": {
+      "validator": "exact",
+      "answer": "∠BAC＋∠CAT",
+      "wrongReasons": {
+        "∠CAT−∠BAC": "∠BAT は直角より大きい。2つの角を合わせよう。",
+        "∠BAC": "∠BAC と直角を合わせよう。",
+        "∠CAT": "∠CAT は直角の部分だ。"
+      }
+    },
+    "properties-q19-obtuse-q19-obtuse-3": {
+      "validator": "exact",
+      "answer": "∠BPC",
+      "wrongReasons": {
+        "∠APB": "∠APB は分ける前の角全体だ。",
+        "∠APC": "∠APC の隣の部分を探そう。",
+        "∠CBP": "その角の頂点は B だ。頂点 P で分けた部分を探そう。"
+      }
+    },
+    "properties-q19-obtuse-q19-obtuse-4": {
+      "validator": "exact",
+      "answer": "弧 BC",
+      "wrongReasons": {
+        "弧 AB": "角の両側が B と C に向かっている。",
+        "弧 BP": "頂点 P と弧の端点を区別しよう。",
+        "弧 AC": "弧 AC に対する ∠APC は直角だ。"
+      }
+    },
+    "properties-q20-1-q20-1-1": {
+      "validator": "exact",
+      "answer": "55",
+      "wrongReasons": {
+        "30": "30° は弦 AC に対する円周角だ。",
+        "85": "弦 AB と右側の接線がつくる一つの角を見よう。",
+        "125": "図の右向きの接線との角を読もう。"
+      }
+    },
+    "properties-q20-1-q20-1-2": {
+      "validator": "exact",
+      "answer": "∠ABC",
+      "wrongReasons": {
+        "∠ACB": "∠ACB に対する弦は AB だ。",
+        "∠BAC": "頂点 A は接点だ。弦 AC を見込む別の円周上の点を探そう。",
+        "接線 ℓ と弦 AB の右側の角": "対応する弦は AB だ。β をつくる弦 AC を見よう。"
+      }
+    },
+    "properties-q20-2-q20-2-1": {
+      "validator": "exact",
+      "answer": "50",
+      "wrongReasons": {
+        "75": "75° は頂点 A の ∠CAB だ。",
+        "130": "右側の接線と弦 AB の角に注目しよう。",
+        "55": "弦 AB と右側の接線との角を見よう。"
+      }
+    },
+    "properties-q20-2-q20-2-2": {
+      "validator": "exact",
+      "answer": "55",
+      "wrongReasons": {
+        "125": "125° は既知の2つの角の和だ。",
+        "105": "75° と50°を両方引こう。",
+        "50": "50° は弦 AB と右向きの接線がつくる角だ。"
+      }
+    },
+    "properties-q20-3-q20-3-1": {
+      "validator": "exact",
+      "answer": "∠OBA",
+      "wrongReasons": {
+        "∠AOB": "∠AOB は頂点 O の角だ。",
+        "∠OAP": "この三角形の A の内角では、射線 AB を使う。",
+        "∠OBP": "P はこの三角形の頂点ではない。"
+      }
+    },
+    "properties-q20-3-q20-3-2": {
+      "validator": "exact",
+      "answer": "65",
+      "wrongReasons": {
+        "50": "50° は頂点 O の角だ。",
+        "25": "頂角を内角の和から引こう。",
+        "130": "130° は底角2つの和だ。"
+      }
+    },
+    "properties-q21-1-q21-1-1": {
+      "validator": "exact",
+      "answer": "x×4＝3×6",
+      "wrongReasons": {
+        "x×3＝4×6": "x と 3 は別々の弦にある。横の弦と斜めの弦を分けよう。",
+        "x×6＝3×4": "x と 6 は別々の弦にある。交点から同じ直線をたどろう。",
+        "x＋4＝3＋6": "等しいのは各弦の2つの長さの積だ。"
+      }
+    },
+    "properties-q21-1-q21-1-2": {
+      "validator": "exact",
+      "answer": "9/2",
+      "wrongReasons": {
+        "18": "18 は 4x の値だ。両辺を 4 で割ろう。",
+        "7/2": "右辺は 3×6＝18 だ。18÷4 を計算しよう。",
+        "8": "18÷4 を約分して確かめよう。"
+      }
+    },
+    "properties-q21-2-q21-2-1": {
+      "validator": "exact",
+      "answer": "2×(2＋3)＝x×2x",
+      "wrongReasons": {
+        "2×3＝x×2x": "3 は円内部分だ。遠い交点までに円外部分 2 も含めよう。",
+        "2×(2＋3)＝x×x": "横の遠い交点までは x＋x だ。",
+        "3×(2＋3)＝x×2x": "円外点から近い交点までは 2 だ。"
+      }
+    },
+    "properties-q21-2-q21-2-2": {
+      "validator": "exact",
+      "answer": "√5",
+      "wrongReasons": {
+        "√3": "斜めの積は 2×(2＋3)＝10 だ。",
+        "5": "5 は x² の値だ。x は正の平方根を取る。",
+        "√10": "10＝2x² の両辺を 2 で割ってから平方根を取ろう。"
+      }
+    },
+    "properties-q22-q22-1": {
+      "validator": "exact",
+      "answer": "∠TBP",
+      "wrongReasons": {
+        "∠TPB": "∠TPB は P で共通する角だ。弦 TA を円周上から見る角を探そう。",
+        "∠PTB": "∠PTB の頂点は接点 T だ。弦 TA を B から見る角を確かめよう。",
+        "∠BAT": "∠BAT の頂点は A だ。弦 TA の両端を B から見よう。"
+      }
+    },
+    "properties-q22-q22-2": {
+      "validator": "exact",
+      "answer": "△TPB",
+      "wrongReasons": {
+        "△TBP": "1つ目の三角形の P には、2つ目でも P が対応する。",
+        "△BPT": "1つ目の三角形の T には B が対応する。",
+        "△PBT": "共通の角をもつ P を2番目に合わせよう。"
+      }
+    },
+    "properties-q22-q22-3": {
+      "validator": "exact",
+      "answer": "PT：PB",
+      "wrongReasons": {
+        "PB：PT": "PA に対応するのは PT だ。右辺の比もその順にそろえよう。",
+        "PA：PB": "左側の三角形の A は右側の T に対応する。右辺の先頭を確かめよう。",
+        "PT：PA": "右側の三角形には PA が含まれない。T に対応する B を確かめよう。"
+      }
+    },
+    "properties-q23-1-q23-1-1": {
+      "validator": "exact",
+      "answer": "2²＝1×(1＋x)",
+      "wrongReasons": {
+        "2²＝1×x": "x は円内部分だ。円外点から遠い交点までには 1 も含まれる。",
+        "2＝1×(1＋x)": "接線の長さは2乗して式に入れる。",
+        "2²＝x×(1＋x)": "円外点から近い交点までの長さは 1 だ。"
+      }
+    },
+    "properties-q23-1-q23-1-2": {
+      "validator": "exact",
+      "answer": "3",
+      "wrongReasons": {
+        "4": "4 から円外部分 1 を引こう。",
+        "2": "左辺は 2 を2乗した 4 だ。",
+        "5": "4＝1＋x なので、1 を反対側に移すと引き算になる。"
+      }
+    },
+    "properties-q23-2-q23-2-1": {
+      "validator": "exact",
+      "answer": "3×(3＋1)",
+      "wrongReasons": {
+        "3×1": "1 は円内だけの長さだ。遠い交点までは 3＋1 になる。",
+        "1×(3＋1)": "近い交点までの円外部分は 3 だ。",
+        "3＋1": "接線の2乗に等しいのは、割線上の2つの長さの積だ。"
+      }
+    },
+    "properties-q23-2-q23-2-2": {
+      "validator": "exact",
+      "answer": "2√3",
+      "wrongReasons": {
+        "√3": "√12 を √(4×3) に分けて確かめよう。",
+        "6": "y²＝12 から、12 の正の平方根を取ろう。",
+        "12": "12 は y² の値だ。"
+      }
+    },
+    "properties-q23-2-q23-2-3": {
+      "validator": "exact",
+      "answer": "2＋2r",
+      "wrongReasons": {
+        "2＋r": "2＋r は中心 O までの長さだ。そこから遠い交点までもう半径1つ分ある。",
+        "2r": "2r は円内の直径だ。円外部分の 2 を加えよう。",
+        "r": "r は近い交点から中心までの長さ。円外部分ともう1つの半径も含めよう。"
+      }
+    },
+    "properties-q23-2-q23-2-4": {
+      "validator": "exact",
       "answer": "2",
-      "acceptedAnswers": []
+      "wrongReasons": {
+        "4": "4 は 2r の値だ。2 で割ろう。",
+        "3": "両辺を 2 で割ると 6＝2＋2r。まず 2 を引く。",
+        "1": "6＝2＋2r から 2 を引くと 2r＝4 だ。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b005": {
-      "validator": "normalized-text",
-      "answer": "5種類",
-      "acceptedAnswers": []
+    "properties-q24-q24-1": {
+      "validator": "exact",
+      "answer": "r＋r′＝10",
+      "wrongReasons": {
+        "r−r′＝10": "外接では、両中心から接点までの2つの半径を足す。",
+        "r＋r′＝6": "外接する時の中心間の距離は 10 だ。",
+        "2r＋2r′＝10": "中心から接点まではそれぞれ半径1つ分だ。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b006": {
-      "validator": "number",
-      "answer": "2",
-      "acceptedAnswers": []
+    "properties-q24-q24-2": {
+      "validator": "exact",
+      "answer": "r−r′＝6",
+      "wrongReasons": {
+        "r＋r′＝6": "半径を足すのは外接の場合だ。",
+        "r′−r＝6": "r＞r′ なので、差は r−r′ と取る。",
+        "r−r′＝10": "内接する時の中心間の距離は 6 だ。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b007": {
-      "validator": "normalized-text",
-      "answer": "ねじれの位置",
-      "acceptedAnswers": []
+    "properties-q24-q24-3": {
+      "validator": "exact",
+      "answer": "8、2",
+      "wrongReasons": {
+        "2、8": "円 O のほうが大きい。並べる順序を確認しよう。",
+        "6、4": "和は 10 だが、差も 6 になるか確認しよう。",
+        "7、3": "7 と 3 の差は 4 だ。内接の条件を確かめよう。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b008": {
-      "validator": "normalized-text",
-      "answer": "垂直",
-      "acceptedAnswers": []
+    "properties-q25-q25-1": {
+      "validator": "exact",
+      "answer": "OH",
+      "wrongReasons": {
+        "BH": "BH の向かい側は AO だ。接線上の AB の向かい側を見よう。",
+        "OO′": "OO′ は2円の中心を結ぶ線分だ。長方形の4辺を確かめよう。",
+        "O′H": "O′H は長方形の辺ではない。AB と平行な辺を探そう。"
+      }
     },
-    "math-1a-geometric-properties-s4-main-b009": {
-      "validator": "normalized-text",
-      "answer": "5種類",
-      "acceptedAnswers": []
+    "properties-q25-q25-2": {
+      "validator": "exact",
+      "answer": "7 と 3",
+      "wrongReasons": {
+        "3 と 7": "斜辺 OO′ は2つの半径の和だから 7 だ。",
+        "5 と 2": "5 は BO′ の長さだ。外接する両円の中心間の距離を求めよう。",
+        "7 と 5": "BO′＝5 のうち、BH＝2 を引いた部分が O′H だ。"
+      }
     },
-    "math-1a-geometric-properties-s4-end-b001": {
-      "validator": "normalized-text",
-      "answer": "仮定",
-      "acceptedAnswers": []
+    "properties-q25-q25-3": {
+      "validator": "exact",
+      "answer": "2√10",
+      "wrongReasons": {
+        "4": "三平方の定理では、2乗の差 7²−3² を求めてから平方根を取る。",
+        "√58": "斜辺が 7 なので、7² から 3² を引こう。",
+        "√10": "40＝4×10。√4 を根号の外に出そう。"
+      }
     },
-    "math-1a-geometric-properties-s4-end-b002": {
-      "validator": "normalized-text",
-      "answer": "定義",
-      "acceptedAnswers": []
+    "properties-review-1a-review-1a-1": {
+      "validator": "exact",
+      "answer": "∠ABD",
+      "wrongReasons": {
+        "∠ADB": "∠ADB が見込む弦は AB だ。",
+        "∠BCD": "∠BCD が見込む弦は BD だ。",
+        "∠ABD＋∠ADB": "必要なのは弦 AD を見込む一つの角だ。"
+      }
     },
-    "math-1a-geometric-properties-s4-end-b003": {
-      "validator": "normalized-text",
-      "answer": "1つ選ぶ",
-      "acceptedAnswers": []
+    "properties-review-1a-review-1a-2": {
+      "validator": "exact",
+      "answer": "85",
+      "wrongReasons": {
+        "95": "95° は二つの既知角の和だ。",
+        "110": "25° も引こう。",
+        "155": "70° も引こう。"
+      }
     },
-    "math-1a-geometric-properties-s4-end-b004": {
-      "validator": "normalized-text",
-      "answer": "円周角・軌跡",
-      "acceptedAnswers": []
+    "properties-review-1a-review-1a-3": {
+      "validator": "exact",
+      "answer": "95",
+      "wrongReasons": {
+        "85": "85° は A の角だ。",
+        "90": "向かい合う内角の和が 180° になる。",
+        "105": "引くのは ∠BAD＝85° だ。"
+      }
     },
-    "math-1a-geometric-properties-s2-main-b017": {
-      "validator": "normalized-text",
-      "answer": "40°",
-      "acceptedAnswers": []
+    "properties-review-1b-review-1b-1": {
+      "validator": "exact",
+      "answer": "40",
+      "wrongReasons": {
+        "90": "90° は ∠DAB だ。",
+        "50": "この段階で求めるのは弦 AD に対する角だ。",
+        "140": "図で示された鋭角を使う。"
+      }
+    },
+    "properties-review-1b-review-1b-2": {
+      "validator": "exact",
+      "answer": "50",
+      "wrongReasons": {
+        "40": "40° は B の角だ。",
+        "90": "90° は A の角だ。",
+        "130": "130° は A、B の角を合わせた値だ。"
+      }
+    },
+    "properties-review-1b-review-1b-3": {
+      "validator": "exact",
+      "answer": "∠ADB",
+      "wrongReasons": {
+        "∠DAB": "∠DAB の弦は DB だ。",
+        "∠ABD": "∠ABD の弦は AD だ。",
+        "∠CBD": "∠CBD が見込む弦は CD だ。"
+      }
+    },
+    "properties-review-2-review-2-1": {
+      "validator": "exact",
+      "answer": "58",
+      "wrongReasons": {
+        "32": "32° は C の角だ。",
+        "62": "62° は E の角だ。",
+        "90": "90° は B の角だ。"
+      }
+    },
+    "properties-review-2-review-2-2": {
+      "validator": "exact",
+      "answer": "同じ側にある",
+      "wrongReasons": {
+        "反対側にある": "A、D は図でどちらも BC の上側にある。",
+        "両方が直線上にある": "A、D は BC から離れている。",
+        "一方だけが直線上にある": "BC 上の点は B、C だ。"
+      }
+    },
+    "properties-review-2-review-2-3": {
+      "validator": "exact",
+      "answer": "∠ACB",
+      "wrongReasons": {
+        "∠ACD": "∠ACD の辺は CA と CD だ。AB の両端に向かう角を選ぼう。",
+        "∠BAC": "∠BAC の頂点は A だ。",
+        "∠BDC": "∠BDC が見込む弦は BC だ。"
+      }
+    },
+    "properties-review-2-review-2-4": {
+      "validator": "exact",
+      "answer": "30",
+      "wrongReasons": {
+        "32": "32° は D の角だ。",
+        "58": "58° は ∠BAC と ∠BDC の値だ。",
+        "94": "外角から既知の内角を引く。"
+      }
+    },
+    "properties-review-3-review-3-1": {
+      "validator": "exact",
+      "answer": "(7, 3)",
+      "wrongReasons": {
+        "(5, 5)": "半径は中心 O からの長さだ。",
+        "(3, 7)": "C は P から遠い。",
+        "(7, 5)": "PD は半径より 2 短い。"
+      }
+    },
+    "properties-review-3-review-3-2": {
+      "validator": "exact",
+      "answer": "21",
+      "wrongReasons": {
+        "10": "足し算でなく積を求める。",
+        "15": "PD＝3、PC＝7 を用いる。",
+        "35": "PD は半径 5 でなく 3 だ。"
+      }
+    },
+    "properties-review-4-review-4-1": {
+      "validator": "exact",
+      "answer": "(8, 16)",
+      "wrongReasons": {
+        "(16, 8)": "和を使う外接を先に求めよう。",
+        "(8, 12)": "内接では半径の差が 12。",
+        "(4, 16)": "外接で r＋4＝12 を解こう。"
+      }
+    },
+    "properties-review-4-review-4-2": {
+      "validator": "exact",
+      "answer": "8<r<16",
+      "wrongReasons": {
+        "8≤r≤16": "端では共有点は一つだ。",
+        "0<r<8": "この範囲では半径の和が 12 未満だ。",
+        "r>16": "16 を超えると内部にある。"
+      }
+    },
+    "properties-review-4-review-4-3": {
+      "validator": "exact",
+      "answer": "r>16",
+      "wrongReasons": {
+        "0<r<8": "離れている二円には四本の共通接線がある。",
+        "r≥16": "r＝16 には内接点で一本の共通接線がある。",
+        "8<r<16": "2点で交わる二円には二本の共通接線がある。"
+      }
+    },
+    "properties-review-5-review-5-1": {
+      "validator": "exact",
+      "answer": "(7, 1)",
+      "wrongReasons": {
+        "(1, 7)": "AB の接線は二円の間を通る。",
+        "(7, 3)": "外側の高さは半径の差だ。",
+        "(4, 1)": "内側では両方の半径を合わせる。"
+      }
+    },
+    "properties-review-5-review-5-2": {
+      "validator": "exact",
+      "answer": "√51",
+      "wrongReasons": {
+        "√149": "斜辺の二乗から既知の一辺の二乗を引く。",
+        "3√11": "これは CD 側の長さだ。",
+        "3": "10−7 ではなく二乗の差の平方根だ。"
+      }
+    },
+    "properties-review-5-review-5-3": {
+      "validator": "exact",
+      "answer": "3√11",
+      "wrongReasons": {
+        "√51": "これは AB 側の長さだ。",
+        "9": "100−1 の平方根を取る。",
+        "√101": "二乗の和ではなく差を取る。"
+      }
+    },
+    "properties-end-2-end-2-1": {
+      "validator": "exact",
+      "answer": "∠CBD",
+      "wrongReasons": {
+        "∠BCD": "この角の頂点は C だ。",
+        "∠CBA": "∠CBA は弧 CA を見込む。",
+        "∠BAD": "∠BAD は弧 BD を見込む。"
+      }
+    },
+    "properties-end-2-end-2-2": {
+      "validator": "exact",
+      "answer": "∠BCD",
+      "wrongReasons": {
+        "∠CBD": "ここでは頂点 C の角を見よう。",
+        "∠BCA": "∠BCA は弧 BA を見込む。",
+        "∠ACD": "∠ACD は弧 AD を見込む。"
+      }
+    },
+    "properties-end-2-end-2-3": {
+      "validator": "exact",
+      "answer": "∠IBA＋∠IAB",
+      "wrongReasons": {
+        "∠IBA−∠IAB": "∠IBD は2つに分けた角の和だ。",
+        "∠IBA＋∠BAC": "∠CBD＝∠CAD＝∠IAB。A の角全体ではない。",
+        "180°−(∠IBA＋∠IAB)": "その式は三角形 ABI の I の内角を求める式だ。"
+      }
+    },
+    "properties-end-2-end-2-4": {
+      "validator": "exact",
+      "answer": "DB と DI",
+      "wrongReasons": {
+        "DB と BI": "∠IBD の向かい側を見よう。",
+        "DI と BI": "∠BID の対辺は DB だ。",
+        "DB と DC": "C は三角形 DBI の頂点ではない。"
+      }
+    },
+    "properties-end-3-end-3-1": {
+      "validator": "exact",
+      "answer": "∠ACT",
+      "wrongReasons": {
+        "∠CAT": "A が頂点の角ではなく、弦 AT を円周上から見た角だ。",
+        "∠ATC": "T は接点だ。別の円周上の点を見よう。",
+        "∠ABT": "A、B、T は一直線上にある。"
+      }
+    },
+    "properties-end-3-end-3-2": {
+      "validator": "exact",
+      "answer": "平行",
+      "wrongReasons": {
+        "垂直": "角の差が90°であることは示していない。",
+        "同じ長さ": "同位角が等しいときに分かるのは2直線の向きだ。",
+        "同一直線上": "図では2本の異なる線分だ。"
+      }
+    },
+    "properties-end-3-end-3-3": {
+      "validator": "exact",
+      "answer": "BD：AC",
+      "wrongReasons": {
+        "AC：BD": "小さい三角形から大きい三角形の順にそろえよう。",
+        "BT：BD": "対応するのは BD と AC だ。",
+        "AB：AC": "AB はここで対応する辺ではない。"
+      }
+    },
+    "properties-end-3-end-3-4": {
+      "validator": "exact",
+      "answer": "77/6",
+      "wrongReasons": {
+        "42/11": "外側の三角形の辺 AC は BD より長い。",
+        "35/6": "AT は5ではなく、5＋6＝11だ。",
+        "11/6": "11/6 は拡大の倍率だ。BD＝7 に掛けよう。"
+      }
+    },
+    "properties-end-6-end-6-1": {
+      "validator": "exact",
+      "answer": "2、6",
+      "wrongReasons": {
+        "4、4": "4 は O から円周までの長さだ。P は O から 2 離れている。",
+        "6、2": "Q は P に近い方だ。PQ と PR の順を確かめよう。",
+        "2、4": "PR は PO と OR を足した長さだ。"
+      }
+    },
+    "properties-end-6-end-6-2": {
+      "validator": "exact",
+      "answer": "PQ×PR",
+      "wrongReasons": {
+        "PO×PR": "QR 上で P から円との交点までが PQ と PR だ。",
+        "PA×PC": "PA と PC は別の弦にある。",
+        "PQ＋PR": "方べきの定理では、同じ弦の二つの長さの積を取る。"
+      }
+    },
+    "properties-end-6-end-6-3": {
+      "validator": "exact",
+      "answer": "(PA×PB)×(PC×PD)÷4",
+      "wrongReasons": {
+        "(PA×PB)×(PC×PD)÷2": "それぞれの面積に 1/2 がある。掛けると 1/4 だ。",
+        "(PA×PB＋PC×PD)÷4": "面積同士の積を求めるので、2組の長さの積も掛け合わせる。",
+        "(PA×PB)÷(PC×PD)÷4": "2つの面積を掛ける式を、弦ごとに並べ替えよう。"
+      }
+    },
+    "properties-end-6-end-6-4": {
+      "validator": "exact",
+      "answer": "36",
+      "wrongReasons": {
+        "144": "12×12 に、両方の面積から出る 1/4 を掛けよう。",
+        "72": "三角形が2つなので、1/2 は2回使う。",
+        "12": "2組の長さの積 12 を掛け合わせる。"
+      }
+    },
+    "properties-end-7a-end-7a-1": {
+      "validator": "exact",
+      "answer": "√5×(√5＋x)＝2×5",
+      "wrongReasons": {
+        "√5×x＝2×5": "x は B から E まで。C から E までは CB＋BE だ。",
+        "√5×(√5＋x)＝3×5": "3 は AD だ。C に近い交点 D までは CD＝2。",
+        "(√5＋x)²＝2×5": "C–B–E の二つの長さのうち、近い交点までが CB＝√5。"
+      }
+    },
+    "properties-end-7a-end-7a-2": {
+      "validator": "exact",
+      "answer": "√5",
+      "wrongReasons": {
+        "5": "展開すると √5×x＝5。さらに √5 で割る。",
+        "√10": "x²＝10 の形ではない。まず左辺を展開しよう。",
+        "2√5": "2√5 は CE だ。BE は CE から CB を引いた長さ。"
+      }
+    },
+    "properties-end-7b-end-7b-1": {
+      "validator": "exact",
+      "answer": "EB/BC × CA/AD × DP/PE＝1",
+      "wrongReasons": {
+        "EB/EC × CA/AD × DP/PE＝1": "E–B–C では、全体の EC ではなく B で分かれた2つの長さを比べる。",
+        "EB/BC × AD/CA × DP/PE＝1": "残り二辺の向きに合わせ、C→D の比を CA/AD の順に置こう。",
+        "EB/BC × CA/AD × PE/DP＝1": "D→E では、D から交点 P への長さを先に置こう。"
+      }
+    },
+    "properties-end-7b-end-7b-2": {
+      "validator": "exact",
+      "answer": "3/5",
+      "wrongReasons": {
+        "3/2": "ここで使うのは CA/AD＝5/3。CD＝2 は使わない。",
+        "2/5": "分ける点 A に向かう長さ CA と AD を比に使おう。",
+        "5/3": "5/3 は CA/AD。DP/EP はその逆数になる。"
+      }
+    },
+    "properties-end-7c-end-7c-1": {
+      "validator": "exact",
+      "answer": "AP/PB × BE/EC × CD/DA＝1",
+      "wrongReasons": {
+        "AP/PB × BE/EC × DA/CD＝1": "C→A の順に進むので、最後は CD/DA だ。",
+        "AP/PB × EC/BE × CD/DA＝1": "B→C の向きでは、B から E までの BE が先だ。",
+        "PB/AP × BE/EC × CD/DA＝1": "A→B の向きでは、A から P までの AP が先だ。"
+      }
+    },
+    "properties-end-7c-end-7c-2": {
+      "validator": "exact",
+      "answer": "15/4、5/4",
+      "wrongReasons": {
+        "5/4、15/4": "PA は3つ分、PB は1つ分なので、PA の方が長い。",
+        "3、2": "5 を 3：1 に分けるので、1つ分は 5/4 だ。",
+        "4、1": "全体の 5 を4等分してから、3つ分と1つ分に分けよう。"
+      }
+    },
+    "properties-end-7c-end-7c-3": {
+      "validator": "exact",
+      "answer": "15t²",
+      "wrongReasons": {
+        "8t": "PD と PE を足すと 8t。今は二つの長さを掛ける。",
+        "8t²": "3 と 5 を足さずに掛けよう。",
+        "25t²": "2つの長さは 3t、5t。両方を使う。"
+      }
+    },
+    "properties-end-7c-end-7c-4": {
+      "validator": "exact",
+      "answer": "5√5/4",
+      "wrongReasons": {
+        "3√5/4": "3t は PD の長さ。PE＝5t を使おう。",
+        "√5/4": "√5/4 は t の値だ。EP はその 5 倍。",
+        "5/4": "5/4 は PB。今は PE＝5t を使う。"
+      }
     }
   }
 }
