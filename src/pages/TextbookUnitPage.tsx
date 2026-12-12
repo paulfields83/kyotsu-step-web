@@ -78,8 +78,8 @@ function readingGroupItemIds(blocks: TextbookReadingBlock[]) {
 
 const extensionFormulaGroups = [
   { first: 'gm-r07-q10-b21', last: 'gm-r07-q10-b26', ja: '座標で表す三角比', zh: '用坐标表示三角比' },
-  { first: 'gm-r07-q10-b28', last: 'gm-r07-q10-b33', ja: '135° の三角比', zh: '135° 的三角比' },
-  { first: 'gm-r07-q10-b51', last: 'gm-r07-q10-b56', ja: '150° の三角比', zh: '150° 的三角比' },
+  { first: 'gm-r07-q10-b28', last: 'gm-r07-q10-b35', answerLabel: 'gm-r07-q10-b34', ja: '135° の三角比', zh: '135° 的三角比' },
+  { first: 'gm-r07-q10-b51', last: 'gm-r07-q10-b58', answerLabel: 'gm-r07-q10-b57', ja: '150° の三角比', zh: '150° 的三角比' },
 ]
 
 function groupReadingFlow(blocks: TextbookReadingBlock[]) {
@@ -140,8 +140,8 @@ function recordServerAnswer(unit: PublicTextbookUnit, itemId: string, selectedVa
 // Display mathematics as mathematics, while keeping Japanese reasoning choices
 // in ordinary readable textbook language.
 // A KaTeX expression containing multiple set answers is a single unbreakable
-// inline box. Split only commas OUTSIDE braces so that mobile can wrap between
-// complete sets, never between a brace and its elements.
+// inline box. Split only top-level commas so mobile can wrap between
+// complete expressions without splitting sets, coordinates, or tuples.
 function splitTopLevelSetList(value: string): string[] {
   if (!/[{}∅]/u.test(value)) return []
   const fragments: string[] = []
@@ -149,8 +149,8 @@ function splitTopLevelSetList(value: string): string[] {
   let start = 0
   for (let index = 0; index < value.length; index += 1) {
     const char = value[index]
-    if (char === '{') depth += 1
-    if (char === '}') depth -= 1
+    if ('{(['.includes(char)) depth += 1
+    if ('})]'.includes(char)) depth -= 1
     if (char === ',' && depth === 0) {
       fragments.push(value.slice(start, index).trim())
       start = index + 1
@@ -542,7 +542,28 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     }
   }
 
-  const renderBlock = (block: TextbookReadingBlock) => {
+  const renderGeometryFeedback = (id: string) => {
+    const record = progress?.answers[id]
+    if (!record?.resolved || record.isFirstCorrect) return null
+    const item = section.items.find((candidate) => candidate.id === id)
+    const wrongLines = record.firstValue && item?.choiceMathLines?.[record.firstValue]
+    const position = id.endsWith('-numerator') ? text('分子', '分子')
+      : id.endsWith('-denominator') ? text('分母', '分母') : undefined
+    return (
+      <div className="geometry-inline-feedback" role="status" key={id} data-testid={`answer-reveal-${id}`}>
+        <p>
+          <strong>{text('不正解', '回答错误')}</strong>
+          {position && <span className="geometry-feedback-position">{position}</span>}
+          {record.firstValue && <span>{text('選んだ答え ', '你选的答案 ')}{wrongLines ? (
+            <span className="numbers-zip-choice-lines">{wrongLines.map((line, index) => <ReadableMath key={index} latex={line} />)}</span>
+          ) : <GuidedChoiceValue value={record.firstValue} />}</span>}
+        </p>
+        {record.wrongReason && <p>{text('ヒント：', '提示：')}<MathText value={record.wrongReason} /></p>}
+      </div>
+    )
+  }
+
+  const renderBlock = (block: TextbookReadingBlock, options?: { deferGeometryFeedback: true }) => {
     if (block.type === 'topic') {
       if (!knowledgeGroups) return <h3 className="reading-topic-title" key={block.id}>{block.text}</h3>
       const title = block.text.replace(/^\d+(?:\.\d+)?\s+/u, '')
@@ -776,22 +797,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         {block.type === 'formula'
           ? <div className="reading-formula-line">{content}{block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}</div>
           : <p className="reading-paragraph">{content}</p>}
-        {isGeometryMeasurement && ids.map((id) => {
-          const record = progress?.answers[id]
-          if (!record?.resolved || record.isFirstCorrect) return null
-          const wrongLines = record.firstValue && section.items.find((item) => item.id === id)?.choiceMathLines?.[record.firstValue]
-          return (
-            <div className="geometry-inline-feedback" role="status" key={id} data-testid={`answer-reveal-${id}`}>
-              <p>
-                <strong>{text('不正解', '回答错误')}</strong>
-                {record.firstValue && <span>{text('選んだ答え ', '你选的答案 ')}{wrongLines ? (
-                  <span className="numbers-zip-choice-lines">{wrongLines.map((line, index) => <ReadableMath key={index} latex={line} />)}</span>
-                ) : <GuidedChoiceValue value={record.firstValue} />}</span>}
-              </p>
-              {record.wrongReason && <p>{text('ヒント：', '提示：')}<MathText value={record.wrongReason} /></p>}
-            </div>
-          )
-        })}
+        {isGeometryMeasurement && !options?.deferGeometryFeedback && ids.map(renderGeometryFeedback)}
         {renderInlineChoicePanel(answerParts, guidedDerivations.has(block.id))}
       </div>
     )
@@ -814,8 +820,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         if (!('derivationId' in next) || next.derivationId !== id) break
         end++
       }
+      const derivation = blocks.slice(index, end)
       content.push(<GeometryDerivation id={id} key={block.id}>
-        {blocks.slice(index, end).map(renderBlock)}
+        {derivation.map((line) => renderBlock(line, { deferGeometryFeedback: true }))}
+        {readingGroupItemIds(derivation).map(renderGeometryFeedback)}
       </GeometryDerivation>)
       index = end
     }
@@ -828,11 +836,22 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     let nextBlock = 0
     for (const group of extensionFormulaGroups) {
       const start = blocks.findIndex(block => block.id === group.first)
-      if (start < 0) continue
-      const last = blocks.findIndex(block => block.id === group.last)
-      // The current exercise may stop inside this group while an answer is pending.
+      if (start < nextBlock) continue
+      const last = blocks.findIndex((block, index) => index >= start && block.id === group.last)
+      // An unanswered exercise can hide the last line of the group.
       const end = last < 0 ? blocks.length : last + 1
       result.push(...renderGeometrySequence(blocks.slice(nextBlock, start).filter(isVisible)))
+      if (group.answerLabel) {
+        const lines = blocks.slice(start, end).filter((block) => block.id !== group.answerLabel && isVisible(block))
+        result.push(
+          <section className="geometry-equation-group geometry-equation-group--result" key={group.first} aria-labelledby={group.first + '-title'}>
+            <h5 id={group.first + '-title'}>{text(group.ja, group.zh)}</h5>
+            {renderGeometrySequence(lines)}
+          </section>,
+        )
+        nextBlock = end
+        continue
+      }
       const rows: ReactNode[] = []
       let instruction: TextbookReadingBlock[] = []
       for (const block of blocks.slice(start, end)) {
@@ -842,13 +861,13 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         }
         rows.push(
           <div className="geometry-equation-row" key={block.id}>
-            <div className="geometry-equation-instruction">{instruction.map(renderBlock)}</div>
+            <div className="geometry-equation-instruction">{instruction.map((line) => renderBlock(line))}</div>
             {renderBlock(block)}
           </div>,
         )
         instruction = []
       }
-      if (instruction.length) rows.push(...instruction.map(renderBlock))
+      if (instruction.length) rows.push(...instruction.map((line) => renderBlock(line)))
       result.push(
         <section className="geometry-equation-group" key={group.first} aria-labelledby={group.first + '-title'}>
           <h5 id={group.first + '-title'}>{text(group.ja, group.zh)}</h5>
@@ -861,7 +880,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   }
 
   const renderExampleSequence = (blocks: TextbookReadingBlock[]) => {
-    if (!hasSolutionTrack) return blocks.map(renderBlock)
+    if (!hasSolutionTrack) return blocks.map((block) => renderBlock(block))
 
     const rendered: ReactNode[] = []
     let index = 0
@@ -956,7 +975,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
             <h5>{text('引導ステップ', '引导步骤')}</h5>
             {focus ? renderBlock(focus) : null}
             {knowledge ? renderBlock(knowledge) : null}
-            {solutionBlocks.map(renderBlock)}
+            {solutionBlocks.map((block) => renderBlock(block))}
             {check ? renderBlock(check) : null}
           </div>
         </section>,
