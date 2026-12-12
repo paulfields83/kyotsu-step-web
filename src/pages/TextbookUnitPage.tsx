@@ -731,7 +731,16 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     const instructionKey = instruction ? geometryComparablePrompt(instruction) : ''
     const hasCurrentInstruction = previousText.endsWith(instructionKey) ||
       (previous?.id.endsWith('-current-instruction') && previousText && instructionKey.endsWith(previousText))
+    // A displayed equation already identifies the missing quantity. Whole-expression
+    // choices still need their question when the preceding line does not supply it.
+    const framedByEquation = isGeometryMeasurement && block.type === 'formula'
+      && block.parts.some(part => part.type === 'math' && /[=<>]|\\(?:approx|leq|geq)\b/u.test(part.latex))
+    const embeddedInSentence = isGeometryMeasurement && block.type === 'paragraph'
+      && block.parts.slice(0, firstUnansweredPart).some(part => part.type === 'text' && part.text.trim())
+    const hasQuestion = previous?.type === 'paragraph' && !previousHidden
+      && /(?:[？?]|でしょうか。|ますか。|ですか。|と、)$/u.test(geometryInstructionText(previous))
     const showInstruction = instruction && instructionKey && !hasCurrentInstruction
+      && !framedByEquation && !embeddedInSentence && !hasQuestion
     const renderVisiblePart = (part: TextbookReadingPart, index: number): ReactNode => {
       if (numbersZip && firstUnansweredPart >= 0 && index > firstUnansweredPart) {
         if (part.type === 'choice' && !progress?.answers[part.itemId]?.resolved) {
