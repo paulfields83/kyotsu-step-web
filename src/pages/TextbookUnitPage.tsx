@@ -82,6 +82,8 @@ const extensionFormulaGroups = [
   { first: 'gm-r07-q10-b51', last: 'gm-r07-q10-b58', answerLabel: 'gm-r07-q10-b57', ja: '150° の三角比', zh: '150° 的三角比' },
 ]
 
+const narrowGeometryFormulaIds = new Set(['c15-end-3-t17-blank', 'c15-end-4-t11-blank', 'c17-b-6-t11-blank'])
+
 function groupReadingFlow(blocks: TextbookReadingBlock[]) {
   const groups: TextbookReadingBlock[][] = []
   let current: TextbookReadingBlock[] = []
@@ -795,7 +797,8 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       <div className="reading-block-with-choice" key={block.id}>
         {showInstruction && <p className="geometry-current-instruction" data-testid={`geometry-instruction-${pending}`}><MathText value={instruction} /></p>}
         {block.type === 'formula'
-          ? <div className="reading-formula-line">{content}{block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}</div>
+          ? <div className={isGeometryMeasurement && narrowGeometryFormulaIds.has(block.id)
+            ? 'reading-formula-line geometry-formula-line--narrow' : 'reading-formula-line'}>{content}{block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}</div>
           : <p className="reading-paragraph">{content}</p>}
         {isGeometryMeasurement && !options?.deferGeometryFeedback && ids.map(renderGeometryFeedback)}
         {renderInlineChoicePanel(answerParts, guidedDerivations.has(block.id))}
