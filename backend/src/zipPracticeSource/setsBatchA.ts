@@ -20,7 +20,7 @@ export const mathPracticeSetsBatchASource: MathPracticeSourceQuestion[] = [
     problem: [
       { type: 'text', text: '次の集合を、要素を書き並べて表せ。' },
       { type: 'latex', latex: '(1)\\;36\\text{ の正の約数全体の集合}' },
-      { type: 'latex', latex: '(2)\\;100\\text{ 以下の正の奇数全体の集合}' },
+      { type: 'text', text: '(2) 100 以下の正の奇数全体の集合' },
       { type: 'latex', latex: '(3)\\;\\{x\\mid -3\\le x<4,\\;x\\text{ は整数}\\}' },
       { type: 'latex', latex: '(4)\\;\\{3n-2\\mid n=1,2,3,\\ldots\\}' },
     ],
@@ -175,7 +175,8 @@ export const mathPracticeSetsBatchASource: MathPracticeSourceQuestion[] = [
     skillTags: ['condition-reading', 'counterexample', 'conclusion'],
     problem: [
       { type: 'latex', latex: 'A=\\{x\\mid1\\le x\\le10,\\;x\\text{ は偶数}\\}' },
-      { type: 'latex', latex: 'B=\\{1,2,3\\},\\quad C=\\{2,4,6\\},\\quad D=\\{10,12\\},\\quad E=\\{8\\}' },
+      { type: 'latex', latex: 'B=\\{1,2,3\\},\\quad C=\\{2,4,6\\},' },
+      { type: 'latex', latex: 'D=\\{10,12\\},\\quad E=\\{8\\}' },
       { type: 'text', text: 'B,C,D,E のうち、集合 A の部分集合であるものはどれか。' },
     ],
     guide: [

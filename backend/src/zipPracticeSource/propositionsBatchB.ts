@@ -2798,8 +2798,8 @@ export const mathPracticePropositionsBatchBSource: MathPracticeSourceQuestion[] 
     skillTags: ['condition-reading', 'case-classification', 'calculation', 'conclusion'],
     problem: [
       { type: 'text', text: '次の命題の否定を述べよ。また、もとの命題とその否定の真偽を調べよ。' },
-      { type: 'latex', latex: '(1)\\;\\text{すべての実数 }x\\text{ について }(x-1)^2\\ne0' },
-      { type: 'latex', latex: '(2)\\;\\text{ある自然数 }n\\text{ について }n^2=5n' },
+      { type: 'text', text: '(1) すべての実数 $x$ について $(x-1)^2\\ne0$' },
+      { type: 'text', text: '(2) ある自然数 $n$ について $n^2=5n$' },
     ],
     guide: [
       { type: 'content', blocks: [{ type: 'text', text: '量化命題の否定では、「すべて」と「ある」を入れ替えるだけでなく、中の条件も否定する。否定文を作ったあと、実際に式を解いて存在する値があるか確かめる。' }] },

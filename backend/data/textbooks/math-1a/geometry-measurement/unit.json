@@ -4,7 +4,7 @@
   "revision": 11,
   "status": "published",
   "subject": "math-1a",
-  "title": "数学I 図形と計量（改订版2）",
+  "title": "数学I 図形と計量",
   "source": {
     "type": "reference",
     "label": "深進数学Ⅰ 教科書ガイド 第4章（PDF 134–176）"
@@ -994,13 +994,19 @@
           ]
         },
         {
-          "id": "trig-acute-scale-leg-blank",
-          "type": "formula",
+          "id": "trig-acute-scale-leg-setup",
+          "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "同じ倍率を使うと、"
-            },
+              "text": "同じ倍率を使うと、次の辺の長さを求めましょう。"
+            }
+          ]
+        },
+        {
+          "id": "trig-acute-scale-leg-blank",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
               "latex": "B'C'="
@@ -1008,10 +1014,6 @@
             {
               "type": "choice",
               "itemId": "trig-acute-scale-leg"
-            },
-            {
-              "type": "text",
-              "text": "。"
             }
           ]
         },
@@ -22698,7 +22700,7 @@
         },
         {
           "id": "gm-r07-end1-b6",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
@@ -22707,12 +22709,17 @@
                 "gm-r07-end1-end1-sum-two-angles"
               ]
             }
-          ]
+          ],
+          "equationNumber": "①"
         },
         {
           "id": "gm-r07-end1-b7",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "式①より、"
+            },
             {
               "type": "math",
               "latex": "\\sin(A+B)=\\sin(180^\\circ-C)"
@@ -22801,6 +22808,10 @@
           "id": "gm-r07-end1-b11",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "式①を使います。"
+            },
             {
               "type": "text",
               "text": "補角の余弦の値は互いに反対の数です。"
@@ -23167,9 +23178,24 @@
           ]
         },
         {
+          "id": "gm-r07-end4-original-relation",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin\\theta=-\\cos\\theta"
+            }
+          ],
+          "equationNumber": "①"
+        },
+        {
           "id": "gm-r07-end4-b2",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "式①で符号を考えます。"
+            },
             {
               "type": "text",
               "text": "上半円では "
@@ -23196,12 +23222,17 @@
                 "gm-r07-end4-cosine-bound"
               ]
             }
-          ]
+          ],
+          "equationNumber": "②"
         },
         {
           "id": "gm-r07-end4-b4",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "式①を使います。"
+            },
             {
               "type": "text",
               "text": "三角比の相互関係に "
@@ -23250,6 +23281,16 @@
               "holeIds": [
                 "gm-r07-end4-end4-cos-square-half"
               ]
+            }
+          ]
+        },
+        {
+          "id": "gm-r07-end4-square-root-sign",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式②を使って、平方根の符号を決めましょう。"
             }
           ]
         },
@@ -29540,6 +29581,9 @@
               "type": "text",
               "text": "も含めて補いましょう。"
             }
+          ],
+          "hideAfter": [
+            "c5-21-1-signed-term"
           ]
         },
         {
@@ -29554,7 +29598,8 @@
               "type": "choice",
               "itemId": "c5-21-1-signed-term"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-signed-term-blank"
         },
         {
           "id": "c5-21-1-transpose-prompt",
@@ -29572,7 +29617,8 @@
               "type": "text",
               "text": " を残すように式を整理しましょう。余弦を含む項を左辺に、辺の平方を右辺に集めます。"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-signed-term-blank"
         },
         {
           "id": "c5-21-1-transpose-blank",
@@ -29586,7 +29632,8 @@
               "type": "choice",
               "itemId": "c5-21-1-transpose"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-signed-term-blank"
         },
         {
           "id": "c5-21-1-divide-prompt",
@@ -29625,7 +29672,8 @@
               "type": "text",
               "text": " に掛かっている因数で両辺を割れます。"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-signed-term-blank"
         },
         {
           "id": "c5-21-1-divide-blank",
@@ -29638,7 +29686,8 @@
                 "c5-21-1-cosine-fraction"
               ]
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-signed-term-blank"
         },
         {
           "id": "c5-21-1-meaning",
@@ -29646,7 +29695,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "分子は、角をはさむ二辺の平方の和から、向かいの辺の平方を引いたものです。分母は、角をはさむ二辺の積の 2 倍です。"
+              "text": "この式に三辺の長さを代入します。"
             }
           ]
         },
@@ -29662,6 +29711,9 @@
               "type": "text",
               "text": " にそれぞれの辺の長さを入れます。まず分子の式を作りましょう。"
             }
+          ],
+          "hideAfter": [
+            "c5-21-1-numerator"
           ]
         },
         {
@@ -29695,7 +29747,10 @@
               "text": " をはさむ二辺の長さを分母に入れましょう。"
             }
           ],
-          "derivationId": "c5-21-1-numerator-blank"
+          "derivationId": "c5-21-1-numerator-blank",
+          "hideAfter": [
+            "c5-21-1-denominator"
+          ]
         },
         {
           "id": "c5-21-1-denominator-blank",
@@ -29719,6 +29774,10 @@
               "type": "text",
               "text": "分子を計算します。まず、根号を含む辺の長さの平方を求めましょう。5 と根号の両方に二乗がかかります。"
             }
+          ],
+          "derivationId": "c5-21-1-numerator-blank",
+          "hideAfter": [
+            "c5-21-1-radical-square"
           ]
         },
         {
@@ -29733,7 +29792,8 @@
               "type": "choice",
               "itemId": "c5-21-1-radical-square"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-numerator-blank"
         },
         {
           "id": "c5-21-1-numerator-value-prompt",
@@ -29743,6 +29803,10 @@
               "type": "text",
               "text": "残りの二辺も二乗し、分子全体を計算しましょう。"
             }
+          ],
+          "derivationId": "c5-21-1-numerator-blank",
+          "hideAfter": [
+            "c5-21-1-numerator-value"
           ]
         },
         {
@@ -29757,7 +29821,8 @@
               "type": "choice",
               "itemId": "c5-21-1-numerator-value"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-numerator-blank"
         },
         {
           "id": "c5-21-1-denominator-value-prompt",
@@ -29767,6 +29832,10 @@
               "type": "text",
               "text": "分母では、根号の前にある数をまとめましょう。"
             }
+          ],
+          "derivationId": "c5-21-1-numerator-blank",
+          "hideAfter": [
+            "c5-21-1-denominator-value"
           ]
         },
         {
@@ -29781,7 +29850,8 @@
               "type": "choice",
               "itemId": "c5-21-1-denominator-value"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-numerator-blank"
         },
         {
           "id": "c5-21-1-cancel-prompt",
@@ -29800,6 +29870,10 @@
               "type": "text",
               "text": " 10 で約分しましょう。"
             }
+          ],
+          "derivationId": "c5-21-1-numerator-blank",
+          "hideAfter": [
+            "c5-21-1-cancel"
           ]
         },
         {
@@ -29814,7 +29888,8 @@
               "type": "choice",
               "itemId": "c5-21-1-cancel"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-numerator-blank"
         },
         {
           "id": "c5-21-1-rationalize-prompt",
@@ -29841,6 +29916,10 @@
               "type": "text",
               "text": " を掛けて約分しましょう。"
             }
+          ],
+          "derivationId": "c5-21-1-numerator-blank",
+          "hideAfter": [
+            "c5-21-1-rationalize"
           ]
         },
         {
@@ -29855,7 +29934,8 @@
               "type": "choice",
               "itemId": "c5-21-1-rationalize"
             }
-          ]
+          ],
+          "derivationId": "c5-21-1-numerator-blank"
         },
         {
           "id": "c5-21-1-angle-prompt",
@@ -29863,7 +29943,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "三角形の内角なので "
+              "text": "三角形の内角は "
             },
             {
               "type": "math",
@@ -29871,24 +29951,7 @@
             },
             {
               "type": "text",
-              "text": " です。単位円の上半分では、角が大きくなるにつれて横座標 "
-            },
-            {
-              "type": "math",
-              "latex": "\\cos A"
-            },
-            {
-              "type": "text",
-              "text": " は小さくなります。この範囲で、求めた余弦の値に"
-            },
-            {
-              "type": "text",
-              "text": "対応する角",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "は一つです。"
+              "text": " です。この範囲で、求めた余弦の値に対応する角を選びましょう。"
             }
           ]
         },
@@ -29903,38 +29966,6 @@
             {
               "type": "choice",
               "itemId": "c5-21-1-angle"
-            }
-          ]
-        },
-        {
-          "id": "c5-21-1-finish",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\cos30^\\circ=\\dfrac{\\sqrt3}{2}"
-            },
-            {
-              "type": "text",
-              "text": " なので、求める角は "
-            },
-            {
-              "type": "math",
-              "latex": "30^\\circ"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ]
-        },
-        {
-          "id": "c5-21-1-conclusion",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "A=30^\\circ"
             }
           ]
         },
@@ -30041,6 +30072,9 @@
               "type": "text",
               "text": "を分子に入れましょう。"
             }
+          ],
+          "hideAfter": [
+            "c5-21-2-numerator"
           ]
         },
         {
@@ -30074,7 +30108,10 @@
               "text": " をはさむ二辺の長さを分母に入れましょう。"
             }
           ],
-          "derivationId": "c5-21-2-numerator-blank"
+          "derivationId": "c5-21-2-numerator-blank",
+          "hideAfter": [
+            "c5-21-2-denominator"
+          ]
         },
         {
           "id": "c5-21-2-denominator-blank",
@@ -30098,6 +30135,10 @@
               "type": "text",
               "text": "根号を含む長さの平方から計算します。係数と根号のそれぞれに二乗がかかります。"
             }
+          ],
+          "derivationId": "c5-21-2-numerator-blank",
+          "hideAfter": [
+            "c5-21-2-radical-square"
           ]
         },
         {
@@ -30112,7 +30153,8 @@
               "type": "choice",
               "itemId": "c5-21-2-radical-square"
             }
-          ]
+          ],
+          "derivationId": "c5-21-2-numerator-blank"
         },
         {
           "id": "c5-21-2-numerator-value-prompt",
@@ -30122,6 +30164,10 @@
               "type": "text",
               "text": "三つの平方の値を使って分子を計算しましょう。"
             }
+          ],
+          "derivationId": "c5-21-2-numerator-blank",
+          "hideAfter": [
+            "c5-21-2-numerator-value"
           ]
         },
         {
@@ -30136,7 +30182,8 @@
               "type": "choice",
               "itemId": "c5-21-2-numerator-value"
             }
-          ]
+          ],
+          "derivationId": "c5-21-2-numerator-blank"
         },
         {
           "id": "c5-21-2-denominator-value-prompt",
@@ -30146,6 +30193,10 @@
               "type": "text",
               "text": "分母の整数の因数をまとめましょう。"
             }
+          ],
+          "derivationId": "c5-21-2-numerator-blank",
+          "hideAfter": [
+            "c5-21-2-denominator-value"
           ]
         },
         {
@@ -30160,7 +30211,8 @@
               "type": "choice",
               "itemId": "c5-21-2-denominator-value"
             }
-          ]
+          ],
+          "derivationId": "c5-21-2-numerator-blank"
         },
         {
           "id": "c5-21-2-cancel-prompt",
@@ -30175,6 +30227,10 @@
               "type": "text",
               "text": "を共通の因数 6 で割りましょう。"
             }
+          ],
+          "derivationId": "c5-21-2-numerator-blank",
+          "hideAfter": [
+            "c5-21-2-cancel"
           ]
         },
         {
@@ -30189,7 +30245,8 @@
               "type": "choice",
               "itemId": "c5-21-2-cancel"
             }
-          ]
+          ],
+          "derivationId": "c5-21-2-numerator-blank"
         },
         {
           "id": "c5-21-2-rationalized",
@@ -30207,7 +30264,8 @@
               "type": "text",
               "text": " です。"
             }
-          ]
+          ],
+          "derivationId": "c5-21-2-numerator-blank"
         },
         {
           "id": "c5-21-2-angle-prompt",
@@ -30215,7 +30273,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "三角形の内角なので "
+              "text": "三角形の内角は "
             },
             {
               "type": "math",
@@ -30223,24 +30281,7 @@
             },
             {
               "type": "text",
-              "text": " です。単位円の上半分で余弦が負になるのは左半分なので、角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " は鈍角です。余弦の絶対値が同じ鋭角を考え、その"
-            },
-            {
-              "type": "text",
-              "text": "補角",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "を選びましょう。"
+              "text": " です。余弦が負なので、同じ絶対値をもつ鋭角の補角を選びましょう。"
             }
           ]
         },
@@ -30264,30 +30305,11 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\cos 45^\\circ=\\frac{\\sqrt2}{2}"
+              "latex": "\\cos45^\\circ=\\dfrac{\\sqrt2}{2}"
             },
             {
               "type": "text",
-              "text": " で、補角の余弦はその値の"
-            },
-            {
-              "type": "text",
-              "text": "符号",
-              "emphasis": "strong"
-            },
-            {
-              "type": "text",
-              "text": "を変えたものです。"
-            }
-          ]
-        },
-        {
-          "id": "c5-21-2-conclusion",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "A=180^\\circ-45^\\circ=135^\\circ"
+              "text": " で、補角の余弦はその符号を変えた値になります。"
             }
           ]
         },
@@ -34016,7 +34038,8 @@
               "itemId": "c9-end-1-t09"
             }
           ],
-          "derivationId": "c9-end-1-t09-substitution-blank"
+          "derivationId": "c9-end-1-t09-substitution-blank",
+          "equationNumber": "①"
         },
         {
           "id": "c9-end-1-t10-prompt",
@@ -34171,7 +34194,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "対辺を外接円の直径で割ります。前の小問で求めた直径を使いましょう。"
+              "text": "対辺を外接円の直径で割ります。前の小問の式①を使いましょう。"
             }
           ]
         },
@@ -35574,7 +35597,23 @@
           "parts": [
             {
               "type": "text",
-              "text": "三つの分数の共通の値を正の数とおく。"
+              "text": "三つの分数の共通の値を "
+            },
+            {
+              "type": "math",
+              "latex": "t"
+            },
+            {
+              "type": "text",
+              "text": "（"
+            },
+            {
+              "type": "math",
+              "latex": "t>0"
+            },
+            {
+              "type": "text",
+              "text": "）とおきます。"
             }
           ]
         },
@@ -35606,9 +35645,24 @@
           ]
         },
         {
+          "id": "c9-end-5-sine-values",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sin A=5t,\\quad\\sin B=3t,\\quad\\sin C=7t"
+            }
+          ],
+          "equationNumber": "①"
+        },
+        {
           "id": "c9-end-5-t02-prompt",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "式①の三つの正弦を辺に結びつけます。"
+            },
             {
               "type": "text",
               "text": "三つの正弦に共通の数を掛けると、"
@@ -35635,12 +35689,23 @@
           ]
         },
         {
+          "id": "c9-end-5-side-ratio",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "a:b:c=\\sin A:\\sin B:\\sin C"
+            }
+          ],
+          "equationNumber": "②"
+        },
+        {
           "id": "c9-end-5-t03-prompt",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "共通の倍率は比に影響しない。"
+              "text": "式①を式②に代入します。共通の倍率は比に影響しません。"
             }
           ]
         },
@@ -44314,6 +44379,11 @@
           "derivationId": "c15-end-3-t01-blank"
         },
         {
+          "id": "c15-end-3-t16-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c15-end-3-triangle"
+        },
+        {
           "id": "c15-end-3-t16-prompt",
           "type": "paragraph",
           "parts": [
@@ -46204,6 +46274,17 @@
           ]
         },
         {
+          "id": "c16-a-2-equal-cosines",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\cos\\angle ACB=\\cos\\angle CAD"
+            }
+          ],
+          "equationNumber": "①"
+        },
+        {
           "id": "c16-a-2-t02-prompt",
           "type": "paragraph",
           "parts": [
@@ -46359,7 +46440,8 @@
               "itemId": "c16-a-2-t06"
             }
           ],
-          "derivationId": "c16-a-2-t04-blank"
+          "derivationId": "c16-a-2-t04-blank",
+          "equationNumber": "②"
         },
         {
           "id": "c16-a-2-t07-prompt-figure-review",
@@ -46539,7 +46621,8 @@
               "itemId": "c16-a-2-t12"
             }
           ],
-          "derivationId": "c16-a-2-t09-blank"
+          "derivationId": "c16-a-2-t09-blank",
+          "equationNumber": "③"
         },
         {
           "id": "c16-a-2-t13-prompt",
@@ -46547,7 +46630,23 @@
           "parts": [
             {
               "type": "text",
-              "text": "二つの角が等しいので、二つの余弦も等しい。x>0 に注意して、両辺に 48x を掛けて分母を払おう。"
+              "text": "式①に式②と式③を代入します。"
+            },
+            {
+              "type": "math",
+              "latex": "x>0"
+            },
+            {
+              "type": "text",
+              "text": " に注意して、両辺に "
+            },
+            {
+              "type": "math",
+              "latex": "48x"
+            },
+            {
+              "type": "text",
+              "text": " を掛けて分母を払いましょう。"
             }
           ]
         },
@@ -51182,7 +51281,8 @@
               ]
             }
           ],
-          "derivationId": "c17-b-6-t02"
+          "derivationId": "c17-b-6-t02",
+          "equationNumber": "①"
         },
         {
           "id": "c17-b-6-t03-prompt",
@@ -51295,7 +51395,8 @@
               ]
             }
           ],
-          "derivationId": "c17-b-6-t04"
+          "derivationId": "c17-b-6-t04",
+          "equationNumber": "②"
         },
         {
           "id": "c17-b-6-t05-prompt",
@@ -51303,7 +51404,23 @@
           "parts": [
             {
               "type": "text",
-              "text": "得られた二つの AC² の式を等しいとおき、cos θ を求めよう。"
+              "text": "式①と式②で得た二つの "
+            },
+            {
+              "type": "math",
+              "latex": "AC^2"
+            },
+            {
+              "type": "text",
+              "text": " を等しいとおき、"
+            },
+            {
+              "type": "math",
+              "latex": "\\cos\\theta"
+            },
+            {
+              "type": "text",
+              "text": " を求めましょう。"
             }
           ]
         },
@@ -51354,7 +51471,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "三角形 ABC で立てた式に戻り、先ほど求めた "
+              "text": "式①に、先ほど求めた "
             },
             {
               "type": "math",
@@ -52431,6 +52548,11 @@
               "itemId": "c17-b-7-t12"
             }
           ]
+        },
+        {
+          "id": "c17-b-7-t13-prompt-figure-review",
+          "type": "figure",
+          "figureId": "c17-b-7-triangle"
         },
         {
           "id": "c17-b-7-t13-prompt",

@@ -20,7 +20,8 @@ export const mathPracticePilotSource: MathPracticeSourceQuestion[] = [
     problem: [
       { type: 'latex', latex: 'A=\\{x\\mid x\\text{ は30以下の素数}\\}' },
       { type: 'text', text: '次の□に、∈ または ∉ のいずれか適するものを書き入れよ。' },
-      { type: 'latex', latex: '2\\;\\square\\;A,\\qquad15\\;\\square\\;A,\\qquad21\\;\\square\\;A,\\qquad29\\;\\square\\;A' },
+      { type: 'latex', latex: '2\\;\\square\\;A,\\quad15\\;\\square\\;A,' },
+      { type: 'latex', latex: '21\\;\\square\\;A,\\quad29\\;\\square\\;A' },
     ],
     guide: [
       { type: 'content', blocks: [{ type: 'text', text: 'ある数が A の要素かどうかは、集合 A に書かれている条件を一つずつ確認して決める。まず「30以下」だけで十分か考えよう。' }] },
@@ -294,7 +295,8 @@ export const mathPracticePilotSource: MathPracticeSourceQuestion[] = [
     knowledgeTags: ['set-intersection', 'parameter'],
     skillTags: ['condition-reading', 'equation-building', 'calculation', 'conclusion'],
     problem: [
-      { type: 'latex', latex: 'A=\\{1,3,3a-2\\},\\qquad B=\\{-5,a+2,a^2-2a+1\\}' },
+      { type: 'latex', latex: 'A=\\{1,3,3a-2\\},' },
+      { type: 'latex', latex: 'B=\\{-5,a+2,a^2-2a+1\\}' },
       { type: 'latex', latex: 'A\\cap B=\\{1,4\\}' },
       { type: 'text', text: 'このとき、定数 a の値と和集合 A∪B を求めよ。' },
     ],
