@@ -803,7 +803,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
               {content}{options?.equationNumber && <span className="geometry-equation-baseline" aria-hidden="true" />}
             </span> : content}
             {options?.equationNumber && <span className="geometry-equation-number">
-              {/^[①-⑳]$/u.test(options.equationNumber) ? options.equationNumber : `（${options.equationNumber}）`}
+              {/^[①-⑳]$/u.test(options.equationNumber) ? options.equationNumber : `(${options.equationNumber})`}
               <span className="geometry-equation-baseline" aria-hidden="true" />
             </span>}
             {!isGeometryMeasurement && block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}
@@ -840,14 +840,13 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       }
       const derivation = blocks.slice(index, end)
       const formulaRows = derivation.filter((line) => line.type === 'formula')
-      const equationNumber = section.readingFlow.find((line) =>
-        line.type === 'formula' && line.derivationId === id && line.equationNumber)
+      const numberedRows = formulaRows.filter((line) => line.equationNumber)
+      const equationNumber = numberedRows[0]?.equationNumber
       const fractionStages = /^trig-acute-(?:[23]-)?(?:sine|cosine|tangent)-blank$/u.test(id)
       content.push(<GeometryDerivation id={id} key={block.id}>
         {derivation.map((line) => renderBlock(line, {
           deferGeometryFeedback: true,
-          equationNumber: line === formulaRows.at(-1) && equationNumber?.type === 'formula'
-            ? equationNumber.equationNumber : undefined,
+          equationNumber: line === numberedRows.at(-1) ? equationNumber : undefined,
         }))}
         {readingGroupItemIds(derivation).map((itemId) => {
           const row = formulaRows.findIndex((line) => blockItemIds(line).includes(itemId))
@@ -873,37 +872,11 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       // An unanswered exercise can hide the last line of the group.
       const end = last < 0 ? blocks.length : last + 1
       result.push(...renderGeometrySequence(blocks.slice(nextBlock, start).filter(isVisible)))
-      if (group.answerLabel) {
-        const lines = blocks.slice(start, end).filter((block) => block.id !== group.answerLabel && isVisible(block))
-        result.push(
-          <section className="geometry-equation-group geometry-equation-group--result" key={group.first} aria-labelledby={group.first + '-title'}>
-            <h5 id={group.first + '-title'}>{text(group.ja, group.zh)}</h5>
-            {renderGeometrySequence(lines)}
-          </section>,
-        )
-        nextBlock = end
-        continue
-      }
-      const rows: ReactNode[] = []
-      let instruction: TextbookReadingBlock[] = []
-      for (const block of blocks.slice(start, end)) {
-        if (!blockItemIds(block).length) {
-          if (isVisible(block)) instruction.push(block)
-          continue
-        }
-        rows.push(
-          <div className="geometry-equation-row" key={block.id}>
-            <div className="geometry-equation-instruction">{instruction.map((line) => renderBlock(line))}</div>
-            {renderBlock(block)}
-          </div>,
-        )
-        instruction = []
-      }
-      if (instruction.length) rows.push(...instruction.map((line) => renderBlock(line)))
+      const lines = blocks.slice(start, end).filter((block) => block.id !== group.answerLabel && isVisible(block))
       result.push(
-        <section className="geometry-equation-group" key={group.first} aria-labelledby={group.first + '-title'}>
+        <section className="geometry-equation-group--result" key={group.first} aria-labelledby={group.first + '-title'}>
           <h5 id={group.first + '-title'}>{text(group.ja, group.zh)}</h5>
-          {rows}
+          {renderGeometrySequence(lines)}
         </section>,
       )
       nextBlock = end
