@@ -1,0 +1,293 @@
+.textbook-reading-flow--measurement {
+  --geometry-formula-gap: .25rem;
+  --geometry-note-gap: .375rem;
+  --geometry-paragraph-gap: .5rem;
+}
+
+.textbook-reading-flow--measurement .reading-subsection {
+  gap: var(--geometry-paragraph-gap);
+}
+
+.textbook-reading-flow--measurement .reading-block-with-choice {
+  min-width: 0;
+  gap: var(--geometry-note-gap);
+}
+
+.textbook-reading-flow--measurement .reading-formula-line {
+  min-width: 0;
+  padding: var(--geometry-formula-gap) .125rem;
+  border: 0;
+  background: transparent;
+  line-height: 1.5;
+}
+
+.textbook-reading-flow--measurement .reading-subsection + .reading-subsection {
+  margin-block-start: 1.5rem;
+}
+
+.textbook-reading-flow--measurement .geometry-method-title {
+  margin-block: 0 .65rem;
+  font-size: 1.15rem;
+}
+
+.textbook-reading-flow--measurement .geometry-problem-stem {
+  display: grid;
+  gap: .3rem;
+  min-width: 0;
+  margin-block: .25rem .65rem;
+  padding: .85rem clamp(.65rem, 2.5vw, 1.1rem);
+  border: 1px solid #ccd6df;
+  border-radius: .65rem;
+  background: #f2f6fa;
+  line-height: 1.7;
+}
+
+.geometry-problem-stem__number {
+  color: var(--color-primary);
+  font-size: .9rem;
+}
+
+.geometry-problem-stem__row {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.textbook-reading-flow--measurement .geometry-source-note {
+  margin-block-start: .65rem;
+  color: var(--v2-muted, var(--color-muted));
+  font-size: .8rem;
+}
+
+.textbook-reading-flow--measurement .geometry-followup-title {
+  margin-block-start: 1.75rem;
+  box-shadow: 0 -1px var(--color-border);
+}
+
+.textbook-reading-flow--sine-cosine .geometry-reasoning-heading {
+  margin: .75rem 0 0;
+  color: var(--color-primary);
+  font-size: .95rem;
+  line-height: 1.45;
+}
+
+.textbook-reading-flow--sine-cosine .geometry-subproblem-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .6rem;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.textbook-reading-flow--sine-cosine .geometry-subproblem-heading span {
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.textbook-reading-flow--sine-cosine .reading-subsection + .geometry-subproblem-continuation {
+  margin-block-start: .85rem;
+  padding-block-start: .85rem;
+  border-color: var(--v2-line, var(--color-line));
+}
+
+.textbook-reading-flow--geometry-extension .reading-paragraph {
+  line-height: 1.75;
+}
+
+.geometry-equation-group--result {
+  display: grid;
+  gap: var(--geometry-note-gap);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.geometry-equation-group--result > h5 {
+  margin: 0;
+  color: var(--color-primary);
+  font-size: .9rem;
+}
+
+@media (max-width: 390px) {
+  .textbook-reading-flow--measurement .geometry-equation-group--result .reading-formula-line {
+    font-size: clamp(.875rem, 4.5vw, 1.04rem);
+  }
+}
+
+.geometry-derivation {
+  display: grid;
+  gap: var(--geometry-formula-gap);
+  min-width: 0;
+}
+
+.geometry-derivation > .geometry-inline-feedback {
+  margin-block-start: calc(var(--geometry-note-gap) - var(--geometry-formula-gap));
+}
+
+.geometry-current-instruction {
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+
+.geometry-inline-feedback {
+  padding: .45rem .65rem;
+  border-inline-start: 2px solid #d39a95;
+  background: #fff8f4;
+  font-size: .9rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.geometry-inline-feedback p {
+  margin: 0;
+}
+
+.geometry-inline-feedback p + p {
+  margin-block-start: .2rem;
+}
+
+.geometry-inline-feedback strong {
+  color: #9b292c;
+  margin-inline-end: .6rem;
+}
+
+.geometry-feedback-position {
+  font-weight: 600;
+  margin-inline-end: .45rem;
+}
+
+.geometry-filled-answer {
+  border: 1px solid #265e96;
+  background: #e8f3ff;
+  padding: .05em .28em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.geometry-slot-math [data-geometry-filled-slot] .fbox,
+.geometry-practice-formula .fbox {
+  border-color: #265e96;
+  box-shadow: inset 0 0 0 1px #265e96;
+}
+
+.geometry-slot-math {
+  position: relative;
+  display: inline-block;
+}
+
+.geometry-slot-math [data-geometry-active-slot] {
+  color: var(--color-primary);
+}
+
+.geometry-slot-hit-area {
+  position: absolute;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.geometry-slot-hit-area:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+.geometry-derivation .reading-formula-line > .geometry-math-content {
+  display: inline-block;
+  position: relative;
+  left: var(--geometry-relation-shift, 0px);
+}
+
+.textbook-reading-flow--measurement .reading-formula-line:has(.geometry-slot-hit-area) {
+  padding-block: .9rem;
+}
+
+@media (max-width: 360px) {
+  .textbook-reading-flow--measurement .geometry-formula-line--narrow {
+    font-size: .9rem;
+    padding-inline: 0;
+  }
+}
+
+
+.geometry-solution {
+  display: grid;
+  gap: var(--geometry-paragraph-gap);
+  min-width: 0;
+}
+
+.geometry-solution__label {
+  width: max-content;
+  margin: 0;
+  color: var(--color-primary);
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.geometry-derivation .reading-formula-line:has(.geometry-equation-number) {
+  position: relative;
+}
+
+.geometry-equation-number {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-end: var(--geometry-formula-gap);
+  font-size: .85em;
+  white-space: nowrap;
+  translate: 0 var(--geometry-number-offset, 0);
+}
+
+.geometry-equation-baseline {
+  display: inline-block;
+  width: 0;
+  height: 0;
+}
+
+.geometry-formula-line--number-below .geometry-equation-number {
+  position: static;
+  display: block;
+  width: max-content;
+  margin-inline-start: auto;
+}
+
+.textbook-page--geometry-focus .session-header {
+  padding-bottom: .35rem;
+}
+
+@media (max-width: 480px) {
+  .textbook-page--geometry-focus {
+    gap: .55rem;
+  }
+
+  .textbook-page--geometry-focus .knowledge-point-grid {
+    gap: .28rem;
+    margin-block-end: .55rem;
+  }
+
+  .textbook-page--geometry-focus .knowledge-point-grid button {
+    padding: .28rem .35rem;
+    min-height: 44px;
+  }
+
+  .textbook-reading-flow--measurement .numbers-zip-math-table th,
+  .textbook-reading-flow--measurement .numbers-zip-math-table td,
+  .practice-session-page .question-table-wrap:has(thead th:nth-child(4):last-child) :is(th, td) {
+    padding: .33rem .19rem;
+    text-align: center;
+  }
+
+  .textbook-reading-flow--measurement .numbers-zip-math-table {
+    margin-block: .25rem;
+  }
+
+  .practice-session-page .question-table-wrap:has(thead th:nth-child(4):last-child) table {
+    min-width: 0;
+    font-size: .79rem;
+  }
+}
