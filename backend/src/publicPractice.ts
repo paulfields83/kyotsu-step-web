@@ -42,7 +42,7 @@ function stablePracticeChoiceOrder<T extends {id:string}>(options:T[],seedText:s
   return ordered
 }
 
-function publicAssets(question: PracticeQuestion, apiOrigin: string) {
+export function publicAssets(question: PracticeQuestion, apiOrigin: string) {
   return (question.assets ?? []).map((asset) => ({
     ...asset,
     src: asset.src.startsWith('assets/')

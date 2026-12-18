@@ -4,7 +4,7 @@
   "course": "math-a",
   "majorUnit": {
     "id": "geometric-properties",
-    "label": "図形の性質（4STEP）（改订版2）",
+    "label": "图形的性质（改3）",
     "order": 8
   },
   "subcategories": [
@@ -183,6 +183,18 @@
           "order": 1
         }
       ]
+    },
+{
+  "id": "native-plane-prototype",
+  "label": "平面図形の探究",
+  "order": 99,
+  "problemTypes": [
+    {
+      "id": "numbered",
+      "label": "問題",
+      "order": 1
     }
   ]
+}
+]
 }
