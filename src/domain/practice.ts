@@ -67,7 +67,22 @@ export type PublicPracticeStep = {
   blankIds: string[]
 }
 
+export type PracticeHotspots = {
+  blankId: string
+  assetId: string
+  points: { optionId: string; x: number; y: number }[]
+}
+
 export type PublicPracticeQuestion = PracticeQuestionSummary & {
+  nativeGuidance?: {
+    version: number
+    modelCheckAfterStep?: number
+    viewsAfterStep?: number
+    regularHexagon?: boolean
+    completionMode?: 'direct' | 'proof'
+    hotspots?: PracticeHotspots[]
+    relatedQuestions?: { questionId: string; title: string }[]
+  }
   knowledgeGroupTitle?: string
   previousVersions?: Array<{ questionId: string; revision: number }>
   schemaVersion: '1.0'

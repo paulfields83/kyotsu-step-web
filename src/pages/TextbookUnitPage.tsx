@@ -1534,6 +1534,7 @@ export function TextbookUnitPage() {
           <h1>{compactGeometry ? currentSection.title
             : targetMatch ? `${targetMatch.chapter.label}：${targetMatch.lesson.label}`
               : focusedSection ? `${conciseTextbookTitle(unit)}：${currentSection.title}` : unit.title}</h1>
+            {unit.unitId === 'math-1a-geometric-properties' && <a className="raised-link" href="/plane-r40/">{text('平面図形の演習室', '平面几何练习室')}</a>}
           {!targetSelected && !focusedSection && unit.subtitle && <p>{unit.subtitle}</p>}
         </div>
         {!compactGeometry && <StatusBadge>

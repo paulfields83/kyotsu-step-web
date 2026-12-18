@@ -1,3 +1,4 @@
+import { GuidedPracticePage } from './GuidedPracticePage'
 import { Check, Circle, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
@@ -371,7 +372,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
       .then((value) => {
         if (!current) return
         setQuestion(value)
-        setAnswers(readReviewedPracticeProgress(value))
+        setAnswers(value?.nativeGuidance ? {} : readReviewedPracticeProgress(value))
       })
       .catch(() => { if (current) setLoadError(true) })
       .finally(() => { if (current) setLoading(false) })
@@ -411,12 +412,20 @@ function PracticeSession({ questionId }: { questionId: string }) {
     : savedCompletion.find((answer) => answer?.completionAssets)?.completionAssets ?? []
 
   if (loading) return <div className="page-stack"><div className="v2-empty-card">{text('問題を読み込んでいます…', '正在读取题目…')}</div></div>
-  if (loadError || !question) return (
+  if (loadError || !question || question.questionId !== questionId) return (
     <div className="page-stack">
       <div className="v2-empty-card">{text('後端から問題を読み込めませんでした。', '无法从后端读取题目。')}</div>
       <Link className="v2-primary-action" to="/learn">{text('学習へ戻る', '返回学习')}</Link>
     </div>
   )
+
+  if (question.nativeGuidance && ![1, 2, 3].includes(question.nativeGuidance.version)) {
+    return <div className="page-stack"><p role="status">{text('この形式の演習は現在の画面では利用できません。', '此界面暂不支持这种练习。')}</p>
+      <Link to="/learn">{text('学習へ戻る', '返回学习')}</Link></div>
+  }
+  if (question.nativeGuidance) {
+    return <GuidedPracticePage key={question.questionId + ':' + question.revision} question={question} />
+  }
 
   const isGeometryMeasurement = isGeometryMeasurementPractice(question)
   const keepProgress = keepsReviewedPracticeProgress(question)

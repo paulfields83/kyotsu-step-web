@@ -3,7 +3,7 @@ import { useI18n } from '../../i18n/runtime'
 import { BlockMath, InlineMath } from 'react-katex'
 import { MathText } from '../learning/MathText'
 
-function resolveAssetSrc(src: string) {
+export function resolveAssetSrc(src: string) {
   if (/^(?:https?:|data:|blob:)/i.test(src)) return src
 
   const viteBase = (import.meta as ImportMeta & { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/'

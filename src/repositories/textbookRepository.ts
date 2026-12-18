@@ -32,13 +32,13 @@ class ApiTextbookRepository implements TextbookRepository {
   private readonly baseUrl = apiBaseUrl()
 
   async listPublished() {
-    const response = await fetch(`${this.baseUrl}/api/textbooks?include=numbers-expressions-zip`)
+    const response = await fetch(`${this.baseUrl}/api/textbooks?include=numbers-expressions-zip&nativePlane=1`)
     const units = await readJson<PublicTextbookUnit[]>(response)
     return units.map(removeGeometryIntroductions)
   }
 
   async getById(unitId: string) {
-    const response = await fetch(`${this.baseUrl}/api/textbooks/${encodeURIComponent(unitId)}`)
+    const response = await fetch(`${this.baseUrl}/api/textbooks/${encodeURIComponent(unitId)}?nativePlane=1`)
     if (response.status === 404) return undefined
     return removeGeometryIntroductions(await readJson<PublicTextbookUnit>(response))
   }
