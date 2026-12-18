@@ -513,14 +513,6 @@
         "$PQ=QR$ かつ $SR=SP$": "示した等長はPQとSRであり、隣の辺の等しさではない。"
       }
     },
-    "math-geo-e05-r2-length": {
-      "validator": "exact",
-      "answer": "$EF=2\\times5/9=10/9$",
-      "wrongReasons": {
-        "$EF=2\\times9/5=18/5$": "EFはCE=5側の小さい三角形に対応する。",
-        "$EF=2+5/9$": "相似は和でなく倍率で長さを結ぶ。"
-      }
-    },
     "math-geo-e08-1-r2-directions": {
       "validator": "exact",
       "answer": "$BD$ と $BE$",
@@ -1774,6 +1766,254 @@
         "3√5/4": "3t は PD の長さ。PE＝5t を使おう。",
         "√5/4": "√5/4 は t の値だ。EP はその 5 倍。",
         "5/4": "5/4 は PB。今は PE＝5t を使う。"
+      }
+    },
+    "pg-ratio-step-1": {
+      "validator": "exact",
+      "answer": "2:1",
+      "wrongReasons": {
+        "1:2": "BD が対応するのは AB のほう。AB は AC の2倍である。",
+        "4:3": "辺 BC は分けられる辺。比を決めるのは角 A に接する AB、AC。"
+      }
+    },
+    "pg-ratio-step-2": {
+      "validator": "exact",
+      "answer": "BE−CE=6",
+      "wrongReasons": {
+        "BE+CE=6": "和が6なのは内分点 D を使った場合。B–C–E の順を確認しよう。",
+        "CE−BE=6": "B から E までは C から E までより長い。"
+      }
+    },
+    "pg-centroid-step-1": {
+      "validator": "exact",
+      "answer": "GM と AM",
+      "wrongReasons": {
+        "GB と AB": "GB と AB は同一直線上にない。共通の頂点 B を高さの出発点にしてみよう。",
+        "BM と AM": "BM と AM は同一直線上にない。"
+      }
+    },
+    "pg-centroid-step-2": {
+      "validator": "exact",
+      "answer": "1:3",
+      "wrongReasons": {
+        "1:2": "AM は AG と GM を合わせた全体。",
+        "2:3": "2 は頂点側 AG の長さに対応する。"
+      }
+    },
+    "pg-ceva-step-1": {
+      "validator": "exact",
+      "answer": "チェバの定理",
+      "wrongReasons": {
+        "メネラウスの定理": "こちらは一つの直線上の三点を扱う。いま与えられたのは三本の共点である。",
+        "方べきの定理": "円と二直線の条件は与えられていない。"
+      }
+    },
+    "pg-ceva-step-2": {
+      "validator": "exact",
+      "answer": "2:1",
+      "wrongReasons": {
+        "1:2": "前の積と同じ数ではなく、その逆数を掛ける。",
+        "3:2": "最初の辺だけではなく、二つの比の積を使おう。"
+      }
+    },
+    "pg-inequality-step-1": {
+      "validator": "exact",
+      "answer": "3<x<11",
+      "wrongReasons": {
+        "3≤x≤11": "両端では三点が一直線に並び、三角形をつくれない。",
+        "0<x<11": "x が短すぎると、長さ7の辺に残り二辺の和が届かない。"
+      }
+    },
+    "pg-inequality-step-2": {
+      "validator": "exact",
+      "answer": "7",
+      "wrongReasons": {
+        "6": "4と10の両方を数える。単なる差に1を加える。",
+        "8": "11は範囲に入らない。最後の整数は10。"
+      }
+    },
+    "pg-cyclic-step-1": {
+      "validator": "exact",
+      "answer": "∠ADC",
+      "wrongReasons": {
+        "∠BCD": "C は B の隣の頂点。四角形を順にたどろう。",
+        "∠DAB": "A は B の隣。向かいの頂点は D。"
+      }
+    },
+    "pg-cyclic-step-2": {
+      "validator": "exact",
+      "answer": "68°",
+      "wrongReasons": {
+        "112°": "同じ弧を見込む円周角ではない。凸四角形の対角の和を使う。",
+        "56°": "中心角と円周角の組ではない。"
+      }
+    },
+    "pg-tangent-step-1": {
+      "validator": "exact",
+      "answer": "BC+DA",
+      "wrongReasons": {
+        "AB+BC": "同じ頂点から出る二つの接線長は等しい。四項それぞれを一度ずつ含む二辺を探そう。",
+        "BC+CD": "C の接線長が二度現れ、A の分が欠ける。"
+      }
+    },
+    "pg-tangent-step-2": {
+      "validator": "exact",
+      "answer": "8",
+      "wrongReasons": {
+        "6": "既知の三辺を 7+6=5+DA に置いて考える。",
+        "18": "等式の両辺から5を引く。"
+      }
+    },
+    "pg-power-step-1": {
+      "validator": "exact",
+      "answer": "9",
+      "wrongReasons": {
+        "1": "P–A–B なので、PA と AB をつなぐ。",
+        "5": "5は弦 AB の長さ。積の二つの線分はどちらも P から測る。"
+      }
+    },
+    "pg-power-step-2": {
+      "validator": "exact",
+      "answer": "6",
+      "wrongReasons": {
+        "36": "36 は長さの二乗。",
+        "−6": "線分の長さには正の平方根を取る。"
+      }
+    },
+    "pg-twocircles-step-1": {
+      "validator": "exact",
+      "answer": "5−3",
+      "wrongReasons": {
+        "5+3": "同じ側の二つの高さには差を使う。",
+        "10−5": "10 は中心を結ぶ斜辺の長さ。"
+      }
+    },
+    "pg-twocircles-step-2": {
+      "validator": "exact",
+      "answer": "6",
+      "wrongReasons": {
+        "8": "8は高さ。斜辺10との関係からもう一つの直角辺を求める。",
+        "4√6": "これは同じ側の場合。反対側では両半径の分だけ離れる。"
+      }
+    },
+    "pg-divide-step-1": {
+      "validator": "exact",
+      "answer": "VB",
+      "wrongReasons": {
+        "AB": "AB と平行なままでは AB 上に交点 D ができない。",
+        "AV": "U はすでに AV 上にある。頂点 B に向かう方向を写そう。"
+      }
+    },
+    "pg-divide-step-2": {
+      "validator": "exact",
+      "answer": "AD:AB=2:5",
+      "wrongReasons": {
+        "AD:DB=2:5": "相似な三角形の対応辺は小さい全辺 AD と大きい全辺 AB。",
+        "AD:AB=2:3": "五つの区間が全体に当たる。"
+      }
+    },
+    "pg-transfer-step-1": {
+      "validator": "exact",
+      "answer": "PA×PB=PC×PD",
+      "wrongReasons": {
+        "PA×PC=PB×PD": "P を通る同一直線上の二つの距離を一組にする。",
+        "PA+PB=PC+PD": "二つの弦が同じ長さという条件は与えられていない。"
+      }
+    },
+    "pg-transfer-step-2": {
+      "validator": "exact",
+      "answer": "36",
+      "wrongReasons": {
+        "15": "求めるのは3と12の和ではなく積。",
+        "144": "各三角形の面積にはそれぞれ1/2が必要。"
+      }
+    },
+    "pg-order-step-1": {
+      "validator": "exact",
+      "answer": "40°",
+      "wrongReasons": {
+        "20°": "二つの角の差ではなく、和を180°から引こう。",
+        "140°": "残りの一角を求めよう。"
+      }
+    },
+    "pg-order-step-2": {
+      "validator": "exact",
+      "answer": "AB＜AC＜BC",
+      "wrongReasons": {
+        "BC＜AC＜AB": "∠A の向かいは BC。大きい角には長い辺が対応する。",
+        "AC＜AB＜BC": "頂点 C を含まない辺を探そう。"
+      }
+    },
+    "pg-arc-step-1": {
+      "validator": "exact",
+      "answer": "P を含まない小弧 AB",
+      "wrongReasons": {
+        "P を含む大弧 AB": "角の頂点を含まない方を選ぼう。",
+        "半円": "AB は直径ではない。"
+      }
+    },
+    "pg-arc-step-2": {
+      "validator": "exact",
+      "answer": "60°",
+      "wrongReasons": {
+        "120°": "120° は中心で測った角。",
+        "30°": "半分にするのは一度だけ。"
+      }
+    },
+    "pg-chord-step-1": {
+      "validator": "exact",
+      "answer": "∠APB",
+      "wrongReasons": {
+        "∠PAB": "弦 AB の両端が角の両辺に来るようにしよう。",
+        "∠ABP": "頂点は弦の端ではない。"
+      }
+    },
+    "pg-chord-step-2": {
+      "validator": "exact",
+      "answer": "45°",
+      "wrongReasons": {
+        "90°": "直角になるのは接線と接点への半径。",
+        "135°": "P は T と弦の反対側にある。"
+      }
+    },
+    "pg-bisect-step-1": {
+      "validator": "exact",
+      "answer": "BP＝CP",
+      "wrongReasons": {
+        "AP＝BP": "円弧の中心を確認しよう。",
+        "AB＝BP": "最初と次のコンパスの開きは異なってよい。"
+      }
+    },
+    "pg-bisect-step-2": {
+      "validator": "exact",
+      "answer": "AP",
+      "wrongReasons": {
+        "BC": "二つの三角形 ABP、ACP の辺を書き出そう。",
+        "AC": "AC は △ABP の辺ではない。"
+      }
+    },
+    "pg-contact-step-1": {
+      "validator": "exact",
+      "answer": "90°",
+      "wrongReasons": {
+        "45°": "直径が見込む弧は半円。",
+        "180°": "中心角と円周角を区別しよう。"
+      }
+    },
+    "pg-contact-step-2": {
+      "validator": "exact",
+      "answer": "半径 OT と PT が垂直",
+      "wrongReasons": {
+        "OM＝MP": "中点の条件だけでは接点は決まらない。",
+        "OT＝PT": "二辺の長さが等しい必要はない。"
+      }
+    },
+    "pg-e05-corrected-length": {
+      "validator": "exact",
+      "answer": "5/3",
+      "wrongReasons": {
+        "10/9": "DF は 3。比例式の右辺に入れた数を確かめよう。",
+        "27/5": "9 と EF が外項になるように並べよう。"
       }
     }
   }

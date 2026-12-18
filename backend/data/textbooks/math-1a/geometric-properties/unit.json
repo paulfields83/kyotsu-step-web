@@ -293,9 +293,108 @@
           "src": "assets/reviewed-9e216e7e30c7355ccc94.png",
           "alt": "P、Q、Rは順にBC、CA、AB上にあり、AP・BQ・CRはXで交わる。",
           "caption": "節末4の図"
+        },
+        {
+          "id": "pg-ratio-fig",
+          "src": "assets/pg-ratio.svg",
+          "alt": "△ABC の内角の二等分線 AD と、外角の二等分線 AE。"
+        },
+        {
+          "id": "pg-centroid-fig",
+          "src": "assets/pg-centroid.svg",
+          "alt": "G は頂点 A と辺 BC の中点 M を結ぶ中線上の重心。"
+        },
+        {
+          "id": "pg-ceva-fig",
+          "src": "assets/pg-ceva.svg",
+          "alt": "辺 BC 上の D、CA 上の E、AB 上の F と三本の線。"
+        },
+        {
+          "id": "pg-order-fig",
+          "src": "assets/pg-order.svg",
+          "alt": "角の向かいにある辺を探す"
         }
       ],
       "readingFlow": [
+        {
+          "id": "pg-ratio-topic",
+          "type": "topic",
+          "text": "導入例　内分と外分を図で区別する",
+          "role": "application"
+        },
+        {
+          "id": "pg-ratio-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "△ABC で AB=8、AC=4、BC=6。角 A の内角と外角をそれぞれ二等分し、直線 BC との交点を D、E とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-ratio-display",
+          "figureId": "pg-ratio-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-ratio-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "D は辺 BC の上にある。BD と DC の比は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-ratio-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-ratio-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "BD+DC=6 より BD=4、DC=2。E は C の外側にある。BE と CE の間に成り立つ関係は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-ratio-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-ratio-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "内角でも外角でも、比を決めるのは角をはさむ二辺。違うのは、二つの部分を足して全体にするか、引いて元の辺に戻すかだ。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-ratio-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BD:DC=BE:EC=2:1"
+            }
+          ]
+        },
+        {
+          "id": "pg-ratio-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "BE:CE=2:1 で差が6だから CE=6。DE=DC+CE=8。"
+            }
+          ]
+        },
         {
           "id": "geo-c01-topic",
           "type": "topic",
@@ -601,7 +700,7 @@
           "text": "深進数学A 教科書ガイド 問1 外角の二等分線の定理を証明する（p.68 / PDF 70）"
         },
         {
-          "id": "geo-q01-r2-p1",
+          "id": "geo-q01-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -862,7 +961,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q02-reviewed-1",
+          "id": "geo-q02-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -928,7 +1027,7 @@
           ]
         },
         {
-          "id": "geo-q02-reviewed-2",
+          "id": "geo-q02-reviewed-2-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -1725,7 +1824,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q03-reviewed-1",
+          "id": "geo-q03-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -1807,7 +1906,7 @@
           ]
         },
         {
-          "id": "geo-q03-reviewed-2",
+          "id": "geo-q03-reviewed-2-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -2284,6 +2383,85 @@
           ]
         },
         {
+          "id": "pg-centroid-topic",
+          "type": "topic",
+          "text": "導入例　底辺を選び直して面積を比べる",
+          "role": "application"
+        },
+        {
+          "id": "pg-centroid-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "面積36の △ABC で M は BC の中点、G は重心である。BC の半分を底辺にすると △ABM の面積は18になる。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-centroid-display",
+          "figureId": "pg-centroid-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-centroid-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "△GBM と △ABM で、直線 AM 上のどの底辺を比べれば高さが共通になるか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-centroid-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-centroid-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "重心の性質は AG:GM=2:1。ここで GM:AM は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-centroid-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-centroid-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形の面積を角括弧で表す。頂点 B から直線 AM までの高さは、底辺を取り替えても変わらない。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-centroid-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{[GBM]}{[ABM]}=\\frac{GM}{AM}=\\frac13"
+            }
+          ]
+        },
+        {
+          "id": "pg-centroid-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "高さが共通なので、△GBM の面積は 18×1/3=6。"
+            }
+          ]
+        },
+        {
           "id": "geo-c02-topic",
           "type": "topic",
           "text": "1.5 中線と重心を面積で読む"
@@ -2532,7 +2710,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q04-reviewed-1",
+          "id": "geo-q04-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -3243,7 +3421,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q05-reviewed-1",
+          "id": "geo-q05-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -4126,7 +4304,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q06-reviewed-1",
+          "id": "geo-q06-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -4506,6 +4684,85 @@
           ]
         },
         {
+          "id": "pg-ceva-topic",
+          "type": "topic",
+          "text": "導入例　共点条件から最後の比を選ぶ",
+          "role": "application"
+        },
+        {
+          "id": "pg-ceva-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "△ABC の辺 BC、CA、AB 上に、それぞれ D、E、F がある。BD:DC=2:3、CE:EA=3:4。AD、BE、CF が一点で交わるとする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-ceva-display",
+          "figureId": "pg-ceva-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-ceva-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三本が一点で交わる条件を、辺の比で表す定理は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-ceva-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-ceva-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "BD/DC と CE/EA の積は 1/2。一周の積を1にする AF:FB は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-ceva-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-ceva-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三つの比を B から C、C から A、A から B の向きにそろえる。途中で一つだけ逆にしないようにしよう。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-ceva-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac23\\cdot\\frac34\\cdot\\frac{AF}{FB}=1"
+            }
+          ]
+        },
+        {
+          "id": "pg-ceva-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "(2/3)×(3/4)×2=1。逆向きに使うときは D、E、F の位置も確かめる。"
+            }
+          ]
+        },
+        {
           "id": "geo-c05-topic",
           "type": "topic",
           "text": "1.13 一点に集まる三本の線とチェバの定理"
@@ -4797,7 +5054,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q07-reviewed-1",
+          "id": "geo-q07-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -4871,7 +5128,7 @@
           ]
         },
         {
-          "id": "geo-q07-reviewed-2",
+          "id": "geo-q07-reviewed-2-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -5481,7 +5738,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q08-reviewed-1",
+          "id": "geo-q08-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -6060,7 +6317,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q09-1-reviewed-1",
+          "id": "geo-q09-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -6134,7 +6391,7 @@
           ]
         },
         {
-          "id": "geo-q09-1-reviewed-2",
+          "id": "geo-q09-1-reviewed-2-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -6589,6 +6846,85 @@
           ]
         },
         {
+          "type": "topic",
+          "id": "pg-order-topic",
+          "role": "application",
+          "text": "導入例　角の向かいにある辺を探す"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-order-stem",
+          "parts": [
+            {
+              "type": "text",
+              "text": "△ABC で ∠A＝80°、∠B＝60°。辺の長さを測らずに、短い順に並べよう。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-order-display",
+          "figureId": "pg-order-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-order-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "内角の和から、∠C は何度か。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-order-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-order-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "最も小さい角の向かいから順に読むと、どうなるか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-order-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-order-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "辺を比べる前に、残りの角を確定する。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-order-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle C=180^\\circ-140^\\circ=40^\\circ"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-order-close",
+          "parts": [
+            {
+              "type": "text",
+              "text": "∠C＜∠B＜∠A だから AB＜AC＜BC。同じ三角形の中なら、この対応を逆向きに使って角も比べられる。"
+            }
+          ]
+        },
+        {
           "id": "geo-c07-topic",
           "type": "topic",
           "text": "1.19 辺の大小と三角形ができる条件"
@@ -6843,7 +7179,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q10-reviewed-1",
+          "id": "geo-q10-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -7012,13 +7348,87 @@
           ]
         },
         {
+          "id": "pg-inequality-topic",
+          "type": "topic",
+          "text": "導入例　成立条件の端を確かめる",
+          "role": "application"
+        },
+        {
+          "id": "pg-inequality-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二辺が4と7の三角形で、第三辺の長さ x を正の整数とする。"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-inequality-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形の成立を表す x の範囲は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-inequality-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-inequality-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "整数の最小値は4。最大値を含めて数えると何通りか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-inequality-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-inequality-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "長さが差や和に等しいと三つの頂点が一直線に並ぶ。両端は含まない。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-inequality-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "|7-4|<x<7+4"
+            }
+          ]
+        },
+        {
+          "id": "pg-inequality-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "整数は4、5、6、7、8、9、10。三角不等式と整数の個数を別々に確認しよう。"
+            }
+          ]
+        },
+        {
           "id": "geo-q11-topic",
           "type": "topic",
           "text": "1.21 問11 三辺12,b,18の範囲",
           "role": "application"
         },
         {
-          "id": "geo-q11-reviewed-1",
+          "id": "geo-q11-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -7201,7 +7611,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q12-reviewed-1",
+          "id": "geo-q12-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -7379,7 +7789,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s1e01-reviewed-1",
+          "id": "geo-s1e01-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -7654,7 +8064,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s1e02-1-reviewed-1",
+          "id": "geo-s1e02-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -7744,7 +8154,7 @@
           ]
         },
         {
-          "id": "geo-s1e02-1-reviewed-2",
+          "id": "geo-s1e02-1-reviewed-2-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -8151,7 +8561,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s1e03-1-reviewed-1",
+          "id": "geo-s1e03-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -8312,7 +8722,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s1e04-1-reviewed-1",
+          "id": "geo-s1e04-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -8739,7 +9149,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s1e05-reviewed-1",
+          "id": "geo-s1e05-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -8879,7 +9289,8 @@
             "$BE-CE$",
             "$BE+CE$",
             "$CE-BE$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c01-r2-bases",
@@ -8890,7 +9301,8 @@
             "$BD^2:DC^2$",
             "$BD:DC$",
             "$AB:AC$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c01-r2-length",
@@ -8901,7 +9313,8 @@
             "$6$",
             "$4$",
             "$15$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-q01-r2-equal",
@@ -8912,7 +9325,8 @@
             "$AB=AC$",
             "$AQ=AC$",
             "$CQ=AC$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-q01-r2-point",
@@ -8923,7 +9337,8 @@
             "$E=C$",
             "$E=B$",
             "$E=E\\prime$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c02-r2-ratio",
@@ -8934,7 +9349,8 @@
             "$1:3$",
             "$2:1$",
             "$1:2$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c02-r2-area",
@@ -8945,7 +9361,8 @@
             "$12$",
             "$16$",
             "$8$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c03-r2-equal",
@@ -8956,7 +9373,8 @@
             "$OA=OB=OC$",
             "$OA+OB=OC$",
             "$OA=BC$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c03-r2-radius",
@@ -8967,7 +9385,8 @@
             "$10$",
             "$20$",
             "$5$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c04-r2-angle",
@@ -8978,7 +9397,8 @@
             "$90^\\circ-A/2$",
             "$A/2$",
             "$90^\\circ+A/2$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c21-r2-bisectors",
@@ -8989,7 +9409,8 @@
             "垂直二等分線",
             "内角の二等分線",
             "中線"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c22-r2-right",
@@ -9000,7 +9421,8 @@
             "$B/2+(180^\\circ-B)/2=90^\\circ$",
             "$B/2$",
             "$180^\\circ-B$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c05-r2-product",
@@ -9011,7 +9433,8 @@
             "$0$",
             "$3$",
             "$1$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c05-r2-third",
@@ -9022,7 +9445,8 @@
             "$2/3$",
             "$1/3$",
             "$3$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c06-r2-product",
@@ -9033,7 +9457,8 @@
             "$0$",
             "$1$",
             "$h_A+h_B+h_C$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c06-r2-position",
@@ -9044,7 +9469,8 @@
             "延長上の点の個数の条件",
             "三角形の内角和",
             "辺の長さが等しい条件"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c07-r2-range",
@@ -9055,7 +9481,8 @@
             "$|b-c|<a<b+c$",
             "$0<a<b+c$",
             "$|b-c|\\le a\\le b+c$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c07-r2-possible",
@@ -9066,7 +9493,8 @@
             "鈍角三角形を作る",
             "直角三角形を作る",
             "三角形を作れない"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "properties-guide-2-guide-bc-sum",
@@ -9757,6 +10185,126 @@
           "hints": [
             "$2<3x$ と $3x<2x+6$ をそれぞれ解こう。"
           ]
+        },
+        {
+          "id": "pg-ratio-step-1",
+          "label": "1",
+          "prompt": "D は辺 BC の上にある。BD と DC の比は？",
+          "answerType": "text",
+          "choices": [
+            "1:2",
+            "4:3",
+            "2:1"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-ratio-step-2",
+          "label": "2",
+          "prompt": "BD+DC=6 より BD=4、DC=2。E は C の外側にある。BE と CE の間に成り立つ関係は？",
+          "answerType": "text",
+          "choices": [
+            "CE−BE=6",
+            "BE−CE=6",
+            "BE+CE=6"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-centroid-step-1",
+          "label": "1",
+          "prompt": "△GBM と △ABM で、直線 AM 上のどの底辺を比べれば高さが共通になるか。",
+          "answerType": "text",
+          "choices": [
+            "GM と AM",
+            "GB と AB",
+            "BM と AM"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-centroid-step-2",
+          "label": "2",
+          "prompt": "重心の性質は AG:GM=2:1。ここで GM:AM は？",
+          "answerType": "text",
+          "choices": [
+            "1:2",
+            "2:3",
+            "1:3"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-ceva-step-1",
+          "label": "1",
+          "prompt": "三本が一点で交わる条件を、辺の比で表す定理は？",
+          "answerType": "text",
+          "choices": [
+            "方べきの定理",
+            "チェバの定理",
+            "メネラウスの定理"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-ceva-step-2",
+          "label": "2",
+          "prompt": "BD/DC と CE/EA の積は 1/2。一周の積を1にする AF:FB は？",
+          "answerType": "text",
+          "choices": [
+            "2:1",
+            "1:2",
+            "3:2"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-order-step-1",
+          "label": "1",
+          "prompt": "内角の和から、∠C は何度か。",
+          "answerType": "text",
+          "choices": [
+            "20°",
+            "140°",
+            "40°"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-order-step-2",
+          "label": "2",
+          "prompt": "最も小さい角の向かいから順に読むと、どうなるか。",
+          "answerType": "text",
+          "choices": [
+            "AB＜AC＜BC",
+            "BC＜AC＜AB",
+            "AC＜AB＜BC"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-inequality-step-1",
+          "label": "1",
+          "prompt": "三角形の成立を表す x の範囲は？",
+          "answerType": "text",
+          "choices": [
+            "3≤x≤11",
+            "0<x<11",
+            "3<x<11"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-inequality-step-2",
+          "label": "2",
+          "prompt": "整数の最小値は4。最大値を含めて数えると何通りか。",
+          "answerType": "text",
+          "choices": [
+            "6",
+            "7",
+            "8"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -9764,6 +10312,7 @@
           "id": "side-ratios",
           "title": "内分・外分と角の二等分線",
           "topicIds": [
+            "pg-ratio-topic",
             "geo-c01-topic",
             "geo-q01-topic",
             "geo-q02-topic",
@@ -9798,6 +10347,7 @@
           "id": "triangle-centers",
           "title": "三角形の五心",
           "topicIds": [
+            "pg-centroid-topic",
             "geo-c02-topic",
             "geo-q04-topic",
             "geo-c03-topic",
@@ -9848,6 +10398,7 @@
           "id": "ceva-menelaus",
           "title": "面積比とチェバ・メネラウスの定理",
           "topicIds": [
+            "pg-ceva-topic",
             "geo-c05-topic",
             "geo-q07-topic",
             "geo-c06-topic",
@@ -9888,6 +10439,7 @@
           "id": "side-angle-order",
           "title": "三角形の辺と角の大小",
           "topicIds": [
+            "pg-order-topic",
             "geo-c07-topic",
             "geo-q10-topic"
           ],
@@ -9908,6 +10460,7 @@
           "id": "triangle-inequalities",
           "title": "三角形の成立条件と不等式",
           "topicIds": [
+            "pg-inequality-topic",
             "geo-q11-topic",
             "geo-q12-topic",
             "geo-s1e05-topic"
@@ -10443,9 +10996,123 @@
           "src": "assets/reviewed-b43b600cb7167ed2d1ea.svg",
           "alt": "内側の共通接線では垂足 H、外側の共通接線では垂足 K を加えた図。 O′H は 7、O′K は 1。",
           "caption": "補助図"
+        },
+        {
+          "id": "pg-arc-fig",
+          "src": "assets/pg-arc.svg",
+          "alt": "弧のどちら側から見るか"
+        },
+        {
+          "id": "pg-cyclic-fig",
+          "src": "assets/pg-cyclic.svg",
+          "alt": "頂点が A、B、C、D の順に並ぶ凸四角形。"
+        },
+        {
+          "id": "pg-tangent-fig",
+          "src": "assets/pg-tangent.svg",
+          "alt": "凸四角形 ABCD の四辺すべてに接する円。"
+        },
+        {
+          "id": "pg-chord-fig",
+          "src": "assets/pg-chord.svg",
+          "alt": "接線と弦から円周角を読む"
+        },
+        {
+          "id": "pg-power-fig",
+          "src": "assets/pg-power.svg",
+          "alt": "点 P からの割線 PAB と、点 T で円に接する直線。"
+        },
+        {
+          "id": "pg-twocircles-fig",
+          "src": "assets/pg-twocircles.svg",
+          "alt": "二つの円と、二種類の共通接線。"
+        },
+        {
+          "id": "pg-twocircles-after-fig",
+          "src": "assets/pg-twocircles-after.svg",
+          "alt": "同じ側の半径を描き、小さい円の中心から平行線を引いた直角三角形。"
         }
       ],
       "readingFlow": [
+        {
+          "type": "topic",
+          "id": "pg-arc-topic",
+          "role": "application",
+          "text": "導入例　弧のどちら側から見るか"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-arc-stem",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円の中心を O とする。小さい方の ∠AOB は 120°。点 P は大きい方の弧 AB 上にある。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-arc-display",
+          "figureId": "pg-arc-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-arc-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "∠APB が見込むのはどの弧か。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-arc-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-arc-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じ弧に対する中心角と比べると、∠APB は何度か。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-arc-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-arc-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "中心角と円周角が同じ弧に対応していることを確認する。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-arc-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APB=\\tfrac12\\cdot120^\\circ=60^\\circ"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-arc-close",
+          "parts": [
+            {
+              "type": "text",
+              "text": "点 P を小弧側へ移すと、見込む弧の中心角は 360°−120°＝240°。円周角は 120° になる。弦だけでなく頂点の位置にも注目しよう。"
+            }
+          ]
+        },
         {
           "id": "geo-c08-topic",
           "type": "topic",
@@ -10676,7 +11343,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q13-1-reviewed-1",
+          "id": "geo-q13-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -10994,7 +11661,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q13-2-reviewed-1",
+          "id": "geo-q13-2-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -11385,6 +12052,85 @@
             {
               "type": "text",
               "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "pg-cyclic-topic",
+          "type": "topic",
+          "text": "導入例　円にのるための角を決める",
+          "role": "application"
+        },
+        {
+          "id": "pg-cyclic-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "A、B、C、D がこの順に並ぶ凸四角形で ∠ABC=112°。四点が一つの円にのる条件を探そう。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-cyclic-display",
+          "figureId": "pg-cyclic-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-cyclic-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "∠ABC と対角になるのは？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-cyclic-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-cyclic-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "四点が同一円周上にあるとき、∠ADC は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-cyclic-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-cyclic-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円に内接する凸四角形では、向かい合う二つの角の和が平角になる。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-cyclic-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC=180^\\circ-112^\\circ=68^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "pg-cyclic-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "112°+68°=180°。その逆も使えるので、二つの角を根拠から確定すれば共円を証明できる。"
             }
           ]
         },
@@ -11811,7 +12557,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q14-reviewed-1",
+          "id": "geo-q14-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -11956,7 +12702,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q15-1-reviewed-1",
+          "id": "geo-q15-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -12053,7 +12799,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q15-2-reviewed-1",
+          "id": "geo-q15-2-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -12135,7 +12881,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q16-reviewed-1",
+          "id": "geo-q16-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -12302,6 +13048,85 @@
           ]
         },
         {
+          "id": "pg-tangent-topic",
+          "type": "topic",
+          "text": "導入例　同じ点から引いた接線を組にする",
+          "role": "application"
+        },
+        {
+          "id": "pg-tangent-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円が凸四角形 ABCD の四辺に内接する。AB=7、BC=5、CD=6。各頂点から隣の二接点までの長さをそれぞれ a、b、c、d と書く。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-tangent-display",
+          "figureId": "pg-tangent-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-tangent-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "AB と CD に現れる四つの長さを、他のどの二辺の和で集められるか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-tangent-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-tangent-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "AB+CD=BC+DA から DA は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-tangent-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-tangent-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "AB と CD の和にも、BC と DA の和にも、a、b、c、d が一度ずつ現れる。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-tangent-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "DA=AB+CD-BC=8"
+            }
+          ]
+        },
+        {
+          "id": "pg-tangent-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "一本ずつの辺が向かいの辺と等しい必要はない。各接線長の対応が等式の根拠である。"
+            }
+          ]
+        },
+        {
           "id": "geo-c10-topic",
           "type": "topic",
           "text": "2.9 同じ点から引いた接線の長さ"
@@ -12459,7 +13284,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q17-reviewed-1",
+          "id": "geo-q17-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -12594,7 +13419,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q18-reviewed-1",
+          "id": "geo-q18-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -12719,6 +13544,85 @@
             {
               "type": "text",
               "text": "DS＋AS＝DA だから、AB＋CD＝(BQ＋CQ)＋(DS＋AS)＝BC＋DA。"
+            }
+          ]
+        },
+        {
+          "type": "topic",
+          "id": "pg-chord-topic",
+          "role": "application",
+          "text": "導入例　接線と弦から円周角を読む"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-chord-stem",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円の点 A で接線 AT を引く。∠TAB＝45°。弦 AB に対し、点 P は T と反対側の円周上にある。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-chord-display",
+          "figureId": "pg-chord-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-chord-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接弦定理で ∠TAB に対応する円周角はどれか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-chord-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-chord-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この図で ∠APB は何度か。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-chord-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-chord-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "角をつくる接線の向きと、円周上の頂点の側を確かめる。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-chord-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APB=\\angle TAB=45^\\circ"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-chord-close",
+          "parts": [
+            {
+              "type": "text",
+              "text": "弦 AB をはさんで P と T が反対側にあるので ∠APB＝∠TAB。接線の逆向きの半直線を選ぶと、接線と弦の角はその補角になる。"
             }
           ]
         },
@@ -12892,7 +13796,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q19-1-reviewed-1",
+          "id": "geo-q19-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -12999,7 +13903,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q19-2-reviewed-1",
+          "id": "geo-q19-2-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -13162,7 +14066,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q20-1-reviewed-1",
+          "id": "geo-q20-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -13259,7 +14163,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q20-2-reviewed-1",
+          "id": "geo-q20-2-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -13356,7 +14260,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q20-3-reviewed-1",
+          "id": "geo-q20-3-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -13448,6 +14352,85 @@
             {
               "type": "text",
               "text": "したがって、α＝65° である。"
+            }
+          ]
+        },
+        {
+          "id": "pg-power-topic",
+          "type": "topic",
+          "text": "導入例　積に使う線分の始点をそろえる",
+          "role": "application"
+        },
+        {
+          "id": "pg-power-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円外の P から引いた割線上の順序は P–A–B。PA=4、AB=5。P から円への接点を T とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-power-display",
+          "figureId": "pg-power-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-power-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "方べきの積 PA×PB に使う長さ PB は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-power-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-power-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "PT²=4×9。線分 PT の長さは？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-power-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-power-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接線は二つの交点が T で重なる場合と考えられる。積の両方の因子が PT になる。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-power-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PT^2=PA\\cdot PB=4\\cdot9=36"
+            }
+          ]
+        },
+        {
+          "id": "pg-power-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "PT=6。割線の外部だけの長さと、P から遠い交点までの全体を区別しよう。"
             }
           ]
         },
@@ -13703,7 +14686,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q21-1-reviewed-1",
+          "id": "geo-q21-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -13785,7 +14768,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q21-2-reviewed-1",
+          "id": "geo-q21-2-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -13872,7 +14855,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q22-reviewed-1",
+          "id": "geo-q22-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -13992,7 +14975,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q23-1-reviewed-1",
+          "id": "geo-q23-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -14074,7 +15057,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q23-2-reviewed-1",
+          "id": "geo-q23-2-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -14202,6 +15185,90 @@
             {
               "type": "text",
               "text": "y²＝3×(3＋1)＝12 より y＝2√3。上の割線と中心を通る割線の積を比べると、3×(3＋1)＝2×(2＋2r) より r＝2。\n逆も使える。線分 AB、CD 同士、または両方の延長線上で交わる P について、PA×PB＝PC×PD なら A、B、C、D は同一円周上にある。円外の P から引いた割線が A、B で交わり、円周上の T が PT²＝PA×PB を満たすとき、PT はその円の接線である。"
+            }
+          ]
+        },
+        {
+          "id": "pg-twocircles-topic",
+          "type": "topic",
+          "text": "導入例　共通接線の同じ側と反対側を比べる",
+          "role": "application"
+        },
+        {
+          "id": "pg-twocircles-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "半径5と3の二円の中心間距離は10。各接点に引いた半径は共通接線と垂直になる。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-twocircles-display",
+          "figureId": "pg-twocircles-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-twocircles-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "中心が接線の同じ側にある場合、直角三角形の高さは？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-twocircles-step-1"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-twocircles-after-display",
+          "figureId": "pg-twocircles-after-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-twocircles-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二中心が反対側にあるときの接点間距離は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-twocircles-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-twocircles-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二つの中心が接線の反対側にある場合、接線に垂直な方向の距離は半径の和になる。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-twocircles-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sqrt{10^2-(5+3)^2}=6"
+            }
+          ]
+        },
+        {
+          "id": "pg-twocircles-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "共通外接線では √(10²−2²)=4√6、共通内接線では √(10²−8²)=6。二中心が接線のどちら側にあるかで、半径の差と和を使い分ける。"
             }
           ]
         },
@@ -14340,7 +15407,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q24-reviewed-1",
+          "id": "geo-q24-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -14435,7 +15502,7 @@
           "role": "application"
         },
         {
-          "id": "geo-q25-reviewed-1",
+          "id": "geo-q25-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -14575,7 +15642,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s2e01-1-reviewed-1",
+          "id": "geo-s2e01-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -14710,7 +15777,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s2e01-2-reviewed-1",
+          "id": "geo-s2e01-2-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -14830,7 +15897,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s2e02-reviewed-1",
+          "id": "geo-s2e02-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -14988,7 +16055,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s2e03-reviewed-1",
+          "id": "geo-s2e03-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -15090,7 +16157,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s2e04-1-reviewed-1",
+          "id": "geo-s2e04-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -15215,7 +16282,7 @@
           "role": "application"
         },
         {
-          "id": "geo-s2e05-reviewed-1",
+          "id": "geo-s2e05-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -15344,7 +16411,8 @@
             "半分",
             "同じ大きさ",
             "2倍"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c08-r2-right",
@@ -15355,7 +16423,8 @@
             "$180^\\circ$",
             "$45^\\circ$",
             "$90^\\circ$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c10-r2-common",
@@ -15366,7 +16435,8 @@
             "$OP$",
             "$OA$",
             "$AB$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c11-r2-equal",
@@ -15377,7 +16447,8 @@
             "$\\angle BAT=\\angle BAC$",
             "$\\angle BAT=90^\\circ$",
             "$\\angle BAT=\\angle BCA$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c12-r2-product",
@@ -15388,7 +16459,8 @@
             "$PA\\cdot PD=PC\\cdot PB$",
             "$PA+PB=PC+PD$",
             "$PA\\cdot PB=PC\\cdot PD$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c12-r2-distances",
@@ -15399,7 +16471,8 @@
             "$3$ と $5$",
             "$2$ と $5$",
             "$2$ と $3$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c13-r2-range",
@@ -15410,7 +16483,8 @@
             "$R-r\\le d\\le R+r$",
             "$R-r<d<R+r$",
             "$0<d<R+r$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c09-r2-angle-compare",
@@ -15421,7 +16495,8 @@
             "$\\angle ARB>\\angle AQB$",
             "$\\angle ARB=\\angle AQB$",
             "$\\angle ARB<\\angle AQB$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c09-r2-opposite",
@@ -15432,7 +16507,8 @@
             "$115^\\circ$",
             "$65^\\circ$",
             "$130^\\circ$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "properties-q13-1-circle-same-arc-angle",
@@ -16408,6 +17484,150 @@
             "3√11"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "pg-arc-step-1",
+          "label": "1",
+          "prompt": "∠APB が見込むのはどの弧か。",
+          "answerType": "text",
+          "choices": [
+            "P を含まない小弧 AB",
+            "P を含む大弧 AB",
+            "半円"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-arc-step-2",
+          "label": "2",
+          "prompt": "同じ弧に対する中心角と比べると、∠APB は何度か。",
+          "answerType": "text",
+          "choices": [
+            "120°",
+            "60°",
+            "30°"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-cyclic-step-1",
+          "label": "1",
+          "prompt": "∠ABC と対角になるのは？",
+          "answerType": "text",
+          "choices": [
+            "∠ADC",
+            "∠BCD",
+            "∠DAB"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-cyclic-step-2",
+          "label": "2",
+          "prompt": "四点が同一円周上にあるとき、∠ADC は？",
+          "answerType": "text",
+          "choices": [
+            "112°",
+            "56°",
+            "68°"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-tangent-step-1",
+          "label": "1",
+          "prompt": "AB と CD に現れる四つの長さを、他のどの二辺の和で集められるか。",
+          "answerType": "text",
+          "choices": [
+            "BC+CD",
+            "BC+DA",
+            "AB+BC"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-tangent-step-2",
+          "label": "2",
+          "prompt": "AB+CD=BC+DA から DA は？",
+          "answerType": "text",
+          "choices": [
+            "8",
+            "6",
+            "18"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-chord-step-1",
+          "label": "1",
+          "prompt": "接弦定理で ∠TAB に対応する円周角はどれか。",
+          "answerType": "text",
+          "choices": [
+            "∠PAB",
+            "∠ABP",
+            "∠APB"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-chord-step-2",
+          "label": "2",
+          "prompt": "この図で ∠APB は何度か。",
+          "answerType": "text",
+          "choices": [
+            "45°",
+            "90°",
+            "135°"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-power-step-1",
+          "label": "1",
+          "prompt": "方べきの積 PA×PB に使う長さ PB は？",
+          "answerType": "text",
+          "choices": [
+            "5",
+            "1",
+            "9"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-power-step-2",
+          "label": "2",
+          "prompt": "PT²=4×9。線分 PT の長さは？",
+          "answerType": "text",
+          "choices": [
+            "−6",
+            "6",
+            "36"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-twocircles-step-1",
+          "label": "1",
+          "prompt": "中心が接線の同じ側にある場合、直角三角形の高さは？",
+          "answerType": "text",
+          "choices": [
+            "5−3",
+            "5+3",
+            "10−5"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-twocircles-step-2",
+          "label": "2",
+          "prompt": "二中心が反対側にあるときの接点間距離は？",
+          "answerType": "text",
+          "choices": [
+            "4√6",
+            "8",
+            "6"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -16415,6 +17635,7 @@
           "id": "inscribed-angles",
           "title": "円周角の定理",
           "topicIds": [
+            "pg-arc-topic",
             "geo-c08-topic",
             "geo-q13-1-topic",
             "geo-q13-2-topic",
@@ -16454,6 +17675,7 @@
           "id": "cyclic-quadrilaterals",
           "title": "円に内接する四角形",
           "topicIds": [
+            "pg-cyclic-topic",
             "geo-c09-topic",
             "geo-q14-topic",
             "geo-q15-1-topic",
@@ -16495,6 +17717,7 @@
           "id": "equal-tangents",
           "title": "接線の長さと内接円",
           "topicIds": [
+            "pg-tangent-topic",
             "geo-c10-topic",
             "geo-q17-topic",
             "geo-q18-topic"
@@ -16517,6 +17740,7 @@
           "id": "tangent-chord",
           "title": "接線と弦のなす角",
           "topicIds": [
+            "pg-chord-topic",
             "geo-c11-topic",
             "geo-q19-1-topic",
             "geo-q19-2-topic",
@@ -16545,6 +17769,7 @@
           "id": "power-of-point",
           "title": "方べきの定理",
           "topicIds": [
+            "pg-power-topic",
             "geo-c12-topic",
             "geo-q21-1-topic",
             "geo-q21-2-topic",
@@ -16592,6 +17817,7 @@
           "id": "two-circles",
           "title": "2つの円の位置関係と共通接線",
           "topicIds": [
+            "pg-twocircles-topic",
             "geo-c13-topic",
             "geo-q24-topic",
             "geo-q25-topic",
@@ -16688,9 +17914,113 @@
           "src": "assets/geo-learning-learning-geo-s3e04-edbf30b5ee65.png",
           "alt": "完成図：半径で六等分した円周の一つおきの点を結ぶ。",
           "caption": "完成図：半径で六等分した円周の一つおきの点を結ぶ。"
+        },
+        {
+          "id": "pg-divide-fig",
+          "src": "assets/pg-divide.svg",
+          "alt": "A からの半直線上に同じ幅を五つ取り、U と V を記した作図。"
+        },
+        {
+          "id": "pg-divide-start-fig",
+          "src": "assets/pg-divide-start.svg",
+          "alt": "線分 AB と、A からの補助半直線上に五つの等しい区間があり、U と V が示されている。"
+        },
+        {
+          "id": "pg-bisect-fig",
+          "src": "assets/pg-bisect.svg",
+          "alt": "円弧の交点を使って角を二等分する"
+        },
+        {
+          "id": "pg-contact-fig",
+          "src": "assets/pg-contact.svg",
+          "alt": "円の外の点から接点を作る"
         }
       ],
       "readingFlow": [
+        {
+          "id": "pg-divide-topic",
+          "type": "topic",
+          "text": "導入例　平行線で決まる作図を説明する",
+          "role": "application"
+        },
+        {
+          "id": "pg-divide-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "線分 AB を2:3に内分したい。A から別方向に半直線を引き、同じ長さを五つ並べる。二つ目の点を U、五つ目を V とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-divide-display",
+          "figureId": "pg-divide-start-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-divide-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "U を通る直線を、どの線分と平行にすればよいか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-divide-step-1"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-divide-after-display",
+          "figureId": "pg-divide-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-divide-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "その直線と AB の交点を D とする。相似から直接得られる比は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-divide-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-divide-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "平行線の同位角と共通の角から △AUD と △AVB は相似になる。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-divide-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{AD}{AB}=\\frac{AU}{AV}=\\frac25"
+            }
+          ]
+        },
+        {
+          "id": "pg-divide-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "AD は全体の2/5、DB は3/5。これで作図した点が条件 AD:DB=2:3 を満たすと示せた。"
+            }
+          ]
+        },
         {
           "id": "geo-c14-topic",
           "type": "topic",
@@ -16941,7 +18271,7 @@
           "text": "深進数学A 教科書ガイド 問26 (1) 3:2の内分点を作図する（p.94 / PDF 96）"
         },
         {
-          "id": "geo-q26-1-r2-p1",
+          "id": "geo-q26-1-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -17095,7 +18425,7 @@
           "text": "深進数学A 教科書ガイド 問26 (2) 3:1の外分点を作図する（p.94 / PDF 96）"
         },
         {
-          "id": "geo-q26-2-r2-p1",
+          "id": "geo-q26-2-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -17275,7 +18605,7 @@
           "text": "深進数学A 教科書ガイド 問27 長さ2/3の線分を作図する（p.95 / PDF 97）"
         },
         {
-          "id": "geo-q27-r2-p1",
+          "id": "geo-q27-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -17424,6 +18754,85 @@
           "id": "geo-q27-figure-1-0-1-block",
           "type": "figure",
           "figureId": "geo-q27-figure-1-0-1"
+        },
+        {
+          "type": "topic",
+          "id": "pg-bisect-topic",
+          "role": "application",
+          "text": "導入例　円弧の交点を使って角を二等分する"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-bisect-stem",
+          "parts": [
+            {
+              "type": "text",
+              "text": "∠BAC の両辺に AB＝AC となる点 B、C をとる。B と C を中心に同じ半径の円弧を描き、角の内部で A と異なる交点を P とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-bisect-display",
+          "figureId": "pg-bisect-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-bisect-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二つの円弧の半径を等しくしたことから何がいえるか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-bisect-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-bisect-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "AB＝AC、BP＝CP に加えて、合同に使える共通の辺はどれか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-bisect-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-bisect-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二つの三角形に共通の辺も一組として数える。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-bisect-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB=AC,\\quad BP=CP,\\quad AP=AP"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-bisect-close",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三辺がそれぞれ等しいので △ABP≡△ACP。対応する角が等しく、∠BAP＝∠PAC。作図では、等しく取った長さを合同の根拠に変えよう。"
+            }
+          ]
         },
         {
           "id": "geo-c15-topic",
@@ -17605,7 +19014,7 @@
           "text": "深進数学A 教科書ガイド 第3節末問題1 (1) 角の二等分線の作図の理由（p.96 / PDF 98）"
         },
         {
-          "id": "geo-s3e01-1-r2-p1",
+          "id": "geo-s3e01-1-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -17699,7 +19108,7 @@
           "text": "深進数学A 教科書ガイド 第3節末問題1 (2) 平行線の作図の理由（p.96 / PDF 98）"
         },
         {
-          "id": "geo-s3e01-2-r2-p1",
+          "id": "geo-s3e01-2-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -17778,6 +19187,85 @@
           ]
         },
         {
+          "type": "topic",
+          "id": "pg-contact-topic",
+          "role": "application",
+          "text": "導入例　円の外の点から接点を作る"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-contact-stem",
+          "parts": [
+            {
+              "type": "text",
+              "text": "中心 O、半径 45 の円と、OP＝90 となる点 P がある。OP の中点 M を作り、直径 OP の円を描く。二円の交点の一つを T とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-contact-display",
+          "figureId": "pg-contact-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-contact-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直径 OP に対する円周角 ∠OTP は何度か。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-contact-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-contact-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "PT がもとの円に接する根拠はどれか。"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-contact-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-contact-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "点 T で半径と直線がつくる角を確かめる。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-contact-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle OTP=90^\\circ,\\quad OT\\perp PT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-contact-close",
+          "parts": [
+            {
+              "type": "text",
+              "text": "T はもとの円周上にあり、OT⊥PT。よって PT は接線。もう一方の交点でも同じ証明ができ、接線を二本引ける。"
+            }
+          ]
+        },
+        {
           "id": "geo-s3e02-o-topic",
           "type": "topic",
           "text": "3.8 第3節末問題2 外心を作図する",
@@ -17789,7 +19277,7 @@
           "text": "深進数学A 教科書ガイド 第3節末問題2 外心を作図する（p.97 / PDF 99）"
         },
         {
-          "id": "geo-s3e02-o-r2-p1",
+          "id": "geo-s3e02-o-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -17907,7 +19395,7 @@
           "text": "深進数学A 教科書ガイド 第3節末問題2 内心を作図する（p.97 / PDF 99）"
         },
         {
-          "id": "geo-s3e02-i-r2-p1",
+          "id": "geo-s3e02-i-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -18017,7 +19505,7 @@
           "text": "深進数学A 教科書ガイド 第3節末問題3 指定した中心で直線に接する円（p.97 / PDF 99）"
         },
         {
-          "id": "geo-s3e03-r2-p1",
+          "id": "geo-s3e03-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -18191,7 +19679,7 @@
           "text": "深進数学A 教科書ガイド 第3節末問題4 円に内接する正三角形（p.98 / PDF 100）"
         },
         {
-          "id": "geo-s3e04-r2-p1",
+          "id": "geo-s3e04-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -18338,7 +19826,8 @@
             "$1$ 個",
             "$5$ 個",
             "$3$ 個"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c14-r2-difference",
@@ -18349,7 +19838,8 @@
             "$5$ 個分",
             "$2$ 個分",
             "$1$ 個分"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-q26-1-r2-ratio",
@@ -18360,7 +19850,8 @@
             "$AC:CB=2:3$",
             "$AC:CB=3:2$",
             "$AC:CB=3:5$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-q26-2-r2-count",
@@ -18371,7 +19862,8 @@
             "$3$ 個分",
             "$2$ 個分",
             "$4$ 個分"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-q27-r2-segment",
@@ -18382,7 +19874,8 @@
             "$AC=2/3$",
             "$BC=3/2$",
             "$BC=2/3$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-c15-r2-bisector",
@@ -18393,7 +19886,8 @@
             "Pを通るPQへの垂線",
             "PQの垂直二等分線",
             "PQそのもの"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-s3e01-1-r2-equal",
@@ -18404,7 +19898,8 @@
             "$\\angle PAR=\\angle QAR$",
             "$\\angle APR=\\angle QAR$",
             "$\\angle PRA=\\angle QAR$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-s3e01-2-r2-parallel",
@@ -18415,7 +19910,8 @@
             "$AR\\parallel PQ$",
             "$AR\\parallel AP$",
             "$AR\\perp PQ$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-s3e02-o-r2-equal",
@@ -18426,7 +19922,8 @@
             "$OA=OB=OC$",
             "$OA+OB=OC$",
             "$OA=AB$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-s3e02-i-r2-distance",
@@ -18437,7 +19934,8 @@
             "三辺までの垂直距離",
             "三頂点までの距離",
             "三辺そのものの長さ"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-s3e03-r2-radius",
@@ -18448,7 +19946,8 @@
             "$OR$",
             "$OT$",
             "$OP$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-s3e04-r2-angle",
@@ -18459,7 +19958,80 @@
             "$120^\\circ$",
             "$30^\\circ$",
             "$60^\\circ$"
-          ]
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-divide-step-1",
+          "label": "1",
+          "prompt": "U を通る直線を、どの線分と平行にすればよいか。",
+          "answerType": "text",
+          "choices": [
+            "AV",
+            "VB",
+            "AB"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-divide-step-2",
+          "label": "2",
+          "prompt": "その直線と AB の交点を D とする。相似から直接得られる比は？",
+          "answerType": "text",
+          "choices": [
+            "AD:AB=2:5",
+            "AD:DB=2:5",
+            "AD:AB=2:3"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-bisect-step-1",
+          "label": "1",
+          "prompt": "二つの円弧の半径を等しくしたことから何がいえるか。",
+          "answerType": "text",
+          "choices": [
+            "BP＝CP",
+            "AP＝BP",
+            "AB＝BP"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-bisect-step-2",
+          "label": "2",
+          "prompt": "AB＝AC、BP＝CP に加えて、合同に使える共通の辺はどれか。",
+          "answerType": "text",
+          "choices": [
+            "BC",
+            "AP",
+            "AC"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-contact-step-1",
+          "label": "1",
+          "prompt": "直径 OP に対する円周角 ∠OTP は何度か。",
+          "answerType": "text",
+          "choices": [
+            "45°",
+            "90°",
+            "180°"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-contact-step-2",
+          "label": "2",
+          "prompt": "PT がもとの円に接する根拠はどれか。",
+          "answerType": "text",
+          "choices": [
+            "OM＝MP",
+            "OT＝PT",
+            "半径 OT と PT が垂直"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -18467,6 +20039,7 @@
           "id": "segment-construction",
           "title": "長さと比の作図",
           "topicIds": [
+            "pg-divide-topic",
             "geo-c14-topic",
             "geo-q26-1-topic",
             "geo-q26-2-topic",
@@ -18495,6 +20068,7 @@
           "id": "basic-construction",
           "title": "角・平行線・三角形の作図",
           "topicIds": [
+            "pg-bisect-topic",
             "geo-c15-topic",
             "geo-s3e01-1-topic",
             "geo-s3e01-2-topic"
@@ -18512,6 +20086,7 @@
           "id": "circle-construction",
           "title": "円と接線の作図",
           "topicIds": [
+            "pg-contact-topic",
             "geo-s3e02-o-topic",
             "geo-s3e02-i-topic",
             "geo-s3e03-topic",
@@ -21790,7 +23365,7 @@
         },
         {
           "id": "geo-e05-figure-0-0-1",
-          "src": "assets/geo-learning-learning-geo-e05-124937fc61a9.png",
+          "src": "assets/pg-e05.svg",
           "alt": "共通の点Aから測る二つの割線と交点F。",
           "caption": "共通の点Aから測る二つの割線と交点F。"
         },
@@ -21889,9 +23464,93 @@
           "src": "assets/reviewed-45ac23df615b8b8e54a5.svg",
           "alt": "円における二つの弦 AB と DE が、P で交わる図。",
           "caption": "補助図"
+        },
+        {
+          "id": "pg-transfer-fig",
+          "src": "assets/pg-transfer.svg",
+          "alt": "円内の P で直交する弦 AB と CD。"
         }
       ],
       "readingFlow": [
+        {
+          "id": "pg-transfer-topic",
+          "type": "topic",
+          "text": "導入例　方べきと面積を別の段階で使う",
+          "role": "application"
+        },
+        {
+          "id": "pg-transfer-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円内で弦 AB と CD が P で直交し、PA=2、PB=6、PC=3。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "pg-transfer-display",
+          "figureId": "pg-transfer-fig"
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-transfer-step-1-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "PD を求める段階で使うのは？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-transfer-step-1"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-transfer-step-2-read",
+          "parts": [
+            {
+              "type": "text",
+              "text": "PD=4 が得られた。△APC と △BPD の面積の積は？"
+            },
+            {
+              "type": "choice",
+              "itemId": "pg-transfer-step-2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "pg-transfer-reason",
+          "parts": [
+            {
+              "type": "text",
+              "text": "交点 P から測った二組の積を等しくしてから、高さに使える線分を選ぶ。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "id": "pg-transfer-calculation",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PD=\\frac{PA\\cdot PB}{PC}=\\frac{2\\cdot6}{3}=4"
+            }
+          ]
+        },
+        {
+          "id": "pg-transfer-close",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直角を使うのは面積の段階。△APC=2×3÷2=3、△BPD=6×4÷2=12、積は36。"
+            }
+          ]
+        },
         {
           "id": "geo-e01-a-topic",
           "type": "topic",
@@ -21904,7 +23563,7 @@
           "text": "深進数学A 教科書ガイド 章末問題1 CP:PD（p.106 / PDF 108）"
         },
         {
-          "id": "geo-e01-a-r2-p1",
+          "id": "geo-e01-a-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -22026,7 +23685,7 @@
           "text": "深進数学A 教科書ガイド 章末問題1 CP:PQ（p.106 / PDF 108）"
         },
         {
-          "id": "geo-e01-b-r2-p1",
+          "id": "geo-e01-b-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -22175,7 +23834,7 @@
           "role": "application"
         },
         {
-          "id": "geo-e02-reviewed-1",
+          "id": "geo-e02-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -22343,7 +24002,7 @@
           "role": "application"
         },
         {
-          "id": "geo-e03-reviewed-1",
+          "id": "geo-e03-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -22631,10 +24290,10 @@
         {
           "id": "geo-e05-source",
           "type": "note",
-          "text": "深進数学A 教科書ガイド 章末問題5 積から円を見つける（p.108 / PDF 110）"
+          "text": "深進数学A 教科書ガイド p.108（PDF 110）。数A711 正誤表 p.97・p.152 に従い条件・図・解答を訂正。"
         },
         {
-          "id": "geo-e05-r2-p1",
+          "id": "geo-e05-r2-p1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -22651,7 +24310,7 @@
             },
             {
               "type": "math",
-              "latex": "DF=2"
+              "latex": "DF=3"
             },
             {
               "type": "text",
@@ -22774,11 +24433,11 @@
           "parts": [
             {
               "type": "text",
-              "text": "対応辺の比は "
+              "text": "対応する辺をそろえると "
             },
             {
               "type": "math",
-              "latex": "BD:CE=DF:EF=9:5"
+              "latex": "BD:CE=DF:EF"
             },
             {
               "type": "text",
@@ -22786,19 +24445,19 @@
             },
             {
               "type": "math",
-              "latex": "DF=2"
+              "latex": "9:5=3:EF"
             },
             {
               "type": "text",
-              "text": " を用いると "
+              "text": " より、"
+            },
+            {
+              "type": "math",
+              "latex": "EF="
             },
             {
               "type": "choice",
-              "itemId": "math-geo-e05-r2-length"
-            },
-            {
-              "type": "text",
-              "text": "。同一円周上を示したことが、相似に必要な角の根拠を作っている。"
+              "itemId": "pg-e05-corrected-length"
             }
           ]
         },
@@ -22809,7 +24468,7 @@
           "role": "application"
         },
         {
-          "id": "geo-e06-reviewed-1",
+          "id": "geo-e06-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -22932,7 +24591,7 @@
           "role": "application"
         },
         {
-          "id": "geo-e07-1-reviewed-1",
+          "id": "geo-e07-1-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -23014,7 +24673,7 @@
           "role": "application"
         },
         {
-          "id": "geo-e07-2-reviewed-1",
+          "id": "geo-e07-2-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -23096,7 +24755,7 @@
           "role": "application"
         },
         {
-          "id": "geo-e07-3-reviewed-1",
+          "id": "geo-e07-3-reviewed-1-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -23654,7 +25313,8 @@
             "$CP:PD=4:9$",
             "$CP:PD=3:2$",
             "$CP:PD=9:4$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-e01-b-r2-sum",
@@ -23665,7 +25325,8 @@
             "$CD+DQ$",
             "$PD+DQ$",
             "$PD-DQ$"
-          ]
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-e04-r2-sides",
@@ -23679,15 +25340,16 @@
           ]
         },
         {
-          "id": "math-geo-e05-r2-length",
+          "id": "pg-e05-corrected-length",
           "label": "1",
           "prompt": "証明した円から相似を経て長さへ進む",
           "answerType": "text",
           "choices": [
-            "$EF=2\\times9/5=18/5$",
-            "$EF=2+5/9$",
-            "$EF=2\\times5/9=10/9$"
-          ]
+            "10/9",
+            "5/3",
+            "27/5"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-e08-1-r2-directions",
@@ -23970,6 +25632,30 @@
             "5/4"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "pg-transfer-step-1",
+          "label": "1",
+          "prompt": "PD を求める段階で使うのは？",
+          "answerType": "text",
+          "choices": [
+            "PA×PC=PB×PD",
+            "PA+PB=PC+PD",
+            "PA×PB=PC×PD"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "pg-transfer-step-2",
+          "label": "2",
+          "prompt": "PD=4 が得られた。△APC と △BPD の面積の積は？",
+          "answerType": "text",
+          "choices": [
+            "15",
+            "36",
+            "144"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -23977,6 +25663,7 @@
           "id": "review-plane",
           "title": "平面図形の総合問題",
           "topicIds": [
+            "pg-transfer-topic",
             "geo-e01-a-topic",
             "geo-e01-b-topic",
             "geo-e02-topic",
