@@ -374,7 +374,11 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const geometryPrevious = useMemo(() => new Map(section.readingFlow.map((block, index, all) => [block.id, all[index - 1]])), [section.readingFlow])
   const hasTopicNavigation = groups.some((group) => group[0]?.type === 'topic')
   const knowledgeGroups = section.knowledgeGroups?.filter((group) => group.topicIds.length > 0)
+  const planeSection = unit.unitId === 'math-1a-geometric-properties' && section.id !== 's4-geometric-properties'
   const selectedKnowledge = knowledgeGroups?.find((group) => group.id === selectedKnowledgeId)
+    ?? (planeSection ? knowledgeGroups?.[0] : undefined)
+  const planeReading = planeSection && selectedKnowledge?.id !== 'review-solid'
+  const sharedGeometry = isGeometryMeasurement || planeReading
 
   useEffect(() => {
     if (!numbersZip) setSelectedGroupIndex(0)
@@ -429,7 +433,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       return [...lastWrong, ...(next ? [next] : [])]
     }))].filter((id) =>
       !progress?.answers[id]?.resolved ||
-      (!isGeometryMeasurement && id === activeItemId && !progress?.answers[id]?.isFirstCorrect),
+      (!sharedGeometry && id === activeItemId && !progress?.answers[id]?.isFirstCorrect),
     )
 
     return ids.map((id) => {
@@ -441,10 +445,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       const hintCount = hintCounts[id] ?? 0
       return (
         <div key={id} className="reading-inline-choice-panel" data-testid={`inline-choice-panel-${id}`}>
-          {!isGeometryMeasurement && <div className="reading-inline-choice-panel__head">
+          {!sharedGeometry && <div className="reading-inline-choice-panel__head">
             {!numbersZip && <strong>{item.label}</strong>}<span><MathText value={item.prompt} /></span>
           </div>}
-          {item.choices.length > 0 && <div className="reading-choice-options" role="group" aria-label={numbersZip || isGeometryMeasurement ? text('選択肢', '选项') : `${item.label} ${text('選択肢', '选项')}`}>
+          {item.choices.length > 0 && <div className="reading-choice-options" role="group" aria-label={numbersZip || sharedGeometry ? text('選択肢', '选项') : `${item.label} ${text('選択肢', '选项')}`}>
             {item.choices.map((choice, index) => {
               const selectedWrong = Boolean((revealedWrong && record?.firstValue === choice) || (needsRetry && record?.value === choice))
               const revealedCorrect = Boolean(revealedWrong && record?.value === choice)
@@ -477,7 +481,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
               </button>
               {hintCount > 0 && (
                 <ol className="reading-hint-steps">
-                  {item.hints?.slice(0, hintCount).map((hint, index) => <li key={index}>{revisedPhysics ? <PhysicsInlineText value={hint}/> : numbersZip || isGeometryMeasurement ? <MathText value={hint} /> : hint}</li>)}
+                  {item.hints?.slice(0, hintCount).map((hint, index) => <li key={index}>{revisedPhysics ? <PhysicsInlineText value={hint}/> : numbersZip || sharedGeometry ? <MathText value={hint} /> : hint}</li>)}
                 </ol>
               )}
             </div>
@@ -554,7 +558,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     return (
       <div className="geometry-inline-feedback" role="status" key={id} data-testid={`answer-reveal-${id}`}>
         <p>
-          <strong>{text('不正解', '回答错误')}</strong>
+          <strong>{planeReading && item?.retryOnWrong ? text('初回の回答', '首次作答') : text('不正解', '回答错误')}</strong>
           {(rowLabel || position) && <span className="geometry-feedback-position">{[rowLabel, position].filter(Boolean).join('・')}</span>}
           {record.firstValue && <span>{text('選んだ答え ', '你选的答案 ')}{wrongLines ? (
             <span className="numbers-zip-choice-lines">{wrongLines.map((line, index) => <ReadableMath key={index} latex={line} />)}</span>
@@ -689,7 +693,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       if (!figure) return null
       return (
         <figure className="reading-figure" key={block.id}>
-          <img src={resolveAssetSrc(figure.src)} alt={figure.alt} />
+          {planeReading ? <a href={resolveAssetSrc(figure.src)} target="_blank" rel="noopener noreferrer" aria-label={text('図を拡大', '放大图形')}>
+            <img src={resolveAssetSrc(figure.src)} alt={figure.alt} style={{width:'100%',maxWidth:'32rem'}} />
+            <small>{text('図を拡大', '放大图形')}</small>
+          </a> : <img src={resolveAssetSrc(figure.src)} alt={figure.alt} />}
           {figure.caption && <figcaption>{revisedPhysics ? <PhysicsInlineText value={figure.caption}/> : figure.caption}</figcaption>}
         </figure>
       )
@@ -715,7 +722,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       (lastPart?.type === 'math' && lastPart.latex.startsWith('='))
     const delayedParts = firstUnansweredPart >= 0 && hasResultSuffix
       ? guidedDerivations.get(block.id) ?? 0 : 0
-    const keepSentenceEnding = isGeometryMeasurement && block.type === 'paragraph'
+    const keepSentenceEnding = sharedGeometry && block.type === 'paragraph'
       && block.parts.length === answerParts.length + 1 && lastPart?.type === 'text'
       && /^\s*(?:です|の行です|を使おう|で割ろう|となる|と同じ角です|に当たる|と分解できる)?。$/u.test(lastPart.text)
     const visibleParts = numbersZip
@@ -723,7 +730,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       : keepSentenceEnding ? block.parts : answerParts
     const ids = blockItemIds(block)
     const linkedAnswerId = ids[0]
-    const pending = isGeometryMeasurement ? ids.find((id) => !progress?.answers[id]?.resolved) : undefined
+    const pending = sharedGeometry ? ids.find((id) => !progress?.answers[id]?.resolved) : undefined
     const instruction = pending ? section.items.find((item) => item.id === pending)?.prompt : undefined
     const previous = geometryPrevious.get(block.id)
     const previousHidden = previous && 'hideAfter' in previous && previous.hideAfter?.every((id) => progress?.answers[id]?.resolved)
@@ -733,9 +740,9 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       (previous?.id.endsWith('-current-instruction') && previousText && instructionKey.endsWith(previousText))
     // A displayed equation already identifies the missing quantity. Whole-expression
     // choices still need their question when the preceding line does not supply it.
-    const framedByEquation = isGeometryMeasurement && block.type === 'formula'
+    const framedByEquation = sharedGeometry && block.type === 'formula'
       && block.parts.some(part => part.type === 'math' && /[=<>]|\\(?:approx|leq|geq)\b/u.test(part.latex))
-    const embeddedInSentence = isGeometryMeasurement && block.type === 'paragraph'
+    const embeddedInSentence = sharedGeometry && block.type === 'paragraph'
       && block.parts.slice(0, firstUnansweredPart).some(part => part.type === 'text' && part.text.trim())
     const hasQuestion = previous?.type === 'paragraph' && !previousHidden
       && /(?:[？?]|でしょうか。|ますか。|ですか。|と、)$/u.test(geometryInstructionText(previous))
@@ -806,19 +813,19 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       <div className="reading-block-with-choice" key={block.id}>
         {showInstruction && <p className="geometry-current-instruction" data-testid={`geometry-instruction-${pending}`}><MathText value={instruction} /></p>}
         {block.type === 'formula'
-          ? <div className={isGeometryMeasurement && narrowGeometryFormulaIds.has(block.id)
+          ? <div className={sharedGeometry && narrowGeometryFormulaIds.has(block.id)
             ? 'reading-formula-line geometry-formula-line--narrow' : 'reading-formula-line'}>
-            {isGeometryMeasurement ? <span className="geometry-math-content">
+            {sharedGeometry ? <span className="geometry-math-content">
               {content}{options?.equationNumber && <span className="geometry-equation-baseline" aria-hidden="true" />}
             </span> : content}
             {options?.equationNumber && <span className="geometry-equation-number">
               {/^[①-⑳]$/u.test(options.equationNumber) ? options.equationNumber : `(${options.equationNumber})`}
               <span className="geometry-equation-baseline" aria-hidden="true" />
             </span>}
-            {!isGeometryMeasurement && block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}
+            {!sharedGeometry && block.equationNumber && <span className="numbers-zip-equation-number">（{block.equationNumber}）</span>}
           </div>
           : <p className="reading-paragraph">{content}</p>}
-        {isGeometryMeasurement && !options?.deferGeometryFeedback && ids.map((id) => renderGeometryFeedback(id))}
+        {sharedGeometry && !options?.deferGeometryFeedback && ids.map((id) => renderGeometryFeedback(id))}
         {renderInlineChoicePanel(answerParts, guidedDerivations.has(block.id))}
       </div>
     )
@@ -1036,7 +1043,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     ? displayedGroups[0]?.[0]?.id
     : undefined
 
-  const firstPendingGeometryGroup = isGeometryMeasurement
+  const firstPendingGeometryGroup = sharedGeometry
     ? displayedGroups.findIndex((group) => readingGroupItemIds(group).some((id) => !progress?.answers[id]?.resolved))
     : -1
   const visibleGroups = firstPendingGeometryGroup < 0
@@ -1044,7 +1051,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     : displayedGroups.slice(0, firstPendingGeometryGroup + 1)
 
   const readingContent = visibleGroups.map((group, visibleIndex) => {
-    const readingBlocks = isGeometryMeasurement ? geometryReadingBlocks(group) : group
+    const readingBlocks = sharedGeometry ? geometryReadingBlocks(planeReading ? group.filter(block => block.type !== 'note' || !block.id.endsWith('-source')) : group) : group
     // Keep each original problem's steps gated by its own answers.
     const unansweredBlock = unit.subject === 'math-1a'
       ? readingBlocks.findIndex((block) => (block.type === 'paragraph' || block.type === 'formula')
@@ -1059,7 +1066,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     const groupIndex = groups.indexOf(group)
     const groupItemIds = readingGroupItemIds(group)
     const propertiesProgress = unit.unitId === 'math-1a-geometric-properties'
-      && groupItemIds.filter((id) => id.startsWith('properties-'))
+      && groupItemIds.filter((id) => planeReading || id.startsWith('properties-'))
     const restartProperties = propertiesProgress && propertiesProgress.some((id) => progress?.answers[id]) && (
       <button type="button" className="text-button" data-testid={`restart-properties-${group[0]?.id}`}
         disabled={submittingItemId !== null} onClick={() => restartPropertiesProblem(propertiesProgress)}>
@@ -1075,7 +1082,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     const continuesProblem = subproblem !== undefined
       && sineCosineSubproblem(visibleGroups[visibleIndex - 1]?.[0]?.id)?.problemId === subproblem.problemId
     const geometryBody = isGeometryExtension ? mathVisibleGroup : subproblem ? visibleGroup.slice(1) : visibleGroup
-    const statementBlocks = isGeometryMeasurement && topic?.type === 'topic' && topic.role === 'application'
+    const statementBlocks = sharedGeometry && topic?.type === 'topic' && topic.role === 'application'
       ? visibleGroup.filter(isGeometryProblemStatement) : []
     const renderGeometryBody = (blocks: TextbookReadingBlock[]) => isGeometryExtension
       ? renderExtensionSequence(blocks, isBlockVisible)
@@ -1113,7 +1120,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         </div>,
       ]
     }
-    if (!isGeometryMeasurement && selectedKnowledge && topic?.type === 'topic' && topic.role === 'application') {
+    if (!sharedGeometry && selectedKnowledge && topic?.type === 'topic' && topic.role === 'application') {
       const applicationId = expandedApplication?.knowledgeId === selectedKnowledge.id
         ? expandedApplication.topicId
         : defaultApplication
@@ -1147,9 +1154,9 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
             </h5>
           </>
         )}
-        {isGeometryMeasurement ? renderGeometryProblem() : renderExampleSequence(visibleGroup)}
+        {sharedGeometry ? renderGeometryProblem() : renderExampleSequence(visibleGroup)}
         {restartProperties}
-        {isGeometryMeasurement && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
+        {sharedGeometry && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
           <p className="geometry-source-note" key={note.id}>{note.text}</p>
         ))}
         {!knowledgeGroups && (completed || (numbersZip && hasTopicNavigation && !groupItemIds.length)) && groupIndex < groups.length - 1 && (
@@ -1167,10 +1174,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   })
 
   return (
-    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${isGeometryMeasurement ? ' textbook-reading-flow--measurement' : ''}${isGeometryExtension ? ' textbook-reading-flow--geometry-extension' : ''}${isSineCosine ? ' textbook-reading-flow--sine-cosine' : ''}`} data-testid="textbook-reading-flow">
+    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${sharedGeometry ? ' textbook-reading-flow--measurement' : ''}${isGeometryExtension ? ' textbook-reading-flow--geometry-extension' : ''}${isSineCosine ? ' textbook-reading-flow--sine-cosine' : ''}`} data-testid="textbook-reading-flow">
       {knowledgePoints && (
         <KnowledgePointGrid label={text('知識項目', '知识点')} points={knowledgePoints}
-          selectedId={selectedKnowledgeId} onSelect={(id) => {
+          selectedId={selectedKnowledge?.id ?? null} onSelect={(id) => {
             setSelectedKnowledgeId(id)
             setExpandedApplication(undefined)
             setActiveItemId(null)
