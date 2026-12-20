@@ -4522,14 +4522,6 @@
         "$180^\\circ$": "垂線の足 P と Q でできる角を見よう。"
       }
     },
-    "gp22-r171-b1": {
-      "validator": "exact",
-      "answer": "$AD$",
-      "wrongReasons": {
-        "$PQ$": "2つの角の名前の両端を比べよう。",
-        "$AH$": "2つの角の名前の両端を比べよう。"
-      }
-    },
     "gp22-r176-b1": {
       "validator": "exact",
       "answer": "$D,Q$",
@@ -4592,14 +4584,6 @@
       "wrongReasons": {
         "$B$": "辺 BP を P の先まで延ばすと A がある。",
         "$Q$": "辺 BP を P の先まで延ばすと A がある。"
-      }
-    },
-    "gp22-r194-b1": {
-      "validator": "exact",
-      "answer": "外角と対角による判定",
-      "wrongReasons": {
-        "対辺の長さの比較": "外角と向かいの内角が等しいことから円を描けるか考えよう。",
-        "三角形の合同条件": "外角と向かいの内角が等しいことから円を描けるか考えよう。"
       }
     },
     "gp23-r11-b1": {
@@ -6714,22 +6698,6 @@
         "$5$": "半径5の中に長さ3の BH が含まれる。"
       }
     },
-    "gp26-r80-b1": {
-      "validator": "exact",
-      "answer": "$10^2-2^2$",
-      "wrongReasons": {
-        "$10^2+2^2$": "直角三角形の斜辺は OO' だよ。",
-        "$10^2-8^2$": "直角三角形の斜辺は OO' だよ。"
-      }
-    },
-    "gp26-r80-b2": {
-      "validator": "exact",
-      "answer": "$96$",
-      "wrongReasons": {
-        "$104$": "直角三角形の斜辺は OO' だよ。",
-        "$36$": "直角三角形の斜辺は OO' だよ。"
-      }
-    },
     "gp26-r81-b1": {
       "validator": "exact",
       "answer": "$4\\sqrt6$",
@@ -6752,22 +6720,6 @@
       "wrongReasons": {
         "$2$": "B を挟んで半径5と長さ3の BH が並ぶ。",
         "$7$": "B を挟んで半径5と長さ3の BH が並ぶ。"
-      }
-    },
-    "gp26-r86-b1": {
-      "validator": "exact",
-      "answer": "$10^2-8^2$",
-      "wrongReasons": {
-        "$10^2-2^2$": "斜辺は同じでも、もう一辺の長さが変わる。",
-        "$10^2+8^2$": "斜辺は同じでも、もう一辺の長さが変わる。"
-      }
-    },
-    "gp26-r86-b2": {
-      "validator": "exact",
-      "answer": "$36$",
-      "wrongReasons": {
-        "$96$": "斜辺は同じでも、もう一辺の長さが変わる。",
-        "$164$": "斜辺は同じでも、もう一辺の長さが変わる。"
       }
     },
     "gp26-r87-b1": {
@@ -7050,22 +7002,6 @@
         "$6$": "半径 O'D から DK を引こう。"
       }
     },
-    "gp26-r142-b1": {
-      "validator": "exact",
-      "answer": "$10^2-7^2$",
-      "wrongReasons": {
-        "$10^2-1^2$": "上の図の O'H は7。100 から 49 を引こう。",
-        "$10^2+7^2$": "上の図の O'H は7。100 から 49 を引こう。"
-      }
-    },
-    "gp26-r142-b2": {
-      "validator": "exact",
-      "answer": "$51$",
-      "wrongReasons": {
-        "$99$": "上の図の O'H は7。100 から 49 を引こう。",
-        "$149$": "上の図の O'H は7。100 から 49 を引こう。"
-      }
-    },
     "gp26-r143-b1": {
       "validator": "exact",
       "answer": "$\\sqrt{51}$",
@@ -7074,28 +7010,732 @@
         "$7$": "正の平方根をとろう。"
       }
     },
-    "gp26-r144-b1": {
-      "validator": "exact",
-      "answer": "$10^2-1^2$",
-      "wrongReasons": {
-        "$10^2-7^2$": "下の図の O'K は1。100 から 1 を引こう。",
-        "$10^2+1^2$": "下の図の O'K は1。100 から 1 を引こう。"
-      }
-    },
-    "gp26-r144-b2": {
-      "validator": "exact",
-      "answer": "$99$",
-      "wrongReasons": {
-        "$51$": "下の図の O'K は1。100 から 1 を引こう。",
-        "$101$": "下の図の O'K は1。100 から 1 を引こう。"
-      }
-    },
     "gp26-r145-b1": {
       "validator": "exact",
       "answer": "$3\\sqrt{11}$",
       "wrongReasons": {
         "$9\\sqrt{11}$": "99 を 9 と 11 の積に分けよう。",
         "$3\\sqrt{33}$": "99 を 9 と 11 の積に分けよう。"
+      }
+    },
+    "geo-derive-1-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAE$",
+      "wrongReasons": {
+        "$\\angle BEA$": "BQ と BA は同じ向きで、QC と AE は平行だよ。",
+        "$\\angle ABE$": "BQ と BA は同じ向きで、QC と AE は平行だよ。"
+      }
+    },
+    "geo-derive-3-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle BAE$",
+      "wrongReasons": {
+        "$\\triangle BEA$": "等しい角の頂点を同じ順に並べよう。",
+        "$\\triangle ABE$": "等しい角の頂点を同じ順に並べよう。"
+      }
+    },
+    "geo-derive-4-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{BQ}{BA}$",
+      "wrongReasons": {
+        "$\\frac{BA}{BQ}$": "小さい三角形の辺を分子、対応する大きい三角形の辺を分母に置こう。",
+        "$\\frac{AQ}{BA}$": "小さい三角形の辺を分子、対応する大きい三角形の辺を分母に置こう。"
+      }
+    },
+    "geo-derive-6-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{BA-BQ}{BA}$",
+      "wrongReasons": {
+        "$\\frac{BQ}{BA}$": "全体から小さい三角形の辺を引こう。",
+        "$\\frac{BA}{BA-BQ}$": "全体から小さい三角形の辺を引こう。"
+      }
+    },
+    "geo-derive-7-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{AQ}{BA}$",
+      "wrongReasons": {
+        "$\\frac{BQ}{BA}$": "点の順序は B、Q、A だよ。",
+        "$\\frac{BA}{AQ}$": "点の順序は B、Q、A だよ。"
+      }
+    },
+    "geo-derive-10-b1": {
+      "validator": "exact",
+      "answer": "$10+2x$",
+      "wrongReasons": {
+        "$10+x$": "2 を 5 と x の両方に掛けよう。",
+        "$5+2x$": "2 を 5 と x の両方に掛けよう。"
+      }
+    },
+    "geo-derive-11-b1": {
+      "validator": "exact",
+      "answer": "$3x-2x$",
+      "wrongReasons": {
+        "$3x+2x$": "両辺から 2x を引き、同類項をまとめよう。",
+        "$3x-2$": "両辺から 2x を引き、同類項をまとめよう。"
+      }
+    },
+    "geo-derive-11-b2": {
+      "validator": "exact",
+      "answer": "$x$",
+      "wrongReasons": {
+        "$5x$": "両辺から 2x を引き、同類項をまとめよう。",
+        "$2x$": "両辺から 2x を引き、同類項をまとめよう。"
+      }
+    },
+    "geo-derive-12-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle AMB$",
+      "wrongReasons": {
+        "$\\triangle AMC$": "頂点 M から伸びる角の両辺をたどろう。",
+        "$\\triangle ABC$": "頂点 M から伸びる角の両辺をたどろう。"
+      }
+    },
+    "geo-derive-12-b2": {
+      "validator": "exact",
+      "answer": "$\\triangle AMC$",
+      "wrongReasons": {
+        "$\\triangle AMB$": "頂点 M から伸びる角の両辺をたどろう。",
+        "$\\triangle ABC$": "頂点 M から伸びる角の両辺をたどろう。"
+      }
+    },
+    "geo-derive-13-b1": {
+      "validator": "exact",
+      "answer": "$AG+GM$",
+      "wrongReasons": {
+        "$AG-GM$": "A、G、M の順に並ぶ。",
+        "$2GM$": "A、G、M の順に並ぶ。"
+      }
+    },
+    "geo-derive-14-b1": {
+      "validator": "exact",
+      "answer": "$1:(2+1)$",
+      "wrongReasons": {
+        "$1:2$": "AG を2、GM を1とみて、全体の長さと比べよう。",
+        "$2:(2+1)$": "AG を2、GM を1とみて、全体の長さと比べよう。"
+      }
+    },
+    "geo-derive-14-b2": {
+      "validator": "exact",
+      "answer": "$1:3$",
+      "wrongReasons": {
+        "$1:2$": "AG を2、GM を1とみて、全体の長さと比べよう。",
+        "$2:3$": "AG を2、GM を1とみて、全体の長さと比べよう。"
+      }
+    },
+    "geo-derive-16-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$360^\\circ$": "三角形の3つの内角を足そう。",
+        "$90^\\circ$": "三角形の3つの内角を足そう。"
+      }
+    },
+    "geo-derive-17-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-2\\angle ACO$",
+      "wrongReasons": {
+        "$180^\\circ-\\angle ACO$": "等しい底角が2つある。",
+        "$180^\\circ+2\\angle ACO$": "等しい底角が2つある。"
+      }
+    },
+    "geo-derive-18-b1": {
+      "validator": "exact",
+      "answer": "$360^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "点 O のまわりの3つの角で一周する。",
+        "$270^\\circ$": "点 O のまわりの3つの角で一周する。"
+      }
+    },
+    "geo-derive-20-b1": {
+      "validator": "exact",
+      "answer": "$<$",
+      "wrongReasons": {
+        "$>$": "鋭角は90度より小さい。両方を2倍しよう。",
+        "$=$": "鋭角は90度より小さい。両方を2倍しよう。"
+      }
+    },
+    "geo-derive-21-b1": {
+      "validator": "exact",
+      "answer": "同じ側",
+      "wrongReasons": {
+        "反対側": "A を含まない弧 BC が短いとき、長い弧の側に中心がある。",
+        "直線上": "A を含まない弧 BC が短いとき、長い弧の側に中心がある。"
+      }
+    },
+    "geo-derive-22-b1": {
+      "validator": "exact",
+      "answer": "長い",
+      "wrongReasons": {
+        "短い": "2倍した角が180度を超えるとき、長い弧の側にあるのは中心と A のどちらかな。",
+        "等しい": "2倍した角が180度を超えるとき、長い弧の側にあるのは中心と A のどちらかな。"
+      }
+    },
+    "geo-derive-22-b2": {
+      "validator": "exact",
+      "answer": "反対側",
+      "wrongReasons": {
+        "同じ側": "2倍した角が180度を超えるとき、長い弧の側にあるのは中心と A のどちらかな。",
+        "直線上": "2倍した角が180度を超えるとき、長い弧の側にあるのは中心と A のどちらかな。"
+      }
+    },
+    "geo-derive-23-b1": {
+      "validator": "exact",
+      "answer": "$2(\\angle IBC+\\angle ICB)$",
+      "wrongReasons": {
+        "$\\angle IBC+\\angle ICB$": "B と C の両方で、半分の角を元に戻そう。",
+        "$2\\angle IBC+\\angle ICB$": "B と C の両方で、半分の角を元に戻そう。"
+      }
+    },
+    "geo-derive-24-b1": {
+      "validator": "exact",
+      "answer": "$1\\div\\frac12$",
+      "wrongReasons": {
+        "$1\\times\\frac12$": "両辺を x の係数で割ろう。",
+        "$1-\\frac12$": "両辺を x の係数で割ろう。"
+      }
+    },
+    "geo-derive-25-b1": {
+      "validator": "exact",
+      "answer": "チェバの定理",
+      "wrongReasons": {
+        "メネラウスの定理": "3点が一直線上にある場合と区別しよう。",
+        "三平方の定理": "3点が一直線上にある場合と区別しよう。"
+      }
+    },
+    "geo-derive-26-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{CQ}{QA}$",
+      "wrongReasons": {
+        "$\\frac{QA}{CQ}$": "B から C、A を経て B に戻る順に辺をたどろう。",
+        "$\\frac{CQ}{CA}$": "B から C、A を経て B に戻る順に辺をたどろう。"
+      }
+    },
+    "geo-derive-26-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{AR}{RB}$",
+      "wrongReasons": {
+        "$\\frac{RB}{AR}$": "B から C、A を経て B に戻る順に辺をたどろう。",
+        "$\\frac{AR}{AB}$": "B から C、A を経て B に戻る順に辺をたどろう。"
+      }
+    },
+    "geo-derive-27-b1": {
+      "validator": "exact",
+      "answer": "$1\\div\\frac{10}{3}$",
+      "wrongReasons": {
+        "$1\\div\\frac3{10}$": "両辺を x の係数で割ろう。",
+        "$1-\\frac{10}{3}$": "両辺を x の係数で割ろう。"
+      }
+    },
+    "geo-derive-28-b1": {
+      "validator": "exact",
+      "answer": "メネラウスの定理",
+      "wrongReasons": {
+        "チェバの定理": "三角形を横切る直線に注目しよう。",
+        "三平方の定理": "三角形を横切る直線に注目しよう。"
+      }
+    },
+    "geo-derive-29-b1": {
+      "validator": "exact",
+      "answer": "$\\frac3{12}$",
+      "wrongReasons": {
+        "$\\frac38$": "分子どうし、分母どうしを掛けよう。",
+        "$\\frac26$": "分子どうし、分母どうしを掛けよう。"
+      }
+    },
+    "geo-derive-30-b1": {
+      "validator": "exact",
+      "answer": "$1\\div\\frac14$",
+      "wrongReasons": {
+        "$1\\times\\frac14$": "両辺を x の係数で割ろう。",
+        "$1-\\frac14$": "両辺を x の係数で割ろう。"
+      }
+    },
+    "geo-derive-31-b1": {
+      "validator": "exact",
+      "answer": "$1\\times\\frac3{10}$",
+      "wrongReasons": {
+        "$1\\times\\frac{10}3$": "両辺に係数の逆数を掛けよう。",
+        "$1-\\frac3{10}$": "両辺に係数の逆数を掛けよう。"
+      }
+    },
+    "geo-derive-32-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{AR}{RB}$",
+      "wrongReasons": {
+        "$\\frac{RA}{AB}$": "今度は三角形 ABC の辺上の比を使う。AB 全体と RB を区別しよう。",
+        "$\\frac{RB}{AR}$": "今度は三角形 ABC の辺上の比を使う。AB 全体と RB を区別しよう。"
+      }
+    },
+    "geo-derive-33-b1": {
+      "validator": "exact",
+      "answer": "$1\\div\\frac47$",
+      "wrongReasons": {
+        "$1\\times\\frac47$": "左辺を y だけにするには、何で割ればいいかな。",
+        "$1-\\frac47$": "左辺を y だけにするには、何で割ればいいかな。"
+      }
+    },
+    "geo-derive-34-b1": {
+      "validator": "exact",
+      "answer": "$1\\div\\frac67$",
+      "wrongReasons": {
+        "$1\\times\\frac67$": "両辺を x の係数で割ろう。",
+        "$1-\\frac67$": "両辺を x の係数で割ろう。"
+      }
+    },
+    "geo-derive-35-b1": {
+      "validator": "exact",
+      "answer": "$1\\div\\frac14$",
+      "wrongReasons": {
+        "$1\\times\\frac14$": "係数の逆数を掛けよう。",
+        "$1-\\frac14$": "係数の逆数を掛けよう。"
+      }
+    },
+    "geo-derive-37-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{h_C}{h_A}$",
+      "wrongReasons": {
+        "$\\frac{h_A}{h_C}$": "分子の三角形で底辺 BX に向かい合う頂点は C だよ。",
+        "$\\frac{BC}{AB}$": "分子の三角形で底辺 BX に向かい合う頂点は C だよ。"
+      }
+    },
+    "geo-derive-38-b1": {
+      "validator": "exact",
+      "answer": "相似",
+      "wrongReasons": {
+        "合同": "2組の角がそれぞれ等しい。大きさまで同じとは限らない。",
+        "正三角形": "2組の角がそれぞれ等しい。大きさまで同じとは限らない。"
+      }
+    },
+    "geo-derive-39-b1": {
+      "validator": "exact",
+      "answer": "$CQ,QA$",
+      "wrongReasons": {
+        "$CB,AB$": "直角の向かいにある、Q から C と A までの辺を見よう。",
+        "$CX,AX$": "直角の向かいにある、Q から C と A までの辺を見よう。"
+      }
+    },
+    "geo-derive-40-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle ACD$",
+      "wrongReasons": {
+        "$\\triangle ACB$": "延ばす前の辺 CD と、頂点 D に集まるもう一辺を確かめよう。",
+        "$\\triangle AEB$": "延ばす前の辺 CD と、頂点 D に集まるもう一辺を確かめよう。"
+      }
+    },
+    "geo-derive-41-b1": {
+      "validator": "exact",
+      "answer": "$\\alpha$",
+      "wrongReasons": {
+        "$\\beta$": "角 ACB と角 ACD の2辺を比べよう。",
+        "$\\angle CAD$": "角 ACB と角 ACD の2辺を比べよう。"
+      }
+    },
+    "geo-derive-42-b1": {
+      "validator": "exact",
+      "answer": "$48^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ$": "等しい2つの角を合わせた角が ACD だよ。",
+        "$180^\\circ$": "等しい2つの角を合わせた角が ACD だよ。"
+      }
+    },
+    "geo-derive-44-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "直径 BE に対する円周角の大きさを思い出そう。",
+        "$48^\\circ$": "直径 BE に対する円周角の大きさを思い出そう。"
+      }
+    },
+    "geo-derive-46-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BCE-\\angle ACE$",
+      "wrongReasons": {
+        "$\\angle BCE+\\angle ACE$": "全体の角から、すでに分かっている部分を引こう。",
+        "$\\angle ACE-\\angle BCE$": "全体の角から、すでに分かっている部分を引こう。"
+      }
+    },
+    "geo-derive-48-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-(\\angle BAC+\\angle BCA)$",
+      "wrongReasons": {
+        "$180^\\circ-\\angle BAC$": "求めたい角は B の角だよ。残りの2つを180度から引こう。",
+        "$\\angle BAC+\\angle BCA$": "求めたい角は B の角だよ。残りの2つを180度から引こう。"
+      }
+    },
+    "geo-derive-51-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-(\\angle DCE+\\angle CDE)$",
+      "wrongReasons": {
+        "$\\angle DCE+\\angle CDE$": "3つの内角の和が180度になるようにしよう。",
+        "$180^\\circ-\\angle CDE$": "3つの内角の和が180度になるようにしよう。"
+      }
+    },
+    "geo-derive-52-b1": {
+      "validator": "exact",
+      "answer": "$AD$",
+      "wrongReasons": {
+        "$AP$": "角 APD と角 AQD の名前の両端を比べよう。",
+        "$DQ$": "角 APD と角 AQD の名前の両端を比べよう。"
+      }
+    },
+    "geo-derive-53-b1": {
+      "validator": "exact",
+      "answer": "半円に対する円周角の定理の逆",
+      "wrongReasons": {
+        "接弦定理": "直角から逆に直径を決められる性質を使おう。",
+        "方べきの定理": "直角から逆に直径を決められる性質を使おう。"
+      }
+    },
+    "geo-derive-54-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BCQ$",
+      "wrongReasons": {
+        "$\\angle PBC$": "四角形 PBCQ で P の向かいの頂点を探そう。",
+        "$\\angle CQP$": "四角形 PBCQ で P の向かいの頂点を探そう。"
+      }
+    },
+    "geo-derive-55-b1": {
+      "validator": "exact",
+      "answer": "外角と対角による判定",
+      "wrongReasons": {
+        "接線の長さの定理": "外角が対角と等しい四角形は円に内接する。",
+        "三平方の定理": "外角が対角と等しい四角形は円に内接する。"
+      }
+    },
+    "geo-derive-56-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "接点 A にある直角の向かい側を見よう。",
+        "$180^\\circ$": "接点 A にある直角の向かい側を見よう。"
+      }
+    },
+    "geo-derive-56-b2": {
+      "validator": "exact",
+      "answer": "$OP$",
+      "wrongReasons": {
+        "$OA$": "接点 A にある直角の向かい側を見よう。",
+        "$PA$": "接点 A にある直角の向かい側を見よう。"
+      }
+    },
+    "geo-derive-58-b1": {
+      "validator": "exact",
+      "answer": "$PA^2$",
+      "wrongReasons": {
+        "$OP^2$": "直角を挟む2辺の長さをそれぞれ2乗しよう。",
+        "$2PA$": "直角を挟む2辺の長さをそれぞれ2乗しよう。"
+      }
+    },
+    "geo-derive-60-b1": {
+      "validator": "exact",
+      "answer": "$CQ$",
+      "wrongReasons": {
+        "$AS$": "点 Q は辺 BC 上、点 S は辺 DA 上にある。同じ辺の部分をまとめよう。",
+        "$DS$": "点 Q は辺 BC 上、点 S は辺 DA 上にある。同じ辺の部分をまとめよう。"
+      }
+    },
+    "geo-derive-60-b2": {
+      "validator": "exact",
+      "answer": "$AS$",
+      "wrongReasons": {
+        "$BQ$": "点 Q は辺 BC 上、点 S は辺 DA 上にある。同じ辺の部分をまとめよう。",
+        "$CQ$": "点 Q は辺 BC 上、点 S は辺 DA 上にある。同じ辺の部分をまとめよう。"
+      }
+    },
+    "geo-derive-62-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ$": "接線の片側に並ぶ3つの角を合わせよう。",
+        "$360^\\circ$": "接線の片側に並ぶ3つの角を合わせよう。"
+      }
+    },
+    "geo-derive-63-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-(\\angle CAB+\\angle BAT)$",
+      "wrongReasons": {
+        "$\\angle CAB+\\angle BAT$": "一直線の角から、分かっている2つの角を引こう。",
+        "$180^\\circ-\\angle BAT$": "一直線の角から、分かっている2つの角を引こう。"
+      }
+    },
+    "geo-derive-64-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-\\angle ATB$",
+      "wrongReasons": {
+        "$180^\\circ+\\angle ATB$": "三角形 TAB の内角の和から頂角を引こう。",
+        "$90^\\circ-\\angle ATB$": "三角形 TAB の内角の和から頂角を引こう。"
+      }
+    },
+    "geo-derive-65-b1": {
+      "validator": "exact",
+      "answer": "$130^\\circ$",
+      "wrongReasons": {
+        "$50^\\circ$": "底角は互いに等しいので、和を一方の角の2倍で表そう。",
+        "$180^\\circ$": "底角は互いに等しいので、和を一方の角の2倍で表そう。"
+      }
+    },
+    "geo-derive-67-b1": {
+      "validator": "exact",
+      "answer": "$PC\\cdot PD$",
+      "wrongReasons": {
+        "$PA\\cdot PC$": "P から同じ弦の両端までの長さを掛けよう。",
+        "$PC+PD$": "P から同じ弦の両端までの長さを掛けよう。"
+      }
+    },
+    "geo-derive-69-b1": {
+      "validator": "exact",
+      "answer": "$PC\\cdot PD$",
+      "wrongReasons": {
+        "$PC\\cdot CD$": "両方とも、近い交点と遠い交点までの長さを P から測ろう。",
+        "$PA\\cdot AB$": "両方とも、近い交点と遠い交点までの長さを P から測ろう。"
+      }
+    },
+    "geo-derive-70-b1": {
+      "validator": "exact",
+      "answer": "$PA\\cdot PB$",
+      "wrongReasons": {
+        "$PA\\cdot AB$": "割線上の2つの距離はどちらも P から測る。",
+        "$AB\\cdot PB$": "割線上の2つの距離はどちらも P から測る。"
+      }
+    },
+    "geo-derive-71-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$PB$": "x の両端がどちらも円周上にあるか確かめよう。",
+        "$PA$": "x の両端がどちらも円周上にあるか確かめよう。"
+      }
+    },
+    "geo-derive-72-b1": {
+      "validator": "exact",
+      "answer": "$PA\\cdot PB$",
+      "wrongReasons": {
+        "$PA\\cdot AB$": "接線の長さの2乗を、P から測った2つの長さの積で表そう。",
+        "$PB\\cdot AB$": "接線の長さの2乗を、P から測った2つの長さの積で表そう。"
+      }
+    },
+    "geo-derive-74-b1": {
+      "validator": "exact",
+      "answer": "$PA\\cdot PB$",
+      "wrongReasons": {
+        "$PA\\cdot AB$": "接線と割線に方べきの定理を使おう。",
+        "$PB\\cdot AB$": "接線と割線に方べきの定理を使おう。"
+      }
+    },
+    "geo-derive-76-b1": {
+      "validator": "exact",
+      "answer": "$PC\\cdot PD$",
+      "wrongReasons": {
+        "$PC\\cdot CD$": "D は中心 O の先にある遠い交点だよ。",
+        "$PC\\cdot PO$": "D は中心 O の先にある遠い交点だよ。"
+      }
+    },
+    "geo-derive-78-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "H で交わる2辺と、その向かい側の辺を見よう。",
+        "$180^\\circ$": "H で交わる2辺と、その向かい側の辺を見よう。"
+      }
+    },
+    "geo-derive-78-b2": {
+      "validator": "exact",
+      "answer": "$OO'$",
+      "wrongReasons": {
+        "$OH$": "H で交わる2辺と、その向かい側の辺を見よう。",
+        "$O'H$": "H で交わる2辺と、その向かい側の辺を見よう。"
+      }
+    },
+    "geo-derive-79-b1": {
+      "validator": "exact",
+      "answer": "$O'H^2$",
+      "wrongReasons": {
+        "$OO'^2$": "直角を挟む2辺の2乗を足そう。",
+        "$BH^2$": "直角を挟む2辺の2乗を足そう。"
+      }
+    },
+    "geo-derive-80-b1": {
+      "validator": "exact",
+      "answer": "$OO'^2-O'H^2$",
+      "wrongReasons": {
+        "$OO'^2+O'H^2$": "両辺から短い方の辺の2乗を引こう。",
+        "$O'H^2-OO'^2$": "両辺から短い方の辺の2乗を引こう。"
+      }
+    },
+    "geo-derive-81-b1": {
+      "validator": "exact",
+      "answer": "$10^2-2^2$",
+      "wrongReasons": {
+        "$10^2+2^2$": "斜辺と、半径の差から求めた長さを代入しよう。",
+        "$10^2-8^2$": "斜辺と、半径の差から求めた長さを代入しよう。"
+      }
+    },
+    "geo-derive-82-b1": {
+      "validator": "exact",
+      "answer": "$100-4$",
+      "wrongReasons": {
+        "$100+4$": "先にそれぞれを2乗しよう。",
+        "$100-64$": "先にそれぞれを2乗しよう。"
+      }
+    },
+    "geo-derive-82-b2": {
+      "validator": "exact",
+      "answer": "$96$",
+      "wrongReasons": {
+        "$104$": "先にそれぞれを2乗しよう。",
+        "$36$": "先にそれぞれを2乗しよう。"
+      }
+    },
+    "geo-derive-84-b1": {
+      "validator": "exact",
+      "answer": "$OO'^2-O'H^2$",
+      "wrongReasons": {
+        "$OO'^2+O'H^2$": "位置が変わっても斜辺は中心を結ぶ線分だよ。",
+        "$O'H^2-OO'^2$": "位置が変わっても斜辺は中心を結ぶ線分だよ。"
+      }
+    },
+    "geo-derive-85-b1": {
+      "validator": "exact",
+      "answer": "$10^2-8^2$",
+      "wrongReasons": {
+        "$10^2-2^2$": "今度は半径の和を使おう。",
+        "$10^2+8^2$": "今度は半径の和を使おう。"
+      }
+    },
+    "geo-derive-86-b1": {
+      "validator": "exact",
+      "answer": "$100-64$",
+      "wrongReasons": {
+        "$100-4$": "8 の2乗を計算してから引こう。",
+        "$100+64$": "8 の2乗を計算してから引こう。"
+      }
+    },
+    "geo-derive-86-b2": {
+      "validator": "exact",
+      "answer": "$36$",
+      "wrongReasons": {
+        "$96$": "8 の2乗を計算してから引こう。",
+        "$164$": "8 の2乗を計算してから引こう。"
+      }
+    },
+    "geo-derive-87-b1": {
+      "validator": "exact",
+      "answer": "$O'H^2$",
+      "wrongReasons": {
+        "$BH^2$": "斜辺以外の2辺を確かめよう。",
+        "$OO'^2$": "斜辺以外の2辺を確かめよう。"
+      }
+    },
+    "geo-derive-88-b1": {
+      "validator": "exact",
+      "answer": "$OO'^2-O'H^2$",
+      "wrongReasons": {
+        "$OO'^2+O'H^2$": "両辺から O'H の2乗を引こう。",
+        "$O'H^2-OO'^2$": "両辺から O'H の2乗を引こう。"
+      }
+    },
+    "geo-derive-89-b1": {
+      "validator": "exact",
+      "answer": "$H$",
+      "wrongReasons": {
+        "$O$": "補助線と半径の延長が交わる点を探し、その向かいの辺を見よう。",
+        "$O'$": "補助線と半径の延長が交わる点を探し、その向かいの辺を見よう。"
+      }
+    },
+    "geo-derive-89-b2": {
+      "validator": "exact",
+      "answer": "$OO'$",
+      "wrongReasons": {
+        "$OH$": "補助線と半径の延長が交わる点を探し、その向かいの辺を見よう。",
+        "$O'H$": "補助線と半径の延長が交わる点を探し、その向かいの辺を見よう。"
+      }
+    },
+    "geo-derive-90-b1": {
+      "validator": "exact",
+      "answer": "$O'H^2$",
+      "wrongReasons": {
+        "$OO'^2$": "直角を挟む2辺の2乗を足そう。",
+        "$BH^2$": "直角を挟む2辺の2乗を足そう。"
+      }
+    },
+    "geo-derive-91-b1": {
+      "validator": "exact",
+      "answer": "$OO'^2-O'H^2$",
+      "wrongReasons": {
+        "$OO'^2+O'H^2$": "OH の2乗だけを残すには、両辺から何を引けばいいかな。",
+        "$O'H^2-OO'^2$": "OH の2乗だけを残すには、両辺から何を引けばいいかな。"
+      }
+    },
+    "geo-derive-93-b1": {
+      "validator": "exact",
+      "answer": "$10^2-7^2$",
+      "wrongReasons": {
+        "$10^2-1^2$": "上の図では2つの半径の和が O'H だよ。",
+        "$10^2+7^2$": "上の図では2つの半径の和が O'H だよ。"
+      }
+    },
+    "geo-derive-94-b1": {
+      "validator": "exact",
+      "answer": "$100-49$",
+      "wrongReasons": {
+        "$100-14$": "10 と 7 をそれぞれ2乗してから引こう。",
+        "$100+49$": "10 と 7 をそれぞれ2乗してから引こう。"
+      }
+    },
+    "geo-derive-94-b2": {
+      "validator": "exact",
+      "answer": "$51$",
+      "wrongReasons": {
+        "$86$": "10 と 7 をそれぞれ2乗してから引こう。",
+        "$149$": "10 と 7 をそれぞれ2乗してから引こう。"
+      }
+    },
+    "geo-derive-95-b1": {
+      "validator": "exact",
+      "answer": "OK と O′K",
+      "wrongReasons": {
+        "OO′ と OK": "K を端点とする2辺を見よう。",
+        "OO′ と O′K": "K を端点とする2辺を見よう。"
+      }
+    },
+    "geo-derive-96-b1": {
+      "validator": "exact",
+      "answer": "$O'K^2$",
+      "wrongReasons": {
+        "$DK^2$": "直角の向かい側にあるのは OO' だよ。",
+        "$OO'^2$": "直角の向かい側にあるのは OO' だよ。"
+      }
+    },
+    "geo-derive-97-b1": {
+      "validator": "exact",
+      "answer": "$OO'^2-O'K^2$",
+      "wrongReasons": {
+        "$OO'^2+O'K^2$": "両辺から O'K の2乗を引こう。",
+        "$O'K^2-OO'^2$": "両辺から O'K の2乗を引こう。"
+      }
+    },
+    "geo-derive-98-b1": {
+      "validator": "exact",
+      "answer": "$10^2-1^2$",
+      "wrongReasons": {
+        "$10^2-7^2$": "下の図では半径の差が O'K だよ。",
+        "$10^2+1^2$": "下の図では半径の差が O'K だよ。"
+      }
+    },
+    "geo-derive-99-b1": {
+      "validator": "exact",
+      "answer": "$100-1$",
+      "wrongReasons": {
+        "$100-49$": "1 を2乗した値を引こう。",
+        "$100+1$": "1 を2乗した値を引こう。"
+      }
+    },
+    "geo-derive-99-b2": {
+      "validator": "exact",
+      "answer": "$99$",
+      "wrongReasons": {
+        "$51$": "1 を2乗した値を引こう。",
+        "$101$": "1 を2乗した値を引こう。"
       }
     }
   }
