@@ -1,22 +1,6 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-geo-c08-r2-multiple": {
-      "validator": "exact",
-      "answer": "2倍",
-      "wrongReasons": {
-        "半分": "外角は離れた二内角の和で、二つの底角が等しい。",
-        "同じ大きさ": "外角には同じ底角が二つ加わる。"
-      }
-    },
-    "math-geo-c08-r2-right": {
-      "validator": "exact",
-      "answer": "$90^\\circ$",
-      "wrongReasons": {
-        "$180^\\circ$": "円周角は中心角の半分。",
-        "$45^\\circ$": "半円の中心角は180度なので半分は90度。"
-      }
-    },
     "math-geo-c10-r2-common": {
       "validator": "exact",
       "answer": "$OP$",
@@ -385,101 +369,12 @@
         "$1/6=(1/3)(\\sqrt3/2)AG$": "高さは底面までのAPであり、立方体の対角線AG全体ではない。"
       }
     },
-    "math-geo-c09-r2-angle-compare": {
-      "validator": "exact",
-      "answer": "$\\angle ARB>\\angle AQB$",
-      "wrongReasons": {
-        "$\\angle ARB=\\angle AQB$": "二つの正の角RAQ,RBQを加えた分だけ、Rで見る角の方が大きくなる。",
-        "$\\angle ARB<\\angle AQB$": "Rは弦ABに近い側にあり、外角の和にはQの角に二つの正の角が加わる。"
-      }
-    },
     "math-geo-c09-r2-opposite": {
       "validator": "exact",
       "answer": "$115^\\circ$",
       "wrongReasons": {
         "$65^\\circ$": "反対側の二つの円周角は一般に等しくなく、和が180度になる。",
         "$130^\\circ$": "中心角への倍化ではなく、向かい合う円周角の和を使う。"
-      }
-    },
-    "properties-q13-1-circle-same-arc-angle": {
-      "validator": "exact",
-      "answer": "$\\angle DEB$",
-      "wrongReasons": {
-        "$\\angle CAD$": "点 A は弧 AB の端点だ。角の頂点は弧の端点ではない。",
-        "$\\angle CBE$": "点 B は弧 AB の端点だ。角の頂点は弧の端点ではない。",
-        "$\\angle ADB$": "頂点 D は円の内側にある。円周上の頂点を探そう。"
-      }
-    },
-    "properties-q13-1-circle-alpha": {
-      "validator": "exact",
-      "answer": "33",
-      "wrongReasons": {
-        "55": "55° は ∠CAD の大きさだ。∠DEB を見よう。",
-        "66": "同じ弧に対する円周角は等しい。",
-        "147": "図の ∠DEB の大きさを確かめよう。"
-      }
-    },
-    "properties-q13-1-circle-exterior-relation": {
-      "validator": "exact",
-      "answer": "$\\angle CAD+\\angle ACD$",
-      "wrongReasons": {
-        "$\\angle CAD+\\angle ADC$": "∠ADC は β に隣り合う内角だ。",
-        "$\\angle ACD+\\angle ADC$": "∠ADC は頂点 D の内角だ。β と隣り合っている。",
-        "$180^\\circ-\\angle CAD-\\angle ACD$": "この式で求まるのは頂点 D の内角だ。"
-      }
-    },
-    "properties-q13-1-circle-beta": {
-      "validator": "exact",
-      "answer": "88",
-      "wrongReasons": {
-        "22": "55° と 33° を足そう。",
-        "90": "図の見た目より、式の 55＋33 を確かめよう。",
-        "92": "92° は頂点 D の内角だ。外角の式を計算しよう。"
-      }
-    },
-    "properties-q13-2-circle-q13-2-equal-arc-angle": {
-      "validator": "exact",
-      "answer": "$\\angle ECD$",
-      "wrongReasons": {
-        "$\\angle ACD$": "∠ACD は 48° の角全体です。弧 ED の両端を見ましょう。",
-        "$\\angle BCE$": "この角の2辺は、円周上の B と E を通ります。弧 ED の両端はどこですか。",
-        "$\\angle BCA$": "この角の2辺は B と A を通ります。弧 ED の両端を確かめましょう。"
-      }
-    },
-    "properties-q13-2-circle-q13-2-half-angle": {
-      "validator": "exact",
-      "answer": "24",
-      "wrongReasons": {
-        "12": "48° を分けたのは2つの角です。何で割るか確かめましょう。",
-        "48": "48° は2つの角の和です。求めるのはそのうちの一方です。",
-        "96": "和から一方の角を求めます。かけ算と割り算のどちらを使いますか。"
-      }
-    },
-    "properties-q13-2-circle-q13-2-same-arc-angle": {
-      "validator": "exact",
-      "answer": "$\\angle ACE$",
-      "wrongReasons": {
-        "$\\angle ECD$": "この角の2辺は E と D を通ります。今は弧 AE に対する角を探しています。",
-        "$\\angle ACD$": "この角の2辺は A と D を通ります。弧 AE の両端に注目しましょう。",
-        "$\\angle BCA$": "この角が対する弧の両端は B と A です。弧 AE の両端とは異なります。"
-      }
-    },
-    "properties-q13-2-circle-q13-2-diameter-angle": {
-      "validator": "exact",
-      "answer": "$\\angle BCE$",
-      "wrongReasons": {
-        "$\\angle BCA$": "この角の2辺は B と A を通ります。直径の両端を確認しましょう。",
-        "$\\angle ACE$": "この角の2辺は A と E を通ります。直径 BE に対する円周角を探しましょう。",
-        "$\\angle BCD$": "この角の2辺は B と D を通ります。もう一方の端点を見直しましょう。"
-      }
-    },
-    "properties-q13-2-circle-q13-2-beta": {
-      "validator": "exact",
-      "answer": "66",
-      "wrongReasons": {
-        "42": "引くのは 48° ではなく、∠ACE=24° です。",
-        "90": "90° は ∠BCE 全体です。そこから ∠ACE を引きましょう。",
-        "114": "β は直角の一部です。24° を足すか引くか確かめましょう。"
       }
     },
     "properties-q14-q14-1": {
@@ -968,42 +863,6 @@
         "∠CBD": "∠CBD が見込む弦は CD だ。"
       }
     },
-    "properties-review-2-review-2-1": {
-      "validator": "exact",
-      "answer": "58",
-      "wrongReasons": {
-        "32": "32° は C の角だ。",
-        "62": "62° は E の角だ。",
-        "90": "90° は B の角だ。"
-      }
-    },
-    "properties-review-2-review-2-2": {
-      "validator": "exact",
-      "answer": "同じ側にある",
-      "wrongReasons": {
-        "反対側にある": "A、D は図でどちらも BC の上側にある。",
-        "両方が直線上にある": "A、D は BC から離れている。",
-        "一方だけが直線上にある": "BC 上の点は B、C だ。"
-      }
-    },
-    "properties-review-2-review-2-3": {
-      "validator": "exact",
-      "answer": "∠ACB",
-      "wrongReasons": {
-        "∠ACD": "∠ACD の辺は CA と CD だ。AB の両端に向かう角を選ぼう。",
-        "∠BAC": "∠BAC の頂点は A だ。",
-        "∠BDC": "∠BDC が見込む弦は BC だ。"
-      }
-    },
-    "properties-review-2-review-2-4": {
-      "validator": "exact",
-      "answer": "30",
-      "wrongReasons": {
-        "32": "32° は D の角だ。",
-        "58": "58° は ∠BAC と ∠BDC の値だ。",
-        "94": "外角から既知の内角を引く。"
-      }
-    },
     "properties-review-3-review-3-1": {
       "validator": "exact",
       "answer": "(7, 3)",
@@ -1350,22 +1209,6 @@
       "wrongReasons": {
         "15": "求めるのは3と12の和ではなく積。",
         "144": "各三角形の面積にはそれぞれ1/2が必要。"
-      }
-    },
-    "pg-arc-step-1": {
-      "validator": "exact",
-      "answer": "P を含まない小弧 AB",
-      "wrongReasons": {
-        "P を含む大弧 AB": "角の頂点を含まない方を選ぼう。",
-        "半円": "AB は直径ではない。"
-      }
-    },
-    "pg-arc-step-2": {
-      "validator": "exact",
-      "answer": "60°",
-      "wrongReasons": {
-        "120°": "120° は中心で測った角。",
-        "30°": "半分にするのは一度だけ。"
       }
     },
     "pg-chord-step-1": {
@@ -4203,6 +4046,670 @@
       "wrongReasons": {
         "$3$": "2つの矢印が重なる部分を読み、端点は含めない。",
         "$2$": "2つの矢印が重なる部分を読み、端点は含めない。"
+      }
+    },
+    "gp21-r11-b1": {
+      "validator": "exact",
+      "answer": "弦",
+      "wrongReasons": {
+        "弧": "両端が同じでも、まっすぐ結ぶか円周をたどるかに注目しよう。",
+        "半径": "両端が同じでも、まっすぐ結ぶか円周をたどるかに注目しよう。"
+      }
+    },
+    "gp21-r11-b2": {
+      "validator": "exact",
+      "answer": "弧",
+      "wrongReasons": {
+        "弦": "両端が同じでも、まっすぐ結ぶか円周をたどるかに注目しよう。",
+        "直径": "両端が同じでも、まっすぐ結ぶか円周をたどるかに注目しよう。"
+      }
+    },
+    "gp21-r16-b1": {
+      "validator": "exact",
+      "answer": "$\\angle AOB$",
+      "wrongReasons": {
+        "$\\angle OAB$": "角を表す3文字の中央に、円の中心を置こう。",
+        "$\\angle ABO$": "角を表す3文字の中央に、円の中心を置こう。"
+      }
+    },
+    "gp21-r18-b1": {
+      "validator": "exact",
+      "answer": "$\\angle APB$",
+      "wrongReasons": {
+        "$\\angle AOB$": "2本の弦が出会う点を中央に置こう。",
+        "$\\angle PAB$": "2本の弦が出会う点を中央に置こう。"
+      }
+    },
+    "gp21-r22-b1": {
+      "validator": "exact",
+      "answer": "小弧AB",
+      "wrongReasons": {
+        "大弧AB": "A から B まで、P を通らない方をたどろう。",
+        "半円": "A から B まで、P を通らない方をたどろう。"
+      }
+    },
+    "gp21-r24-b1": {
+      "validator": "exact",
+      "answer": "大弧AB",
+      "wrongReasons": {
+        "小弧AB": "弦は同じだが、頂点 P を含まない弧が変わる。",
+        "半円": "弦は同じだが、頂点 P を含まない弧が変わる。"
+      }
+    },
+    "gp21-r30-b1": {
+      "validator": "exact",
+      "answer": "$OP$",
+      "wrongReasons": {
+        "$PA$": "O から円周までの長さはすべて等しい。",
+        "$AB$": "O から円周までの長さはすべて等しい。"
+      }
+    },
+    "gp21-r31-b1": {
+      "validator": "exact",
+      "answer": "二等辺三角形",
+      "wrongReasons": {
+        "正三角形": "等しい2辺をもつ三角形の名前を思い出そう。",
+        "直角三角形": "等しい2辺をもつ三角形の名前を思い出そう。"
+      }
+    },
+    "gp21-r33-b1": {
+      "validator": "exact",
+      "answer": "$x$",
+      "wrongReasons": {
+        "$2x$": "P から O を見る向きは B を見る向きと同じ。底角は等しい。",
+        "$90^\\circ-x$": "P から O を見る向きは B を見る向きと同じ。底角は等しい。"
+      }
+    },
+    "gp21-r33-b2": {
+      "validator": "exact",
+      "answer": "$x$",
+      "wrongReasons": {
+        "$2x$": "P から O を見る向きは B を見る向きと同じ。底角は等しい。",
+        "$180^\\circ-x$": "P から O を見る向きは B を見る向きと同じ。底角は等しい。"
+      }
+    },
+    "gp21-r36-b1": {
+      "validator": "exact",
+      "answer": "$\\angle OAP+\\angle APO$",
+      "wrongReasons": {
+        "$\\angle OAP+\\angle AOP$": "外角の大きさは、隣り合わない2つの内角の和になる。",
+        "$\\angle OAP-\\angle APO$": "外角の大きさは、隣り合わない2つの内角の和になる。"
+      }
+    },
+    "gp21-r37-b1": {
+      "validator": "exact",
+      "answer": "$x+x$",
+      "wrongReasons": {
+        "$x-x$": "底角の大きさを代入して、同じ文字の項をまとめよう。",
+        "$180^\\circ-x$": "底角の大きさを代入して、同じ文字の項をまとめよう。"
+      }
+    },
+    "gp21-r37-b2": {
+      "validator": "exact",
+      "answer": "$2x$",
+      "wrongReasons": {
+        "$x$": "底角の大きさを代入して、同じ文字の項をまとめよう。",
+        "$0^\\circ$": "底角の大きさを代入して、同じ文字の項をまとめよう。"
+      }
+    },
+    "gp21-r39-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$2$": "円周角は x、中心角はその2倍だよ。",
+        "$\\frac14$": "円周角は x、中心角はその2倍だよ。"
+      }
+    },
+    "gp21-r45-b1": {
+      "validator": "exact",
+      "answer": "$2x$",
+      "wrongReasons": {
+        "$x$": "それぞれ、同じ弧を見込む円周角の2倍になる。",
+        "$\\frac x2$": "それぞれ、同じ弧を見込む円周角の2倍になる。"
+      }
+    },
+    "gp21-r45-b2": {
+      "validator": "exact",
+      "answer": "$2y$",
+      "wrongReasons": {
+        "$y$": "それぞれ、同じ弧を見込む円周角の2倍になる。",
+        "$\\frac y2$": "それぞれ、同じ弧を見込む円周角の2倍になる。"
+      }
+    },
+    "gp21-r47-b1": {
+      "validator": "exact",
+      "answer": "$x+y$",
+      "wrongReasons": {
+        "$x-y$": "P の角を左右に分けた。もとの角に戻すにはどうするかな。",
+        "$2x+2y$": "P の角を左右に分けた。もとの角に戻すにはどうするかな。"
+      }
+    },
+    "gp21-r48-b1": {
+      "validator": "exact",
+      "answer": "$2x+2y$",
+      "wrongReasons": {
+        "$2x-2y$": "中心でも2つの角を合わせ、共通の因数をくくろう。",
+        "$x+y$": "中心でも2つの角を合わせ、共通の因数をくくろう。"
+      }
+    },
+    "gp21-r48-b2": {
+      "validator": "exact",
+      "answer": "$2(x+y)$",
+      "wrongReasons": {
+        "$2(x-y)$": "中心でも2つの角を合わせ、共通の因数をくくろう。",
+        "$x+2y$": "中心でも2つの角を合わせ、共通の因数をくくろう。"
+      }
+    },
+    "gp21-r56-b1": {
+      "validator": "exact",
+      "answer": "$x-y$",
+      "wrongReasons": {
+        "$x+y$": "大きい角から、共通の部分を引こう。",
+        "$y-x$": "大きい角から、共通の部分を引こう。"
+      }
+    },
+    "gp21-r58-b1": {
+      "validator": "exact",
+      "answer": "$2x-2y$",
+      "wrongReasons": {
+        "$2x+2y$": "O のところでも同じ向きに差をとり、2でくくろう。",
+        "$2y-2x$": "O のところでも同じ向きに差をとり、2でくくろう。"
+      }
+    },
+    "gp21-r58-b2": {
+      "validator": "exact",
+      "answer": "$2(x-y)$",
+      "wrongReasons": {
+        "$2(x+y)$": "O のところでも同じ向きに差をとり、2でくくろう。",
+        "$2x-y$": "O のところでも同じ向きに差をとり、2でくくろう。"
+      }
+    },
+    "gp21-r68-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12\\theta$",
+      "wrongReasons": {
+        "$2\\theta$": "頂点を動かしても、見込む弧の両端は同じだよ。",
+        "$\\theta$": "頂点を動かしても、見込む弧の両端は同じだよ。"
+      }
+    },
+    "gp21-r70-b1": {
+      "validator": "exact",
+      "answer": "$\\angle AQB$",
+      "wrongReasons": {
+        "$\\angle QAB$": "弧の両端 A,B を角の名前の両端に置こう。",
+        "$\\angle ABQ$": "弧の両端 A,B を角の名前の両端に置こう。"
+      }
+    },
+    "gp21-r70-b2": {
+      "validator": "exact",
+      "answer": "$\\angle ARB$",
+      "wrongReasons": {
+        "$\\angle RAB$": "弧の両端 A,B を角の名前の両端に置こう。",
+        "$\\angle ABR$": "弧の両端 A,B を角の名前の両端に置こう。"
+      }
+    },
+    "gp21-r75-b1": {
+      "validator": "exact",
+      "answer": "$\\angle AQB$",
+      "wrongReasons": {
+        "$\\angle ASB$": "頂点が P と弦 AB の同じ側にある角を探そう。",
+        "$\\angle QAB$": "頂点が P と弦 AB の同じ側にある角を探そう。"
+      }
+    },
+    "gp21-r76-b1": {
+      "validator": "exact",
+      "answer": "大弧AB",
+      "wrongReasons": {
+        "小弧AB": "頂点 S を含まない方をたどろう。",
+        "半円": "頂点 S を含まない方をたどろう。"
+      }
+    },
+    "gp21-r79-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ$": "A、O、B の3点は一直線上にある。",
+        "$360^\\circ$": "A、O、B の3点は一直線上にある。"
+      }
+    },
+    "gp21-r80-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ\\div2$",
+      "wrongReasons": {
+        "$180^\\circ\\times2$": "同じ弧に対する中心角の半分を求めよう。",
+        "$90^\\circ\\div2$": "同じ弧に対する中心角の半分を求めよう。"
+      }
+    },
+    "gp21-r80-b2": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "同じ弧に対する中心角の半分を求めよう。",
+        "$180^\\circ$": "同じ弧に対する中心角の半分を求めよう。"
+      }
+    },
+    "gp21-r82-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ\\times2$",
+      "wrongReasons": {
+        "$90^\\circ\\div2$": "円周角から中心角を求めるには2倍しよう。",
+        "$360^\\circ-90^\\circ$": "円周角から中心角を求めるには2倍しよう。"
+      }
+    },
+    "gp21-r82-b2": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "円周角から中心角を求めるには2倍しよう。",
+        "$270^\\circ$": "円周角から中心角を求めるには2倍しよう。"
+      }
+    },
+    "gp21-r89-b1": {
+      "validator": "exact",
+      "answer": "小弧AB",
+      "wrongReasons": {
+        "大弧AB": "P を含まない弧を選ぼう。",
+        "半円": "P を含まない弧を選ぼう。"
+      }
+    },
+    "gp21-r90-b1": {
+      "validator": "exact",
+      "answer": "$120^\\circ\\div2$",
+      "wrongReasons": {
+        "$120^\\circ\\times2$": "中心角を半分にしよう。",
+        "$180^\\circ-120^\\circ\\div2$": "中心角を半分にしよう。"
+      }
+    },
+    "gp21-r90-b2": {
+      "validator": "exact",
+      "answer": "$60^\\circ$",
+      "wrongReasons": {
+        "$120^\\circ$": "中心角を半分にしよう。",
+        "$30^\\circ$": "中心角を半分にしよう。"
+      }
+    },
+    "gp21-r93-b1": {
+      "validator": "exact",
+      "answer": "大弧AB",
+      "wrongReasons": {
+        "小弧AB": "頂点 P が含まれない方の弧を確かめよう。",
+        "半円": "頂点 P が含まれない方の弧を確かめよう。"
+      }
+    },
+    "gp21-r94-b1": {
+      "validator": "exact",
+      "answer": "$360^\\circ-120^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-120^\\circ$": "1周は360°。小弧に対応する120°を引こう。",
+        "$360^\\circ-60^\\circ$": "1周は360°。小弧に対応する120°を引こう。"
+      }
+    },
+    "gp21-r94-b2": {
+      "validator": "exact",
+      "answer": "$240^\\circ$",
+      "wrongReasons": {
+        "$60^\\circ$": "1周は360°。小弧に対応する120°を引こう。",
+        "$300^\\circ$": "1周は360°。小弧に対応する120°を引こう。"
+      }
+    },
+    "gp21-r95-b1": {
+      "validator": "exact",
+      "answer": "$240^\\circ\\div2$",
+      "wrongReasons": {
+        "$120^\\circ\\div2$": "大きい方の中心角を半分にしよう。",
+        "$240^\\circ-90^\\circ$": "大きい方の中心角を半分にしよう。"
+      }
+    },
+    "gp21-r95-b2": {
+      "validator": "exact",
+      "answer": "$120^\\circ$",
+      "wrongReasons": {
+        "$60^\\circ$": "大きい方の中心角を半分にしよう。",
+        "$150^\\circ$": "大きい方の中心角を半分にしよう。"
+      }
+    },
+    "gp21-r101-b1": {
+      "validator": "exact",
+      "answer": "$B,C$",
+      "wrongReasons": {
+        "$A,B$": "角の頂点 A から2本の弦をたどろう。",
+        "$A,C$": "角の頂点 A から2本の弦をたどろう。"
+      }
+    },
+    "gp21-r102-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$\\frac12$": "求める角の頂点は中心 O。円周角の定理を逆向きに計算しよう。",
+        "$3$": "求める角の頂点は中心 O。円周角の定理を逆向きに計算しよう。"
+      }
+    },
+    "gp21-r103-b1": {
+      "validator": "exact",
+      "answer": "$32^\\circ\\times2$",
+      "wrongReasons": {
+        "$32^\\circ\\div2$": "32°の2倍を計算しよう。",
+        "$90^\\circ-32^\\circ$": "32°の2倍を計算しよう。"
+      }
+    },
+    "gp21-r103-b2": {
+      "validator": "exact",
+      "answer": "$64^\\circ$",
+      "wrongReasons": {
+        "$16^\\circ$": "32°の2倍を計算しよう。",
+        "$58^\\circ$": "32°の2倍を計算しよう。"
+      }
+    },
+    "gp21-r107-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAC$",
+      "wrongReasons": {
+        "$\\angle BOC$": "小弧 BC を見込む円周角を探そう。",
+        "$\\angle ACB$": "小弧 BC を見込む円周角を探そう。"
+      }
+    },
+    "gp21-r107-b2": {
+      "validator": "exact",
+      "answer": "$32^\\circ$",
+      "wrongReasons": {
+        "$64^\\circ$": "小弧 BC を見込む円周角を探そう。",
+        "$16^\\circ$": "小弧 BC を見込む円周角を探そう。"
+      }
+    },
+    "gp21-r110-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$64^\\circ$": "半円に対する円周角を使おう。",
+        "$32^\\circ$": "半円に対する円周角を使おう。"
+      }
+    },
+    "gp21-r112-b1": {
+      "validator": "exact",
+      "answer": "$32^\\circ+90^\\circ$",
+      "wrongReasons": {
+        "$64^\\circ+90^\\circ$": "三角形の2つの内角を足そう。",
+        "$90^\\circ-32^\\circ$": "三角形の2つの内角を足そう。"
+      }
+    },
+    "gp21-r112-b2": {
+      "validator": "exact",
+      "answer": "$122^\\circ$",
+      "wrongReasons": {
+        "$154^\\circ$": "三角形の2つの内角を足そう。",
+        "$58^\\circ$": "三角形の2つの内角を足そう。"
+      }
+    },
+    "gp21-r113-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-122^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-154^\\circ$": "180°から、今求めた和を引こう。",
+        "$180^\\circ-58^\\circ$": "180°から、今求めた和を引こう。"
+      }
+    },
+    "gp21-r113-b2": {
+      "validator": "exact",
+      "answer": "$58^\\circ$",
+      "wrongReasons": {
+        "$26^\\circ$": "180°から、今求めた和を引こう。",
+        "$122^\\circ$": "180°から、今求めた和を引こう。"
+      }
+    },
+    "gp21-r123-b1": {
+      "validator": "exact",
+      "answer": "$\\angle APB$",
+      "wrongReasons": {
+        "$\\angle PAB$": "同じ弧 AB に対する円周角を探そう。",
+        "$\\angle ABP$": "同じ弧 AB に対する円周角を探そう。"
+      }
+    },
+    "gp21-r128-b1": {
+      "validator": "exact",
+      "answer": "$\\angle RAQ$",
+      "wrongReasons": {
+        "$\\angle ARQ$": "三角形 ARQ のうち、R 以外の2つの角を足そう。",
+        "$\\angle RBQ$": "三角形 ARQ のうち、R 以外の2つの角を足そう。"
+      }
+    },
+    "gp21-r129-b1": {
+      "validator": "exact",
+      "answer": "$\\angle RBQ$",
+      "wrongReasons": {
+        "$\\angle BRQ$": "今度は三角形 BRQ の B の角を使おう。",
+        "$\\angle RAQ$": "今度は三角形 BRQ の B の角を使おう。"
+      }
+    },
+    "gp21-r131-b1": {
+      "validator": "exact",
+      "answer": "$>$",
+      "wrongReasons": {
+        "$<$": "Q の角に2つの角が加わると、どちらが大きいかな。",
+        "$=$": "Q の角に2つの角が加わると、どちらが大きいかな。"
+      }
+    },
+    "gp21-r135-b1": {
+      "validator": "exact",
+      "answer": "$<$",
+      "wrongReasons": {
+        "$>$": "今度は M に近い Q の角の方が大きい。",
+        "$=$": "今度は M に近い Q の角の方が大きい。"
+      }
+    },
+    "gp21-r136-b1": {
+      "validator": "exact",
+      "answer": "$R$",
+      "wrongReasons": {
+        "$M$": "半直線上で、円の外でも内側でもない点を探そう。",
+        "$A$": "半直線上で、円の外でも内側でもない点を探そう。"
+      }
+    },
+    "gp21-r146-b1": {
+      "validator": "exact",
+      "answer": "$\\angle AEB$",
+      "wrongReasons": {
+        "$\\angle EAB$": "角の名前の中央が E、両端が A と B だよ。",
+        "$\\angle ABE$": "角の名前の中央が E、両端が A と B だよ。"
+      }
+    },
+    "gp21-r148-b1": {
+      "validator": "exact",
+      "answer": "$\\angle DEB$",
+      "wrongReasons": {
+        "$\\angle EDB$": "E から D と A は同じ方向にある。図の E の角を読もう。",
+        "$\\angle BED+\\angle EBD$": "E から D と A は同じ方向にある。図の E の角を読もう。"
+      }
+    },
+    "gp21-r148-b2": {
+      "validator": "exact",
+      "answer": "$33^\\circ$",
+      "wrongReasons": {
+        "$55^\\circ$": "E から D と A は同じ方向にある。図の E の角を読もう。",
+        "$88^\\circ$": "E から D と A は同じ方向にある。図の E の角を読もう。"
+      }
+    },
+    "gp21-r152-b1": {
+      "validator": "exact",
+      "answer": "$\\angle CAD+\\angle ACD$",
+      "wrongReasons": {
+        "$\\angle CAD-\\angle ACD$": "D に隣り合わない2つの内角を足そう。",
+        "$\\angle CDA+\\angle CAD$": "D に隣り合わない2つの内角を足そう。"
+      }
+    },
+    "gp21-r153-b1": {
+      "validator": "exact",
+      "answer": "$55^\\circ+33^\\circ$",
+      "wrongReasons": {
+        "$55^\\circ-33^\\circ$": "A の角と、先ほど求めた C の角を代入しよう。",
+        "$180^\\circ-55^\\circ$": "A の角と、先ほど求めた C の角を代入しよう。"
+      }
+    },
+    "gp21-r153-b2": {
+      "validator": "exact",
+      "answer": "$88^\\circ$",
+      "wrongReasons": {
+        "$22^\\circ$": "A の角と、先ほど求めた C の角を代入しよう。",
+        "$125^\\circ$": "A の角と、先ほど求めた C の角を代入しよう。"
+      }
+    },
+    "gp21-r161-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ECD$",
+      "wrongReasons": {
+        "$\\angle ACD$": "頂点を C にそろえ、弧 ED を見込む角を探そう。",
+        "$\\angle CED$": "頂点を C にそろえ、弧 ED を見込む角を探そう。"
+      }
+    },
+    "gp21-r163-b1": {
+      "validator": "exact",
+      "answer": "$48^\\circ\\div2$",
+      "wrongReasons": {
+        "$48^\\circ\\times2$": "等しい角2つで48°になる。",
+        "$90^\\circ-48^\\circ$": "等しい角2つで48°になる。"
+      }
+    },
+    "gp21-r163-b2": {
+      "validator": "exact",
+      "answer": "$24^\\circ$",
+      "wrongReasons": {
+        "$96^\\circ$": "等しい角2つで48°になる。",
+        "$42^\\circ$": "等しい角2つで48°になる。"
+      }
+    },
+    "gp21-r165-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ACE$",
+      "wrongReasons": {
+        "$\\angle ACD$": "弧の両端 A,E を変えずに頂点を C に移そう。",
+        "$\\angle BCE$": "弧の両端 A,E を変えずに頂点を C に移そう。"
+      }
+    },
+    "gp21-r165-b2": {
+      "validator": "exact",
+      "answer": "$24^\\circ$",
+      "wrongReasons": {
+        "$48^\\circ$": "弧の両端 A,E を変えずに頂点を C に移そう。",
+        "$66^\\circ$": "弧の両端 A,E を変えずに頂点を C に移そう。"
+      }
+    },
+    "gp21-r168-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BCE$",
+      "wrongReasons": {
+        "$\\angle BEC$": "頂点 C を角の名前の中央に置こう。",
+        "$\\angle EBC$": "頂点 C を角の名前の中央に置こう。"
+      }
+    },
+    "gp21-r171-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ-24^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ-48^\\circ$": "直角から、先ほど求めた角 ACE を引こう。",
+        "$90^\\circ+24^\\circ$": "直角から、先ほど求めた角 ACE を引こう。"
+      }
+    },
+    "gp21-r171-b2": {
+      "validator": "exact",
+      "answer": "$66^\\circ$",
+      "wrongReasons": {
+        "$42^\\circ$": "直角から、先ほど求めた角 ACE を引こう。",
+        "$114^\\circ$": "直角から、先ほど求めた角 ACE を引こう。"
+      }
+    },
+    "gp21-r177-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ+32^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ-32^\\circ$": "直角と C の角を使おう。",
+        "$62^\\circ+32^\\circ$": "直角と C の角を使おう。"
+      }
+    },
+    "gp21-r177-b2": {
+      "validator": "exact",
+      "answer": "$122^\\circ$",
+      "wrongReasons": {
+        "$58^\\circ$": "直角と C の角を使おう。",
+        "$94^\\circ$": "直角と C の角を使おう。"
+      }
+    },
+    "gp21-r178-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-122^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-94^\\circ$": "内角の和から引こう。",
+        "$90^\\circ+32^\\circ$": "内角の和から引こう。"
+      }
+    },
+    "gp21-r178-b2": {
+      "validator": "exact",
+      "answer": "$58^\\circ$",
+      "wrongReasons": {
+        "$86^\\circ$": "内角の和から引こう。",
+        "$122^\\circ$": "内角の和から引こう。"
+      }
+    },
+    "gp21-r180-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BDC$",
+      "wrongReasons": {
+        "$\\angle DEC$": "角の大きさと、その両辺が通る2点を確かめよう。",
+        "$\\angle ACB$": "角の大きさと、その両辺が通る2点を確かめよう。"
+      }
+    },
+    "gp21-r180-b2": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$AC$": "角の大きさと、その両辺が通る2点を確かめよう。",
+        "$BD$": "角の大きさと、その両辺が通る2点を確かめよう。"
+      }
+    },
+    "gp21-r181-b1": {
+      "validator": "exact",
+      "answer": "同じ側",
+      "wrongReasons": {
+        "反対側": "直線 BC を境に図を見よう。",
+        "上": "直線 BC を境に図を見よう。"
+      }
+    },
+    "gp21-r185-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ACB$",
+      "wrongReasons": {
+        "$\\angle ABC$": "頂点 C から A,B を見た角を読もう。",
+        "$\\angle BAC$": "頂点 C から A,B を見た角を読もう。"
+      }
+    },
+    "gp21-r185-b2": {
+      "validator": "exact",
+      "answer": "$32^\\circ$",
+      "wrongReasons": {
+        "$58^\\circ$": "頂点 C から A,B を見た角を読もう。",
+        "$90^\\circ$": "頂点 C から A,B を見た角を読もう。"
+      }
+    },
+    "gp21-r189-b1": {
+      "validator": "exact",
+      "answer": "$32^\\circ$",
+      "wrongReasons": {
+        "$58^\\circ$": "外角は A と D の内角の和だよ。",
+        "$90^\\circ$": "外角は A と D の内角の和だよ。"
+      }
+    },
+    "gp21-r190-b1": {
+      "validator": "exact",
+      "answer": "$62^\\circ-32^\\circ$",
+      "wrongReasons": {
+        "$62^\\circ+32^\\circ$": "両辺から D の角を引こう。",
+        "$62^\\circ-58^\\circ$": "両辺から D の角を引こう。"
+      }
+    },
+    "gp21-r190-b2": {
+      "validator": "exact",
+      "answer": "$30^\\circ$",
+      "wrongReasons": {
+        "$94^\\circ$": "両辺から D の角を引こう。",
+        "$4^\\circ$": "両辺から D の角を引こう。"
       }
     }
   }
