@@ -1,22 +1,6 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-geo-c12-r2-product": {
-      "validator": "exact",
-      "answer": "$PA\\cdot PB=PC\\cdot PD$",
-      "wrongReasons": {
-        "$PA\\cdot PD=PC\\cdot PB$": "比例式の内項と外項の積を対応させる。",
-        "$PA+PB=PC+PD$": "相似から得た比例式は、積の等式へ変形される。"
-      }
-    },
-    "math-geo-c12-r2-distances": {
-      "validator": "exact",
-      "answer": "$2$ と $5$",
-      "wrongReasons": {
-        "$2$ と $3$": "遠い交点までは、近い部分2と円内部分3の和。",
-        "$3$ と $5$": "一方は共通の出発点から近い交点までの2。"
-      }
-    },
     "math-geo-c13-r2-range": {
       "validator": "exact",
       "answer": "$R-r<d<R+r$",
@@ -353,123 +337,6 @@
         "$1/6=(1/3)(\\sqrt3/2)AG$": "高さは底面までのAPであり、立方体の対角線AG全体ではない。"
       }
     },
-    "properties-q21-1-q21-1-1": {
-      "validator": "exact",
-      "answer": "x×4＝3×6",
-      "wrongReasons": {
-        "x×3＝4×6": "x と 3 は別々の弦にある。横の弦と斜めの弦を分けよう。",
-        "x×6＝3×4": "x と 6 は別々の弦にある。交点から同じ直線をたどろう。",
-        "x＋4＝3＋6": "等しいのは各弦の2つの長さの積だ。"
-      }
-    },
-    "properties-q21-1-q21-1-2": {
-      "validator": "exact",
-      "answer": "9/2",
-      "wrongReasons": {
-        "8": "18÷4 を約分して確かめよう。",
-        "18": "18 は 4x の値だ。両辺を 4 で割ろう。",
-        "7/2": "右辺は 3×6＝18 だ。18÷4 を計算しよう。"
-      }
-    },
-    "properties-q21-2-q21-2-1": {
-      "validator": "exact",
-      "answer": "2×(2＋3)＝x×2x",
-      "wrongReasons": {
-        "2×3＝x×2x": "3 は円内部分だ。遠い交点までに円外部分 2 も含めよう。",
-        "2×(2＋3)＝x×x": "横の遠い交点までは x＋x だ。",
-        "3×(2＋3)＝x×2x": "円外点から近い交点までは 2 だ。"
-      }
-    },
-    "properties-q21-2-q21-2-2": {
-      "validator": "exact",
-      "answer": "√5",
-      "wrongReasons": {
-        "5": "5 は x² の値だ。x は正の平方根を取る。",
-        "√3": "斜めの積は 2×(2＋3)＝10 だ。",
-        "√10": "10＝2x² の両辺を 2 で割ってから平方根を取ろう。"
-      }
-    },
-    "properties-q22-q22-1": {
-      "validator": "exact",
-      "answer": "∠TBP",
-      "wrongReasons": {
-        "∠TPB": "∠TPB は P で共通する角だ。弦 TA を円周上から見る角を探そう。",
-        "∠PTB": "∠PTB の頂点は接点 T だ。弦 TA を B から見る角を確かめよう。",
-        "∠BAT": "∠BAT の頂点は A だ。弦 TA の両端を B から見よう。"
-      }
-    },
-    "properties-q22-q22-2": {
-      "validator": "exact",
-      "answer": "△TPB",
-      "wrongReasons": {
-        "△TBP": "1つ目の三角形の P には、2つ目でも P が対応する。",
-        "△BPT": "1つ目の三角形の T には B が対応する。",
-        "△PBT": "共通の角をもつ P を2番目に合わせよう。"
-      }
-    },
-    "properties-q22-q22-3": {
-      "validator": "exact",
-      "answer": "PT：PB",
-      "wrongReasons": {
-        "PB：PT": "PA に対応するのは PT だ。右辺の比もその順にそろえよう。",
-        "PA：PB": "左側の三角形の A は右側の T に対応する。右辺の先頭を確かめよう。",
-        "PT：PA": "右側の三角形には PA が含まれない。T に対応する B を確かめよう。"
-      }
-    },
-    "properties-q23-1-q23-1-1": {
-      "validator": "exact",
-      "answer": "2²＝1×(1＋x)",
-      "wrongReasons": {
-        "2²＝1×x": "x は円内部分だ。円外点から遠い交点までには 1 も含まれる。",
-        "2＝1×(1＋x)": "接線の長さは2乗して式に入れる。",
-        "2²＝x×(1＋x)": "円外点から近い交点までの長さは 1 だ。"
-      }
-    },
-    "properties-q23-1-q23-1-2": {
-      "validator": "exact",
-      "answer": "3",
-      "wrongReasons": {
-        "2": "左辺は 2 を2乗した 4 だ。",
-        "4": "4 から円外部分 1 を引こう。",
-        "5": "4＝1＋x なので、1 を反対側に移すと引き算になる。"
-      }
-    },
-    "properties-q23-2-q23-2-1": {
-      "validator": "exact",
-      "answer": "3×(3＋1)",
-      "wrongReasons": {
-        "3×1": "1 は円内だけの長さだ。遠い交点までは 3＋1 になる。",
-        "1×(3＋1)": "近い交点までの円外部分は 3 だ。",
-        "3＋1": "接線の2乗に等しいのは、割線上の2つの長さの積だ。"
-      }
-    },
-    "properties-q23-2-q23-2-2": {
-      "validator": "exact",
-      "answer": "2√3",
-      "wrongReasons": {
-        "6": "y²＝12 から、12 の正の平方根を取ろう。",
-        "12": "12 は y² の値だ。",
-        "√3": "√12 を √(4×3) に分けて確かめよう。"
-      }
-    },
-    "properties-q23-2-q23-2-3": {
-      "validator": "exact",
-      "answer": "2＋2r",
-      "wrongReasons": {
-        "2＋r": "2＋r は中心 O までの長さだ。そこから遠い交点までもう半径1つ分ある。",
-        "2r": "2r は円内の直径だ。円外部分の 2 を加えよう。",
-        "r": "r は近い交点から中心までの長さ。円外部分ともう1つの半径も含めよう。"
-      }
-    },
-    "properties-q23-2-q23-2-4": {
-      "validator": "exact",
-      "answer": "2",
-      "wrongReasons": {
-        "1": "6＝2＋2r から 2 を引くと 2r＝4 だ。",
-        "3": "両辺を 2 で割ると 6＝2＋2r。まず 2 を引く。",
-        "4": "4 は 2r の値だ。2 で割ろう。"
-      }
-    },
     "properties-q24-q24-1": {
       "validator": "exact",
       "answer": "r＋r′＝10",
@@ -522,24 +389,6 @@
         "4": "三平方の定理では、2乗の差 7²−3² を求めてから平方根を取る。",
         "√58": "斜辺が 7 なので、7² から 3² を引こう。",
         "√10": "40＝4×10。√4 を根号の外に出そう。"
-      }
-    },
-    "properties-review-3-review-3-1": {
-      "validator": "exact",
-      "answer": "(7, 3)",
-      "wrongReasons": {
-        "(5, 5)": "半径は中心 O からの長さだ。",
-        "(3, 7)": "C は P から遠い。",
-        "(7, 5)": "PD は半径より 2 短い。"
-      }
-    },
-    "properties-review-3-review-3-2": {
-      "validator": "exact",
-      "answer": "21",
-      "wrongReasons": {
-        "10": "足し算でなく積を求める。",
-        "15": "PD＝3、PC＝7 を用いる。",
-        "35": "PD は半径 5 でなく 3 だ。"
       }
     },
     "properties-review-4-review-4-1": {
@@ -774,22 +623,6 @@
         "3√5/4": "3t は PD の長さ。PE＝5t を使おう。",
         "√5/4": "√5/4 は t の値だ。EP はその 5 倍。",
         "5/4": "5/4 は PB。今は PE＝5t を使う。"
-      }
-    },
-    "pg-power-step-1": {
-      "validator": "exact",
-      "answer": "9",
-      "wrongReasons": {
-        "1": "P–A–B なので、PA と AB をつなぐ。",
-        "5": "5は弦 AB の長さ。積の二つの線分はどちらも P から測る。"
-      }
-    },
-    "pg-power-step-2": {
-      "validator": "exact",
-      "answer": "6",
-      "wrongReasons": {
-        "36": "36 は長さの二乗。",
-        "−6": "線分の長さには正の平方根を取る。"
       }
     },
     "pg-twocircles-step-1": {
@@ -6003,6 +5836,670 @@
       "wrongReasons": {
         "$40^\\circ$": "同じ弧 AB を見込む頂点 D の角に注目しよう。",
         "$90^\\circ$": "同じ弧 AB を見込む頂点 D の角に注目しよう。"
+      }
+    },
+    "gp25-r4-b1": {
+      "validator": "exact",
+      "answer": "$3\\times8$",
+      "wrongReasons": {
+        "$3\\times4$": "横の弦を P で分けた2つの長さを使おう。",
+        "$3\\times6$": "横の弦を P で分けた2つの長さを使おう。"
+      }
+    },
+    "gp25-r4-b2": {
+      "validator": "exact",
+      "answer": "$24$",
+      "wrongReasons": {
+        "$12$": "横の弦を P で分けた2つの長さを使おう。",
+        "$18$": "横の弦を P で分けた2つの長さを使おう。"
+      }
+    },
+    "gp25-r5-b1": {
+      "validator": "exact",
+      "answer": "$4\\times6$",
+      "wrongReasons": {
+        "$4\\times8$": "縦の弦についても、P から両端までの長さを掛けよう。",
+        "$6\\times8$": "縦の弦についても、P から両端までの長さを掛けよう。"
+      }
+    },
+    "gp25-r5-b2": {
+      "validator": "exact",
+      "answer": "$24$",
+      "wrongReasons": {
+        "$32$": "縦の弦についても、P から両端までの長さを掛けよう。",
+        "$48$": "縦の弦についても、P から両端までの長さを掛けよう。"
+      }
+    },
+    "gp25-r15-b1": {
+      "validator": "exact",
+      "answer": "$\\angle DPB$",
+      "wrongReasons": {
+        "$\\angle APD$": "PA の反対向きは PB、PC の反対向きは PD だよ。",
+        "$\\angle CPB$": "PA の反対向きは PB、PC の反対向きは PD だよ。"
+      }
+    },
+    "gp25-r16-b1": {
+      "validator": "exact",
+      "answer": "$B,C$",
+      "wrongReasons": {
+        "$A,C$": "A から P に向かう半直線を、P の先まで延ばそう。",
+        "$B,D$": "A から P に向かう半直線を、P の先まで延ばそう。"
+      }
+    },
+    "gp25-r18-b1": {
+      "validator": "exact",
+      "answer": "$\\angle PDB$",
+      "wrongReasons": {
+        "$\\angle PBD$": "頂点 D から B と C を結ぶ角を探そう。",
+        "$\\angle APC$": "頂点 D から B と C を結ぶ角を探そう。"
+      }
+    },
+    "gp25-r21-b1": {
+      "validator": "exact",
+      "answer": "$D$",
+      "wrongReasons": {
+        "$B$": "赤い印のついた頂点を比べよう。",
+        "$P$": "赤い印のついた頂点を比べよう。"
+      }
+    },
+    "gp25-r22-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle PDB$",
+      "wrongReasons": {
+        "$\\triangle PBD$": "対応する頂点を同じ順に並べよう。",
+        "$\\triangle DBP$": "対応する頂点を同じ順に並べよう。"
+      }
+    },
+    "gp25-r23-b1": {
+      "validator": "exact",
+      "answer": "$PC:PB$",
+      "wrongReasons": {
+        "$PB:PC$": "最初の三角形の PC に対応する辺は、もう一方の三角形のどの辺かな。",
+        "$PC:PD$": "最初の三角形の PC に対応する辺は、もう一方の三角形のどの辺かな。"
+      }
+    },
+    "gp25-r25-b1": {
+      "validator": "exact",
+      "answer": "$PC\\cdot PD$",
+      "wrongReasons": {
+        "$PA\\cdot PD$": "比例式の内側に並ぶ2つの辺を掛けよう。",
+        "$PB\\cdot PD$": "比例式の内側に並ぶ2つの辺を掛けよう。"
+      }
+    },
+    "gp25-r33-b1": {
+      "validator": "exact",
+      "answer": "$\\angle CPB$",
+      "wrongReasons": {
+        "$\\angle PCB$": "P から見ると A と B は同じ方向にあり、C と D も同じ方向にある。",
+        "$\\angle PBC$": "P から見ると A と B は同じ方向にあり、C と D も同じ方向にある。"
+      }
+    },
+    "gp25-r34-b1": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$BD$": "D から P に向かう途中で通る交点に注目しよう。",
+        "$AD$": "D から P に向かう途中で通る交点に注目しよう。"
+      }
+    },
+    "gp25-r35-b1": {
+      "validator": "exact",
+      "answer": "$\\angle PBC$",
+      "wrongReasons": {
+        "$\\angle PCB$": "同じ弧を見込む、頂点 B の円周角を探そう。",
+        "$\\angle CPB$": "同じ弧を見込む、頂点 B の円周角を探そう。"
+      }
+    },
+    "gp25-r37-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle PCB$",
+      "wrongReasons": {
+        "$\\triangle PBC$": "P と P、D と B が対応する。",
+        "$\\triangle BCP$": "P と P、D と B が対応する。"
+      }
+    },
+    "gp25-r38-b1": {
+      "validator": "exact",
+      "answer": "$PD:PB$",
+      "wrongReasons": {
+        "$PB:PD$": "PA と PC に続けて、P から遠い頂点までの辺を比べよう。",
+        "$PD:PC$": "PA と PC に続けて、P から遠い頂点までの辺を比べよう。"
+      }
+    },
+    "gp25-r39-b1": {
+      "validator": "exact",
+      "answer": "$PC\\cdot PD$",
+      "wrongReasons": {
+        "$PA\\cdot PC$": "比例式の外項の積と内項の積を等しくしよう。",
+        "$PB\\cdot PD$": "比例式の外項の積と内項の積を等しくしよう。"
+      }
+    },
+    "gp25-r46-b1": {
+      "validator": "exact",
+      "answer": "$PA+AB$",
+      "wrongReasons": {
+        "$AB$": "P から B まで指でたどると、途中で A を通る。",
+        "$AB-PA$": "P から B まで指でたどると、途中で A を通る。"
+      }
+    },
+    "gp25-r47-b1": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$1$": "円の外側と内側の長さを足そう。",
+        "$6$": "円の外側と内側の長さを足そう。"
+      }
+    },
+    "gp25-r49-b1": {
+      "validator": "exact",
+      "answer": "$2\\times5$",
+      "wrongReasons": {
+        "$2\\times3$": "2つの長さはどちらも P から測る。AB は A から測った長さだよ。",
+        "$3\\times5$": "2つの長さはどちらも P から測る。AB は A から測った長さだよ。"
+      }
+    },
+    "gp25-r49-b2": {
+      "validator": "exact",
+      "answer": "$10$",
+      "wrongReasons": {
+        "$6$": "2つの長さはどちらも P から測る。AB は A から測った長さだよ。",
+        "$15$": "2つの長さはどちらも P から測る。AB は A から測った長さだよ。"
+      }
+    },
+    "gp25-r53-b1": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$3$": "交点から、同じ弦の反対側の端までたどろう。",
+        "$6$": "交点から、同じ弦の反対側の端までたどろう。"
+      }
+    },
+    "gp25-r54-b1": {
+      "validator": "exact",
+      "answer": "$3\\times6$",
+      "wrongReasons": {
+        "$3+6$": "もう一方の弦の2つの長さを掛けよう。",
+        "$4\\times6$": "もう一方の弦の2つの長さを掛けよう。"
+      }
+    },
+    "gp25-r54-b2": {
+      "validator": "exact",
+      "answer": "$18$",
+      "wrongReasons": {
+        "$9$": "もう一方の弦の2つの長さを掛けよう。",
+        "$24$": "もう一方の弦の2つの長さを掛けよう。"
+      }
+    },
+    "gp25-r55-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{18}{4}$",
+      "wrongReasons": {
+        "$\\frac{4}{18}$": "両辺を4で割って約分しよう。",
+        "$18-4$": "両辺を4で割って約分しよう。"
+      }
+    },
+    "gp25-r55-b2": {
+      "validator": "exact",
+      "answer": "$\\frac92$",
+      "wrongReasons": {
+        "$\\frac29$": "両辺を4で割って約分しよう。",
+        "$14$": "両辺を4で割って約分しよう。"
+      }
+    },
+    "gp25-r61-b1": {
+      "validator": "exact",
+      "answer": "$2+3$",
+      "wrongReasons": {
+        "$3-2$": "円外の点から遠い交点までの2つの部分を足そう。",
+        "$2\\times3$": "円外の点から遠い交点までの2つの部分を足そう。"
+      }
+    },
+    "gp25-r61-b2": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$1$": "円外の点から遠い交点までの2つの部分を足そう。",
+        "$6$": "円外の点から遠い交点までの2つの部分を足そう。"
+      }
+    },
+    "gp25-r63-b1": {
+      "validator": "exact",
+      "answer": "$x+x$",
+      "wrongReasons": {
+        "$x\\times x$": "横の割線は長さ x の部分が2つ続いている。",
+        "$x-x$": "横の割線は長さ x の部分が2つ続いている。"
+      }
+    },
+    "gp25-r63-b2": {
+      "validator": "exact",
+      "answer": "$2x$",
+      "wrongReasons": {
+        "$x^2$": "横の割線は長さ x の部分が2つ続いている。",
+        "$0$": "横の割線は長さ x の部分が2つ続いている。"
+      }
+    },
+    "gp25-r66-b1": {
+      "validator": "exact",
+      "answer": "$x\\cdot 2x$",
+      "wrongReasons": {
+        "$x\\cdot x$": "横の割線で、近い交点までの長さと全体の長さを掛けよう。",
+        "$2\\cdot 2x$": "横の割線で、近い交点までの長さと全体の長さを掛けよう。"
+      }
+    },
+    "gp25-r67-b1": {
+      "validator": "exact",
+      "answer": "$10$",
+      "wrongReasons": {
+        "$7$": "左辺は数の積、右辺は x が2つある積だよ。",
+        "$3$": "左辺は数の積、右辺は x が2つある積だよ。"
+      }
+    },
+    "gp25-r67-b2": {
+      "validator": "exact",
+      "answer": "$2x^2$",
+      "wrongReasons": {
+        "$2x$": "左辺は数の積、右辺は x が2つある積だよ。",
+        "$3x$": "左辺は数の積、右辺は x が2つある積だよ。"
+      }
+    },
+    "gp25-r68-b1": {
+      "validator": "exact",
+      "answer": "$10\\div2$",
+      "wrongReasons": {
+        "$10-2$": "両辺を2で割ろう。",
+        "$10\\times2$": "両辺を2で割ろう。"
+      }
+    },
+    "gp25-r68-b2": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$8$": "両辺を2で割ろう。",
+        "$20$": "両辺を2で割ろう。"
+      }
+    },
+    "gp25-r70-b1": {
+      "validator": "exact",
+      "answer": "$\\sqrt5$",
+      "wrongReasons": {
+        "$-\\sqrt5$": "2乗すると5になる正の数を選ぼう。",
+        "$5$": "2乗すると5になる正の数を選ぼう。"
+      }
+    },
+    "gp25-r77-b1": {
+      "validator": "exact",
+      "answer": "$PT$",
+      "wrongReasons": {
+        "$PA$": "C と D が重なる点を見よう。",
+        "$PB$": "C と D が重なる点を見よう。"
+      }
+    },
+    "gp25-r78-b1": {
+      "validator": "exact",
+      "answer": "$PT^2$",
+      "wrongReasons": {
+        "$2PT$": "同じ長さを2回掛けるとどうなるかな。",
+        "$PT$": "同じ長さを2回掛けるとどうなるかな。"
+      }
+    },
+    "gp25-r84-b1": {
+      "validator": "exact",
+      "answer": "$PT$",
+      "wrongReasons": {
+        "$AT$": "角の頂点 T から出る2辺のうち、円ともう一度交わる方が弦だよ。",
+        "$PB$": "角の頂点 T から出る2辺のうち、円ともう一度交わる方が弦だよ。"
+      }
+    },
+    "gp25-r84-b2": {
+      "validator": "exact",
+      "answer": "$AT$",
+      "wrongReasons": {
+        "$BT$": "角の頂点 T から出る2辺のうち、円ともう一度交わる方が弦だよ。",
+        "$AB$": "角の頂点 T から出る2辺のうち、円ともう一度交わる方が弦だよ。"
+      }
+    },
+    "gp25-r86-b1": {
+      "validator": "exact",
+      "answer": "$\\angle TBP$",
+      "wrongReasons": {
+        "$\\angle BTP$": "B から A と P は同じ方向にある。",
+        "$\\angle TPB$": "B から A と P は同じ方向にある。"
+      }
+    },
+    "gp25-r88-b1": {
+      "validator": "exact",
+      "answer": "$\\angle TPB$",
+      "wrongReasons": {
+        "$\\angle TBP$": "2つの三角形に共通する角を探そう。",
+        "$\\angle PTB$": "2つの三角形に共通する角を探そう。"
+      }
+    },
+    "gp25-r91-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle TPB$",
+      "wrongReasons": {
+        "$\\triangle BPT$": "最初の三角形の T に、もう一方の B が対応する。",
+        "$\\triangle PTB$": "最初の三角形の T に、もう一方の B が対応する。"
+      }
+    },
+    "gp25-r92-b1": {
+      "validator": "exact",
+      "answer": "$PT$",
+      "wrongReasons": {
+        "$PB$": "相似の式で同じ位置にある頂点をたどろう。",
+        "$BT$": "相似の式で同じ位置にある頂点をたどろう。"
+      }
+    },
+    "gp25-r92-b2": {
+      "validator": "exact",
+      "answer": "$PB$",
+      "wrongReasons": {
+        "$PT$": "相似の式で同じ位置にある頂点をたどろう。",
+        "$BT$": "相似の式で同じ位置にある頂点をたどろう。"
+      }
+    },
+    "gp25-r93-b1": {
+      "validator": "exact",
+      "answer": "$PT:PB$",
+      "wrongReasons": {
+        "$PB:PT$": "小さい三角形の辺と大きい三角形の辺を、この順に比べよう。",
+        "$PA:PB$": "小さい三角形の辺と大きい三角形の辺を、この順に比べよう。"
+      }
+    },
+    "gp25-r94-b1": {
+      "validator": "exact",
+      "answer": "$PT\\cdot PT$",
+      "wrongReasons": {
+        "$PA\\cdot PT$": "内項を2つ掛け合わせよう。",
+        "$PB\\cdot PT$": "内項を2つ掛け合わせよう。"
+      }
+    },
+    "gp25-r101-b1": {
+      "validator": "exact",
+      "answer": "$4+5$",
+      "wrongReasons": {
+        "$5-4$": "P から B までの全体を求めよう。",
+        "$4\\times5$": "P から B までの全体を求めよう。"
+      }
+    },
+    "gp25-r101-b2": {
+      "validator": "exact",
+      "answer": "$9$",
+      "wrongReasons": {
+        "$1$": "P から B までの全体を求めよう。",
+        "$20$": "P から B までの全体を求めよう。"
+      }
+    },
+    "gp25-r102-b1": {
+      "validator": "exact",
+      "answer": "$4\\times9$",
+      "wrongReasons": {
+        "$4\\times5$": "P から2つの交点までの距離を掛けよう。",
+        "$5\\times9$": "P から2つの交点までの距離を掛けよう。"
+      }
+    },
+    "gp25-r102-b2": {
+      "validator": "exact",
+      "answer": "$36$",
+      "wrongReasons": {
+        "$20$": "P から2つの交点までの距離を掛けよう。",
+        "$45$": "P から2つの交点までの距離を掛けよう。"
+      }
+    },
+    "gp25-r103-b1": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$18$": "2乗すると36になる正の数を選ぼう。",
+        "$36$": "2乗すると36になる正の数を選ぼう。"
+      }
+    },
+    "gp25-r107-b1": {
+      "validator": "exact",
+      "answer": "$1+x$",
+      "wrongReasons": {
+        "$x$": "外側の長さ1に円の中の長さを足そう。",
+        "$2+x$": "外側の長さ1に円の中の長さを足そう。"
+      }
+    },
+    "gp25-r108-b1": {
+      "validator": "exact",
+      "answer": "$1\\cdot(1+x)$",
+      "wrongReasons": {
+        "$1\\cdot x$": "接線の長さの2乗を、割線の2つの距離の積で表そう。",
+        "$2\\cdot(1+x)$": "接線の長さの2乗を、割線の2つの距離の積で表そう。"
+      }
+    },
+    "gp25-r109-b1": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$2$": "左辺の2乗を計算しよう。",
+        "$8$": "左辺の2乗を計算しよう。"
+      }
+    },
+    "gp25-r110-b1": {
+      "validator": "exact",
+      "answer": "$4-1$",
+      "wrongReasons": {
+        "$4+1$": "全体から円の外側の部分を引こう。",
+        "$4\\div1$": "全体から円の外側の部分を引こう。"
+      }
+    },
+    "gp25-r110-b2": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$5$": "全体から円の外側の部分を引こう。",
+        "$4$": "全体から円の外側の部分を引こう。"
+      }
+    },
+    "gp25-r116-b1": {
+      "validator": "exact",
+      "answer": "$3+1$",
+      "wrongReasons": {
+        "$3-1$": "長さ3の先に、長さ1の部分がある。",
+        "$3\\times1$": "長さ3の先に、長さ1の部分がある。"
+      }
+    },
+    "gp25-r116-b2": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$2$": "長さ3の先に、長さ1の部分がある。",
+        "$3$": "長さ3の先に、長さ1の部分がある。"
+      }
+    },
+    "gp25-r117-b1": {
+      "validator": "exact",
+      "answer": "$3\\times4$",
+      "wrongReasons": {
+        "$3\\times1$": "近い交点までの距離と遠い交点までの距離を掛けよう。",
+        "$4\\times1$": "近い交点までの距離と遠い交点までの距離を掛けよう。"
+      }
+    },
+    "gp25-r117-b2": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$3$": "近い交点までの距離と遠い交点までの距離を掛けよう。",
+        "$4$": "近い交点までの距離と遠い交点までの距離を掛けよう。"
+      }
+    },
+    "gp25-r118-b1": {
+      "validator": "exact",
+      "answer": "$\\sqrt{12}$",
+      "wrongReasons": {
+        "$\\sqrt6$": "12 を 4 と 3 の積に分けて、正の平方根を求めよう。",
+        "$6$": "12 を 4 と 3 の積に分けて、正の平方根を求めよう。"
+      }
+    },
+    "gp25-r118-b2": {
+      "validator": "exact",
+      "answer": "$2\\sqrt3$",
+      "wrongReasons": {
+        "$3\\sqrt2$": "12 を 4 と 3 の積に分けて、正の平方根を求めよう。",
+        "$4\\sqrt3$": "12 を 4 と 3 の積に分けて、正の平方根を求めよう。"
+      }
+    },
+    "gp25-r122-b1": {
+      "validator": "exact",
+      "answer": "直径",
+      "wrongReasons": {
+        "半径": "中心の両側に半径が1本ずつある。",
+        "接線": "中心の両側に半径が1本ずつある。"
+      }
+    },
+    "gp25-r122-b2": {
+      "validator": "exact",
+      "answer": "$2r$",
+      "wrongReasons": {
+        "$r$": "中心の両側に半径が1本ずつある。",
+        "$r^2$": "中心の両側に半径が1本ずつある。"
+      }
+    },
+    "gp25-r123-b1": {
+      "validator": "exact",
+      "answer": "$2+2r$",
+      "wrongReasons": {
+        "$2+r$": "円の外側の長さ2も含めよう。",
+        "$2r$": "円の外側の長さ2も含めよう。"
+      }
+    },
+    "gp25-r125-b1": {
+      "validator": "exact",
+      "answer": "$2(2+2r)$",
+      "wrongReasons": {
+        "$2(2+r)$": "中心を通る割線でも、同じ接線の長さの2乗が得られる。",
+        "$2\\cdot 2r$": "中心を通る割線でも、同じ接線の長さの2乗が得られる。"
+      }
+    },
+    "gp25-r126-b1": {
+      "validator": "exact",
+      "answer": "$4+4r$",
+      "wrongReasons": {
+        "$4+2r$": "かっこの中の両方の項に2を掛けよう。",
+        "$2+4r$": "かっこの中の両方の項に2を掛けよう。"
+      }
+    },
+    "gp25-r127-b1": {
+      "validator": "exact",
+      "answer": "$12-4$",
+      "wrongReasons": {
+        "$12+4$": "両辺から4を引こう。",
+        "$12\\div4$": "両辺から4を引こう。"
+      }
+    },
+    "gp25-r127-b2": {
+      "validator": "exact",
+      "answer": "$8$",
+      "wrongReasons": {
+        "$16$": "両辺から4を引こう。",
+        "$3$": "両辺から4を引こう。"
+      }
+    },
+    "gp25-r128-b1": {
+      "validator": "exact",
+      "answer": "$8\\div4$",
+      "wrongReasons": {
+        "$8-4$": "両辺を4で割ろう。",
+        "$8\\times4$": "両辺を4で割ろう。"
+      }
+    },
+    "gp25-r128-b2": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$4$": "両辺を4で割ろう。",
+        "$32$": "両辺を4で割ろう。"
+      }
+    },
+    "gp25-r137-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$8$": "同じ直線上にある2つの長さを掛けよう。",
+        "$10$": "同じ直線上にある2つの長さを掛けよう。"
+      }
+    },
+    "gp25-r138-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$7$": "もう一方の積も計算しよう。",
+        "$9$": "もう一方の積も計算しよう。"
+      }
+    },
+    "gp25-r139-b1": {
+      "validator": "exact",
+      "answer": "同一円周上にある",
+      "wrongReasons": {
+        "同一円周上にない": "P が両方の線分の内部にあることを確かめて、逆を使おう。",
+        "一直線上にある": "P が両方の線分の内部にあることを確かめて、逆を使おう。"
+      }
+    },
+    "gp25-r147-b1": {
+      "validator": "exact",
+      "answer": "直線 OP を両側に延ばす",
+      "wrongReasons": {
+        "点 O と点 A を結ぶ": "中心と P の両方を通る直線を引こう。",
+        "点 O と点 B を結ぶ": "中心と P の両方を通る直線を引こう。"
+      }
+    },
+    "gp25-r150-b1": {
+      "validator": "exact",
+      "answer": "$5+2$",
+      "wrongReasons": {
+        "$5-2$": "P から O を通って C まで進む。",
+        "$5\\times2$": "P から O を通って C まで進む。"
+      }
+    },
+    "gp25-r150-b2": {
+      "validator": "exact",
+      "answer": "$7$",
+      "wrongReasons": {
+        "$3$": "P から O を通って C まで進む。",
+        "$10$": "P から O を通って C まで進む。"
+      }
+    },
+    "gp25-r151-b1": {
+      "validator": "exact",
+      "answer": "$5-2$",
+      "wrongReasons": {
+        "$5+2$": "半径 OD から OP を引こう。",
+        "$5\\div2$": "半径 OD から OP を引こう。"
+      }
+    },
+    "gp25-r151-b2": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$7$": "半径 OD から OP を引こう。",
+        "$\\frac52$": "半径 OD から OP を引こう。"
+      }
+    },
+    "gp25-r153-b1": {
+      "validator": "exact",
+      "answer": "$PC\\cdot PD$",
+      "wrongReasons": {
+        "$PC+PD$": "同じ点 P を通る直径を使って、積を求めよう。",
+        "$OP\\cdot PD$": "同じ点 P を通る直径を使って、積を求めよう。"
+      }
+    },
+    "gp25-r153-b2": {
+      "validator": "exact",
+      "answer": "$7\\times3$",
+      "wrongReasons": {
+        "$7+3$": "同じ点 P を通る直径を使って、積を求めよう。",
+        "$2\\times3$": "同じ点 P を通る直径を使って、積を求めよう。"
+      }
+    },
+    "gp25-r153-b3": {
+      "validator": "exact",
+      "answer": "$21$",
+      "wrongReasons": {
+        "$10$": "同じ点 P を通る直径を使って、積を求めよう。",
+        "$6$": "同じ点 P を通る直径を使って、積を求めよう。"
       }
     }
   }
