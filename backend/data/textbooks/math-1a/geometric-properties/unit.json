@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 11,
+  "revision": 12,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -564,6 +564,46 @@
           "id": "gp13-endarea",
           "src": "assets/gp13-endarea.svg",
           "alt": "共通の底辺 BX と頂点 A、C からの高さ"
+        },
+        {
+          "id": "gp14-intro",
+          "src": "assets/gp14-intro.svg",
+          "alt": "角Aが80度、角Bが60度の三角形ABC"
+        },
+        {
+          "id": "gp14-opposite",
+          "src": "assets/gp14-opposite.svg",
+          "alt": "各角とその対辺を同じ色で示した三角形"
+        },
+        {
+          "id": "gp14-proof",
+          "src": "assets/gp14-proof.svg",
+          "alt": "AB上にADとACが等しくなる点Dをとり、Cと結ぶ"
+        },
+        {
+          "id": "gp14-right",
+          "src": "assets/gp14-right.svg",
+          "alt": "角Cが直角の三角形ABC"
+        },
+        {
+          "id": "gp14-long",
+          "src": "assets/gp14-long.svg",
+          "alt": "長さ4、7、xの棒を比べる。左から x は8、11、13"
+        },
+        {
+          "id": "gp14-short",
+          "src": "assets/gp14-short.svg",
+          "alt": "長さ4、7、xの棒を比べる。左から x は2、3、5"
+        },
+        {
+          "id": "gp14-sides",
+          "src": "assets/gp14-sides.svg",
+          "alt": "辺BCをa、CAをb、ABをcとする三角形"
+        },
+        {
+          "id": "gp14-axis",
+          "src": "assets/gp14-axis.svg",
+          "alt": "数直線で x が 3分の2 より大きい範囲と6より小さい範囲を重ねる"
         }
       ],
       "readingFlow": [
@@ -10836,201 +10876,223 @@
           ]
         },
         {
-          "type": "topic",
           "id": "pg-order-topic",
-          "role": "application",
-          "text": "導入例　角の向かいにある辺を探す"
+          "type": "topic",
+          "text": "導入例　角から辺の長さを比べよう",
+          "role": "application"
         },
         {
+          "id": "gp14-r2-stem",
           "type": "paragraph",
-          "id": "pg-order-stem",
           "parts": [
             {
               "type": "text",
-              "text": "△ABC で ∠A＝80°、∠B＝60°。辺の長さを測らずに、短い順に並べよう。"
+              "text": "三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABC"
+            },
+            {
+              "type": "text",
+              "text": " で、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle A=80^\\circ"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle B=60^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " である。3辺を短い順に並べよ。"
             }
           ]
         },
         {
           "type": "figure",
-          "id": "pg-order-display",
-          "figureId": "pg-order-fig"
+          "id": "gp14-r3",
+          "figureId": "gp14-intro"
         },
         {
+          "id": "gp14-r4",
           "type": "paragraph",
-          "id": "pg-order-step-1-read",
           "parts": [
             {
               "type": "text",
-              "text": "内角の和から、∠C は何度か。"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-order-step-1"
+              "text": "まず、分かっている2つの角を足そう。"
             }
           ]
         },
         {
-          "type": "paragraph",
-          "id": "pg-order-step-2-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "最も小さい角の向かいから順に読むと、どうなるか。"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-order-step-2"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-order-reason",
-          "parts": [
-            {
-              "type": "text",
-              "text": "辺を比べる前に、残りの角を確定する。"
-            }
-          ]
-        },
-        {
+          "id": "gp14-r5",
           "type": "formula",
-          "id": "pg-order-calculation",
           "parts": [
             {
               "type": "math",
-              "latex": "\\angle C=180^\\circ-140^\\circ=40^\\circ"
+              "latex": "\\angle A+\\angle B="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r5-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r5-b2"
             }
           ]
         },
         {
+          "id": "gp14-r6",
           "type": "paragraph",
-          "id": "pg-order-close",
           "parts": [
             {
               "type": "text",
-              "text": "∠C＜∠B＜∠A だから AB＜AC＜BC。同じ三角形の中なら、この対応を逆向きに使って角も比べられる。"
+              "text": "内角の和から、この2つの角の和を引く。"
             }
           ]
+        },
+        {
+          "id": "gp14-r7",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle C="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r7-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r7-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r8",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "角の大きさは分かったけど、辺の長さはどうやって比べるの？"
+            }
+          ],
+          "speaker": "taro",
+          "text": "角の大きさは分かったけど、辺の長さはどうやって比べるの？"
+        },
+        {
+          "id": "gp14-r9",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "大きい角の向かいの辺ほど長く見えるね。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "大きい角の向かいの辺ほど長く見えるね。"
         },
         {
           "id": "geo-c07-topic",
           "type": "topic",
-          "text": "1.19 辺の大小と三角形ができる条件"
+          "text": "三角形の辺と角の大小"
         },
         {
-          "id": "geo-c07-source",
-          "type": "note",
-          "text": "深進数学A 教科書ガイド 新規著述の導入・原ガイド参照（p.76 / PDF 78）"
+          "id": "gp14-r11",
+          "type": "marker",
+          "kind": "proof",
+          "text": "角と向かい合う辺"
         },
         {
-          "id": "geo-c07-r2-p1",
+          "id": "gp14-r12",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三辺の長さが正なら、どんな組でも三角形になるだろうか。二点を直接結ぶ線分は、第三の点を経由した折れ線より短いので、三角形では二辺の和は残り一辺より大きい。長さを "
-            },
-            {
-              "type": "math",
-              "latex": "a,b,c"
-            },
-            {
-              "type": "text",
-              "text": " とすると "
-            },
-            {
-              "type": "math",
-              "latex": "a<b+c"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "b<a+c"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "c<a+b"
-            },
-            {
-              "type": "text",
-              "text": " が必要である。"
+              "text": "ある角の向かい側にある辺を、その角の対辺という。頂点を含まない辺を探そう。"
             }
           ]
         },
         {
-          "id": "geo-c07-r2-p2",
-          "type": "paragraph",
+          "type": "figure",
+          "id": "gp14-r13",
+          "figureId": "gp14-opposite"
+        },
+        {
+          "id": "gp14-r14",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "後ろの二式は "
-            },
-            {
               "type": "math",
-              "latex": "a>b-c"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "a>c-b"
-            },
-            {
-              "type": "text",
-              "text": " と書き直せる。まとめると "
+              "latex": "\\angle A\\longleftrightarrow"
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c07-r2-range"
-            },
-            {
-              "type": "text",
-              "text": "。等号になると三点が一直線に並び、面積のある三角形にはならない。逆にこの範囲なら、距離 "
-            },
-            {
-              "type": "math",
-              "latex": "a"
-            },
-            {
-              "type": "text",
-              "text": " だけ離れた二点を中心とする半径 "
-            },
-            {
-              "type": "math",
-              "latex": "b,c"
-            },
-            {
-              "type": "text",
-              "text": " の二円が二点で交わり、三角形が作れる。"
+              "itemId": "gp14-r14-b1"
             }
           ]
         },
         {
-          "id": "geo-c07-r2-p3",
-          "type": "paragraph",
+          "id": "gp14-r15",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "同じ三角形では、長い辺ほど向かいの角も大きい。例えば "
+              "type": "math",
+              "latex": "\\angle B\\longleftrightarrow"
             },
+            {
+              "type": "choice",
+              "itemId": "gp14-r15-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r16",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle C\\longleftrightarrow"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r16-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r17",
+          "type": "marker",
+          "kind": "proof",
+          "text": "長い辺の向かいの角はなぜ大きいのか"
+        },
+        {
+          "id": "gp14-r18",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "math",
               "latex": "AB>AC"
             },
             {
               "type": "text",
-              "text": " なら、"
+              "text": " とする。辺 "
             },
             {
               "type": "math",
@@ -11046,7 +11108,7 @@
             },
             {
               "type": "text",
-              "text": " となる "
+              "text": " となる点 "
             },
             {
               "type": "math",
@@ -11054,7 +11116,30 @@
             },
             {
               "type": "text",
-              "text": " を取る。二等辺三角形 "
+              "text": " をとり、"
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " と結ぶ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp14-r19",
+          "figureId": "gp14-proof"
+        },
+        {
+          "id": "gp14-r20",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二等辺三角形 "
             },
             {
               "type": "math",
@@ -11062,15 +11147,35 @@
             },
             {
               "type": "text",
-              "text": " から "
-            },
+              "text": " の底角は等しいので、"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r21",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "\\angle ACD=\\angle ADC"
+              "latex": "\\angle ACD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r21-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r22",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
             },
             {
               "type": "text",
-              "text": "。後者は三角形 "
+              "text": " は三角形 "
             },
             {
               "type": "math",
@@ -11078,23 +11183,67 @@
             },
             {
               "type": "text",
-              "text": " の外角だから "
+              "text": " の外角である。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r23",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC=\\angle DBC+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r23-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r24",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle DBC=\\angle ABC"
+            },
+            {
+              "type": "text",
+              "text": " だから、"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r25",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r25-b1"
             },
             {
               "type": "math",
               "latex": "\\angle ABC"
-            },
-            {
-              "type": "text",
-              "text": " より大きく、"
-            },
+            }
+          ]
+        },
+        {
+          "id": "gp14-r26",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "math",
               "latex": "\\angle ACB"
             },
             {
               "type": "text",
-              "text": " はさらに "
+              "text": " は "
             },
             {
               "type": "math",
@@ -11102,7 +11251,35 @@
             },
             {
               "type": "text",
-              "text": " より大きい。よって "
+              "text": " を含み、さらに "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle DCB"
+            },
+            {
+              "type": "text",
+              "text": " の分だけ大きい。したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r27",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ACB>\\angle ACD=\\angle ADC>\\angle ABC"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r28",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "逆に "
             },
             {
               "type": "math",
@@ -11110,66 +11287,145 @@
             },
             {
               "type": "text",
-              "text": "。逆も辺の大小の他の可能性を除けば得られる。"
+              "text": " なら、"
+            },
+            {
+              "type": "math",
+              "latex": "AB=AC"
+            },
+            {
+              "type": "text",
+              "text": " では両角が等しく、"
+            },
+            {
+              "type": "math",
+              "latex": "AB<AC"
+            },
+            {
+              "type": "text",
+              "text": " では角の大小が逆になる。残るのは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r28-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
         {
-          "id": "geo-c07-r2-p4",
+          "id": "gp14-r29",
           "type": "marker",
-          "kind": "example",
-          "text": "最大辺が分かるとき"
+          "kind": "definition",
+          "text": "三角形の辺と角の大小"
         },
         {
-          "id": "geo-c07-r2-p5",
+          "id": "gp14-r30",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "辺が "
-            },
+              "text": "同じ三角形では、長い辺ほど対角が大きく、大きい角ほど対辺が長い。2辺が等しいとき、その対角も等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r31",
+          "type": "marker",
+          "kind": "proof",
+          "text": "導入例に戻ろう"
+        },
+        {
+          "type": "figure",
+          "id": "gp14-r32",
+          "figureId": "gp14-intro"
+        },
+        {
+          "id": "gp14-r33",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "math",
-              "latex": "3,4,x"
+              "latex": "40^\\circ<60^\\circ<80^\\circ"
             },
             {
               "type": "text",
-              "text": " なら成立条件は "
+              "text": " なので、小さい角から並べると、"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r34",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r34-b1"
             },
             {
               "type": "math",
-              "latex": "1<x<7"
-            },
-            {
-              "type": "text",
-              "text": "。また、辺が "
-            },
-            {
-              "type": "math",
-              "latex": "3,4,8"
-            },
-            {
-              "type": "text",
-              "text": " の組は "
+              "latex": "<"
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c07-r2-possible"
+              "itemId": "gp14-r34-b2"
             },
             {
+              "type": "math",
+              "latex": "<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r34-b3"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r35",
+          "type": "paragraph",
+          "parts": [
+            {
               "type": "text",
-              "text": "。最大辺が残り二辺の和より小さいかを調べれば、他の二つの不等式は自動的に満たされる。"
+              "text": "それぞれの角を対辺に置き換えよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r36",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r36-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r36-b2"
+            },
+            {
+              "type": "math",
+              "latex": "<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r36-b3"
             }
           ]
         },
         {
           "id": "geo-q10-topic",
           "type": "topic",
-          "text": "1.20 問10 直角三角形の最大辺",
+          "text": "問10　直角三角形の最大辺",
           "role": "application"
         },
         {
-          "id": "geo-q10-reviewed-1-stem",
+          "id": "gp14-r38-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -11179,55 +11435,65 @@
           ]
         },
         {
-          "id": "geo-q10-reviewed-2",
-          "type": "heading",
-          "text": "まず角の大きさを比べる"
+          "type": "figure",
+          "id": "gp14-r39",
+          "figureId": "gp14-right"
         },
         {
-          "id": "geo-q10-reviewed-3",
+          "id": "gp14-r40",
           "type": "paragraph",
           "parts": [
-            {
-              "type": "text",
-              "text": "三角形 "
-            },
-            {
-              "type": "math",
-              "latex": "ABC"
-            },
-            {
-              "type": "text",
-              "text": " で "
-            },
             {
               "type": "math",
               "latex": "\\angle C=90^\\circ"
             },
             {
               "type": "text",
-              "text": " とする。残りの二角の和を求めると、直角と比べられる。"
+              "text": " とする。残りの2つの角の和は、"
             }
           ]
         },
         {
-          "id": "geo-q10-reviewed-4",
+          "id": "gp14-r41",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle A+\\angle B="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r41-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r41-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r42",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "内角の和から、"
+              "text": "どちらの角も正なので、1つずつ見ると "
             },
             {
               "type": "math",
-              "latex": "\\angle A+\\angle B={}"
+              "latex": "90^\\circ"
             },
             {
               "type": "text",
-              "text": " "
+              "text": " より小さい。最大の角は "
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-10-guide-10-acute-pair"
+              "itemId": "gp14-r42-b1"
             },
             {
               "type": "text",
@@ -11236,60 +11502,16 @@
           ]
         },
         {
-          "id": "geo-q10-reviewed-5",
-          "type": "heading",
-          "text": "向かい合う辺と角の大小"
-        },
-        {
-          "id": "geo-q10-reviewed-6",
+          "id": "gp14-r43",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "どちらの角も正なので、"
-            },
-            {
-              "type": "math",
-              "latex": "\\angle A<90^\\circ"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "\\angle B<90^\\circ"
-            },
-            {
-              "type": "text",
-              "text": " である。三角形では、大きい角の向かいの辺ほど長い。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q10-reviewed-7-block",
-          "type": "figure",
-          "figureId": "geo-q10-reviewed-7"
-        },
-        {
-          "id": "geo-q10-reviewed-8",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "最大の "
-            },
-            {
-              "type": "math",
-              "latex": "\\angle C"
-            },
-            {
-              "type": "text",
-              "text": " の対辺は "
+              "text": "その対辺は "
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-10-guide-10-hypotenuse"
+              "itemId": "gp14-r43-b1"
             },
             {
               "type": "text",
@@ -11298,26 +11520,12 @@
           ]
         },
         {
-          "id": "geo-q10-reviewed-9",
+          "id": "gp14-r44",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "この辺が斜辺である。したがって、斜辺は残りの二辺より長い。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q10-reviewed-10",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "AB"
-            },
-            {
-              "type": "text",
-              "text": " が斜辺であり、"
+              "text": "したがって "
             },
             {
               "type": "math",
@@ -11325,7 +11533,7 @@
             },
             {
               "type": "text",
-              "text": "、"
+              "text": " かつ "
             },
             {
               "type": "math",
@@ -11333,134 +11541,87 @@
             },
             {
               "type": "text",
-              "text": "。"
+              "text": "。よって斜辺が最も長い。"
             }
           ]
         },
         {
           "id": "pg-inequality-topic",
           "type": "topic",
-          "text": "導入例　成立条件の端を確かめる",
+          "text": "導入例　3本の棒で三角形を作ろう",
           "role": "application"
         },
         {
-          "id": "pg-inequality-stem",
+          "id": "gp14-r46-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "二辺が4と7の三角形で、第三辺の長さ x を正の整数とする。"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-inequality-step-1-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形の成立を表す x の範囲は？"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-inequality-step-1"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-inequality-step-2-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "整数の最小値は4。最大値を含めて数えると何通りか。"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-inequality-step-2"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-inequality-reason",
-          "parts": [
-            {
-              "type": "text",
-              "text": "長さが差や和に等しいと三つの頂点が一直線に並ぶ。両端は含まない。"
-            }
-          ]
-        },
-        {
-          "type": "formula",
-          "id": "pg-inequality-calculation",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "|7-4|<x<7+4"
-            }
-          ]
-        },
-        {
-          "id": "pg-inequality-close",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "整数は4、5、6、7、8、9、10。三角不等式と整数の個数を別々に確認しよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q11-topic",
-          "type": "topic",
-          "text": "1.21 問11 三辺12,b,18の範囲",
-          "role": "application"
-        },
-        {
-          "id": "geo-q11-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形の三辺の長さが "
+              "text": "長さが "
             },
             {
               "type": "math",
-              "latex": "12"
+              "latex": "4,7,x"
             },
             {
               "type": "text",
-              "text": "、"
+              "text": " の3本の棒で三角形を作る。"
             },
             {
               "type": "math",
-              "latex": "b"
+              "latex": "x"
             },
             {
               "type": "text",
-              "text": "、"
+              "text": " が正の整数のとき、"
             },
             {
               "type": "math",
-              "latex": "18"
+              "latex": "x"
             },
             {
               "type": "text",
-              "text": " であるとき、"
-            },
-            {
-              "type": "math",
-              "latex": "b"
-            },
-            {
-              "type": "text",
-              "text": " の値の範囲を求めよ。"
+              "text": " の値は何通りあるか。"
             }
           ]
         },
         {
-          "id": "geo-q11-reviewed-2",
+          "id": "gp14-r47",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "長さが正なら、どんな3本でも三角形になるのかな。"
+            }
+          ],
+          "speaker": "taro",
+          "text": "長さが正なら、どんな3本でも三角形になるのかな。"
+        },
+        {
+          "id": "gp14-r48",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "1本だけ長すぎると、ほかの2本が届かないよ。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "1本だけ長すぎると、ほかの2本が届かないよ。"
+        },
+        {
+          "id": "gp14-r49",
+          "type": "marker",
+          "kind": "proof",
+          "text": "長すぎるとき"
+        },
+        {
+          "type": "figure",
+          "id": "gp14-r50",
+          "figureId": "gp14-long"
+        },
+        {
+          "id": "gp14-r51",
           "type": "paragraph",
           "parts": [
             {
@@ -11469,7 +11630,7 @@
             },
             {
               "type": "math",
-              "latex": "12"
+              "latex": "4"
             },
             {
               "type": "text",
@@ -11477,52 +11638,372 @@
             },
             {
               "type": "math",
-              "latex": "18"
+              "latex": "7"
             },
             {
               "type": "text",
-              "text": " の二辺に対して、もう一辺はどこまで長くできるだろうか。三辺が一直線に並ぶ境目も考える。"
+              "text": " の棒をまっすぐつなぐと、"
             }
           ]
         },
         {
-          "id": "geo-q11-reviewed-3",
-          "type": "paragraph",
+          "id": "gp14-r52",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "二辺の長さの和を考えると、"
-            },
-            {
               "type": "math",
-              "latex": "b"
-            },
-            {
-              "type": "text",
-              "text": " は "
+              "latex": "4+7="
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-11-guide-11-upper"
-            },
-            {
-              "type": "text",
-              "text": " でなければならない。"
+              "itemId": "gp14-r52-b1"
             }
           ]
         },
         {
-          "id": "geo-q11-reviewed-4",
-          "type": "heading",
-          "text": "三角形の成立条件"
-        },
-        {
-          "id": "geo-q11-reviewed-5",
+          "id": "gp14-r53",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三角形では二辺の長さの和は残りの一辺より大きい。正の長さ "
+              "text": "一直線では三角形にならない。したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r54",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r54-b1"
+            },
+            {
+              "type": "math",
+              "latex": "11"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r55",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "反対に、棒が短すぎるとどうなるかな。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "反対に、棒が短すぎるとどうなるかな。"
+        },
+        {
+          "type": "figure",
+          "id": "gp14-r56",
+          "figureId": "gp14-short"
+        },
+        {
+          "id": "gp14-r57",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "今度は長さ "
+            },
+            {
+              "type": "math",
+              "latex": "7"
+            },
+            {
+              "type": "text",
+              "text": " の棒に、残りの2本が届くか考える。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r58",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "4+x"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r58-b1"
+            },
+            {
+              "type": "math",
+              "latex": "7"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r59",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x>"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r59-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r59-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r60",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "2つの条件を合わせると、"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r61",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r61-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<x<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r61-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-rule-topic",
+          "type": "topic",
+          "text": "三角形の成立条件"
+        },
+        {
+          "type": "figure",
+          "id": "gp14-r63",
+          "figureId": "gp14-sides"
+        },
+        {
+          "id": "gp14-r64",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " から "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " まで直接進む道は、"
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " を経由する道より短い。どの辺についても同じことがいえる。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r65",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "a<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r65-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r66",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "b<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r66-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r67",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "c<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r67-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r68",
+          "type": "marker",
+          "kind": "proof",
+          "text": "1辺の範囲にまとめる"
+        },
+        {
+          "id": "gp14-r69",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "後ろの2式を "
+            },
+            {
+              "type": "math",
+              "latex": "a"
+            },
+            {
+              "type": "text",
+              "text": " について整理しよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r70",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "b<a+c\\quad\\Longrightarrow\\quad a>"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r70-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r71",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "c<a+b\\quad\\Longrightarrow\\quad a>"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r71-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r72",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "a"
+            },
+            {
+              "type": "text",
+              "text": " は両方より大きい。"
+            },
+            {
+              "type": "math",
+              "latex": "b-c"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "c-b"
+            },
+            {
+              "type": "text",
+              "text": " の大きい方は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r72-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r73",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "最初の式と合わせよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r74",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r74-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<a<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r74-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r75",
+          "type": "marker",
+          "kind": "definition",
+          "text": "三角形の成立条件"
+        },
+        {
+          "id": "gp14-r76",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "正の数 "
             },
             {
               "type": "math",
@@ -11530,37 +12011,137 @@
             },
             {
               "type": "text",
-              "text": " が三角形の三辺となる条件は、"
-            },
-            {
-              "type": "math",
-              "latex": "|c-a|<b<a+c"
-            },
-            {
-              "type": "text",
-              "text": " とまとめられる。左側は、残りの二つの和の条件から得られる。"
+              "text": " が三角形の3辺の長さとなるための必要十分条件は、"
             }
           ]
         },
         {
-          "id": "geo-q11-reviewed-6",
+          "id": "gp14-r77",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "|b-c|<a<b+c"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r78",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "長さ "
+            },
+            {
+              "type": "math",
+              "latex": "b,c"
+            },
+            {
+              "type": "text",
+              "text": " の2本の棒の一端をつなぎ、重ねた状態から一直線まで開くと、両端の距離は差の絶対値から和まで連続的に変わる。途中の長さなら三角形が作れる。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r79",
+          "type": "marker",
+          "kind": "proof",
+          "text": "導入例に戻ろう"
+        },
+        {
+          "id": "gp14-r80",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "a=12"
+              "latex": "3<x<11"
             },
             {
               "type": "text",
-              "text": "、"
+              "text": " を満たす整数を数えよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r81",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "最小値は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r81-b1"
+            },
+            {
+              "type": "text",
+              "text": "、最大値は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r81-b2"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r82",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両端の整数を含めて数えると、"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r83",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r83-b1"
             },
             {
               "type": "math",
-              "latex": "c=18"
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r83-b2"
+            },
+            {
+              "type": "math",
+              "latex": "\\text{ 通り}"
+            }
+          ]
+        },
+        {
+          "id": "geo-q11-topic",
+          "type": "topic",
+          "text": "問11　2辺から残りの1辺の範囲を求める",
+          "role": "application"
+        },
+        {
+          "id": "gp14-r85-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形の3辺の長さが "
+            },
+            {
+              "type": "math",
+              "latex": "12,b,18"
             },
             {
               "type": "text",
-              "text": " を入れると、"
+              "text": " であるとき、"
             },
             {
               "type": "math",
@@ -11568,65 +12149,214 @@
             },
             {
               "type": "text",
-              "text": " の範囲は "
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-guide-11-guide-11-apply"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
+              "text": " の値の範囲を求めよ。"
             }
           ]
         },
         {
-          "id": "geo-q11-reviewed-7",
+          "id": "gp14-r86",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "成立条件に当てはめてから、下限と上限をそれぞれ求めよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r87",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r87-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<b<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r87-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r88",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "|18-12|="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r88-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r89",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "18+12="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r89-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r90",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r91",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r91-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<b<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r91-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-max-topic",
+          "type": "topic",
+          "text": "最大辺が分かっているとき"
+        },
+        {
+          "id": "gp14-r93",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "正の数 "
+            },
+            {
+              "type": "math",
+              "latex": "a,b,c"
+            },
+            {
+              "type": "text",
+              "text": " が "
+            },
+            {
+              "type": "math",
+              "latex": "a\\le b\\le c"
+            },
+            {
+              "type": "text",
+              "text": " を満たすとする。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r94",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "6<b<30"
+              "latex": "a\\le c"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " で "
+            },
+            {
+              "type": "math",
+              "latex": "b>0"
+            },
+            {
+              "type": "text",
+              "text": " だから "
+            },
+            {
+              "type": "math",
+              "latex": "a<b+c"
+            },
+            {
+              "type": "text",
+              "text": "。同様に "
+            },
+            {
+              "type": "math",
+              "latex": "b<a+c"
+            },
+            {
+              "type": "text",
+              "text": " も必ず成り立つ。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r95",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "残る条件は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r95-b1"
+            },
+            {
+              "type": "text",
+              "text": " だけである。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r96",
+          "type": "marker",
+          "kind": "definition",
+          "text": "最大辺を使う判定"
+        },
+        {
+          "id": "gp14-r97",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "最大辺の長さが、ほかの2辺の長さの和より小さければ、三角形を作ることができる。"
             }
           ]
         },
         {
           "id": "geo-q12-topic",
           "type": "topic",
-          "text": "1.22 問12 三辺x,x+2,x+4の範囲",
+          "text": "問12　最大辺を使って範囲を求める",
           "role": "application"
         },
         {
-          "id": "geo-q12-reviewed-1-stem",
+          "id": "gp14-r99-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三角形の三辺の長さが "
+              "text": "三角形の3辺の長さが "
             },
             {
               "type": "math",
-              "latex": "x"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "x+2"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "x+4"
+              "latex": "x,x+2,x+4"
             },
             {
               "type": "text",
@@ -11643,28 +12373,192 @@
           ]
         },
         {
-          "id": "geo-q12-reviewed-2",
+          "id": "gp14-r100",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "辺の長さは正なので "
+            },
             {
               "type": "math",
               "latex": "x>0"
             },
             {
               "type": "text",
-              "text": " が必要である。辺 "
+              "text": "。最大辺は "
             },
             {
-              "type": "math",
-              "latex": "x+2"
+              "type": "choice",
+              "itemId": "gp14-r100-b1"
             },
             {
               "type": "text",
-              "text": " に着目し、ほかの二辺 "
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r101",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "残りの2辺の和と最大辺を比べる。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r102",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r102-b1"
+            },
+            {
+              "type": "math",
+              "latex": ">x+4"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r103",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r103-b1"
+            },
+            {
+              "type": "math",
+              "latex": ">x+4"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r104",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺から "
             },
             {
               "type": "math",
               "latex": "x"
+            },
+            {
+              "type": "text",
+              "text": " を引き、次に "
+            },
+            {
+              "type": "math",
+              "latex": "2"
+            },
+            {
+              "type": "text",
+              "text": " を引く。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r105",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x+2>"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r105-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r106",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x>"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r106-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r106-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r107",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この範囲では "
+            },
+            {
+              "type": "math",
+              "latex": "x>0"
+            },
+            {
+              "type": "text",
+              "text": " も満たされる。"
+            }
+          ]
+        },
+        {
+          "id": "geo-s1e05-topic",
+          "type": "topic",
+          "text": "第1節末問題5　最大辺が変わるとき",
+          "role": "application"
+        },
+        {
+          "id": "gp14-r109-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形の3辺の長さが "
+            },
+            {
+              "type": "math",
+              "latex": "3x,x+4,x+2"
+            },
+            {
+              "type": "text",
+              "text": " であるとき、"
+            },
+            {
+              "type": "math",
+              "latex": "x"
+            },
+            {
+              "type": "text",
+              "text": " の値の範囲を求めよ。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r110",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "今度は "
+            },
+            {
+              "type": "math",
+              "latex": "3x"
             },
             {
               "type": "text",
@@ -11676,139 +12570,7 @@
             },
             {
               "type": "text",
-              "text": " の長さの差と和を求める。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q12-reviewed-3",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形の成立条件をこれら三辺で表すと、"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-guide-12-guide-12-double"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q12-reviewed-4",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "4<x+2"
-            },
-            {
-              "type": "text",
-              "text": " から "
-            },
-            {
-              "type": "math",
-              "latex": "x>2"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            },
-            {
-              "type": "math",
-              "latex": "x+2<2x+4"
-            },
-            {
-              "type": "text",
-              "text": " から "
-            },
-            {
-              "type": "math",
-              "latex": "x>-2"
-            },
-            {
-              "type": "text",
-              "text": "。二つの不等式を同時に満たす必要がある。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q12-reviewed-5",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "x>0"
-            },
-            {
-              "type": "text",
-              "text": " も含めて条件を重ねると、"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-guide-12-guide-12-combine"
-            },
-            {
-              "type": "text",
-              "text": " である。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q12-reviewed-6",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "x>2"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e05-topic",
-          "type": "topic",
-          "text": "1.31 第1節末問題5 三辺3x,x+4,x+2",
-          "role": "application"
-        },
-        {
-          "id": "geo-s1e05-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形の三辺の長さが "
-            },
-            {
-              "type": "math",
-              "latex": "3x"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "x+4"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "x+2"
-            },
-            {
-              "type": "text",
-              "text": " であるとき、"
+              "text": " のどちらが長いか、"
             },
             {
               "type": "math",
@@ -11816,21 +12578,49 @@
             },
             {
               "type": "text",
-              "text": " の値の範囲を求めよ。"
+              "text": " によって変わるね。"
             }
-          ]
+          ],
+          "speaker": "taro",
+          "text": "今度は $3x$ と $x+4$ のどちらが長いか、$x$ によって変わるね。"
         },
         {
-          "id": "geo-s1e05-reviewed-2",
-          "type": "paragraph",
+          "id": "gp14-r111",
+          "type": "dialogue",
           "parts": [
+            {
+              "type": "text",
+              "text": "ほかの2辺の差と和で "
+            },
             {
               "type": "math",
               "latex": "3x"
             },
             {
               "type": "text",
-              "text": " が正なので "
+              "text": " をはさめば、最大辺を決めずに解けるよ。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "ほかの2辺の差と和で $3x$ をはさめば、最大辺を決めずに解けるよ。"
+        },
+        {
+          "id": "gp14-r112",
+          "type": "marker",
+          "kind": "proof",
+          "text": "差と和を計算する"
+        },
+        {
+          "id": "gp14-r113",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "3x>0"
+            },
+            {
+              "type": "text",
+              "text": " より "
             },
             {
               "type": "math",
@@ -11839,269 +12629,208 @@
             {
               "type": "text",
               "text": " である。"
-            },
-            {
-              "type": "math",
-              "latex": "x"
-            },
-            {
-              "type": "text",
-              "text": " によって最大の辺は変わりうるため、"
-            },
-            {
-              "type": "math",
-              "latex": "3x"
-            },
-            {
-              "type": "text",
-              "text": " を他の二辺の差と和ではさむ。"
             }
           ]
         },
         {
-          "id": "geo-s1e05-reviewed-3",
-          "type": "paragraph",
+          "id": "gp14-r114",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "ほかの二辺の差の絶対値と和を用いると、成立条件は "
+              "type": "math",
+              "latex": "|(x+4)-(x+2)|="
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-end-5-guide-end-5-inequality"
+              "itemId": "gp14-r114-b1"
             },
             {
-              "type": "text",
-              "text": " である。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r114-b2"
             }
           ]
         },
         {
-          "id": "geo-s1e05-reviewed-4",
+          "id": "gp14-r115",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "(x+4)+(x+2)="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r115-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r116",
+          "type": "marker",
+          "kind": "proof",
+          "text": "成立条件を立てる"
+        },
+        {
+          "id": "gp14-r117",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r117-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<3x<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r117-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r118",
+          "type": "marker",
+          "kind": "proof",
+          "text": "左右の不等式を別々に解く"
+        },
+        {
+          "id": "gp14-r119",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "両側の不等式を解くと、共通範囲は "
+              "text": "左側は両辺を "
             },
             {
-              "type": "choice",
-              "itemId": "properties-guide-end-5-guide-end-5-interval"
+              "type": "math",
+              "latex": "3"
             },
             {
               "type": "text",
-              "text": " である。"
+              "text": " で割る。"
             }
           ]
         },
         {
-          "id": "geo-s1e05-reviewed-5",
+          "id": "gp14-r120",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "2<3x\\quad\\Longrightarrow\\quad x>"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r120-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r121",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "右側は両辺から "
+            },
+            {
+              "type": "math",
+              "latex": "2x"
+            },
+            {
+              "type": "text",
+              "text": " を引く。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r122",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "3x<2x+6"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r123",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r123-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<6"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r124",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r124-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r125",
+          "type": "marker",
+          "kind": "proof",
+          "text": "共通範囲を読む"
+        },
+        {
+          "type": "figure",
+          "id": "gp14-r126",
+          "figureId": "gp14-axis"
+        },
+        {
+          "id": "gp14-r127",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "\\frac23<x<6"
+              "latex": "x>0"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " も含めて、すべての条件を満たす部分を数直線で確かめよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp14-r128",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp14-r128-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<x<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp14-r128-b2"
             }
           ]
         }
       ],
       "items": [
-        {
-          "id": "math-geo-c07-r2-range",
-          "label": "1",
-          "prompt": "三つの不等式を一つの範囲へまとめる",
-          "answerType": "text",
-          "choices": [
-            "$|b-c|<a<b+c$",
-            "$0<a<b+c$",
-            "$|b-c|\\le a\\le b+c$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "math-geo-c07-r2-possible",
-          "label": "2",
-          "prompt": "成立条件を判定に使う",
-          "answerType": "text",
-          "choices": [
-            "鈍角三角形を作る",
-            "直角三角形を作る",
-            "三角形を作れない"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-guide-10-guide-10-acute-pair",
-          "label": "1",
-          "prompt": "内角の和から、$\\angle A+\\angle B={}$ 空欄 である。",
-          "answerType": "text",
-          "choices": [
-            "$180^\\circ$",
-            "$90^\\circ$",
-            "$45^\\circ$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "三つの内角の和から直角を引こう。"
-          ]
-        },
-        {
-          "id": "properties-guide-10-guide-10-hypotenuse",
-          "label": "2",
-          "prompt": "最大の $\\angle C$ の対辺は 空欄 である。",
-          "answerType": "text",
-          "choices": [
-            "$AC$",
-            "$BC$",
-            "$AB$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "$C$ を端点に含まない辺を見よう。"
-          ]
-        },
-        {
-          "id": "properties-guide-11-guide-11-upper",
-          "label": "1",
-          "prompt": "二辺の長さの和を考えると、$b$ は 空欄 でなければならない。",
-          "answerType": "text",
-          "choices": [
-            "$30$ 以下",
-            "$30$ より大きい",
-            "$30$ より小さい"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "一直線に伸ばすと $12+18$ に達する。三角形になるときはどうなるか。"
-          ]
-        },
-        {
-          "id": "properties-guide-11-guide-11-apply",
-          "label": "2",
-          "prompt": "$a=12$、$c=18$ を入れると、$b$ の範囲は 空欄 となる。",
-          "answerType": "text",
-          "choices": [
-            "$6<b<30$",
-            "$6\\le b<30$",
-            "$0<b<30$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "差は絶対値を取り、和と差のどちらの等号も含まない。"
-          ]
-        },
-        {
-          "id": "properties-guide-12-guide-12-double",
-          "label": "1",
-          "prompt": "三角形の成立条件をこれら三辺で表すと、空欄 となる。",
-          "answerType": "text",
-          "choices": [
-            "$4\\le x+2<2x+4$",
-            "$4<x+2<2x+4$",
-            "$2<x+2<2x+4$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "二辺の差の絶対値は $4$、二辺の和は $2x+4$ である。"
-          ]
-        },
-        {
-          "id": "properties-guide-12-guide-12-combine",
-          "label": "2",
-          "prompt": "$x>0$ も含めて条件を重ねると、空欄 である。",
-          "answerType": "text",
-          "choices": [
-            "$x>-2$",
-            "$x\\ge2$",
-            "$x>2$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "数直線で三つの範囲が重なる部分を考えよう。"
-          ]
-        },
-        {
-          "id": "properties-guide-end-5-guide-end-5-inequality",
-          "label": "1",
-          "prompt": "ほかの二辺の差の絶対値と和を用いると、成立条件は 空欄 である。",
-          "answerType": "text",
-          "choices": [
-            "$2\\le3x<2x+6$",
-            "$2<3x<2x+6$",
-            "$2<3x<x+6$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "$(x+4)-(x+2)$ と $(x+4)+(x+2)$ を計算しよう。"
-          ]
-        },
-        {
-          "id": "properties-guide-end-5-guide-end-5-interval",
-          "label": "2",
-          "prompt": "両側の不等式を解くと、共通範囲は 空欄 である。",
-          "answerType": "text",
-          "choices": [
-            "$\\frac23<x<6$",
-            "$\\frac23<x$",
-            "$\\frac23\\le x\\le6$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "$2<3x$ と $3x<2x+6$ をそれぞれ解こう。"
-          ]
-        },
-        {
-          "id": "pg-order-step-1",
-          "label": "1",
-          "prompt": "内角の和から、∠C は何度か。",
-          "answerType": "text",
-          "choices": [
-            "20°",
-            "140°",
-            "40°"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-order-step-2",
-          "label": "2",
-          "prompt": "最も小さい角の向かいから順に読むと、どうなるか。",
-          "answerType": "text",
-          "choices": [
-            "AB＜AC＜BC",
-            "BC＜AC＜AB",
-            "AC＜AB＜BC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-inequality-step-1",
-          "label": "1",
-          "prompt": "三角形の成立を表す x の範囲は？",
-          "answerType": "text",
-          "choices": [
-            "3≤x≤11",
-            "0<x<11",
-            "3<x<11"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-inequality-step-2",
-          "label": "2",
-          "prompt": "整数の最小値は4。最大値を含めて数えると何通りか。",
-          "answerType": "text",
-          "choices": [
-            "6",
-            "7",
-            "8"
-          ],
-          "retryOnWrong": true
-        },
         {
           "id": "gp11c1-sum",
           "label": "1",
@@ -16366,6 +17095,951 @@
             "面積の比を最も簡単な整数の比にしよう。"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r5-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$80^\\circ-60^\\circ$",
+            "$80^\\circ+60^\\circ$",
+            "$180^\\circ-80^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "十の位どうしを足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r5-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$120^\\circ$",
+            "$140^\\circ$",
+            "$150^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "十の位どうしを足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r7-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-140^\\circ$",
+            "$180^\\circ-80^\\circ$",
+            "$140^\\circ-60^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の内角の和は180°。そこから2つ分をまとめて引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r7-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$50^\\circ$",
+            "$40^\\circ$",
+            "$60^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の内角の和は180°。そこから2つ分をまとめて引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r14-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BC$",
+            "$AB$",
+            "$CA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両端に A がない辺を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r15-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BC$",
+            "$AB$",
+            "$CA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 B から向かいの辺を見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r16-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AB$",
+            "$AC$",
+            "$BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C を含まない2点を結ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r21-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle CAD$",
+            "$\\angle ADC$",
+            "$\\angle BCD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "等しい辺 AD と AC の対角を見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r23-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BDC$",
+            "$\\angle BCD$",
+            "$\\angle ACD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "外角は、その隣にない2つの内角の和になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r25-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "角 DBC に正の角を加えると、どちらが大きくなるかな。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r28-b1",
+          "label": "7",
+          "prompt": "逆に $\\angle ACB>\\angle ABC$ なら、$AB=AC$ では両角が等しく、$AB<AC$ では角の大小が逆になる。残るのは □ である。",
+          "choices": [
+            "$AB<AC$",
+            "$AB>AC$",
+            "$AB=AC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "等しい場合と逆の場合を除こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r34-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle A$",
+            "$\\angle C$",
+            "$\\angle B$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "計算で求めた角が最も小さい。次は60°の角だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r34-b2",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle A$",
+            "$\\angle B$",
+            "$\\angle C$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "計算で求めた角が最も小さい。次は60°の角だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r34-b3",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle C$",
+            "$\\angle B$",
+            "$\\angle A$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "計算で求めた角が最も小さい。次は60°の角だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r36-b1",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AB$",
+            "$BC$",
+            "$CA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "小さい角から順に、その頂点を含まない辺を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r36-b2",
+          "label": "12",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AB$",
+            "$BC$",
+            "$CA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "小さい角から順に、その頂点を含まない辺を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r36-b3",
+          "label": "13",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$CA$",
+            "$AB$",
+            "$BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "小さい角から順に、その頂点を含まない辺を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r41-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-90^\\circ$",
+            "$180^\\circ+90^\\circ$",
+            "$90^\\circ-90^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "内角の和から直角1つ分を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r41-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$180^\\circ$",
+            "$45^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "内角の和から直角1つ分を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r42-b1",
+          "label": "3",
+          "prompt": "どちらの角も正なので、1つずつ見ると $90^\\circ$ より小さい。最大の角は □ である。",
+          "choices": [
+            "$\\angle A$",
+            "$\\angle C$",
+            "$\\angle B$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの角の和と直角が等しいことを使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r43-b1",
+          "label": "4",
+          "prompt": "その対辺は □ である。",
+          "choices": [
+            "$BC$",
+            "$CA$",
+            "$AB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角の頂点を含まない辺を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r52-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10$",
+            "$11$",
+            "$12$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2本を一列に並べた長さを求めよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r54-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$<$",
+            "$\\le$",
+            "$>$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "折り曲げると両端の距離は短くなる。等号を含めるか考えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r58-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$>$",
+            "$\\ge$",
+            "$<$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "残りの2本をまっすぐ伸ばしたとき、7を超える必要がある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r59-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7-4$",
+            "$7+4$",
+            "$7\\div4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から4を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r59-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4$",
+            "$3$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から4を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r61-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4$",
+            "$0$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "一直線になる2つの境目を入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r61-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10$",
+            "$7$",
+            "$11$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "一直線になる2つの境目を入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r65-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$b+c$",
+            "$b-c$",
+            "$a+b$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 BC 以外の2辺を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r66-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$a-c$",
+            "$a+c$",
+            "$b+c$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 CA 以外の2辺を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r67-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$a+b$",
+            "$a-b$",
+            "$b+c$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 AB 以外の2辺を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r70-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$b+c$",
+            "$c-b$",
+            "$b-c$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から c を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r71-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$c+b$",
+            "$b-c$",
+            "$c-b$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から b を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r72-b1",
+          "label": "6",
+          "prompt": "$a$ は両方より大きい。$b-c$ と $c-b$ の大きい方は □ である。",
+          "choices": [
+            "$b+c$",
+            "$-|b-c|$",
+            "$|b-c|$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "符号が反対の2数のうち、大きい方は負にならない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r74-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$b+c$",
+            "$0$",
+            "$|b-c|$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "下限には差の絶対値、上限には和を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r74-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$|b-c|$",
+            "$b+c$",
+            "$b-c$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "下限には差の絶対値、上限には和を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r81-b1",
+          "label": "9",
+          "prompt": "最小値は □、最大値は □ である。",
+          "choices": [
+            "$4$",
+            "$3$",
+            "$5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両端の3と11は含まない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r81-b2",
+          "label": "10",
+          "prompt": "最小値は □、最大値は □ である。",
+          "choices": [
+            "$11$",
+            "$10$",
+            "$9$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両端の3と11は含まない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r83-b1",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10-4$",
+            "$10-4+1$",
+            "$11-3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "4から10まで、最初の4も1つとして数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r83-b2",
+          "label": "12",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$6$",
+            "$7$",
+            "$8$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "4から10まで、最初の4も1つとして数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r87-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$|18-12|$",
+            "$18+12$",
+            "$12-18$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "下限は2辺の差の絶対値、上限は和になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r87-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$18-12$",
+            "$18\\times12$",
+            "$18+12$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "下限は2辺の差の絶対値、上限は和になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r88-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$30$",
+            "$6$",
+            "$8$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "大きい方から小さい方を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r89-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$20$",
+            "$32$",
+            "$30$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "十の位と一の位を分けて足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r91-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$0$",
+            "$12$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "差と和の間に b を置こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r91-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$18$",
+            "$24$",
+            "$30$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "差と和の間に b を置こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r95-b1",
+          "label": "1",
+          "prompt": "残る条件は □ だけである。",
+          "choices": [
+            "$a+b\\ge c$",
+            "$a+b<c$",
+            "$a+b>c$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最も長い辺と残りの2辺の和を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r100-b1",
+          "label": "1",
+          "prompt": "辺の長さは正なので $x>0$。最大辺は □ である。",
+          "choices": [
+            "$x+2$",
+            "$x+4$",
+            "$x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "3つの式の x に加える数を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r102-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$x+(x+2)$",
+            "$x+(x+4)$",
+            "$(x+2)+(x+4)$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "右辺にある最大辺を左辺に含めないようにしよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r103-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2x+2$",
+            "$2x+4$",
+            "$x+2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺の x はいくつあるかな。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r105-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2$",
+            "$4-x$",
+            "$4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "右辺の x も消えるよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r106-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4+2$",
+            "$4-2$",
+            "$4\\div4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から同じ数を引いても不等号の向きは変わらない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r106-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2$",
+            "$6$",
+            "$1$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から同じ数を引いても不等号の向きは変わらない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r114-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$|4+2|$",
+            "$|2x+2|$",
+            "$|4-2|$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "引き算では後ろのかっこ全体の符号が変わる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r114-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$6$",
+            "$4$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "引き算では後ろのかっこ全体の符号が変わる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r115-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2x+2$",
+            "$x+6$",
+            "$2x+6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "文字の項と定数の項を分けて足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r117-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$6$",
+            "$0$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左に差の絶対値、右に和を入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r117-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2x+2$",
+            "$x+6$",
+            "$2x+6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左に差の絶対値、右に和を入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r120-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac23$",
+            "$\\frac32$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "正の数で割るときは不等号の向きを保とう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r123-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3x+2x$",
+            "$3x-6$",
+            "$3x-2x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "右辺の文字の項を消そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r124-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2$",
+            "$3$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺を整理すると、右辺の数がそのまま上限になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r128-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$0$",
+            "$\\frac32$",
+            "$\\frac23$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの矢印が重なる部分を読み、端点は含めない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp14-r128-b2",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3$",
+            "$6$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの矢印が重なる部分を読み、端点は含めない。"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -16512,7 +18186,9 @@
             "geo-c07-topic",
             "geo-q10-topic",
             "pg-inequality-topic",
+            "gp14-rule-topic",
             "geo-q11-topic",
+            "gp14-max-topic",
             "geo-q12-topic",
             "geo-s1e05-topic"
           ],
