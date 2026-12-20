@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 13,
+  "revision": 14,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -18908,6 +18908,141 @@
           "id": "gp21-on",
           "src": "assets/gp21-on.svg",
           "alt": "4点 A、B、P、Q を通る円"
+        },
+        {
+          "id": "gp22-intro",
+          "src": "assets/gp22-intro.svg",
+          "alt": "角 ABC は112度。角 ADC を求める"
+        },
+        {
+          "id": "gp22-which",
+          "src": "assets/gp22-which.svg",
+          "alt": "2つの図で4つの頂点と円周の位置を比べる"
+        },
+        {
+          "id": "gp22-opposite",
+          "src": "assets/gp22-opposite.svg",
+          "alt": "向かい合う内角を同じ色で示した図"
+        },
+        {
+          "id": "gp22-arcB",
+          "src": "assets/gp22-arcB.svg",
+          "alt": "角 ABC が見込む弧 ADC と中心角 x"
+        },
+        {
+          "id": "gp22-arcD",
+          "src": "assets/gp22-arcD.svg",
+          "alt": "角 ADC が見込む弧 ABC"
+        },
+        {
+          "id": "gp22-whole",
+          "src": "assets/gp22-whole.svg",
+          "alt": "2つの弧を合わせると円一周"
+        },
+        {
+          "id": "gp22-extend",
+          "src": "assets/gp22-extend.svg",
+          "alt": "四角形 ABCD の辺を延長した外角と内角"
+        },
+        {
+          "id": "gp22-extendB",
+          "src": "assets/gp22-extendB.svg",
+          "alt": "四角形 ABCD の辺を延長した外角と内角"
+        },
+        {
+          "id": "gp22-extendA",
+          "src": "assets/gp22-extendA.svg",
+          "alt": "四角形 ABCD の辺を延長した外角と内角"
+        },
+        {
+          "id": "gp22-example",
+          "src": "assets/gp22-example.svg",
+          "alt": "四角形 ABCD の辺を延長した外角と内角"
+        },
+        {
+          "id": "gp22-bare",
+          "src": "assets/gp22-bare.svg",
+          "alt": "対角の和が180度の凸四角形 ABCD"
+        },
+        {
+          "id": "gp22-ray",
+          "src": "assets/gp22-ray.svg",
+          "alt": "3点 A、B、C を通る円と半直線 MD の交点 R"
+        },
+        {
+          "id": "gp22-far",
+          "src": "assets/gp22-far.svg",
+          "alt": "M、R、D の順に並ぶ場合"
+        },
+        {
+          "id": "gp22-near",
+          "src": "assets/gp22-near.svg",
+          "alt": "M、D、R の順に並ぶ場合"
+        },
+        {
+          "id": "gp22-on",
+          "src": "assets/gp22-on.svg",
+          "alt": "D と R が一致した図"
+        },
+        {
+          "id": "gp22-extreverse",
+          "src": "assets/gp22-extreverse.svg",
+          "alt": "四角形 ABCD の辺を延長した外角と内角"
+        },
+        {
+          "id": "gp22-same",
+          "src": "assets/gp22-same.svg",
+          "alt": "BC の同じ側の2点 A、D から見た等しい角"
+        },
+        {
+          "id": "gp22-supp",
+          "src": "assets/gp22-supp.svg",
+          "alt": "角 ABC は112度、角 ADC は68度"
+        },
+        {
+          "id": "gp22-equalext",
+          "src": "assets/gp22-equalext.svg",
+          "alt": "四角形 ABCD の辺を延長した外角と内角"
+        },
+        {
+          "id": "gp22-right",
+          "src": "assets/gp22-right.svg",
+          "alt": "角 APB と角 AQB は直角"
+        },
+        {
+          "id": "gp22-qstart",
+          "src": "assets/gp22-qstart.svg",
+          "alt": "鋭角三角形 ABC と3本の垂線"
+        },
+        {
+          "id": "gp22-qperp",
+          "src": "assets/gp22-qperp.svg",
+          "alt": "P と Q にある直角"
+        },
+        {
+          "id": "gp22-qcircle",
+          "src": "assets/gp22-qcircle.svg",
+          "alt": "AD を直径とする円"
+        },
+        {
+          "id": "gp22-qarc",
+          "src": "assets/gp22-qarc.svg",
+          "alt": "弧 DQ を見込む2つの角"
+        },
+        {
+          "id": "gp22-qdiff",
+          "src": "assets/gp22-qdiff.svg",
+          "alt": "P の直角と三角形 ACH"
+        },
+        {
+          "id": "gp22-qext",
+          "src": "assets/gp22-qext.svg",
+          "alt": "P の外角と C の内角"
+        },
+        {
+          "id": "gp22-qfinal",
+          "src": "assets/gp22-qfinal.svg",
+          "alt": "P、B、C、Q を通る円"
         }
       ],
       "readingFlow": [
@@ -22014,187 +22149,1537 @@
         {
           "id": "pg-cyclic-topic",
           "type": "topic",
-          "text": "導入例　円にのるための角を決める",
+          "text": "導入例　向かい合う角を求めよう",
           "role": "application"
         },
         {
-          "id": "pg-cyclic-stem",
+          "id": "gp22-r2-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "A、B、C、D がこの順に並ぶ凸四角形で ∠ABC=112°。四点が一つの円にのる条件を探そう。"
+              "text": "円周上に4点 "
+            },
+            {
+              "type": "math",
+              "latex": "A,B,C,D"
+            },
+            {
+              "type": "text",
+              "text": " がこの順に並んでいる。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ABC=112^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " のとき、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
             }
           ]
         },
         {
           "type": "figure",
-          "id": "pg-cyclic-display",
-          "figureId": "pg-cyclic-fig"
+          "id": "gp22-r3",
+          "figureId": "gp22-intro"
         },
         {
-          "type": "paragraph",
-          "id": "pg-cyclic-step-1-read",
+          "id": "gp22-r4",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "∠ABC と対角になるのは？"
+              "text": "四角形の内角の和は "
             },
-            {
-              "type": "choice",
-              "itemId": "pg-cyclic-step-1"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-cyclic-step-2-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "四点が同一円周上にあるとき、∠ADC は？"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-cyclic-step-2"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-cyclic-reason",
-          "parts": [
-            {
-              "type": "text",
-              "text": "円に内接する凸四角形では、向かい合う二つの角の和が平角になる。"
-            }
-          ]
-        },
-        {
-          "type": "formula",
-          "id": "pg-cyclic-calculation",
-          "parts": [
             {
               "type": "math",
-              "latex": "\\angle ADC=180^\\circ-112^\\circ=68^\\circ"
+              "latex": "360^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " だけど、分かっている角は1つだけだね。"
             }
-          ]
+          ],
+          "speaker": "taro",
+          "text": "四角形の内角の和は $360^\\circ$ だけど、分かっている角は1つだけだね。"
         },
         {
-          "id": "pg-cyclic-close",
-          "type": "paragraph",
+          "id": "gp22-r5",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "112°+68°=180°。その逆も使えるので、二つの角を根拠から確定すれば共円を証明できる。"
+              "text": "4つの頂点が同じ円周上にあるから、円周角の定理が使えそうだよ。"
             }
-          ]
+          ],
+          "speaker": "hanako",
+          "text": "4つの頂点が同じ円周上にあるから、円周角の定理が使えそうだよ。"
+        },
+        {
+          "id": "gp22-r6",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "2つの角がそれぞれどの弧を見込むのか、調べてみよう。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "2つの角がそれぞれどの弧を見込むのか、調べてみよう。"
         },
         {
           "id": "geo-c09-topic",
           "type": "topic",
-          "text": "2.4 円が描かれていないときの四点の見方"
+          "text": "円に内接する四角形とは"
         },
         {
-          "id": "geo-c09-source",
-          "type": "note",
-          "text": "深進数学A 教科書ガイド 新規著述の導入・原ガイド参照（p.82 / PDF 84）"
-        },
-        {
-          "id": "geo-c09-r2-p1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "円が描かれていない図でも、四点を通る円があると示せることがある。直線 "
-            },
-            {
-              "type": "math",
-              "latex": "AB"
-            },
-            {
-              "type": "text",
-              "text": " の同じ側に点 "
-            },
-            {
-              "type": "math",
-              "latex": "P,Q"
-            },
-            {
-              "type": "text",
-              "text": " があり、同じ線分 "
-            },
-            {
-              "type": "math",
-              "latex": "AB"
-            },
-            {
-              "type": "text",
-              "text": " を見込む角が等しいなら、四点は同一円周上にある。これを円周角の定理の逆という。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c09-r2-p6",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "同じ側という条件を落とすと、同じ弦に対して等角になる場合と補角になる場合を区別できない。定理を使うときは、角の頂点、見込む線分、頂点が線分のどちら側かを一組にして確認する。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c09-r2-p7",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "円に内接する四角形の向かい合う角は、二つで円一周の弧を見る。中心角の和360°の半分だから、その和は180°。逆も成り立ち、一つの内角と向かい側の外角が等しいことでも判定できる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c09-r2-p8",
+          "id": "gp22-r8",
           "type": "marker",
-          "kind": "example",
-          "text": "同じ側と反対側を区別する"
+          "kind": "definition",
+          "text": "内接する四角形と外接円"
         },
         {
-          "id": "geo-c09-r2-p9",
+          "id": "gp22-r9",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "円周上で弦 "
+              "text": "四角形の4つの頂点がすべて同じ円周上にあるとき、その四角形は円に内接するという。この円を四角形の外接円という。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r10",
+          "figureId": "gp22-which"
+        },
+        {
+          "id": "gp22-r11",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "図の円に内接している四角形を選ぼう。 "
             },
+            {
+              "type": "choice",
+              "itemId": "gp22-r11-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r12",
+          "type": "marker",
+          "kind": "proof",
+          "text": "向かい合う内角を探す"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r13",
+          "figureId": "gp22-opposite"
+        },
+        {
+          "id": "gp22-r14",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "辺を共有せず、向かい合う2つの角を対角という。次の各角と向かい合う内角を答えよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r15",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC\\longleftrightarrow"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r15-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r16",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAD\\longleftrightarrow"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r16-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-sum-topic",
+          "type": "topic",
+          "text": "向かい合う内角の和"
+        },
+        {
+          "id": "gp22-r18",
+          "type": "marker",
+          "kind": "proof",
+          "text": "頂点 B から見る弧"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r19",
+          "figureId": "gp22-arcB"
+        },
+        {
+          "id": "gp22-r20",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC"
+            },
+            {
+              "type": "text",
+              "text": " が見込むのは、"
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " から "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " までの、頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " を含まない弧である。途中の点も使って表すと、弧 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r20-b1"
+            },
+            {
+              "type": "text",
+              "text": " になる。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r21",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この弧に対する中心角の大きさを "
+            },
+            {
+              "type": "math",
+              "latex": "x"
+            },
+            {
+              "type": "text",
+              "text": " とする。この図では "
+            },
+            {
+              "type": "math",
+              "latex": "180^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " より大きい方の角である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r22",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r22-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r23",
+          "type": "marker",
+          "kind": "proof",
+          "text": "頂点 D から見る弧"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r24",
+          "figureId": "gp22-arcD"
+        },
+        {
+          "id": "gp22-r25",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": " が見込むのは弧 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r25-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r26",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "2つの弧を合わせると、ちょうど円を一周するね。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "2つの弧を合わせると、ちょうど円を一周するね。"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r27",
+          "figureId": "gp22-whole"
+        },
+        {
+          "id": "gp22-r28",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "弧 "
+            },
+            {
+              "type": "math",
+              "latex": "ABC"
+            },
+            {
+              "type": "text",
+              "text": " に対する中心角の大きさは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r28-b1"
+            },
+            {
+              "type": "text",
+              "text": " となる。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r29",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r29-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r30",
+          "type": "marker",
+          "kind": "proof",
+          "text": "2つの円周角を足す"
+        },
+        {
+          "id": "gp22-r31",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC+\\angle ADC=\\frac{x}{2}+\\frac{360^\\circ-x}{2}"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r32",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "分母をそろえたまま分子を足すと、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r33",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp22-r33-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r33-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r34",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "したがって、向かい合う2つの内角の和は、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r35",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC+\\angle ADC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r35-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r36",
+          "type": "marker",
+          "kind": "definition",
+          "text": "円に内接する四角形の性質①"
+        },
+        {
+          "id": "gp22-r37",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "向かい合う内角の和は "
+            },
+            {
+              "type": "math",
+              "latex": "180^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " である。もう一組についても同様に考えられる。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r38",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC+\\angle ADC=180^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r39",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAD+\\angle BCD=180^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "gp22-ext-topic",
+          "type": "topic",
+          "text": "外角と向かい合う内角"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r41",
+          "figureId": "gp22-extend"
+        },
+        {
+          "id": "gp22-r42",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "辺 "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": " を "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " の先まで延ばして点 "
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " をとる。辺 "
+            },
+            {
+              "type": "math",
+              "latex": "DA"
+            },
+            {
+              "type": "text",
+              "text": " と延長した部分 "
+            },
+            {
+              "type": "math",
+              "latex": "DE"
+            },
+            {
+              "type": "text",
+              "text": " がつくる "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADE"
+            },
+            {
+              "type": "text",
+              "text": " が、頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " の外角である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r43",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "C,D,E"
+            },
+            {
+              "type": "text",
+              "text": " は一直線上にあるので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r44",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC+\\angle ADE="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r44-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r45",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "一方、四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABCD"
+            },
+            {
+              "type": "text",
+              "text": " は円に内接するので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r46",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r46-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r46-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r47",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両方の式から "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": " を引いて比べよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r48",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADE="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r48-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r49",
+          "type": "marker",
+          "kind": "definition",
+          "text": "円に内接する四角形の性質②"
+        },
+        {
+          "id": "gp22-r50",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "1つの外角は、その頂点と向かい合う頂点の内角に等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r51",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺を延ばす向きが変わったら？"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r52",
+          "figureId": "gp22-extendB"
+        },
+        {
+          "id": "gp22-r53",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "math",
               "latex": "AB"
             },
             {
               "type": "text",
-              "text": " の反対側にある二点 "
+              "text": " を "
             },
             {
               "type": "math",
-              "latex": "P,Q"
+              "latex": "B"
             },
             {
               "type": "text",
-              "text": " が作る四角形を考える。"
+              "text": " の先まで延ばした。外角と等しい内角を選ぼう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r54",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle CBE="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r54-b1"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r55",
+          "figureId": "gp22-extendA"
+        },
+        {
+          "id": "gp22-r56",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "今度は "
             },
             {
               "type": "math",
-              "latex": "\\angle APB=65^\\circ"
+              "latex": "BA"
             },
             {
               "type": "text",
-              "text": " なら "
+              "text": " を "
             },
             {
               "type": "math",
-              "latex": "\\angle AQB"
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " の先まで延ばした。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r57",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle DAE="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r57-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-return-topic",
+          "type": "topic",
+          "text": "導入例に戻ろう",
+          "role": "application"
+        },
+        {
+          "id": "gp22-r59-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABCD"
+            },
+            {
+              "type": "text",
+              "text": " は円に内接し、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ABC=112^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r60",
+          "figureId": "gp22-intro"
+        },
+        {
+          "id": "gp22-r61",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " は向かい合う頂点だから、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r62",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "112^\\circ+\\angle ADC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r62-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r63",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r63-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r63-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-example-topic",
+          "type": "topic",
+          "text": "例題　内角と外角を求める",
+          "role": "application"
+        },
+        {
+          "id": "gp22-r65-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円に内接する四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABCD"
+            },
+            {
+              "type": "text",
+              "text": " の辺 "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": " を "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " の先まで延ばし、点 "
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " をとる。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAD=75^\\circ"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ABC=108^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " のとき、次の角の大きさを求めよ。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r66-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "（1）"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BCD"
+            },
+            {
+              "type": "text",
+              "text": "　（2）"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": "　（3）"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADE"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r67",
+          "figureId": "gp22-example"
+        },
+        {
+          "id": "gp22-r68",
+          "type": "marker",
+          "kind": "proof",
+          "text": "（1）頂点 C の内角"
+        },
+        {
+          "id": "gp22-r69",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "向かい合う内角は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r69-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r70",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BCD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r70-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r70-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r71",
+          "type": "marker",
+          "kind": "proof",
+          "text": "（2）頂点 D の内角"
+        },
+        {
+          "id": "gp22-r72",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r72-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r72-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r73",
+          "type": "marker",
+          "kind": "proof",
+          "text": "（3）頂点 D の外角"
+        },
+        {
+          "id": "gp22-r74",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": " と合わせて一直線になるので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r75",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADE="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r75-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r75-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r76",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "別の求め方でも確かめよう。外角と向かい合う内角は等しいので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r77",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADE="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r77-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=108^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "gp22-reverse-topic",
+          "type": "topic",
+          "text": "四角形が円に内接するための条件"
+        },
+        {
+          "id": "gp22-r79",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "向かい合う内角の和が "
+            },
+            {
+              "type": "math",
+              "latex": "180^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " なら、必ず4点を通る円が描けるの？"
+            }
+          ],
+          "speaker": "taro",
+          "text": "向かい合う内角の和が $180^\\circ$ なら、必ず4点を通る円が描けるの？"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r80",
+          "figureId": "gp22-bare"
+        },
+        {
+          "id": "gp22-r81",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "凸四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABCD"
+            },
+            {
+              "type": "text",
+              "text": " で "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha=\\angle ABC"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "\\beta=\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": " とし、"
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha+\\beta=180^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " とする。まず3点 "
+            },
+            {
+              "type": "math",
+              "latex": "A,B,C"
+            },
+            {
+              "type": "text",
+              "text": " を通る円を描こう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r82",
+          "type": "marker",
+          "kind": "proof",
+          "text": "4つ目の頂点はどこにあるか"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r83",
+          "figureId": "gp22-ray"
+        },
+        {
+          "id": "gp22-r84",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "対角線 "
+            },
+            {
+              "type": "math",
+              "latex": "AC"
+            },
+            {
+              "type": "text",
+              "text": " の中点を "
+            },
+            {
+              "type": "math",
+              "latex": "M"
+            },
+            {
+              "type": "text",
+              "text": " とし、半直線 "
+            },
+            {
+              "type": "math",
+              "latex": "MD"
+            },
+            {
+              "type": "text",
+              "text": " と円周の交点を "
+            },
+            {
+              "type": "math",
+              "latex": "R"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            },
+            {
+              "type": "math",
+              "latex": "M"
+            },
+            {
+              "type": "text",
+              "text": " は円の内部にあり、"
+            },
+            {
+              "type": "math",
+              "latex": "R"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AC"
+            },
+            {
+              "type": "text",
+              "text": " に関して "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " の反対側にある。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r85",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABCR"
+            },
+            {
+              "type": "text",
+              "text": " は円に内接しているので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r86",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ARC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r86-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r87",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "仮定から "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC=180^\\circ-\\angle ABC"
+            },
+            {
+              "type": "text",
+              "text": " だから、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r88",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r88-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r89",
+          "type": "marker",
+          "kind": "proof",
+          "text": "円の外や内側ではどうなるか"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r90",
+          "figureId": "gp22-far"
+        },
+        {
+          "id": "gp22-r91",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "M,R,D"
+            },
+            {
+              "type": "text",
+              "text": " の順なら、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ARM"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle MRC"
+            },
+            {
+              "type": "text",
+              "text": " はそれぞれ三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ARD,CRD"
+            },
+            {
+              "type": "text",
+              "text": " の外角である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r92",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ARM=\\angle ADR+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r92-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r93",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle MRC=\\angle RDC+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r93-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r94",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両式を足すと、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ARC"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": " に正の角を2つ足したものになる。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r95",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ARC"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r95-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r96",
+          "figureId": "gp22-near"
+        },
+        {
+          "id": "gp22-r97",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "M,D,R"
+            },
+            {
+              "type": "text",
+              "text": " の順なら、"
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "R"
+            },
+            {
+              "type": "text",
+              "text": " を入れ替えて考える。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r98",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ARC"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r98-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r99",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "どちらも角が等しいことに反する。したがって "
+            },
+            {
+              "type": "math",
+              "latex": "D"
             },
             {
               "type": "text",
@@ -22202,27 +23687,366 @@
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c09-r2-opposite"
+              "itemId": "gp22-r99-b1"
             },
             {
               "type": "text",
-              "text": "。同じ弦を見るというだけで65°とコピーせず、頂点の側を確かめる必要がある。"
+              "text": " と一致する。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r100",
+          "figureId": "gp22-on"
+        },
+        {
+          "id": "gp22-r101",
+          "type": "marker",
+          "kind": "proof",
+          "text": "外角から判定するには"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r102",
+          "figureId": "gp22-extreverse"
+        },
+        {
+          "id": "gp22-r103",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "今度は、円が描かれていない凸四角形で "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADE=\\angle ABC"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            },
+            {
+              "type": "math",
+              "latex": "C,D,E"
+            },
+            {
+              "type": "text",
+              "text": " は一直線上にある。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r104",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC+\\angle ADE="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r104-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r105",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADE"
+            },
+            {
+              "type": "text",
+              "text": " を等しい角に置き換えると、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r106",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADC+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r106-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=180^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r107",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "これで、先ほどの対角の和による判定が使える。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r108",
+          "type": "marker",
+          "kind": "definition",
+          "text": "円に内接するための条件"
+        },
+        {
+          "id": "gp22-r109",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "凸四角形では、次のどちらかを示せば、4つの頂点が同一円周上にあると分かる。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r110",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "① 向かい合う1組の内角の和が "
+            },
+            {
+              "type": "math",
+              "latex": "180^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r111",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "② 1つの外角が、その頂点と向かい合う頂点の内角に等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-method-topic",
+          "type": "topic",
+          "text": "4点を通る円を見つけるには"
+        },
+        {
+          "id": "gp22-r113",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円が描かれていないときは、図のどの角を使えるか、先に探してみよう。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "円が描かれていないときは、図のどの角を使えるか、先に探してみよう。"
+        },
+        {
+          "id": "gp22-r114",
+          "type": "marker",
+          "kind": "proof",
+          "text": "① 同じ線分を見る等しい角"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r115",
+          "figureId": "gp22-same"
+        },
+        {
+          "id": "gp22-r116",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAC=\\angle BDC"
+            },
+            {
+              "type": "text",
+              "text": " で、"
+            },
+            {
+              "type": "math",
+              "latex": "A,D"
+            },
+            {
+              "type": "text",
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の同じ側にある。使えるのは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r116-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r117",
+          "type": "marker",
+          "kind": "proof",
+          "text": "② 向かい合う内角"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r118",
+          "figureId": "gp22-supp"
+        },
+        {
+          "id": "gp22-r119",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "図の2つの内角の和を計算しよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r120",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "112^\\circ+68^\\circ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r120-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r121",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "ここで使えるのは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r121-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r122",
+          "type": "marker",
+          "kind": "proof",
+          "text": "③ 外角と内角"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r123",
+          "figureId": "gp22-equalext"
+        },
+        {
+          "id": "gp22-r124",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "印のついた角は等しい。使えるのは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r124-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r125",
+          "type": "marker",
+          "kind": "proof",
+          "text": "④ 2つの直角"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r126",
+          "figureId": "gp22-right"
+        },
+        {
+          "id": "gp22-r127",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APB=\\angle AQB=90^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
+            {
+              "type": "math",
+              "latex": "P,Q"
+            },
+            {
+              "type": "text",
+              "text": " はともに線分 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r127-b1"
+            },
+            {
+              "type": "text",
+              "text": " を直径とする円の上にある。"
             }
           ]
         },
         {
           "id": "geo-q14-topic",
           "type": "topic",
-          "text": "2.5 問14 四点が同一円周上にある証明",
+          "text": "問14　円周角の定理の逆を使う",
           "role": "application"
         },
         {
-          "id": "geo-q14-reviewed-1-stem",
+          "id": "gp22-r129-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "次の図において、4点 A、B、C、D が同一円周上にあることを示せ。"
+              "text": "次の図において、4点 "
+            },
+            {
+              "type": "math",
+              "latex": "A,B,C,D"
+            },
+            {
+              "type": "text",
+              "text": " が同一円周上にあることを示せ。"
             }
           ]
         },
@@ -22232,27 +24056,42 @@
           "figureId": "geo-q14-reviewed-2"
         },
         {
-          "id": "geo-q14-reviewed-3",
-          "type": "heading",
-          "text": "円周角の定理の逆"
+          "id": "gp22-r131",
+          "type": "marker",
+          "kind": "proof",
+          "text": "等しい角を探す"
         },
         {
-          "id": "geo-q14-reviewed-4",
+          "id": "gp22-r132",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "直線 BC の同じ側に点 P、Q があり、∠BPC＝∠BQC なら、4点 B、C、P、Q は同一円周上にある。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q14-reviewed-5",
-          "type": "paragraph",
-          "parts": [
+              "text": "図の "
+            },
+            {
+              "type": "math",
+              "latex": "70^\\circ"
+            },
             {
               "type": "text",
-              "text": "図の 70° の角と比べるために、まず ∠BAC を求めよう。辺 EA を A の先まで延ばすと、∠BAC は三角形 ACE の外角になる。"
+              "text": " と比べるために、三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ACE"
+            },
+            {
+              "type": "text",
+              "text": " の外角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAC"
+            },
+            {
+              "type": "text",
+              "text": " を求めよう。"
             }
           ]
         },
@@ -22262,58 +24101,88 @@
           "figureId": "geo-q14-reviewed-6"
         },
         {
-          "id": "geo-q14-reviewed-7",
-          "type": "paragraph",
+          "id": "gp22-r134",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "三角形の外角は、それに隣り合わない2つの内角の和に等しい。∠BAC＝"
+              "type": "math",
+              "latex": "\\angle BAC="
             },
             {
               "type": "choice",
-              "itemId": "properties-q14-q14-1"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "itemId": "gp22-r134-b1"
             }
           ]
         },
         {
-          "id": "geo-q14-reviewed-8",
-          "type": "paragraph",
+          "id": "gp22-r135",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "∠BAC＝45°＋25°＝70°。図で、同じ 70° の角を確かめよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q14-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "∠BAC＝"
+              "type": "math",
+              "latex": "\\angle BAC="
             },
             {
               "type": "choice",
-              "itemId": "properties-q14-q14-2"
+              "itemId": "gp22-r135-b1"
             },
             {
-              "type": "text",
-              "text": "。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r135-b2"
             }
           ]
         },
         {
-          "id": "geo-q14-reviewed-10",
+          "id": "gp22-r136",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "次に、直線 BC を引いて、点 A と点 D の位置を確かめる。"
+              "text": "図の中で "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAC"
+            },
+            {
+              "type": "text",
+              "text": " と等しい角は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r136-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r137",
+          "type": "marker",
+          "kind": "proof",
+          "text": "2つの頂点の位置を確かめる"
+        },
+        {
+          "id": "gp22-r138",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "2つの角が見込む線分は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r138-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
@@ -22323,20 +24192,90 @@
           "figureId": "geo-q14-reviewed-11"
         },
         {
-          "id": "geo-q14-reviewed-12",
+          "id": "gp22-r140",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " は線分 "
+            },
+            {
+              "type": "math",
+              "latex": "EB"
+            },
+            {
+              "type": "text",
+              "text": " 上、"
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " は線分 "
+            },
+            {
+              "type": "math",
+              "latex": "EC"
+            },
+            {
+              "type": "text",
+              "text": " 上にある。"
+            },
+            {
+              "type": "math",
+              "latex": "A,D"
+            },
+            {
+              "type": "text",
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r140-b1"
+            },
+            {
+              "type": "text",
+              "text": " にある。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r141",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "点 A と点 D は、直線 BC に関して"
+              "text": "よって "
             },
             {
               "type": "choice",
-              "itemId": "properties-q14-q14-3"
+              "itemId": "gp22-r141-b1"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " より、4点 "
+            },
+            {
+              "type": "math",
+              "latex": "A,B,C,D"
+            },
+            {
+              "type": "text",
+              "text": " は同一円周上にある。"
             }
           ]
         },
@@ -22346,28 +24285,26 @@
           "figureId": "geo-q14-reviewed-13"
         },
         {
-          "id": "geo-q14-reviewed-14",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "A は線分 EB 上、D は線分 EC 上にあるので、どちらも E と同じ側にある。∠BAC＝∠BDC で、点 A と点 D は直線 BC の同じ側にある。したがって、円周角の定理の逆より、4点 A、B、C、D は同一円周上にある。"
-            }
-          ]
-        },
-        {
           "id": "geo-q15-1-topic",
           "type": "topic",
-          "text": "2.6 問15 (1) 内接四角形の角",
+          "text": "問15（1）外角を内角に置き換える",
           "role": "application"
         },
         {
-          "id": "geo-q15-1-reviewed-1-stem",
+          "id": "gp22-r144-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "次の図において、角の大きさ α を求めよ。"
+              "text": "次の図において、角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
             }
           ]
         },
@@ -22377,27 +24314,36 @@
           "figureId": "geo-q15-1-reviewed-2"
         },
         {
-          "id": "geo-q15-1-reviewed-3",
-          "type": "heading",
-          "text": "円に内接する四角形"
-        },
-        {
-          "id": "geo-q15-1-reviewed-4",
+          "id": "gp22-r146",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "4つの頂点が同じ円周上にあるとき、その四角形は円に内接するという。円に内接する四角形では、向かい合う内角の和は 180° である。内角とその外角の和も 180° なので、1つの内角は、向かい合う頂点の外角に等しい。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q15-1-reviewed-5",
-          "type": "paragraph",
-          "parts": [
+              "text": "辺 "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
             {
               "type": "text",
-              "text": "辺 CD を D の先へ延ばし、その延長上に点 E をとる。"
+              "text": " を "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " の先まで延ばし、点 "
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " をとる。"
             }
           ]
         },
@@ -22407,64 +24353,124 @@
           "figureId": "geo-q15-1-reviewed-6"
         },
         {
-          "id": "geo-q15-1-reviewed-7",
+          "id": "gp22-r148",
           "type": "paragraph",
           "parts": [
             {
-              "type": "text",
-              "text": "α は頂点 D の外角 ∠ADE である。α と等しい四角形の内角は"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-q15-1-q15-1-1"
+              "type": "math",
+              "latex": "\\alpha"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " は頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " の外角なので、"
             }
           ]
         },
         {
-          "id": "geo-q15-1-reviewed-8",
-          "type": "paragraph",
+          "id": "gp22-r149",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "三角形 ABC の内角の和は 180° だから、∠ABC＝180°−(30°＋40°)＝"
+              "type": "math",
+              "latex": "\\alpha=\\angle ADE="
             },
             {
               "type": "choice",
-              "itemId": "properties-q15-1-q15-1-2"
-            },
-            {
-              "type": "text",
-              "text": "°。"
+              "itemId": "gp22-r149-b1"
             }
           ]
         },
         {
-          "id": "geo-q15-1-reviewed-9",
+          "id": "gp22-r150",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "よって、α＝110°。"
+              "text": "三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABC"
+            },
+            {
+              "type": "text",
+              "text": " で、分かっている2つの角を足す。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r151",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAC+\\angle BCA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r151-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r151-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r152",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\alpha=\\angle ABC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r152-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r152-b2"
             }
           ]
         },
         {
           "id": "geo-q15-2-topic",
           "type": "topic",
-          "text": "2.7 問15 (2) 内接四角形の角",
+          "text": "問15（2）三角形の中に外角を見つける",
           "role": "application"
         },
         {
-          "id": "geo-q15-2-reviewed-1-stem",
+          "id": "gp22-r154-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "次の図において、角の大きさ α を求めよ。"
+              "text": "次の図において、角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
             }
           ]
         },
@@ -22474,12 +24480,52 @@
           "figureId": "geo-q15-2-reviewed-2"
         },
         {
-          "id": "geo-q15-2-reviewed-3",
+          "id": "gp22-r156",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三角形 DCE に注目しよう。"
+              "text": "三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "DCE"
+            },
+            {
+              "type": "text",
+              "text": " に注目する。"
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " が "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " の先まで延びているので、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle DCE"
+            },
+            {
+              "type": "text",
+              "text": " は四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABCD"
+            },
+            {
+              "type": "text",
+              "text": " の外角である。"
             }
           ]
         },
@@ -22489,223 +24535,681 @@
           "figureId": "geo-q15-2-reviewed-4"
         },
         {
-          "id": "geo-q15-2-reviewed-5",
-          "type": "paragraph",
+          "id": "gp22-r158",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "∠DCE は四角形 ABCD の頂点 C の外角である。円に内接する四角形では、外角は向かい合う頂点の内角に等しい。∠DCE＝"
+              "type": "math",
+              "latex": "\\angle DCE="
             },
             {
               "type": "choice",
-              "itemId": "properties-q15-2-q15-2-1"
+              "itemId": "gp22-r158-b1"
             },
             {
-              "type": "text",
-              "text": "。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r158-b2"
             }
           ]
         },
         {
-          "id": "geo-q15-2-reviewed-6",
-          "type": "paragraph",
+          "id": "gp22-r159",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "∠DCE＝80°、∠CDE＝65° である。三角形 DCE の内角の和より、α＝180°−(80°＋65°)＝"
+              "type": "math",
+              "latex": "\\angle DCE+\\angle CDE="
             },
             {
               "type": "choice",
-              "itemId": "properties-q15-2-q15-2-2"
+              "itemId": "gp22-r159-b1"
             },
             {
-              "type": "text",
-              "text": "°。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r159-b2"
             }
           ]
         },
         {
-          "id": "geo-q15-2-reviewed-7",
-          "type": "paragraph",
+          "id": "gp22-r160",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "よって、α＝35°。"
+              "type": "math",
+              "latex": "\\alpha="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r160-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r160-b2"
             }
           ]
         },
         {
           "id": "geo-q16-topic",
           "type": "topic",
-          "text": "2.8 問16 垂線から二つの円を見つける",
+          "text": "問16　垂線から2つの円を見つける",
           "role": "application"
         },
         {
-          "id": "geo-q16-reviewed-1-stem",
+          "id": "gp22-r162-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "鋭角三角形 ABC の頂点 A から辺 BC に垂線 AH を下ろし、線分 AH 上の点 D から辺 AB、AC にそれぞれ垂線 DP、DQ を下ろす。このとき、4点 P、B、C、Q は同一円周上にあることを示せ。"
+              "text": "鋭角三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABC"
+            },
+            {
+              "type": "text",
+              "text": " の頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " から辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " に垂線 "
+            },
+            {
+              "type": "math",
+              "latex": "AH"
+            },
+            {
+              "type": "text",
+              "text": " を下ろす。線分 "
+            },
+            {
+              "type": "math",
+              "latex": "AH"
+            },
+            {
+              "type": "text",
+              "text": " の内部の点 "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " から辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AB,AC"
+            },
+            {
+              "type": "text",
+              "text": " に、それぞれ垂線 "
+            },
+            {
+              "type": "math",
+              "latex": "DP,DQ"
+            },
+            {
+              "type": "text",
+              "text": " を下ろす。4点 "
+            },
+            {
+              "type": "math",
+              "latex": "P,B,C,Q"
+            },
+            {
+              "type": "text",
+              "text": " が同一円周上にあることを示せ。"
             }
           ]
         },
         {
-          "id": "geo-q16-reviewed-2-block",
           "type": "figure",
-          "figureId": "geo-q16-reviewed-2"
+          "id": "gp22-r163",
+          "figureId": "gp22-qstart"
         },
         {
-          "id": "geo-q16-reviewed-3",
-          "type": "heading",
-          "text": "直角に注目する"
-        },
-        {
-          "id": "geo-q16-reviewed-4",
-          "type": "paragraph",
+          "id": "gp22-r164",
+          "type": "dialogue",
           "parts": [
             {
-              "type": "text",
-              "text": "∠APD と ∠AQD はともに90°である。まず、四角形 APDQ を見よう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q16-reviewed-5",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "四角形 APDQ が円に内接するといえるのは、"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-q16-q16-1"
+              "type": "math",
+              "latex": "P,B,C,Q"
             },
             {
               "type": "text",
-              "text": "からだ。"
+              "text": " を通る円を描きたいけど、どの角を比べればいいのかな。"
             }
-          ]
+          ],
+          "speaker": "taro",
+          "text": "$P,B,C,Q$ を通る円を描きたいけど、どの角を比べればいいのかな。"
         },
         {
-          "id": "geo-q16-reviewed-6",
-          "type": "heading",
-          "text": "同じ弧を見る"
-        },
-        {
-          "id": "geo-q16-reviewed-7",
-          "type": "paragraph",
+          "id": "gp22-r165",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "四角形 APDQ は円に内接する。弧 DQ を見込む角を比べよう。"
+              "text": "まず、2つの直角から別の円が見つかりそうだよ。"
             }
-          ]
+          ],
+          "speaker": "hanako",
+          "text": "まず、2つの直角から別の円が見つかりそうだよ。"
         },
         {
-          "id": "geo-q16-reviewed-8-block",
+          "id": "gp22-r166",
+          "type": "marker",
+          "kind": "proof",
+          "text": "① 2つの直角を探す"
+        },
+        {
           "type": "figure",
-          "figureId": "geo-q16-reviewed-8"
+          "id": "gp22-r167",
+          "figureId": "gp22-qperp"
         },
         {
-          "id": "geo-q16-reviewed-9",
+          "id": "gp22-r168",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "DP\\perp AB"
+            },
+            {
               "type": "text",
-              "text": "∠DPQ と同じ弧 DQ に対する、点 A の角は"
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "DQ\\perp AC"
+            },
+            {
+              "type": "text",
+              "text": " より、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r169",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APD="
             },
             {
               "type": "choice",
-              "itemId": "properties-q16-q16-2"
+              "itemId": "gp22-r169-b1"
             },
             {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q16-reviewed-10",
-          "type": "heading",
-          "text": "等しい角を引く"
-        },
-        {
-          "id": "geo-q16-reviewed-11",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "∠DPQ＝∠DAQ＝∠CAH。∠APQ＋∠DPQ＝90°であり、直角三角形 ACH では ∠ACH＋∠CAH＝90°である。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q16-reviewed-12",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "それぞれ90°から等しい角を引くと、∠APQ＝"
+              "type": "math",
+              "latex": ",\\quad\\angle AQD="
             },
             {
               "type": "choice",
-              "itemId": "properties-q16-q16-3"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "itemId": "gp22-r169-b2"
             }
           ]
         },
         {
-          "id": "geo-q16-reviewed-13",
-          "type": "heading",
-          "text": "もとの四角形に戻る"
+          "id": "gp22-r170",
+          "type": "marker",
+          "kind": "proof",
+          "text": "② 1つ目の円を描く"
         },
         {
-          "id": "geo-q16-reviewed-14",
+          "id": "gp22-r171",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "∠APQ＝∠ACH＝∠BCQ。∠APQ は四角形 PBCQ の頂点 P の外角、∠BCQ はそれに向かい合う C の内角だ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q16-reviewed-15",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "四角形 PBCQ が円に内接するといえるのは、"
+              "text": "2つの直角が見込む線分は "
             },
             {
               "type": "choice",
-              "itemId": "properties-q16-q16-4"
+              "itemId": "gp22-r171-b1"
             },
             {
               "type": "text",
-              "text": "からだ。"
+              "text": "。これを直径とする円の上に、"
+            },
+            {
+              "type": "math",
+              "latex": "P,Q"
+            },
+            {
+              "type": "text",
+              "text": " がある。"
             }
           ]
         },
         {
-          "id": "geo-q16-reviewed-16-block",
           "type": "figure",
-          "figureId": "geo-q16-reviewed-16"
+          "id": "gp22-r172",
+          "figureId": "gp22-qcircle"
         },
         {
-          "id": "geo-q16-reviewed-17",
+          "id": "gp22-r173",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "よって、四角形 PBCQ は円に内接する。したがって、4点 P、B、C、Q は同一円周上にある。"
+              "text": "よって4点 "
+            },
+            {
+              "type": "math",
+              "latex": "A,P,D,Q"
+            },
+            {
+              "type": "text",
+              "text": " は同一円周上にある。"
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "Q"
+            },
+            {
+              "type": "text",
+              "text": " を結ぼう。"
             }
           ]
+        },
+        {
+          "id": "gp22-r174",
+          "type": "marker",
+          "kind": "proof",
+          "text": "③ 同じ弧を見込む角を探す"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r175",
+          "figureId": "gp22-qarc"
+        },
+        {
+          "id": "gp22-r176",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle DPQ"
+            },
+            {
+              "type": "text",
+              "text": " が見込む弧の両端は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r176-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r177",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " から同じ弧を見込むと、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r178",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle DPQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r178-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r179",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "AH"
+            },
+            {
+              "type": "text",
+              "text": " 上、"
+            },
+            {
+              "type": "math",
+              "latex": "Q"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "AC"
+            },
+            {
+              "type": "text",
+              "text": " 上にあるので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r180",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle DAQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r180-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r181",
+          "type": "marker",
+          "kind": "proof",
+          "text": "④ 直角から等しい角を引く"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r182",
+          "figureId": "gp22-qdiff"
+        },
+        {
+          "id": "gp22-r183",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APD"
+            },
+            {
+              "type": "text",
+              "text": " は直角だから、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r184",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r184-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r185",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直角三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ACH"
+            },
+            {
+              "type": "text",
+              "text": " では、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r186",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ACH="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r186-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r187",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle DPQ=\\angle CAH"
+            },
+            {
+              "type": "text",
+              "text": " なので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r188",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r188-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r189",
+          "type": "marker",
+          "kind": "proof",
+          "text": "⑤ もとの四角形に戻る"
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r190",
+          "figureId": "gp22-qext"
+        },
+        {
+          "id": "gp22-r191",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " から見ると、"
+            },
+            {
+              "type": "math",
+              "latex": "H"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " と、"
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "Q"
+            },
+            {
+              "type": "text",
+              "text": " と同じ方向にある。したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r192",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APQ=\\angle ACH="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r192-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r193",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "A,P,B"
+            },
+            {
+              "type": "text",
+              "text": " は一直線上にあるから、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle APQ"
+            },
+            {
+              "type": "text",
+              "text": " は四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "PBCQ"
+            },
+            {
+              "type": "text",
+              "text": " の頂点 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r193-b1"
+            },
+            {
+              "type": "text",
+              "text": " の外角である。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r194",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この外角が向かい合う内角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BCQ"
+            },
+            {
+              "type": "text",
+              "text": " に等しい。よって "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-r194-b1"
+            },
+            {
+              "type": "text",
+              "text": " により、4点 "
+            },
+            {
+              "type": "math",
+              "latex": "P,B,C,Q"
+            },
+            {
+              "type": "text",
+              "text": " は同一円周上にある。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp22-r195",
+          "figureId": "gp22-qfinal"
         },
         {
           "id": "pg-tangent-topic",
@@ -24012,6 +26516,141 @@
             {
               "type": "text",
               "text": "したがって、α＝65° である。"
+            }
+          ]
+        },
+        {
+          "id": "geo-s2e01-1-topic",
+          "type": "topic",
+          "text": "2.27 第2節末問題1 (1) 接線と内接四角形",
+          "role": "application"
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-1-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円と直線が接している。図の角 α の大きさを求めよ。"
+            }
+          ]
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-2-block",
+          "type": "figure",
+          "figureId": "geo-s2e01-1-reviewed-2"
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-3",
+          "type": "heading",
+          "text": "接線と弦"
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-4",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接点 A から D までの弦 AD を見よう。接線と弦 AD のなす 70° に等しい円周角を探す。"
+            }
+          ]
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-5-block",
+          "type": "figure",
+          "figureId": "geo-s2e01-1-reviewed-5"
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-6",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "弦 AD に対する円周角で、70° に等しい角は"
+            },
+            {
+              "type": "choice",
+              "itemId": "properties-review-1a-review-1a-1"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-7-block",
+          "type": "figure",
+          "figureId": "geo-s2e01-1-reviewed-7"
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-8",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "△ABD で ∠ABD＝70°、∠ADB＝25° だから、∠BAD＝"
+            },
+            {
+              "type": "choice",
+              "itemId": "properties-review-1a-review-1a-2"
+            },
+            {
+              "type": "text",
+              "text": "°。"
+            }
+          ]
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-9",
+          "type": "heading",
+          "text": "内接四角形"
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-10",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "四角形 ABCD の向かい合う内角の和は 180° になる。"
+            }
+          ]
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-11-block",
+          "type": "figure",
+          "figureId": "geo-s2e01-1-reviewed-11"
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-12",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "α＝∠BCD は ∠BAD と向かい合う。α＝180°−85°＝"
+            },
+            {
+              "type": "choice",
+              "itemId": "properties-review-1a-review-1a-3"
+            },
+            {
+              "type": "text",
+              "text": "°。"
+            }
+          ]
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-13-block",
+          "type": "figure",
+          "figureId": "geo-s2e01-1-reviewed-13"
+        },
+        {
+          "id": "geo-s2e01-1-reviewed-14",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "答えは α＝95°。"
             }
           ]
         },
@@ -25416,141 +28055,6 @@
           ]
         },
         {
-          "id": "geo-s2e01-1-topic",
-          "type": "topic",
-          "text": "2.27 第2節末問題1 (1) 接線と内接四角形",
-          "role": "application"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "円と直線が接している。図の角 α の大きさを求めよ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-2-block",
-          "type": "figure",
-          "figureId": "geo-s2e01-1-reviewed-2"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-3",
-          "type": "heading",
-          "text": "接線と弦"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-4",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "接点 A から D までの弦 AD を見よう。接線と弦 AD のなす 70° に等しい円周角を探す。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-5-block",
-          "type": "figure",
-          "figureId": "geo-s2e01-1-reviewed-5"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-6",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "弦 AD に対する円周角で、70° に等しい角は"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-review-1a-review-1a-1"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-7-block",
-          "type": "figure",
-          "figureId": "geo-s2e01-1-reviewed-7"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-8",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "△ABD で ∠ABD＝70°、∠ADB＝25° だから、∠BAD＝"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-review-1a-review-1a-2"
-            },
-            {
-              "type": "text",
-              "text": "°。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-9",
-          "type": "heading",
-          "text": "内接四角形"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-10",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "四角形 ABCD の向かい合う内角の和は 180° になる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-11-block",
-          "type": "figure",
-          "figureId": "geo-s2e01-1-reviewed-11"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-12",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "α＝∠BCD は ∠BAD と向かい合う。α＝180°−85°＝"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-review-1a-review-1a-3"
-            },
-            {
-              "type": "text",
-              "text": "°。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-13-block",
-          "type": "figure",
-          "figureId": "geo-s2e01-1-reviewed-13"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-14",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "答えは α＝95°。"
-            }
-          ]
-        },
-        {
           "id": "geo-s2e03-topic",
           "type": "topic",
           "text": "2.30 第2節末問題3 円内の定点と積",
@@ -25961,161 +28465,6 @@
             "$R-r\\le d\\le R+r$",
             "$R-r<d<R+r$",
             "$0<d<R+r$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "math-geo-c09-r2-opposite",
-          "label": "2",
-          "prompt": "配置の条件を補角関係へ適用する",
-          "answerType": "text",
-          "choices": [
-            "$115^\\circ$",
-            "$65^\\circ$",
-            "$130^\\circ$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q14-q14-1",
-          "label": "1",
-          "prompt": "三角形の外角は、それに隣り合わない2つの内角の和に等しい。∠BAC＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠AEC−∠ACE",
-            "∠AEC＋∠ACE",
-            "∠BDC＋∠ACE",
-            "180°−∠AEC−∠ACE"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q14-q14-2",
-          "label": "2",
-          "prompt": "∠BAC＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠AEC",
-            "∠ACE",
-            "∠BDE",
-            "∠BDC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q14-q14-3",
-          "label": "3",
-          "prompt": "点 A と点 D は、直線 BC に関して空欄。",
-          "answerType": "text",
-          "choices": [
-            "反対側にある",
-            "ともに直線上にある",
-            "同じ側にある",
-            "どちらか一方が直線上にある"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q15-1-q15-1-1",
-          "label": "1",
-          "prompt": "α は頂点 D の外角 ∠ADE である。α と等しい四角形の内角は空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠ABC",
-            "∠BAC",
-            "∠ADC",
-            "∠BCA"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q15-1-q15-1-2",
-          "label": "2",
-          "prompt": "三角形 ABC の内角の和は 180° だから、∠ABC＝180°−(30°＋40°)＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "70",
-            "110",
-            "140",
-            "150"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q15-2-q15-2-1",
-          "label": "1",
-          "prompt": "∠DCE は四角形 ABCD の頂点 C の外角である。円に内接する四角形では、外角は向かい合う頂点の内角に等しい。∠DCE＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠ADC",
-            "∠CDE",
-            "∠BAD",
-            "∠BCD"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q15-2-q15-2-2",
-          "label": "2",
-          "prompt": "∠DCE＝80°、∠CDE＝65° である。三角形 DCE の内角の和より、α＝180°−(80°＋65°)＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "35",
-            "65",
-            "100",
-            "115"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q16-q16-1",
-          "label": "1",
-          "prompt": "四角形 APDQ が円に内接するといえるのは、空欄からだ。",
-          "answerType": "text",
-          "choices": [
-            "向かい合う内角 ∠APD と ∠AQD の和が180°",
-            "∠APD と ∠AQD は隣り合う",
-            "DP と DQ の長さが等しい",
-            "A、P、Q は一直線上にある"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q16-q16-2",
-          "label": "2",
-          "prompt": "∠DPQ と同じ弧 DQ に対する、点 A の角は空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠PAQ",
-            "∠PAD",
-            "∠DAQ",
-            "∠DQP"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q16-q16-3",
-          "label": "3",
-          "prompt": "それぞれ90°から等しい角を引くと、∠APQ＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠CAH",
-            "∠APD",
-            "∠PDQ",
-            "∠ACH"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q16-q16-4",
-          "label": "4",
-          "prompt": "四角形 PBCQ が円に内接するといえるのは、空欄からだ。",
-          "answerType": "text",
-          "choices": [
-            "P と C の内角が等しい",
-            "一つの外角と向かい合う内角が等しい",
-            "四つの内角の和が360°になる",
-            "隣り合う内角の和が180°"
           ],
           "retryOnWrong": true
         },
@@ -26779,30 +29128,6 @@
             "9",
             "√101",
             "3√11"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-cyclic-step-1",
-          "label": "1",
-          "prompt": "∠ABC と対角になるのは？",
-          "answerType": "text",
-          "choices": [
-            "∠ADC",
-            "∠BCD",
-            "∠DAB"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-cyclic-step-2",
-          "label": "2",
-          "prompt": "四点が同一円周上にあるとき、∠ADC は？",
-          "answerType": "text",
-          "choices": [
-            "112°",
-            "56°",
-            "68°"
           ],
           "retryOnWrong": true
         },
@@ -28146,6 +30471,1086 @@
             "両辺から D の角を引こう。"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r11-b1",
+          "label": "1",
+          "prompt": "図の円に内接している四角形を選ぼう。 □",
+          "choices": [
+            "右の図だけ",
+            "左の図だけ",
+            "両方の図"
+          ],
+          "answerType": "text",
+          "hints": [
+            "4つの頂点を順にたどって、どれも円周上にあるか確かめよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r15-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BAD$",
+            "$\\angle ADC$",
+            "$\\angle BCD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B の向かいの頂点を角の名前の中央に置こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r16-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BCD$",
+            "$\\angle ABC$",
+            "$\\angle ADC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A と対角線で結ばれる頂点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r20-b1",
+          "label": "1",
+          "prompt": "$\\angle ABC$ が見込むのは、$A$ から $C$ までの、頂点 $B$ を含まない弧である。途中の点も使って表すと、弧 □ になる。",
+          "choices": [
+            "$ABC$",
+            "$ADC$",
+            "$BAD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 B を通らない方の円周をたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r22-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{x}{2}$",
+            "$2x$",
+            "$x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ弧に対する円周角は中心角の半分になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r25-b1",
+          "label": "3",
+          "prompt": "$\\angle ADC$ が見込むのは弧 □ である。",
+          "choices": [
+            "$ADC$",
+            "$BCD$",
+            "$ABC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両端は A と C。今度は D を含まない方だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r28-b1",
+          "label": "4",
+          "prompt": "弧 $ABC$ に対する中心角の大きさは □ となる。",
+          "choices": [
+            "$360^\\circ-x$",
+            "$180^\\circ-x$",
+            "$360^\\circ+x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "1周の角度から、先に使った中心角を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r29-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$360^\\circ-\\frac{x}{2}$",
+            "$\\frac{360^\\circ-x}{2}$",
+            "$\\frac{x}{2}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "中心角全体を2で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r33-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{x+360^\\circ-x}{4}$",
+            "$\\frac{x+360^\\circ-x}{2}$",
+            "$\\frac{x+360^\\circ+x}{2}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母は変えず、分子の x と −x をまとめよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r33-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{360^\\circ}{2}$",
+            "$\\frac{360^\\circ}{4}$",
+            "$\\frac{180^\\circ}{2}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母は変えず、分子の x と −x をまとめよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r35-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$180^\\circ$",
+            "$360^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "360°を2で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r44-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$180^\\circ$",
+            "$360^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "隣り合う2つの角を合わせると一直線になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r46-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BAD$",
+            "$\\angle ABC$",
+            "$\\angle BCD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "D の対角を選び、向かい合う角の和を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r46-b2",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$360^\\circ$",
+            "$180^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "D の対角を選び、向かい合う角の和を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r48-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ABC$",
+            "$\\angle ADC$",
+            "$\\angle BAD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ大きさの角から同じ角を引くと、残りも等しくなる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r54-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BAD$",
+            "$\\angle BCD$",
+            "$\\angle ADC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "外角の頂点は B。その向かいはどこかな。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r57-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ADC$",
+            "$\\angle ABC$",
+            "$\\angle BCD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "延ばした辺の向きより、外角の頂点に注目しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r62-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ$",
+            "$360^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの円周角が見込む弧を合わせると円一周になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r63-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-112^\\circ$",
+            "$360^\\circ-112^\\circ$",
+            "$180^\\circ+112^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から112°を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r63-b2",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$78^\\circ$",
+            "$68^\\circ$",
+            "$248^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から112°を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r69-b1",
+          "label": "1",
+          "prompt": "向かい合う内角は □ である。",
+          "choices": [
+            "$\\angle ABC$",
+            "$\\angle ADC$",
+            "$\\angle BAD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C と対角線で結ばれる頂点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r70-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-108^\\circ$",
+            "$180^\\circ-75^\\circ$",
+            "$360^\\circ-75^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "対角の和から A の角を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r70-b2",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$105^\\circ$",
+            "$115^\\circ$",
+            "$72^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "対角の和から A の角を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r72-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-108^\\circ$",
+            "$180^\\circ-75^\\circ$",
+            "$108^\\circ-75^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "D の対角は B の角だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r72-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$72^\\circ$",
+            "$82^\\circ$",
+            "$105^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "D の対角は B の角だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r75-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-105^\\circ$",
+            "$180^\\circ-72^\\circ$",
+            "$108^\\circ-72^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "（2）で求めた内角を180°から引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r75-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$75^\\circ$",
+            "$36^\\circ$",
+            "$108^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "（2）で求めた内角を180°から引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r77-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BAD$",
+            "$\\angle BCD$",
+            "$\\angle ABC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "図で外角の頂点の向かいを見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r86-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-\\angle ABC$",
+            "$180^\\circ-\\angle BAC$",
+            "$360^\\circ-\\angle ABC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "R と B が向かい合う頂点だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r88-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ABC$",
+            "$\\angle ARC$",
+            "$\\angle ACR$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ180°から同じ角を引いた結果を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r92-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle RAD$",
+            "$\\angle ARD$",
+            "$\\angle RCD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形 ARD で R に隣り合わない内角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r93-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle CRD$",
+            "$\\angle RAD$",
+            "$\\angle RCD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形 CRD で C の角を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r95-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$<$",
+            "$=$",
+            "$>$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A と C の角を加えた分だけ大きくなる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r98-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$>$",
+            "$=$",
+            "$<$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "今度は D で外角をつくる。M に近い方の角が大きい。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r99-b1",
+          "label": "7",
+          "prompt": "どちらも角が等しいことに反する。したがって $D$ は □ と一致する。",
+          "choices": [
+            "$M$",
+            "$B$",
+            "$R$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半直線上で円の内側にも外側にもない点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r104-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$360^\\circ$",
+            "$180^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "内角と隣の外角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r106-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ABC$",
+            "$\\angle BCD$",
+            "$\\angle BAD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "仮定から、外角と同じ大きさの内角を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r116-b1",
+          "label": "1",
+          "prompt": "$\\angle BAC=\\angle BDC$ で、$A,D$ は直線 $BC$ の同じ側にある。使えるのは □ である。",
+          "choices": [
+            "三角形の外角の性質",
+            "円周角の定理の逆",
+            "三平方の定理"
+          ],
+          "answerType": "text",
+          "hints": [
+            "等しい2つの角は、どちらも線分 BC を見込んでいる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r120-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$170^\\circ$",
+            "$180^\\circ$",
+            "$190^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "一の位を足して10を繰り上げよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r121-b1",
+          "label": "3",
+          "prompt": "ここで使えるのは □ である。",
+          "choices": [
+            "平行線の同位角",
+            "対角の和による判定",
+            "二等辺三角形の性質"
+          ],
+          "answerType": "text",
+          "hints": [
+            "角の頂点は向かい合っている。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r124-b1",
+          "label": "4",
+          "prompt": "印のついた角は等しい。使えるのは □ である。",
+          "choices": [
+            "外角と対角による判定",
+            "対辺の長さの比較",
+            "三平方の定理"
+          ],
+          "answerType": "text",
+          "hints": [
+            "一方の角は辺を延ばしてできた角だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r127-b1",
+          "label": "5",
+          "prompt": "$\\angle APB=\\angle AQB=90^\\circ$ である。$P,Q$ はともに線分 □ を直径とする円の上にある。",
+          "choices": [
+            "$PQ$",
+            "$AP$",
+            "$AB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの直角が共通に見込む線分を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r134-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle AEC-\\angle ACE$",
+            "$\\angle AEC+\\angle ACE$",
+            "$\\angle EAC+\\angle ACE$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "EA を A の先へ延ばしたときの外角に注目しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r135-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$45^\\circ-25^\\circ$",
+            "$180^\\circ-45^\\circ$",
+            "$45^\\circ+25^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "E と C の角を代入しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r135-b2",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$60^\\circ$",
+            "$20^\\circ$",
+            "$70^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "E と C の角を代入しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r136-b1",
+          "label": "4",
+          "prompt": "図の中で $\\angle BAC$ と等しい角は □ である。",
+          "choices": [
+            "$\\angle ACE$",
+            "$\\angle AEC$",
+            "$\\angle BDC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "70°の印がある頂点を見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r138-b1",
+          "label": "5",
+          "prompt": "2つの角が見込む線分は □ である。",
+          "choices": [
+            "$AD$",
+            "$AC$",
+            "$BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "角の名前の両端を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r140-b1",
+          "label": "6",
+          "prompt": "$A$ は線分 $EB$ 上、$D$ は線分 $EC$ 上にある。$A,D$ は直線 $BC$ の □ にある。",
+          "choices": [
+            "反対側",
+            "同じ側",
+            "上"
+          ],
+          "answerType": "text",
+          "hints": [
+            "点 E がある側を確かめよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r141-b1",
+          "label": "7",
+          "prompt": "よって □ より、4点 $A,B,C,D$ は同一円周上にある。",
+          "choices": [
+            "円周角の定理の逆",
+            "三角形の外角の性質",
+            "円周角の定理"
+          ],
+          "answerType": "text",
+          "hints": [
+            "等しい角から円が描けることを示す向きの定理を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r149-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ABC$",
+            "$\\angle BAD$",
+            "$\\angle ADC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "D の向かいの頂点でできる内角を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r151-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$40^\\circ-30^\\circ$",
+            "$90^\\circ+30^\\circ$",
+            "$30^\\circ+40^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の A と C の角を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r151-b2",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$80^\\circ$",
+            "$70^\\circ$",
+            "$10^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の A と C の角を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r152-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-70^\\circ$",
+            "$180^\\circ-40^\\circ$",
+            "$90^\\circ-70^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "内角の和から今求めた和を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r152-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$120^\\circ$",
+            "$20^\\circ$",
+            "$110^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "内角の和から今求めた和を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r158-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ABC$",
+            "$\\angle BCD$",
+            "$\\angle BAD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "外角の頂点 C と向かい合う内角を図から読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r158-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$65^\\circ$",
+            "$100^\\circ$",
+            "$80^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "外角の頂点 C と向かい合う内角を図から読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r159-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$80^\\circ-65^\\circ$",
+            "$100^\\circ+65^\\circ$",
+            "$80^\\circ+65^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形 DCE の C と D の内角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r159-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$155^\\circ$",
+            "$15^\\circ$",
+            "$145^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形 DCE の C と D の内角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r160-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-145^\\circ$",
+            "$180^\\circ-155^\\circ$",
+            "$180^\\circ-80^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の内角の和から2つの角の和を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r160-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$45^\\circ$",
+            "$25^\\circ$",
+            "$35^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の内角の和から2つの角の和を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r169-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$45^\\circ$",
+            "$180^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "垂線の足 P と Q でできる角を見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r169-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$45^\\circ$",
+            "$180^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "垂線の足 P と Q でできる角を見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r171-b1",
+          "label": "3",
+          "prompt": "2つの直角が見込む線分は □。これを直径とする円の上に、$P,Q$ がある。",
+          "choices": [
+            "$PQ$",
+            "$AD$",
+            "$AH$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの角の名前の両端を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r176-b1",
+          "label": "4",
+          "prompt": "$\\angle DPQ$ が見込む弧の両端は □ である。",
+          "choices": [
+            "$D,Q$",
+            "$P,Q$",
+            "$A,D$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 P から2辺をたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r178-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle DAP$",
+            "$\\angle ADQ$",
+            "$\\angle DAQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "角の名前の中央に A を置こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r180-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle CAH$",
+            "$\\angle ACH$",
+            "$\\angle BAH$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A から D と H は同じ向き、Q と C も同じ向きにある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r184-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ-\\angle DPQ$",
+            "$90^\\circ+\\angle DPQ$",
+            "$180^\\circ-\\angle DPQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P の直角を PQ が2つに分けている。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r186-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ+\\angle CAH$",
+            "$90^\\circ-\\angle CAH$",
+            "$180^\\circ-\\angle CAH$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角以外の2つの内角の和は90°になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r188-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ACH$",
+            "$\\angle CAH$",
+            "$\\angle AHC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ90°から等しい角を引いた結果を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r192-b1",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle CBP$",
+            "$\\angle BQC$",
+            "$\\angle BCQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 C を変えずに、2辺の上の点を読み替えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r193-b1",
+          "label": "11",
+          "prompt": "$A,P,B$ は一直線上にあるから、$\\angle APQ$ は四角形 $PBCQ$ の頂点 □ の外角である。",
+          "choices": [
+            "$B$",
+            "$P$",
+            "$Q$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 BP を P の先まで延ばすと A がある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-r194-b1",
+          "label": "12",
+          "prompt": "この外角が向かい合う内角 $\\angle BCQ$ に等しい。よって □ により、4点 $P,B,C,Q$ は同一円周上にある。",
+          "choices": [
+            "外角と対角による判定",
+            "対辺の長さの比較",
+            "三角形の合同条件"
+          ],
+          "answerType": "text",
+          "hints": [
+            "外角と向かいの内角が等しいことから円を描けるか考えよう。"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -28199,11 +31604,16 @@
           "topicIds": [
             "pg-cyclic-topic",
             "geo-c09-topic",
+            "gp22-sum-topic",
+            "gp22-ext-topic",
+            "gp22-return-topic",
+            "gp22-example-topic",
+            "gp22-reverse-topic",
+            "gp22-method-topic",
             "geo-q14-topic",
             "geo-q15-1-topic",
             "geo-q15-2-topic",
-            "geo-q16-topic",
-            "geo-s2e01-1-topic"
+            "geo-q16-topic"
           ],
           "practiceQuestionIds": [
             "math-geo-practice-practice-185-1",
@@ -28217,7 +31627,6 @@
             "math-geo-practice-practice-187-main",
             "math-geo-practice-practice-192-main",
             "math-geo-practice-practice-193-main",
-            "math-geo-practice-circle-review-1a",
             "math-plane-proto-exit-marker",
             "math-plane-proto-crossing-bearings",
             "math-plane-proto-compass-traces",
@@ -28269,6 +31678,7 @@
             "geo-q20-1-topic",
             "geo-q20-2-topic",
             "geo-q20-3-topic",
+            "geo-s2e01-1-topic",
             "geo-s2e01-2-topic"
           ],
           "practiceQuestionIds": [
@@ -28286,6 +31696,7 @@
             "math-plane-proto-circle-angle-197-2",
             "math-plane-proto-circle-angle-197-3",
             "math-plane-proto-tangent-proof-199",
+            "math-geo-practice-circle-review-1a",
             "math-geo-practice-circle-review-1b"
           ]
         },

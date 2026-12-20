@@ -369,113 +369,6 @@
         "$1/6=(1/3)(\\sqrt3/2)AG$": "高さは底面までのAPであり、立方体の対角線AG全体ではない。"
       }
     },
-    "math-geo-c09-r2-opposite": {
-      "validator": "exact",
-      "answer": "$115^\\circ$",
-      "wrongReasons": {
-        "$65^\\circ$": "反対側の二つの円周角は一般に等しくなく、和が180度になる。",
-        "$130^\\circ$": "中心角への倍化ではなく、向かい合う円周角の和を使う。"
-      }
-    },
-    "properties-q14-q14-1": {
-      "validator": "exact",
-      "answer": "∠AEC＋∠ACE",
-      "wrongReasons": {
-        "∠AEC−∠ACE": "外角は、離れた2つの内角の和だ。",
-        "∠BDC＋∠ACE": "三角形 ACE の内角を使おう。",
-        "180°−∠AEC−∠ACE": "その式は頂点 A の内角を求める式だ。"
-      }
-    },
-    "properties-q14-q14-2": {
-      "validator": "exact",
-      "answer": "∠BDC",
-      "wrongReasons": {
-        "∠AEC": "頂点 E の角は 45° だ。70° の角を見よう。",
-        "∠ACE": "頂点 C の角は 25° だ。70° の角を見よう。",
-        "∠BDE": "70° の角をつくる辺が、点 E と点 C のどちらに向かうか見よう。"
-      }
-    },
-    "properties-q14-q14-3": {
-      "validator": "exact",
-      "answer": "同じ側にある",
-      "wrongReasons": {
-        "反対側にある": "直線 BC で区切り、A と D がどちらにあるか見よう。",
-        "ともに直線上にある": "直線 BC をたどり、A と D がその線に重なるか見よう。",
-        "どちらか一方が直線上にある": "A と D を1点ずつ確認しよう。"
-      }
-    },
-    "properties-q15-1-q15-1-1": {
-      "validator": "exact",
-      "answer": "∠ABC",
-      "wrongReasons": {
-        "∠BAC": "この角の頂点は A です。D と向かい合う頂点を探しましょう。",
-        "∠ADC": "この角は頂点 D の内角です。D と向かい合う頂点を見ましょう。",
-        "∠BCA": "この角の頂点は C です。D と向かい合う頂点を探しましょう。"
-      }
-    },
-    "properties-q15-1-q15-1-2": {
-      "validator": "exact",
-      "answer": "110",
-      "wrongReasons": {
-        "70": "70° は 30° と 40° の和です。これを 180° から引きましょう。",
-        "140": "40° を引いたあと、30° も引きましょう。",
-        "150": "30° を引いたあと、40° も引きましょう。"
-      }
-    },
-    "properties-q15-2-q15-2-1": {
-      "validator": "exact",
-      "answer": "∠BAD",
-      "wrongReasons": {
-        "∠ADC": "この角の頂点は D です。C と向かい合う頂点を確かめましょう。",
-        "∠CDE": "この角の頂点は D です。C の外角と等しい内角を探しましょう。",
-        "∠BCD": "これは頂点 C の内角です。C と向かい合う頂点を見ましょう。"
-      }
-    },
-    "properties-q15-2-q15-2-2": {
-      "validator": "exact",
-      "answer": "35",
-      "wrongReasons": {
-        "65": "65° は頂点 D の角です。求めるのは頂点 E の角です。",
-        "100": "180° から 80° と 65° の両方を引きましょう。",
-        "115": "65° を引いたあと、80° も引きましょう。"
-      }
-    },
-    "properties-q16-q16-1": {
-      "validator": "exact",
-      "answer": "向かい合う内角 ∠APD と ∠AQD の和が180°",
-      "wrongReasons": {
-        "∠APD と ∠AQD は隣り合う": "P と Q は向かい合う頂点だ。",
-        "DP と DQ の長さが等しい": "垂直から分かるのは角の大きさだ。",
-        "A、P、Q は一直線上にある": "P と Q は A の異なる辺上にある。"
-      }
-    },
-    "properties-q16-q16-2": {
-      "validator": "exact",
-      "answer": "∠DAQ",
-      "wrongReasons": {
-        "∠PAQ": "∠PAQ の2辺は P と Q に向かう。",
-        "∠PAD": "∠PAD の2辺は P と D に向かう。",
-        "∠DQP": "∠DQP の頂点は Q だ。"
-      }
-    },
-    "properties-q16-q16-3": {
-      "validator": "exact",
-      "answer": "∠ACH",
-      "wrongReasons": {
-        "∠CAH": "∠CAH は90°から引く角だ。",
-        "∠APD": "∠APD は直角全体だ。",
-        "∠PDQ": "頂点 D の角ではなく、直角三角形 ACH の残りの鋭角を考えよう。"
-      }
-    },
-    "properties-q16-q16-4": {
-      "validator": "exact",
-      "answer": "一つの外角と向かい合う内角が等しい",
-      "wrongReasons": {
-        "P と C の内角が等しい": "∠APQ は P の外角だ。",
-        "四つの内角の和が360°になる": "これは四角形なら成り立つ。ここでは向かい合う角に関する条件を使う。",
-        "隣り合う内角の和が180°": "P と C は向かい合う頂点だ。"
-      }
-    },
     "properties-q17-q17-1": {
       "validator": "exact",
       "answer": "AP",
@@ -1113,22 +1006,6 @@
         "3√5/4": "3t は PD の長さ。PE＝5t を使おう。",
         "√5/4": "√5/4 は t の値だ。EP はその 5 倍。",
         "5/4": "5/4 は PB。今は PE＝5t を使う。"
-      }
-    },
-    "pg-cyclic-step-1": {
-      "validator": "exact",
-      "answer": "∠ADC",
-      "wrongReasons": {
-        "∠BCD": "C は B の隣の頂点。四角形を順にたどろう。",
-        "∠DAB": "A は B の隣。向かいの頂点は D。"
-      }
-    },
-    "pg-cyclic-step-2": {
-      "validator": "exact",
-      "answer": "68°",
-      "wrongReasons": {
-        "112°": "同じ弧を見込む円周角ではない。凸四角形の対角の和を使う。",
-        "56°": "中心角と円周角の組ではない。"
       }
     },
     "pg-tangent-step-1": {
@@ -4710,6 +4587,582 @@
       "wrongReasons": {
         "$94^\\circ$": "両辺から D の角を引こう。",
         "$4^\\circ$": "両辺から D の角を引こう。"
+      }
+    },
+    "gp22-r11-b1": {
+      "validator": "exact",
+      "answer": "左の図だけ",
+      "wrongReasons": {
+        "右の図だけ": "4つの頂点を順にたどって、どれも円周上にあるか確かめよう。",
+        "両方の図": "4つの頂点を順にたどって、どれも円周上にあるか確かめよう。"
+      }
+    },
+    "gp22-r15-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ADC$",
+      "wrongReasons": {
+        "$\\angle BAD$": "B の向かいの頂点を角の名前の中央に置こう。",
+        "$\\angle BCD$": "B の向かいの頂点を角の名前の中央に置こう。"
+      }
+    },
+    "gp22-r16-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BCD$",
+      "wrongReasons": {
+        "$\\angle ABC$": "A と対角線で結ばれる頂点を探そう。",
+        "$\\angle ADC$": "A と対角線で結ばれる頂点を探そう。"
+      }
+    },
+    "gp22-r20-b1": {
+      "validator": "exact",
+      "answer": "$ADC$",
+      "wrongReasons": {
+        "$ABC$": "頂点 B を通らない方の円周をたどろう。",
+        "$BAD$": "頂点 B を通らない方の円周をたどろう。"
+      }
+    },
+    "gp22-r22-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{x}{2}$",
+      "wrongReasons": {
+        "$2x$": "同じ弧に対する円周角は中心角の半分になる。",
+        "$x$": "同じ弧に対する円周角は中心角の半分になる。"
+      }
+    },
+    "gp22-r25-b1": {
+      "validator": "exact",
+      "answer": "$ABC$",
+      "wrongReasons": {
+        "$ADC$": "両端は A と C。今度は D を含まない方だよ。",
+        "$BCD$": "両端は A と C。今度は D を含まない方だよ。"
+      }
+    },
+    "gp22-r28-b1": {
+      "validator": "exact",
+      "answer": "$360^\\circ-x$",
+      "wrongReasons": {
+        "$180^\\circ-x$": "1周の角度から、先に使った中心角を引こう。",
+        "$360^\\circ+x$": "1周の角度から、先に使った中心角を引こう。"
+      }
+    },
+    "gp22-r29-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{360^\\circ-x}{2}$",
+      "wrongReasons": {
+        "$360^\\circ-\\frac{x}{2}$": "中心角全体を2で割ろう。",
+        "$\\frac{x}{2}$": "中心角全体を2で割ろう。"
+      }
+    },
+    "gp22-r33-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{x+360^\\circ-x}{2}$",
+      "wrongReasons": {
+        "$\\frac{x+360^\\circ-x}{4}$": "分母は変えず、分子の x と −x をまとめよう。",
+        "$\\frac{x+360^\\circ+x}{2}$": "分母は変えず、分子の x と −x をまとめよう。"
+      }
+    },
+    "gp22-r33-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{360^\\circ}{2}$",
+      "wrongReasons": {
+        "$\\frac{360^\\circ}{4}$": "分母は変えず、分子の x と −x をまとめよう。",
+        "$\\frac{180^\\circ}{2}$": "分母は変えず、分子の x と −x をまとめよう。"
+      }
+    },
+    "gp22-r35-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ$": "360°を2で割ろう。",
+        "$360^\\circ$": "360°を2で割ろう。"
+      }
+    },
+    "gp22-r44-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ$": "隣り合う2つの角を合わせると一直線になる。",
+        "$360^\\circ$": "隣り合う2つの角を合わせると一直線になる。"
+      }
+    },
+    "gp22-r46-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ABC$",
+      "wrongReasons": {
+        "$\\angle BAD$": "D の対角を選び、向かい合う角の和を使おう。",
+        "$\\angle BCD$": "D の対角を選び、向かい合う角の和を使おう。"
+      }
+    },
+    "gp22-r46-b2": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ$": "D の対角を選び、向かい合う角の和を使おう。",
+        "$360^\\circ$": "D の対角を選び、向かい合う角の和を使おう。"
+      }
+    },
+    "gp22-r48-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ABC$",
+      "wrongReasons": {
+        "$\\angle ADC$": "同じ大きさの角から同じ角を引くと、残りも等しくなる。",
+        "$\\angle BAD$": "同じ大きさの角から同じ角を引くと、残りも等しくなる。"
+      }
+    },
+    "gp22-r54-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ADC$",
+      "wrongReasons": {
+        "$\\angle BAD$": "外角の頂点は B。その向かいはどこかな。",
+        "$\\angle BCD$": "外角の頂点は B。その向かいはどこかな。"
+      }
+    },
+    "gp22-r57-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BCD$",
+      "wrongReasons": {
+        "$\\angle ADC$": "延ばした辺の向きより、外角の頂点に注目しよう。",
+        "$\\angle ABC$": "延ばした辺の向きより、外角の頂点に注目しよう。"
+      }
+    },
+    "gp22-r62-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$360^\\circ$": "2つの円周角が見込む弧を合わせると円一周になる。",
+        "$90^\\circ$": "2つの円周角が見込む弧を合わせると円一周になる。"
+      }
+    },
+    "gp22-r63-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-112^\\circ$",
+      "wrongReasons": {
+        "$360^\\circ-112^\\circ$": "両辺から112°を引こう。",
+        "$180^\\circ+112^\\circ$": "両辺から112°を引こう。"
+      }
+    },
+    "gp22-r63-b2": {
+      "validator": "exact",
+      "answer": "$68^\\circ$",
+      "wrongReasons": {
+        "$78^\\circ$": "両辺から112°を引こう。",
+        "$248^\\circ$": "両辺から112°を引こう。"
+      }
+    },
+    "gp22-r69-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAD$",
+      "wrongReasons": {
+        "$\\angle ABC$": "C と対角線で結ばれる頂点を探そう。",
+        "$\\angle ADC$": "C と対角線で結ばれる頂点を探そう。"
+      }
+    },
+    "gp22-r70-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-75^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-108^\\circ$": "対角の和から A の角を引こう。",
+        "$360^\\circ-75^\\circ$": "対角の和から A の角を引こう。"
+      }
+    },
+    "gp22-r70-b2": {
+      "validator": "exact",
+      "answer": "$105^\\circ$",
+      "wrongReasons": {
+        "$115^\\circ$": "対角の和から A の角を引こう。",
+        "$72^\\circ$": "対角の和から A の角を引こう。"
+      }
+    },
+    "gp22-r72-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-108^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-75^\\circ$": "D の対角は B の角だよ。",
+        "$108^\\circ-75^\\circ$": "D の対角は B の角だよ。"
+      }
+    },
+    "gp22-r72-b2": {
+      "validator": "exact",
+      "answer": "$72^\\circ$",
+      "wrongReasons": {
+        "$82^\\circ$": "D の対角は B の角だよ。",
+        "$105^\\circ$": "D の対角は B の角だよ。"
+      }
+    },
+    "gp22-r75-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-72^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-105^\\circ$": "（2）で求めた内角を180°から引こう。",
+        "$108^\\circ-72^\\circ$": "（2）で求めた内角を180°から引こう。"
+      }
+    },
+    "gp22-r75-b2": {
+      "validator": "exact",
+      "answer": "$108^\\circ$",
+      "wrongReasons": {
+        "$75^\\circ$": "（2）で求めた内角を180°から引こう。",
+        "$36^\\circ$": "（2）で求めた内角を180°から引こう。"
+      }
+    },
+    "gp22-r77-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ABC$",
+      "wrongReasons": {
+        "$\\angle BAD$": "図で外角の頂点の向かいを見よう。",
+        "$\\angle BCD$": "図で外角の頂点の向かいを見よう。"
+      }
+    },
+    "gp22-r86-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-\\angle ABC$",
+      "wrongReasons": {
+        "$180^\\circ-\\angle BAC$": "R と B が向かい合う頂点だよ。",
+        "$360^\\circ-\\angle ABC$": "R と B が向かい合う頂点だよ。"
+      }
+    },
+    "gp22-r88-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ARC$",
+      "wrongReasons": {
+        "$\\angle ABC$": "同じ180°から同じ角を引いた結果を比べよう。",
+        "$\\angle ACR$": "同じ180°から同じ角を引いた結果を比べよう。"
+      }
+    },
+    "gp22-r92-b1": {
+      "validator": "exact",
+      "answer": "$\\angle RAD$",
+      "wrongReasons": {
+        "$\\angle ARD$": "三角形 ARD で R に隣り合わない内角を足そう。",
+        "$\\angle RCD$": "三角形 ARD で R に隣り合わない内角を足そう。"
+      }
+    },
+    "gp22-r93-b1": {
+      "validator": "exact",
+      "answer": "$\\angle RCD$",
+      "wrongReasons": {
+        "$\\angle CRD$": "三角形 CRD で C の角を探そう。",
+        "$\\angle RAD$": "三角形 CRD で C の角を探そう。"
+      }
+    },
+    "gp22-r95-b1": {
+      "validator": "exact",
+      "answer": "$>$",
+      "wrongReasons": {
+        "$<$": "A と C の角を加えた分だけ大きくなる。",
+        "$=$": "A と C の角を加えた分だけ大きくなる。"
+      }
+    },
+    "gp22-r98-b1": {
+      "validator": "exact",
+      "answer": "$<$",
+      "wrongReasons": {
+        "$>$": "今度は D で外角をつくる。M に近い方の角が大きい。",
+        "$=$": "今度は D で外角をつくる。M に近い方の角が大きい。"
+      }
+    },
+    "gp22-r99-b1": {
+      "validator": "exact",
+      "answer": "$R$",
+      "wrongReasons": {
+        "$M$": "半直線上で円の内側にも外側にもない点を探そう。",
+        "$B$": "半直線上で円の内側にも外側にもない点を探そう。"
+      }
+    },
+    "gp22-r104-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$360^\\circ$": "内角と隣の外角を足そう。",
+        "$90^\\circ$": "内角と隣の外角を足そう。"
+      }
+    },
+    "gp22-r106-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ABC$",
+      "wrongReasons": {
+        "$\\angle BCD$": "仮定から、外角と同じ大きさの内角を探そう。",
+        "$\\angle BAD$": "仮定から、外角と同じ大きさの内角を探そう。"
+      }
+    },
+    "gp22-r116-b1": {
+      "validator": "exact",
+      "answer": "円周角の定理の逆",
+      "wrongReasons": {
+        "三角形の外角の性質": "等しい2つの角は、どちらも線分 BC を見込んでいる。",
+        "三平方の定理": "等しい2つの角は、どちらも線分 BC を見込んでいる。"
+      }
+    },
+    "gp22-r120-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$170^\\circ$": "一の位を足して10を繰り上げよう。",
+        "$190^\\circ$": "一の位を足して10を繰り上げよう。"
+      }
+    },
+    "gp22-r121-b1": {
+      "validator": "exact",
+      "answer": "対角の和による判定",
+      "wrongReasons": {
+        "平行線の同位角": "角の頂点は向かい合っている。",
+        "二等辺三角形の性質": "角の頂点は向かい合っている。"
+      }
+    },
+    "gp22-r124-b1": {
+      "validator": "exact",
+      "answer": "外角と対角による判定",
+      "wrongReasons": {
+        "対辺の長さの比較": "一方の角は辺を延ばしてできた角だよ。",
+        "三平方の定理": "一方の角は辺を延ばしてできた角だよ。"
+      }
+    },
+    "gp22-r127-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$PQ$": "2つの直角が共通に見込む線分を探そう。",
+        "$AP$": "2つの直角が共通に見込む線分を探そう。"
+      }
+    },
+    "gp22-r134-b1": {
+      "validator": "exact",
+      "answer": "$\\angle AEC+\\angle ACE$",
+      "wrongReasons": {
+        "$\\angle AEC-\\angle ACE$": "EA を A の先へ延ばしたときの外角に注目しよう。",
+        "$\\angle EAC+\\angle ACE$": "EA を A の先へ延ばしたときの外角に注目しよう。"
+      }
+    },
+    "gp22-r135-b1": {
+      "validator": "exact",
+      "answer": "$45^\\circ+25^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ-25^\\circ$": "E と C の角を代入しよう。",
+        "$180^\\circ-45^\\circ$": "E と C の角を代入しよう。"
+      }
+    },
+    "gp22-r135-b2": {
+      "validator": "exact",
+      "answer": "$70^\\circ$",
+      "wrongReasons": {
+        "$60^\\circ$": "E と C の角を代入しよう。",
+        "$20^\\circ$": "E と C の角を代入しよう。"
+      }
+    },
+    "gp22-r136-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BDC$",
+      "wrongReasons": {
+        "$\\angle ACE$": "70°の印がある頂点を見よう。",
+        "$\\angle AEC$": "70°の印がある頂点を見よう。"
+      }
+    },
+    "gp22-r138-b1": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$AD$": "角の名前の両端を読もう。",
+        "$AC$": "角の名前の両端を読もう。"
+      }
+    },
+    "gp22-r140-b1": {
+      "validator": "exact",
+      "answer": "同じ側",
+      "wrongReasons": {
+        "反対側": "点 E がある側を確かめよう。",
+        "上": "点 E がある側を確かめよう。"
+      }
+    },
+    "gp22-r141-b1": {
+      "validator": "exact",
+      "answer": "円周角の定理の逆",
+      "wrongReasons": {
+        "三角形の外角の性質": "等しい角から円が描けることを示す向きの定理を使おう。",
+        "円周角の定理": "等しい角から円が描けることを示す向きの定理を使おう。"
+      }
+    },
+    "gp22-r149-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ABC$",
+      "wrongReasons": {
+        "$\\angle BAD$": "D の向かいの頂点でできる内角を選ぼう。",
+        "$\\angle ADC$": "D の向かいの頂点でできる内角を選ぼう。"
+      }
+    },
+    "gp22-r151-b1": {
+      "validator": "exact",
+      "answer": "$30^\\circ+40^\\circ$",
+      "wrongReasons": {
+        "$40^\\circ-30^\\circ$": "三角形の A と C の角を読もう。",
+        "$90^\\circ+30^\\circ$": "三角形の A と C の角を読もう。"
+      }
+    },
+    "gp22-r151-b2": {
+      "validator": "exact",
+      "answer": "$70^\\circ$",
+      "wrongReasons": {
+        "$80^\\circ$": "三角形の A と C の角を読もう。",
+        "$10^\\circ$": "三角形の A と C の角を読もう。"
+      }
+    },
+    "gp22-r152-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-70^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-40^\\circ$": "内角の和から今求めた和を引こう。",
+        "$90^\\circ-70^\\circ$": "内角の和から今求めた和を引こう。"
+      }
+    },
+    "gp22-r152-b2": {
+      "validator": "exact",
+      "answer": "$110^\\circ$",
+      "wrongReasons": {
+        "$120^\\circ$": "内角の和から今求めた和を引こう。",
+        "$20^\\circ$": "内角の和から今求めた和を引こう。"
+      }
+    },
+    "gp22-r158-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAD$",
+      "wrongReasons": {
+        "$\\angle ABC$": "外角の頂点 C と向かい合う内角を図から読もう。",
+        "$\\angle BCD$": "外角の頂点 C と向かい合う内角を図から読もう。"
+      }
+    },
+    "gp22-r158-b2": {
+      "validator": "exact",
+      "answer": "$80^\\circ$",
+      "wrongReasons": {
+        "$65^\\circ$": "外角の頂点 C と向かい合う内角を図から読もう。",
+        "$100^\\circ$": "外角の頂点 C と向かい合う内角を図から読もう。"
+      }
+    },
+    "gp22-r159-b1": {
+      "validator": "exact",
+      "answer": "$80^\\circ+65^\\circ$",
+      "wrongReasons": {
+        "$80^\\circ-65^\\circ$": "三角形 DCE の C と D の内角を足そう。",
+        "$100^\\circ+65^\\circ$": "三角形 DCE の C と D の内角を足そう。"
+      }
+    },
+    "gp22-r159-b2": {
+      "validator": "exact",
+      "answer": "$145^\\circ$",
+      "wrongReasons": {
+        "$155^\\circ$": "三角形 DCE の C と D の内角を足そう。",
+        "$15^\\circ$": "三角形 DCE の C と D の内角を足そう。"
+      }
+    },
+    "gp22-r160-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-145^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-155^\\circ$": "三角形の内角の和から2つの角の和を引こう。",
+        "$180^\\circ-80^\\circ$": "三角形の内角の和から2つの角の和を引こう。"
+      }
+    },
+    "gp22-r160-b2": {
+      "validator": "exact",
+      "answer": "$35^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "三角形の内角の和から2つの角の和を引こう。",
+        "$25^\\circ$": "三角形の内角の和から2つの角の和を引こう。"
+      }
+    },
+    "gp22-r169-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "垂線の足 P と Q でできる角を見よう。",
+        "$180^\\circ$": "垂線の足 P と Q でできる角を見よう。"
+      }
+    },
+    "gp22-r169-b2": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "垂線の足 P と Q でできる角を見よう。",
+        "$180^\\circ$": "垂線の足 P と Q でできる角を見よう。"
+      }
+    },
+    "gp22-r171-b1": {
+      "validator": "exact",
+      "answer": "$AD$",
+      "wrongReasons": {
+        "$PQ$": "2つの角の名前の両端を比べよう。",
+        "$AH$": "2つの角の名前の両端を比べよう。"
+      }
+    },
+    "gp22-r176-b1": {
+      "validator": "exact",
+      "answer": "$D,Q$",
+      "wrongReasons": {
+        "$P,Q$": "頂点 P から2辺をたどろう。",
+        "$A,D$": "頂点 P から2辺をたどろう。"
+      }
+    },
+    "gp22-r178-b1": {
+      "validator": "exact",
+      "answer": "$\\angle DAQ$",
+      "wrongReasons": {
+        "$\\angle DAP$": "角の名前の中央に A を置こう。",
+        "$\\angle ADQ$": "角の名前の中央に A を置こう。"
+      }
+    },
+    "gp22-r180-b1": {
+      "validator": "exact",
+      "answer": "$\\angle CAH$",
+      "wrongReasons": {
+        "$\\angle ACH$": "A から D と H は同じ向き、Q と C も同じ向きにある。",
+        "$\\angle BAH$": "A から D と H は同じ向き、Q と C も同じ向きにある。"
+      }
+    },
+    "gp22-r184-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ-\\angle DPQ$",
+      "wrongReasons": {
+        "$90^\\circ+\\angle DPQ$": "P の直角を PQ が2つに分けている。",
+        "$180^\\circ-\\angle DPQ$": "P の直角を PQ が2つに分けている。"
+      }
+    },
+    "gp22-r186-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ-\\angle CAH$",
+      "wrongReasons": {
+        "$90^\\circ+\\angle CAH$": "直角以外の2つの内角の和は90°になる。",
+        "$180^\\circ-\\angle CAH$": "直角以外の2つの内角の和は90°になる。"
+      }
+    },
+    "gp22-r188-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ACH$",
+      "wrongReasons": {
+        "$\\angle CAH$": "同じ90°から等しい角を引いた結果を比べよう。",
+        "$\\angle AHC$": "同じ90°から等しい角を引いた結果を比べよう。"
+      }
+    },
+    "gp22-r192-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BCQ$",
+      "wrongReasons": {
+        "$\\angle CBP$": "頂点 C を変えずに、2辺の上の点を読み替えよう。",
+        "$\\angle BQC$": "頂点 C を変えずに、2辺の上の点を読み替えよう。"
+      }
+    },
+    "gp22-r193-b1": {
+      "validator": "exact",
+      "answer": "$P$",
+      "wrongReasons": {
+        "$B$": "辺 BP を P の先まで延ばすと A がある。",
+        "$Q$": "辺 BP を P の先まで延ばすと A がある。"
+      }
+    },
+    "gp22-r194-b1": {
+      "validator": "exact",
+      "answer": "外角と対角による判定",
+      "wrongReasons": {
+        "対辺の長さの比較": "外角と向かいの内角が等しいことから円を描けるか考えよう。",
+        "三角形の合同条件": "外角と向かいの内角が等しいことから円を描けるか考えよう。"
       }
     }
   }
