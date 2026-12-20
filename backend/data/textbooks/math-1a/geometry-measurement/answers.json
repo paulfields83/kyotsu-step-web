@@ -3231,16 +3231,16 @@
       "validator": "exact",
       "answer": "正",
       "wrongReasons": {
-        "負": "右の点では横の座標が正でした。正の数どうしの商を考えましょう。",
-        "0": "点 $P$ は $x$ 軸より上にあります。分子は $0$ でしたか。"
+        "0": "点 $P$ は $x$ 軸より上にあります。分子は $0$ でしたか。",
+        "負": "右の点では横の座標が正でした。正の数どうしの商を考えましょう。"
       }
     },
     "gm-r07-q12-q12-left-tangent-sign": {
       "validator": "exact",
       "answer": "負",
       "wrongReasons": {
-        "正": "高さは右の点と同じですが、分母の横の座標はどんな符号でしたか。",
-        "0": "高さは $0$ ではありません。分子と分母の符号を見比べましょう。"
+        "0": "高さは $0$ ではありません。分子と分母の符号を見比べましょう。",
+        "正": "高さは右の点と同じですが、分母の横の座標はどんな符号でしたか。"
       }
     },
     "gm-r07-q12-q12-cos-square-value": {
@@ -3279,16 +3279,16 @@
       "validator": "exact",
       "answer": "負",
       "wrongReasons": {
-        "正": "正の数を正の数で割ると、商は正になります。今回は正接が負です。",
-        "0": "横の座標が 0 だと割れません。いま正接の値は $-3$ と決まっています。"
+        "0": "横の座標が 0 だと割れません。いま正接の値は $-3$ と決まっています。",
+        "正": "正の数を正の数で割ると、商は正になります。今回は正接が負です。"
       }
     },
     "gm-r07-q13-q13-reciprocal-number": {
       "validator": "exact",
       "answer": "10",
       "wrongReasons": {
-        "-8": "かっこの中全体を二乗すると、$(-3)\\times(-3)$ です。積の符号を確かめましょう。",
-        "4": "3 をそのまま足しています。先に $(-3)^2$ を計算しましょう。"
+        "4": "3 をそのまま足しています。先に $(-3)^2$ を計算しましょう。",
+        "-8": "かっこの中全体を二乗すると、$(-3)\\times(-3)$ です。積の符号を確かめましょう。"
       }
     },
     "gm-r07-q13-q13-cos-negative-root": {
@@ -3503,8 +3503,8 @@
       "validator": "exact",
       "answer": "-1",
       "wrongReasons": {
-        "1": "$x$ の係数の絶対値は 1 です。右下がりになる符号を忘れずに選びましょう。",
-        "0": "傾き 0 は水平な直線です。$x$ が 1 増えたとき、ここでは $y$ がどう変わるか確かめましょう。"
+        "0": "傾き 0 は水平な直線です。$x$ が 1 増えたとき、ここでは $y$ がどう変わるか確かめましょう。",
+        "1": "$x$ の係数の絶対値は 1 です。右下がりになる符号を忘れずに選びましょう。"
       }
     },
     "gm-r07-q16-q16-two-direction": {
@@ -3599,8 +3599,8 @@
       "validator": "exact",
       "answer": "\\dfrac12",
       "wrongReasons": {
-        "1": "同じ二乗が二つあります。まとめた後で両辺を同じ数で割りましょう。",
-        "0": "$(-\\cos\\theta)^2$ も正の二乗です。二項は打ち消し合いません。"
+        "0": "$(-\\cos\\theta)^2$ も正の二乗です。二項は打ち消し合いません。",
+        "1": "同じ二乗が二つあります。まとめた後で両辺を同じ数で割りましょう。"
       }
     },
     "gm-r07-q6-q6-nearest-angle": {
@@ -7076,6 +7076,2422 @@
       "wrongReasons": {
         "\\frac{-2(\\sqrt3-1)}{\\sqrt2(\\sqrt3-1)}": "余弦定理の分母は、角 A をはさむ二辺の積の 2 倍です。",
         "\\frac{2(\\sqrt3-1)}{2\\sqrt2(\\sqrt3-1)}": "角 A の余弦の分子には、先ほど求めた負の符号も入ります。"
+      }
+    },
+    "gm-step-1-37-1-q1": {
+      "validator": "exact",
+      "answer": "斜辺",
+      "wrongReasons": {
+        "対辺": "2つの定義を比べて共通の部分を探そう。",
+        "隣辺": "2つの定義を比べて共通の部分を探そう。"
+      }
+    },
+    "gm-step-2-5-1-q1": {
+      "validator": "exact",
+      "answer": "角 A に接しない辺",
+      "wrongReasons": {
+        "直角に向かい合う辺": "図の左右が変わっても、頂点 A を含むかどうかで判断できるよ。",
+        "角 A に接する直角辺": "図の左右が変わっても、頂点 A を含むかどうかで判断できるよ。"
+      }
+    },
+    "gm-step-3-12-1-q1": {
+      "validator": "exact",
+      "answer": "角 A の隣辺",
+      "wrongReasons": {
+        "斜辺": "正接は直角を挟む2辺の比だよ。",
+        "角 A の対辺": "正接は直角を挟む2辺の比だよ。"
+      }
+    },
+    "gm-step-8-7-2-q1": {
+      "validator": "exact",
+      "answer": "AB\\cos A",
+      "wrongReasons": {
+        "AB\\sin A": "左辺の分母を消し、右辺にも同じ長さを掛けよう。",
+        "AB\\div\\cos A": "左辺の分母を消し、右辺にも同じ長さを掛けよう。"
+      }
+    },
+    "gm-step-8-12-1-q1": {
+      "validator": "exact",
+      "answer": "98.48",
+      "wrongReasons": {
+        "9.848": "100倍すると小数点は右に2桁移る。",
+        "984.8": "100倍すると小数点は右に2桁移る。"
+      }
+    },
+    "gm-step-9-9-1-q1": {
+      "validator": "exact",
+      "answer": "14^\\circ",
+      "wrongReasons": {
+        "15^\\circ": "水平線と鉛直線のつくる角から俯角を引こう。",
+        "76^\\circ": "水平線と鉛直線のつくる角から俯角を引こう。"
+      }
+    },
+    "gm-step-9-14-1-q1": {
+      "validator": "exact",
+      "answer": "BC\\tan76^\\circ",
+      "wrongReasons": {
+        "BC\\div\\tan76^\\circ": "両辺に BC を掛けて分母を消そう。",
+        "BC\\sin76^\\circ": "両辺に BC を掛けて分母を消そう。"
+      }
+    },
+    "gm-step-9-19-1-q1": {
+      "validator": "exact",
+      "answer": "60.162",
+      "wrongReasons": {
+        "60.0162": "10倍した値と5倍した値を足してみよう。",
+        "6.0162": "10倍した値と5倍した値を足してみよう。"
+      }
+    },
+    "gm-step-9-31-1-q1": {
+      "validator": "exact",
+      "answer": "BC",
+      "wrongReasons": {
+        "AC": "両辺に CA を掛けよう。",
+        "AB": "両辺に CA を掛けよう。"
+      }
+    },
+    "gm-step-9-32-1-q1": {
+      "validator": "exact",
+      "answer": "60.2",
+      "wrongReasons": {
+        "3.7": "商を小数第2位で四捨五入しよう。",
+        "6.0": "商を小数第2位で四捨五入しよう。"
+      }
+    },
+    "gm-step-10-16-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{20}{100}",
+      "wrongReasons": {
+        "\\frac{100}{20}": "鉛直方向に上がった距離を水平距離で割ろう。",
+        "\\frac{20}{120}": "鉛直方向に上がった距離を水平距離で割ろう。"
+      }
+    },
+    "gm-step-10-16-1-q2": {
+      "validator": "exact",
+      "answer": "0.20",
+      "wrongReasons": {
+        "5": "鉛直方向に上がった距離を水平距離で割ろう。",
+        "0.02": "鉛直方向に上がった距離を水平距離で割ろう。"
+      }
+    },
+    "gm-step-12-15-1-q1": {
+      "validator": "exact",
+      "answer": "1-(\\frac23)^2",
+      "wrongReasons": {
+        "1+(\\frac23)^2": "両辺から余弦の2乗を引こう。",
+        "(1-\\frac23)^2": "両辺から余弦の2乗を引こう。"
+      }
+    },
+    "gm-step-12-15-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac49",
+      "wrongReasons": {
+        "\\frac29": "分子と分母をそれぞれ2乗しよう。",
+        "\\frac43": "分子と分母をそれぞれ2乗しよう。"
+      }
+    },
+    "gm-step-12-15-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac99-\\frac49",
+      "wrongReasons": {
+        "\\frac19-\\frac49": "1 を分母が9の分数で表そう。",
+        "\\frac99+\\frac49": "1 を分母が9の分数で表そう。"
+      }
+    },
+    "gm-step-12-29-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt5}{3}\\cdot\\frac32",
+      "wrongReasons": {
+        "\\frac{\\sqrt5}{3}\\cdot\\frac23": "割る数だけを逆数にして掛けよう。",
+        "\\frac3{\\sqrt5}\\cdot\\frac23": "割る数だけを逆数にして掛けよう。"
+      }
+    },
+    "gm-step-12-38-1-q1": {
+      "validator": "exact",
+      "answer": "1\\div\\frac49",
+      "wrongReasons": {
+        "1\\div\\frac23": "分母を先に2乗し、その逆数を求めよう。",
+        "1\\div\\frac94": "分母を先に2乗し、その逆数を求めよう。"
+      }
+    },
+    "gm-step-12-38-1-q2": {
+      "validator": "exact",
+      "answer": "\\frac94",
+      "wrongReasons": {
+        "\\frac32": "分母を先に2乗し、その逆数を求めよう。",
+        "\\frac49": "分母を先に2乗し、その逆数を求めよう。"
+      }
+    },
+    "gm-step-14-23-1-q1": {
+      "validator": "exact",
+      "answer": "90^\\circ-75^\\circ",
+      "wrongReasons": {
+        "180^\\circ-75^\\circ": "2つの鋭角の和が直角になるようにしよう。",
+        "90^\\circ+75^\\circ": "2つの鋭角の和が直角になるようにしよう。"
+      }
+    },
+    "gm-step-15-9-1-q1": {
+      "validator": "exact",
+      "answer": "\\sin A",
+      "wrongReasons": {
+        "\\cos A": "角をもう一方の鋭角に替えると対辺と隣辺が入れ替わる。",
+        "-\\sin A": "角をもう一方の鋭角に替えると対辺と隣辺が入れ替わる。"
+      }
+    },
+    "gm-step-16-11-1-q1": {
+      "validator": "exact",
+      "answer": "\\tan A",
+      "wrongReasons": {
+        "\\sin A": "角を入れ替えると、対辺と隣辺の役割が入れ替わる。",
+        "\\cos A": "角を入れ替えると、対辺と隣辺の役割が入れ替わる。"
+      }
+    },
+    "gm-step-17-11-1-q1": {
+      "validator": "exact",
+      "answer": "5",
+      "wrongReasons": {
+        "2": "両辺に AC を掛けて右辺の分母を消そう。",
+        "3": "両辺に AC を掛けて右辺の分母を消そう。"
+      }
+    },
+    "gm-step-17-18-1-q1": {
+      "validator": "exact",
+      "answer": "2DC",
+      "wrongReasons": {
+        "3DC": "両辺に DC を掛けよう。",
+        "DC": "両辺に DC を掛けよう。"
+      }
+    },
+    "gm-step-17-18-2-q1": {
+      "validator": "exact",
+      "answer": "3x",
+      "wrongReasons": {
+        "2x": "両辺を3倍しよう。",
+        "x": "両辺を3倍しよう。"
+      }
+    },
+    "gm-step-17-25-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{10-3}{2}x",
+      "wrongReasons": {
+        "\\frac{5-3}{2}x": "5 を分母2の分数に直してから引こう。",
+        "\\frac{10+3}{2}x": "5 を分母2の分数に直してから引こう。"
+      }
+    },
+    "gm-step-17-25-1-q2": {
+      "validator": "exact",
+      "answer": "\\frac72x",
+      "wrongReasons": {
+        "x": "5 を分母2の分数に直してから引こう。",
+        "\\frac{13}2x": "5 を分母2の分数に直してから引こう。"
+      }
+    },
+    "gm-step-17-25-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac27",
+      "wrongReasons": {
+        "\\frac72": "両辺に x の係数の逆数を掛けよう。",
+        "\\frac17": "両辺に x の係数の逆数を掛けよう。"
+      }
+    },
+    "gm-step-18-9-2-q1": {
+      "validator": "exact",
+      "answer": "\\sin A",
+      "wrongReasons": {
+        "\\cos A": "角 A の対辺を斜辺で割った比を使おう。",
+        "\\tan A": "角 A の対辺を斜辺で割った比を使おう。"
+      }
+    },
+    "gm-step-19-15-1-q1": {
+      "validator": "exact",
+      "answer": "90^\\circ",
+      "wrongReasons": {
+        "180^\\circ": "三角形 ABC の内角の和から直角を除こう。",
+        "45^\\circ": "三角形 ABC の内角の和から直角を除こう。"
+      }
+    },
+    "gm-step-20-13-1-q1": {
+      "validator": "exact",
+      "answer": "\\sin^2 A",
+      "wrongReasons": {
+        "2\\sin A": "同じ数を2回掛けたものを指数で表そう。",
+        "\\sin 2A": "同じ数を2回掛けたものを指数で表そう。"
+      }
+    },
+    "gm-step-21-7-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{58.2}{58.4}",
+      "wrongReasons": {
+        "\\frac{58.4}{58.2}": "BC の長さを分子に、斜辺 AB の長さを分母に入れよう。",
+        "\\frac{58.2}{58.4+58.2}": "BC の長さを分子に、斜辺 AB の長さを分母に入れよう。"
+      }
+    },
+    "gm-step-22-13-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac19",
+      "wrongReasons": {
+        "\\frac13": "分母の3も2乗しよう。",
+        "\\frac16": "分母の3も2乗しよう。"
+      }
+    },
+    "gm-step-22-16-2-q1": {
+      "validator": "exact",
+      "answer": "4\\times2",
+      "wrongReasons": {
+        "2\\times2": "8 を平方数と残りの数の積に分けよう。",
+        "4+2": "8 を平方数と残りの数の積に分けよう。"
+      }
+    },
+    "gm-step-22-16-2-q2": {
+      "validator": "exact",
+      "answer": "2\\sqrt2",
+      "wrongReasons": {
+        "2": "8 を平方数と残りの数の積に分けよう。",
+        "4\\sqrt2": "8 を平方数と残りの数の積に分けよう。"
+      }
+    },
+    "gm-step-23-8-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{2\\sqrt2}3\\times3",
+      "wrongReasons": {
+        "\\frac{2\\sqrt2}3\\times\\frac13": "割る数の逆数を掛けよう。",
+        "\\frac3{2\\sqrt2}\\times3": "割る数の逆数を掛けよう。"
+      }
+    },
+    "gm-step-24-9-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{16}9",
+      "wrongReasons": {
+        "\\frac89": "分子の4と分母の3をそれぞれ2乗しよう。",
+        "\\frac{16}3": "分子の4と分母の3をそれぞれ2乗しよう。"
+      }
+    },
+    "gm-step-24-11-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{9+16}9",
+      "wrongReasons": {
+        "\\frac{1+16}9": "1 を9分の9と表そう。",
+        "\\frac{9+16}{18}": "1 を9分の9と表そう。"
+      }
+    },
+    "gm-step-24-24-1-q1": {
+      "validator": "exact",
+      "answer": "4\\times3",
+      "wrongReasons": {
+        "4+3": "分数どうしの積では分子どうしを掛けよう。",
+        "4\\times5": "分数どうしの積では分子どうしを掛けよう。"
+      }
+    },
+    "gm-step-25-5-1-q1": {
+      "validator": "exact",
+      "answer": "対辺",
+      "wrongReasons": {
+        "斜辺": "同じ直角三角形で、基準にする鋭角を入れ替えよう。",
+        "隣辺": "同じ直角三角形で、基準にする鋭角を入れ替えよう。"
+      }
+    },
+    "gm-step-26-14-1-q1": {
+      "validator": "exact",
+      "answer": "2",
+      "wrongReasons": {
+        "4": "同じ平方根を掛けると根号の中の数になる。",
+        "\\sqrt2": "同じ平方根を掛けると根号の中の数になる。"
+      }
+    },
+    "gm-step-26-14-1-q2": {
+      "validator": "exact",
+      "answer": "4",
+      "wrongReasons": {
+        "2": "同じ平方根を掛けると根号の中の数になる。",
+        "8": "同じ平方根を掛けると根号の中の数になる。"
+      }
+    },
+    "gm-step-28-11-1-q1": {
+      "validator": "exact",
+      "answer": "2",
+      "wrongReasons": {
+        "4": "斜辺の長さを2乗しよう。",
+        "\\sqrt2": "斜辺の長さを2乗しよう。"
+      }
+    },
+    "gm-step-28-11-2-q1": {
+      "validator": "exact",
+      "answer": "2\\div2",
+      "wrongReasons": {
+        "2\\times2": "両辺を2で割ろう。長さ a は正です。",
+        "2-2": "両辺を2で割ろう。長さ a は正です。"
+      }
+    },
+    "gm-step-28-25-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac1{\\sqrt2}",
+      "wrongReasons": {
+        "1": "座標の符号を変えずに半径で割ろう。",
+        "-\\frac1{\\sqrt2}": "座標の符号を変えずに半径で割ろう。"
+      }
+    },
+    "gm-step-28-25-1-q2": {
+      "validator": "exact",
+      "answer": "-\\frac1{\\sqrt2}",
+      "wrongReasons": {
+        "\\frac1{\\sqrt2}": "座標の符号を変えずに半径で割ろう。",
+        "-1": "座標の符号を変えずに半径で割ろう。"
+      }
+    },
+    "gm-step-28-25-2-q1": {
+      "validator": "exact",
+      "answer": "1\\div(-1)",
+      "wrongReasons": {
+        "-1\\div\\sqrt2": "正接の分母は半径ではなく x 座標だよ。",
+        "1\\div1": "正接の分母は半径ではなく x 座標だよ。"
+      }
+    },
+    "gm-step-29-9-1-q1": {
+      "validator": "exact",
+      "answer": "2\\cdot\\frac{\\sqrt3}2",
+      "wrongReasons": {
+        "2\\cdot\\frac12": "斜辺に余弦を掛けて横の長さを求めよう。",
+        "2\\sqrt3": "斜辺に余弦を掛けて横の長さを求めよう。"
+      }
+    },
+    "gm-step-29-9-1-q2": {
+      "validator": "exact",
+      "answer": "\\sqrt3",
+      "wrongReasons": {
+        "1": "斜辺に余弦を掛けて横の長さを求めよう。",
+        "2\\sqrt3": "斜辺に余弦を掛けて横の長さを求めよう。"
+      }
+    },
+    "gm-step-29-9-2-q1": {
+      "validator": "exact",
+      "answer": "1",
+      "wrongReasons": {
+        "2": "30度の向かいの辺は斜辺の半分だよ。",
+        "\\sqrt3": "30度の向かいの辺は斜辺の半分だよ。"
+      }
+    },
+    "gm-step-29-13-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac12",
+      "wrongReasons": {
+        "-\\frac12": "P は左上にあるので、横と縦で符号が違う。",
+        "\\frac{\\sqrt3}2": "P は左上にあるので、横と縦で符号が違う。"
+      }
+    },
+    "gm-step-29-13-1-q2": {
+      "validator": "exact",
+      "answer": "-\\frac{\\sqrt3}2",
+      "wrongReasons": {
+        "\\frac{\\sqrt3}2": "P は左上にあるので、横と縦で符号が違う。",
+        "-\\frac12": "P は左上にあるので、横と縦で符号が違う。"
+      }
+    },
+    "gm-step-29-13-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac1{-\\sqrt3}",
+      "wrongReasons": {
+        "\\frac1{\\sqrt3}": "縦の座標を横の座標で割ろう。",
+        "-\\sqrt3": "縦の座標を横の座標で割ろう。"
+      }
+    },
+    "gm-step-31-37-1-q1": {
+      "validator": "exact",
+      "answer": "-\\frac yx",
+      "wrongReasons": {
+        "\\frac yx": "分母の負号を分数全体の前に出そう。",
+        "-\\frac xy": "分母の負号を分数全体の前に出そう。"
+      }
+    },
+    "gm-step-31-37-1-q2": {
+      "validator": "exact",
+      "answer": "-\\tan\\theta",
+      "wrongReasons": {
+        "\\tan\\theta": "分母の負号を分数全体の前に出そう。",
+        "-\\cos\\theta": "分母の負号を分数全体の前に出そう。"
+      }
+    },
+    "gm-step-32-7-1-q1": {
+      "validator": "exact",
+      "answer": "横の座標",
+      "wrongReasons": {
+        "縦の座標": "余弦の定義に半径1を代入しよう。",
+        "原点からの距離": "余弦の定義に半径1を代入しよう。"
+      }
+    },
+    "gm-step-33-16-1-q1": {
+      "validator": "exact",
+      "answer": "-\\frac yx",
+      "wrongReasons": {
+        "\\frac yx": "分母の符号を分数の前に移そう。",
+        "-\\frac xy": "分母の符号を分数の前に移そう。"
+      }
+    },
+    "gm-step-34-5-1-q1": {
+      "validator": "exact",
+      "answer": "縦の座標",
+      "wrongReasons": {
+        "横の座標": "点を左右に反転したときに変わらないものを考えよう。",
+        "原点から見た方向": "点を左右に反転したときに変わらないものを考えよう。"
+      }
+    },
+    "gm-step-35-18-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac9{16}",
+      "wrongReasons": {
+        "\\frac3{16}": "分子と分母をともに2乗しよう。",
+        "\\frac98": "分子と分母をともに2乗しよう。"
+      }
+    },
+    "gm-step-35-18-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac{16-9}{16}",
+      "wrongReasons": {
+        "\\frac{1-9}{16}": "1 を分母16の分数に直そう。",
+        "\\frac{16+9}{16}": "1 を分母16の分数に直そう。"
+      }
+    },
+    "gm-step-35-52-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac34\\cdot\\frac4{\\sqrt7}",
+      "wrongReasons": {
+        "\\frac34\\cdot\\frac{\\sqrt7}4": "割る数だけを逆数にしよう。",
+        "\\frac43\\cdot\\frac{\\sqrt7}4": "割る数だけを逆数にしよう。"
+      }
+    },
+    "gm-step-35-52-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt7}{\\sqrt7}",
+      "wrongReasons": {
+        "\\frac77": "分母を整数にするため、同じ根号を分子と分母に掛けよう。",
+        "\\frac{\\sqrt7}7": "分母を整数にするため、同じ根号を分子と分母に掛けよう。"
+      }
+    },
+    "gm-step-35-52-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac{3\\sqrt7}7",
+      "wrongReasons": {
+        "\\frac37": "分母は平方根どうしの積になる。",
+        "\\frac{\\sqrt7}3": "分母は平方根どうしの積になる。"
+      }
+    },
+    "gm-step-35-55-1-q1": {
+      "validator": "exact",
+      "answer": "-\\frac3{\\sqrt7}",
+      "wrongReasons": {
+        "\\frac3{\\sqrt7}": "左の点では余弦だけが負になる。",
+        "-\\frac{\\sqrt7}3": "左の点では余弦だけが負になる。"
+      }
+    },
+    "gm-step-36-6-1-q1": {
+      "validator": "exact",
+      "answer": "9",
+      "wrongReasons": {
+        "6": "負の数をかっこごと2乗しよう。",
+        "-9": "負の数をかっこごと2乗しよう。"
+      }
+    },
+    "gm-step-36-9-1-q1": {
+      "validator": "exact",
+      "answer": "鈍角",
+      "wrongReasons": {
+        "鋭角": "半円の上で y が正、x が負になる範囲を考えよう。",
+        "直角": "半円の上で y が正、x が負になる範囲を考えよう。"
+      }
+    },
+    "gm-step-36-13-1-q1": {
+      "validator": "exact",
+      "answer": "-\\frac1{\\sqrt{10}}",
+      "wrongReasons": {
+        "\\frac1{\\sqrt{10}}": "平方根を分子と分母に分けて、負号を残そう。",
+        "-\\frac1{10}": "平方根を分子と分母に分けて、負号を残そう。"
+      }
+    },
+    "gm-step-36-13-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt{10}}{\\sqrt{10}}",
+      "wrongReasons": {
+        "\\frac{10}{10}": "分母を有理化できる形の1を掛けよう。",
+        "\\frac{\\sqrt{10}}{10}": "分母を有理化できる形の1を掛けよう。"
+      }
+    },
+    "gm-step-38-15-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-60^\\circ",
+      "wrongReasons": {
+        "90^\\circ-60^\\circ": "y 軸について対称な2点に対応する角は補角になる。",
+        "180^\\circ+60^\\circ": "y 軸について対称な2点に対応する角は補角になる。"
+      }
+    },
+    "gm-step-39-10-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-\\alpha",
+      "wrongReasons": {
+        "90^\\circ-\\alpha": "負の x 軸から測った角を、正の x 軸から測る角に直そう。",
+        "180^\\circ+\\alpha": "負の x 軸から測った角を、正の x 軸から測る角に直そう。"
+      }
+    },
+    "gm-step-40-5-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-30^\\circ",
+      "wrongReasons": {
+        "90^\\circ-30^\\circ": "正弦が同じになるもう一方の点は y 軸について対称だよ。",
+        "180^\\circ+30^\\circ": "正弦が同じになるもう一方の点は y 軸について対称だよ。"
+      }
+    },
+    "gm-step-41-6-1-q1": {
+      "validator": "exact",
+      "answer": "右側",
+      "wrongReasons": {
+        "左側": "余弦は単位円上の点の x 座標だよ。",
+        "軸上": "余弦は単位円上の点の x 座標だよ。"
+      }
+    },
+    "gm-step-42-18-1-q1": {
+      "validator": "exact",
+      "answer": "1:1",
+      "wrongReasons": {
+        "1:2": "座標の変化をそれぞれ読み取ろう。",
+        "2:1": "座標の変化をそれぞれ読み取ろう。"
+      }
+    },
+    "gm-step-43-13-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-\\alpha",
+      "wrongReasons": {
+        "180^\\circ+\\alpha": "角は正の x 軸を出発点として測ろう。",
+        "90^\\circ-\\alpha": "角は正の x 軸を出発点として測ろう。"
+      }
+    },
+    "gm-step-45-11-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac yx",
+      "wrongReasons": {
+        "\\frac xy": "y を x で割って、右辺に係数だけを残そう。",
+        "xy": "y を x で割って、右辺に係数だけを残そう。"
+      }
+    },
+    "gm-step-45-11-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac1{\\sqrt3}",
+      "wrongReasons": {
+        "\\sqrt3": "直線の傾きと正接は同じ値だよ。",
+        "-\\frac1{\\sqrt3}": "直線の傾きと正接は同じ値だよ。"
+      }
+    },
+    "gm-step-46-8-2-q1": {
+      "validator": "exact",
+      "answer": "1",
+      "wrongReasons": {
+        "0": "傾きの絶対値に対応する鋭角を調べよう。",
+        "-1": "傾きの絶対値に対応する鋭角を調べよう。"
+      }
+    },
+    "gm-step-46-8-2-q2": {
+      "validator": "exact",
+      "answer": "45^\\circ",
+      "wrongReasons": {
+        "30^\\circ": "傾きの絶対値に対応する鋭角を調べよう。",
+        "60^\\circ": "傾きの絶対値に対応する鋭角を調べよう。"
+      }
+    },
+    "gm-step-46-8-3-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-45^\\circ",
+      "wrongReasons": {
+        "90^\\circ-45^\\circ": "傾きが負のときの傾き角は鈍角だよ。",
+        "180^\\circ+45^\\circ": "傾きが負のときの傾き角は鈍角だよ。"
+      }
+    },
+    "gm-step-47-8-2-q1": {
+      "validator": "exact",
+      "answer": "\\sin(180^\\circ-C)",
+      "wrongReasons": {
+        "\\sin(90^\\circ-C)": "A と B の和を、残りの内角 C で表そう。",
+        "\\sin(180^\\circ+C)": "A と B の和を、残りの内角 C で表そう。"
+      }
+    },
+    "gm-step-48-3-1-q1": {
+      "validator": "exact",
+      "answer": "反対になる",
+      "wrongReasons": {
+        "常に同じになる": "単位円上で y 軸をはさんだ2点の位置を比べよう。",
+        "ともに正になる": "単位円上で y 軸をはさんだ2点の位置を比べよう。"
+      }
+    },
+    "gm-step-49-3-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac49",
+      "wrongReasons": {
+        "-\\frac49": "負号を含めて2乗しよう。",
+        "\\frac29": "負号を含めて2乗しよう。"
+      }
+    },
+    "gm-step-49-3-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac{9-4}9",
+      "wrongReasons": {
+        "\\frac{1-4}9": "1 を分母9の分数で表そう。",
+        "\\frac{9+4}9": "1 を分母9の分数で表そう。"
+      }
+    },
+    "gm-step-49-7-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt5}3\\cdot(-\\frac32)",
+      "wrongReasons": {
+        "\\frac{\\sqrt5}3\\cdot(-\\frac23)": "負の分数の逆数にも負号が付く。",
+        "\\frac{\\sqrt5}3\\cdot\\frac32": "負の分数の逆数にも負号が付く。"
+      }
+    },
+    "gm-step-50-4-1-q1": {
+      "validator": "exact",
+      "answer": "3",
+      "wrongReasons": {
+        "0": "両辺に3を足そう。",
+        "-3": "両辺に3を足そう。"
+      }
+    },
+    "gm-step-50-6-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-\\alpha",
+      "wrongReasons": {
+        "90^\\circ-\\alpha": "補角の余弦は符号だけが変わる。",
+        "180^\\circ+\\alpha": "補角の余弦は符号だけが変わる。"
+      }
+    },
+    "gm-step-51-8-1-q1": {
+      "validator": "exact",
+      "answer": "\\cos^2\\theta",
+      "wrongReasons": {
+        "-\\cos^2\\theta": "負号も含めて2乗しよう。",
+        "\\cos\\theta": "負号も含めて2乗しよう。"
+      }
+    },
+    "gm-step-51-8-2-q1": {
+      "validator": "exact",
+      "answer": "2\\cos^2\\theta",
+      "wrongReasons": {
+        "\\cos^4\\theta": "同じ項を2つ足すとどうなるかな。",
+        "2\\cos\\theta": "同じ項を2つ足すとどうなるかな。"
+      }
+    },
+    "gm-step-51-12-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-45^\\circ",
+      "wrongReasons": {
+        "45^\\circ": "余弦の符号が反対になる補角を選ぼう。",
+        "90^\\circ-45^\\circ": "余弦の符号が反対になる補角を選ぼう。"
+      }
+    },
+    "gm-step-52-9-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-45^\\circ",
+      "wrongReasons": {
+        "90^\\circ-45^\\circ": "傾きが負なので鈍角を選ぼう。",
+        "180^\\circ+45^\\circ": "傾きが負なので鈍角を選ぼう。"
+      }
+    },
+    "gm-step-52-15-1-q1": {
+      "validator": "exact",
+      "answer": "\\theta_1-\\theta_2",
+      "wrongReasons": {
+        "\\theta_1+\\theta_2": "2つの傾き角の差を正の値で求めよう。",
+        "\\theta_2-\\theta_1": "2つの傾き角の差を正の値で求めよう。"
+      }
+    },
+    "gm-step-55-15-1-q1": {
+      "validator": "exact",
+      "answer": "6\\div\\frac12",
+      "wrongReasons": {
+        "6\\times\\frac12": "30度の正弦を入れ、分数で割ろう。",
+        "6\\div\\frac{\\sqrt3}2": "30度の正弦を入れ、分数で割ろう。"
+      }
+    },
+    "gm-step-55-15-1-q2": {
+      "validator": "exact",
+      "answer": "12",
+      "wrongReasons": {
+        "3": "30度の正弦を入れ、分数で割ろう。",
+        "6": "30度の正弦を入れ、分数で割ろう。"
+      }
+    },
+    "gm-step-55-15-2-q1": {
+      "validator": "exact",
+      "answer": "12\\div2",
+      "wrongReasons": {
+        "12\\times2": "直径の半分が半径だよ。",
+        "12-2": "直径の半分が半径だよ。"
+      }
+    },
+    "gm-step-55-15-2-q2": {
+      "validator": "exact",
+      "answer": "6",
+      "wrongReasons": {
+        "10": "直径の半分が半径だよ。",
+        "24": "直径の半分が半径だよ。"
+      }
+    },
+    "gm-step-56-5-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac x2",
+      "wrongReasons": {
+        "2x": "同じ弧に対する円周角と中心角の関係を使おう。",
+        "x": "同じ弧に対する円周角と中心角の関係を使おう。"
+      }
+    },
+    "gm-step-56-5-5-q1": {
+      "validator": "exact",
+      "answer": "360^\\circ-x",
+      "wrongReasons": {
+        "180^\\circ-x": "中心角を合わせると一周になる。",
+        "360^\\circ+x": "中心角を合わせると一周になる。"
+      }
+    },
+    "gm-step-56-5-6-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ",
+      "wrongReasons": {
+        "90^\\circ": "分子の x と負の x を消そう。",
+        "360^\\circ": "分子の x と負の x を消そう。"
+      }
+    },
+    "gm-step-57-12-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac c{\\sin C}",
+      "wrongReasons": {
+        "c\\sin C": "辺 c の向かいは角 C だよ。",
+        "\\frac c{\\cos C}": "辺 c の向かいは角 C だよ。"
+      }
+    },
+    "gm-step-57-15-1-q1": {
+      "validator": "exact",
+      "answer": "\\sqrt5\\times2",
+      "wrongReasons": {
+        "\\sqrt5\\times\\frac12": "割る分数を逆数に変えよう。",
+        "2\\div\\sqrt5": "割る分数を逆数に変えよう。"
+      }
+    },
+    "gm-step-58-9-1-q1": {
+      "validator": "exact",
+      "answer": "10\\sqrt2",
+      "wrongReasons": {
+        "10": "根号の前の係数に2を掛けよう。",
+        "5\\sqrt2": "根号の前の係数に2を掛けよう。"
+      }
+    },
+    "gm-step-58-9-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac1{\\sqrt2}",
+      "wrongReasons": {
+        "\\sqrt2": "分子と分母を10で割ろう。",
+        "\\frac12": "分子と分母を10で割ろう。"
+      }
+    },
+    "gm-step-58-9-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt2}{\\sqrt2}",
+      "wrongReasons": {
+        "\\frac22": "分母を整数にするには何を掛けるかな。",
+        "\\frac2{\\sqrt2}": "分母を整数にするには何を掛けるかな。"
+      }
+    },
+    "gm-step-58-13-1-q1": {
+      "validator": "exact",
+      "answer": "45^\\circ",
+      "wrongReasons": {
+        "30^\\circ": "まず、この正弦の値をもつ鋭角を考えよう。",
+        "60^\\circ": "まず、この正弦の値をもつ鋭角を考えよう。"
+      }
+    },
+    "gm-step-58-13-2-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-45^\\circ",
+      "wrongReasons": {
+        "90^\\circ-45^\\circ": "三角形の内角の範囲で補角を求めよう。",
+        "180^\\circ+45^\\circ": "三角形の内角の範囲で補角を求めよう。"
+      }
+    },
+    "gm-step-59-6-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-(A+C)",
+      "wrongReasons": {
+        "180^\\circ-A": "三角形の内角の和を使おう。",
+        "A+C": "三角形の内角の和を使おう。"
+      }
+    },
+    "gm-step-59-21-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt3}{\\sqrt2}",
+      "wrongReasons": {
+        "\\frac{\\sqrt2}{\\sqrt3}": "分子と分母に共通する2分の1を約分しよう。",
+        "\\frac{\\sqrt6}{4}": "分子と分母に共通する2分の1を約分しよう。"
+      }
+    },
+    "gm-step-59-21-2-q1": {
+      "validator": "exact",
+      "answer": "2",
+      "wrongReasons": {
+        "4": "分子と分母に同じ平方根を掛けて有理化しよう。",
+        "\\sqrt2": "分子と分母に同じ平方根を掛けて有理化しよう。"
+      }
+    },
+    "gm-step-59-21-2-q2": {
+      "validator": "exact",
+      "answer": "3\\sqrt6",
+      "wrongReasons": {
+        "6\\sqrt6": "分子と分母に同じ平方根を掛けて有理化しよう。",
+        "3\\sqrt3": "分子と分母に同じ平方根を掛けて有理化しよう。"
+      }
+    },
+    "gm-step-60-7-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-135^\\circ",
+      "wrongReasons": {
+        "180^\\circ-45^\\circ": "角 A を内角の和から引こう。",
+        "135^\\circ-45^\\circ": "角 A を内角の和から引こう。"
+      }
+    },
+    "gm-step-60-7-1-q2": {
+      "validator": "exact",
+      "answer": "45^\\circ",
+      "wrongReasons": {
+        "135^\\circ": "角 A を内角の和から引こう。",
+        "90^\\circ": "角 A を内角の和から引こう。"
+      }
+    },
+    "gm-step-60-17-1-q1": {
+      "validator": "exact",
+      "answer": "4\\sin135^\\circ",
+      "wrongReasons": {
+        "4\\sqrt2\\sin135^\\circ": "比例式で外項の積と内項の積を等しくしよう。",
+        "4\\cos135^\\circ": "比例式で外項の積と内項の積を等しくしよう。"
+      }
+    },
+    "gm-step-60-20-1-q1": {
+      "validator": "exact",
+      "answer": "2\\sqrt2",
+      "wrongReasons": {
+        "2": "分子の4を2で割ってから共通因数を消そう。",
+        "4\\sqrt2": "分子の4を2で割ってから共通因数を消そう。"
+      }
+    },
+    "gm-step-60-20-1-q2": {
+      "validator": "exact",
+      "answer": "\\frac12",
+      "wrongReasons": {
+        "1": "分子の4を2で割ってから共通因数を消そう。",
+        "\\frac{\\sqrt2}2": "分子の4を2で割ってから共通因数を消そう。"
+      }
+    },
+    "gm-step-62-54-1-q1": {
+      "validator": "exact",
+      "answer": "-15\\cdot7",
+      "wrongReasons": {
+        "15\\cdot7": "2 と2分の1を掛けて、負号は残そう。",
+        "-30\\cdot7": "2 と2分の1を掛けて、負号は残そう。"
+      }
+    },
+    "gm-step-63-18-1-q1": {
+      "validator": "exact",
+      "answer": "5^2(\\sqrt3)^2",
+      "wrongReasons": {
+        "5(\\sqrt3)^2": "係数と根号の両方を2乗しよう。",
+        "5^2\\sqrt3": "係数と根号の両方を2乗しよう。"
+      }
+    },
+    "gm-step-63-18-1-q2": {
+      "validator": "exact",
+      "answer": "25\\times3",
+      "wrongReasons": {
+        "5\\times3": "係数と根号の両方を2乗しよう。",
+        "25\\times9": "係数と根号の両方を2乗しよう。"
+      }
+    },
+    "gm-step-63-19-1-q1": {
+      "validator": "exact",
+      "answer": "4+75-49",
+      "wrongReasons": {
+        "4+75+49": "3つの平方を数に直し、対辺の項の符号を確かめよう。",
+        "4+75-14": "3つの平方を数に直し、対辺の項の符号を確かめよう。"
+      }
+    },
+    "gm-step-63-24-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt3}{\\sqrt3}",
+      "wrongReasons": {
+        "\\frac33": "分母の根号を消せる形の1を掛けよう。",
+        "\\frac3{\\sqrt3}": "分母の根号を消せる形の1を掛けよう。"
+      }
+    },
+    "gm-step-63-24-2-q1": {
+      "validator": "exact",
+      "answer": "2\\times3",
+      "wrongReasons": {
+        "2\\sqrt3": "分母の平方根どうしを先に掛けよう。",
+        "2+3": "分母の平方根どうしを先に掛けよう。"
+      }
+    },
+    "gm-step-64-5-1-q1": {
+      "validator": "exact",
+      "answer": "2bc\\cos A",
+      "wrongReasons": {
+        "2ac\\cos B": "角 A を挟む2辺を選ぼう。",
+        "2ab\\cos C": "角 A を挟む2辺を選ぼう。"
+      }
+    },
+    "gm-step-64-5-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac{b^2+c^2-a^2}{2bc}",
+      "wrongReasons": {
+        "\\frac{b^2+c^2-a^2}{bc}": "両辺を余弦の係数で割ろう。",
+        "\\frac{a^2-b^2-c^2}{2bc}": "両辺を余弦の係数で割ろう。"
+      }
+    },
+    "gm-step-64-10-1-q1": {
+      "validator": "exact",
+      "answer": "3^2(\\sqrt2)^2",
+      "wrongReasons": {
+        "3(\\sqrt2)^2": "係数と根号をそれぞれ2乗しよう。",
+        "3^2\\sqrt2": "係数と根号をそれぞれ2乗しよう。"
+      }
+    },
+    "gm-step-64-10-1-q2": {
+      "validator": "exact",
+      "answer": "9\\times2",
+      "wrongReasons": {
+        "3\\times2": "係数と根号をそれぞれ2乗しよう。",
+        "9\\times4": "係数と根号をそれぞれ2乗しよう。"
+      }
+    },
+    "gm-step-64-11-1-q1": {
+      "validator": "exact",
+      "answer": "1+18-25",
+      "wrongReasons": {
+        "1+18+25": "対辺の平方を引くことに注意しよう。",
+        "1+18-10": "対辺の平方を引くことに注意しよう。"
+      }
+    },
+    "gm-step-64-15-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt2}{\\sqrt2}",
+      "wrongReasons": {
+        "\\frac22": "分母を整数にするため、根号を含む形の1を掛けよう。",
+        "\\frac2{\\sqrt2}": "分母を整数にするため、根号を含む形の1を掛けよう。"
+      }
+    },
+    "gm-step-64-15-3-q1": {
+      "validator": "exact",
+      "answer": "\\sqrt2\\cdot\\sqrt2",
+      "wrongReasons": {
+        "2\\sqrt2": "分母どうしを掛けよう。",
+        "\\sqrt2+\\sqrt2": "分母どうしを掛けよう。"
+      }
+    },
+    "gm-step-64-15-4-q1": {
+      "validator": "exact",
+      "answer": "-\\frac{\\sqrt2}2",
+      "wrongReasons": {
+        "\\frac{\\sqrt2}2": "分母は2になり、分子の負号は残る。",
+        "-\\sqrt2": "分母は2になり、分子の負号は残る。"
+      }
+    },
+    "gm-step-64-16-1-q1": {
+      "validator": "exact",
+      "answer": "鈍角",
+      "wrongReasons": {
+        "鋭角": "余弦は単位円上の点の横座標に対応する。",
+        "直角": "余弦は単位円上の点の横座標に対応する。"
+      }
+    },
+    "gm-step-64-16-3-q1": {
+      "validator": "exact",
+      "answer": "45^\\circ",
+      "wrongReasons": {
+        "30^\\circ": "直角二等辺三角形の辺の比を思い出そう。",
+        "60^\\circ": "直角二等辺三角形の辺の比を思い出そう。"
+      }
+    },
+    "gm-step-64-16-4-q1": {
+      "validator": "exact",
+      "answer": "-\\cos\\theta",
+      "wrongReasons": {
+        "\\cos\\theta": "補角をとると横座標の符号が変わる。",
+        "-\\sin\\theta": "補角をとると横座標の符号が変わる。"
+      }
+    },
+    "gm-step-64-16-5-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-45^\\circ",
+      "wrongReasons": {
+        "90^\\circ-45^\\circ": "三角形の内角になる補角を選ぼう。",
+        "180^\\circ+45^\\circ": "三角形の内角になる補角を選ぼう。"
+      }
+    },
+    "gm-step-66-16-1-q1": {
+      "validator": "exact",
+      "answer": "9+4",
+      "wrongReasons": {
+        "6+4": "各辺の長さを2乗してから足そう。",
+        "9+2": "各辺の長さを2乗してから足そう。"
+      }
+    },
+    "gm-step-67-16-1-q1": {
+      "validator": "exact",
+      "answer": ">",
+      "wrongReasons": {
+        "=": "分母が正なので、分子の 41−36 の符号を見よう。",
+        "<": "分母が正なので、分子の 41−36 の符号を見よう。"
+      }
+    },
+    "gm-step-68-24-1-q1": {
+      "validator": "exact",
+      "answer": "<",
+      "wrongReasons": {
+        ">": "分母の符号は正。分子の符号を調べよう。",
+        "=": "分母の符号は正。分子の符号を調べよう。"
+      }
+    },
+    "gm-step-69-19-1-q1": {
+      "validator": "exact",
+      "answer": "3\\cdot\\frac2{\\sqrt3}",
+      "wrongReasons": {
+        "3\\cdot\\frac{\\sqrt3}2": "分数で割る代わりに逆数を掛けよう。",
+        "\\frac23\\cdot\\sqrt3": "分数で割る代わりに逆数を掛けよう。"
+      }
+    },
+    "gm-step-69-19-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac6{\\sqrt6}",
+      "wrongReasons": {
+        "\\frac6{\\sqrt5}": "分母の2つの平方根を掛けてまとめよう。",
+        "\\frac{6\\sqrt2}{\\sqrt3}": "分母の2つの平方根を掛けてまとめよう。"
+      }
+    },
+    "gm-step-69-26-1-q1": {
+      "validator": "exact",
+      "answer": "\\sqrt6 c",
+      "wrongReasons": {
+        "2\\sqrt6 c": "余弦を含む項は直前に求めた値に置き換えよう。",
+        "6c": "余弦を含む項は直前に求めた値に置き換えよう。"
+      }
+    },
+    "gm-step-69-28-1-q1": {
+      "validator": "exact",
+      "answer": "6",
+      "wrongReasons": {
+        "36": "負の数の平方と、負の数どうしの積を別々に考えよう。",
+        "-6": "負の数の平方と、負の数どうしの積を別々に考えよう。"
+      }
+    },
+    "gm-step-69-28-1-q2": {
+      "validator": "exact",
+      "answer": "12",
+      "wrongReasons": {
+        "7": "負の数の平方と、負の数どうしの積を別々に考えよう。",
+        "-12": "負の数の平方と、負の数どうしの積を別々に考えよう。"
+      }
+    },
+    "gm-step-70-9-1-q1": {
+      "validator": "exact",
+      "answer": "2\\sqrt3",
+      "wrongReasons": {
+        "2": "二乗の展開で、積の項は2つある。",
+        "\\sqrt3": "二乗の展開で、積の項は2つある。"
+      }
+    },
+    "gm-step-70-11-1-q1": {
+      "validator": "exact",
+      "answer": "2\\sqrt3",
+      "wrongReasons": {
+        "\\sqrt3": "根号の中で6を2で割ろう。",
+        "2\\sqrt{12}": "根号の中で6を2で割ろう。"
+      }
+    },
+    "gm-step-70-11-2-q1": {
+      "validator": "exact",
+      "answer": "2\\cdot3-2\\sqrt3",
+      "wrongReasons": {
+        "2\\cdot3-1": "かっこの両方の項に係数を掛けよう。",
+        "6+2\\sqrt3": "かっこの両方の項に係数を掛けよう。"
+      }
+    },
+    "gm-step-70-14-1-q1": {
+      "validator": "exact",
+      "answer": "6+4-2\\sqrt3-6+2\\sqrt3",
+      "wrongReasons": {
+        "6+4-2\\sqrt3-6-2\\sqrt3": "引くかっこの中の両方の符号を変えよう。",
+        "6+4+2\\sqrt3-6+2\\sqrt3": "引くかっこの中の両方の符号を変えよう。"
+      }
+    },
+    "gm-step-70-27-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-60^\\circ",
+      "wrongReasons": {
+        "180^\\circ-30^\\circ": "余弦が正の2分の1になる角の補角を使おう。",
+        "90^\\circ-60^\\circ": "余弦が正の2分の1になる角の補角を使おう。"
+      }
+    },
+    "gm-step-71-21-1-q1": {
+      "validator": "exact",
+      "answer": "a^2b^2",
+      "wrongReasons": {
+        "a^2c^2": "左辺と右辺の各項に外側の平方を掛けよう。",
+        "b^2c^2": "左辺と右辺の各項に外側の平方を掛けよう。"
+      }
+    },
+    "gm-step-71-21-2-q1": {
+      "validator": "exact",
+      "answer": "a^4-b^4",
+      "wrongReasons": {
+        "b^4-a^4": "左に c を含む項、右に4乗の項を集めよう。",
+        "a^4+b^4": "左に c を含む項、右に4乗の項を集めよう。"
+      }
+    },
+    "gm-step-72-17-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{c^2}{4R^2}",
+      "wrongReasons": {
+        "\\frac c{2R}": "正弦を辺と直径の比に直し、分母も2乗しよう。",
+        "\\frac{c^2}{2R}": "正弦を辺と直径の比に直し、分母も2乗しよう。"
+      }
+    },
+    "gm-step-73-7-1-q1": {
+      "validator": "exact",
+      "answer": "AH^2+CH^2",
+      "wrongReasons": {
+        "AH^2-CH^2": "直角を挟む2辺を選ぼう。",
+        "AB^2+CH^2": "直角を挟む2辺を選ぼう。"
+      }
+    },
+    "gm-step-73-7-2-q1": {
+      "validator": "exact",
+      "answer": "3^2+6^2",
+      "wrongReasons": {
+        "6^2-3^2": "各辺を2乗してから足そう。",
+        "3+6": "各辺を2乗してから足そう。"
+      }
+    },
+    "gm-step-73-7-2-q2": {
+      "validator": "exact",
+      "answer": "45",
+      "wrongReasons": {
+        "9": "各辺を2乗してから足そう。",
+        "27": "各辺を2乗してから足そう。"
+      }
+    },
+    "gm-step-73-7-3-q1": {
+      "validator": "exact",
+      "answer": "9\\times5",
+      "wrongReasons": {
+        "3\\times5": "45 を平方数と残りの積に分けよう。",
+        "9+5": "45 を平方数と残りの積に分けよう。"
+      }
+    },
+    "gm-step-73-13-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac6{3\\sqrt5}",
+      "wrongReasons": {
+        "\\frac3{3\\sqrt5}": "対辺と斜辺の長さを代入しよう。",
+        "\\frac{3\\sqrt5}6": "対辺と斜辺の長さを代入しよう。"
+      }
+    },
+    "gm-step-74-5-1-q1": {
+      "validator": "exact",
+      "answer": "BC+CH",
+      "wrongReasons": {
+        "BC-CH": "B から C を通って H まで進もう。",
+        "BC+AH": "B から C を通って H まで進もう。"
+      }
+    },
+    "gm-step-74-7-1-q1": {
+      "validator": "exact",
+      "answer": "BH^2+AH^2",
+      "wrongReasons": {
+        "BH^2-AH^2": "直角三角形 ABH の斜辺を確認しよう。",
+        "BC^2+AH^2": "直角三角形 ABH の斜辺を確認しよう。"
+      }
+    },
+    "gm-step-74-7-2-q1": {
+      "validator": "exact",
+      "answer": "9^2+6^2",
+      "wrongReasons": {
+        "9^2-6^2": "9 と6の平方を足そう。",
+        "6^2+6^2": "9 と6の平方を足そう。"
+      }
+    },
+    "gm-step-74-7-2-q2": {
+      "validator": "exact",
+      "answer": "117",
+      "wrongReasons": {
+        "45": "9 と6の平方を足そう。",
+        "72": "9 と6の平方を足そう。"
+      }
+    },
+    "gm-step-74-7-3-q1": {
+      "validator": "exact",
+      "answer": "9\\times13",
+      "wrongReasons": {
+        "9\\times11": "根号から3を取り出せる積を選ぼう。",
+        "3\\times13": "根号から3を取り出せる積を選ぼう。"
+      }
+    },
+    "gm-step-74-14-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt5}2",
+      "wrongReasons": {
+        "\\frac2{\\sqrt5}": "分母の分数を逆数にして掛けよう。",
+        "\\frac52": "分母の分数を逆数にして掛けよう。"
+      }
+    },
+    "gm-step-75-9-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac2{3\\sqrt{65}}",
+      "wrongReasons": {
+        "\\frac{3\\sqrt{65}}2": "割る数の分子と分母を入れ替えよう。",
+        "\\frac{2\\sqrt{65}}3": "割る数の分子と分母を入れ替えよう。"
+      }
+    },
+    "gm-step-75-11-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt{65}}{\\sqrt{65}}",
+      "wrongReasons": {
+        "\\frac{65}{65}": "分母を整数にする形の1を選ぼう。",
+        "\\frac{65}{\\sqrt{65}}": "分母を整数にする形の1を選ぼう。"
+      }
+    },
+    "gm-step-76-10-1-q1": {
+      "validator": "exact",
+      "answer": "36+64-16",
+      "wrongReasons": {
+        "36+64+16": "対辺の平方を引こう。",
+        "36+16-64": "対辺の平方を引こう。"
+      }
+    },
+    "gm-step-76-10-1-q2": {
+      "validator": "exact",
+      "answer": "84",
+      "wrongReasons": {
+        "116": "対辺の平方を引こう。",
+        "-12": "対辺の平方を引こう。"
+      }
+    },
+    "gm-step-76-10-2-q1": {
+      "validator": "exact",
+      "answer": "96",
+      "wrongReasons": {
+        "48": "分母の係数2も掛けよう。",
+        "84": "分母の係数2も掛けよう。"
+      }
+    },
+    "gm-step-76-10-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac{84}{96}",
+      "wrongReasons": {
+        "\\frac{96}{84}": "分子と分母を入れ、12で約分しよう。",
+        "\\frac{84}{48}": "分子と分母を入れ、12で約分しよう。"
+      }
+    },
+    "gm-step-77-11-1-q1": {
+      "validator": "exact",
+      "answer": "2AB\\cdot BM\\cos B",
+      "wrongReasons": {
+        "2AB\\cdot AM\\cos B": "角 B を挟む2辺に余弦定理を使おう。",
+        "2AB\\cdot BM\\sin B": "角 B を挟む2辺に余弦定理を使おう。"
+      }
+    },
+    "gm-step-77-13-1-q1": {
+      "validator": "exact",
+      "answer": "6^2+4^2-42",
+      "wrongReasons": {
+        "6^2+4^2+42": "AB と BM の平方の和から、求めた項を引こう。",
+        "8^2+4^2-42": "AB と BM の平方の和から、求めた項を引こう。"
+      }
+    },
+    "gm-step-77-13-1-q2": {
+      "validator": "exact",
+      "answer": "36+16-42",
+      "wrongReasons": {
+        "36+16+42": "AB と BM の平方の和から、求めた項を引こう。",
+        "64+16-42": "AB と BM の平方の和から、求めた項を引こう。"
+      }
+    },
+    "gm-step-78-6-1-q1": {
+      "validator": "exact",
+      "answer": "3-2\\sqrt3+1",
+      "wrongReasons": {
+        "3-\\sqrt3+1": "差の平方の真ん中は積の2倍を引く。",
+        "3-2\\sqrt3-1": "差の平方の真ん中は積の2倍を引く。"
+      }
+    },
+    "gm-step-78-9-1-q1": {
+      "validator": "exact",
+      "answer": "2+4-2\\sqrt3-4",
+      "wrongReasons": {
+        "2+4-2\\sqrt3+4": "平方を代入して整数部分をまとめよう。",
+        "2+4-2\\sqrt3-2": "平方を代入して整数部分をまとめよう。"
+      }
+    },
+    "gm-step-78-9-1-q2": {
+      "validator": "exact",
+      "answer": "2-2\\sqrt3",
+      "wrongReasons": {
+        "10-2\\sqrt3": "平方を代入して整数部分をまとめよう。",
+        "4-2\\sqrt3": "平方を代入して整数部分をまとめよう。"
+      }
+    },
+    "gm-step-78-20-1-q1": {
+      "validator": "exact",
+      "answer": "2ca",
+      "wrongReasons": {
+        "2ab": "角 B を挟む2辺を使おう。",
+        "2bc": "角 B を挟む2辺を使おう。"
+      }
+    },
+    "gm-step-78-20-2-q1": {
+      "validator": "exact",
+      "answer": "4(\\sqrt3-1)",
+      "wrongReasons": {
+        "2(\\sqrt3-1)": "a と c を代入して共通因数を探そう。",
+        "4\\sqrt3": "a と c を代入して共通因数を探そう。"
+      }
+    },
+    "gm-step-78-23-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-(135^\\circ+30^\\circ)",
+      "wrongReasons": {
+        "180^\\circ-135^\\circ": "内角の和から2角を引こう。",
+        "135^\\circ-30^\\circ": "内角の和から2角を引こう。"
+      }
+    },
+    "gm-step-78-30-1-q1": {
+      "validator": "exact",
+      "answer": "2\\sqrt2",
+      "wrongReasons": {
+        "\\sqrt2": "分母の分数の逆数を掛けよう。",
+        "\\frac2{\\sqrt2}": "分母の分数の逆数を掛けよう。"
+      }
+    },
+    "gm-step-79-4-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-(30^\\circ+105^\\circ)",
+      "wrongReasons": {
+        "180^\\circ-105^\\circ": "角 B と角 C を内角の和から引こう。",
+        "105^\\circ-30^\\circ": "角 B と角 C を内角の和から引こう。"
+      }
+    },
+    "gm-step-79-15-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sin30^\\circ}{\\sin45^\\circ}",
+      "wrongReasons": {
+        "\\frac{\\sin45^\\circ}{\\sin30^\\circ}": "両辺に角 B の正弦を掛け、角 A の正弦で割ろう。",
+        "\\sin45^\\circ": "両辺に角 B の正弦を掛け、角 A の正弦で割ろう。"
+      }
+    },
+    "gm-step-79-15-1-q2": {
+      "validator": "exact",
+      "answer": "2\\cdot\\frac12\\cdot\\sqrt2",
+      "wrongReasons": {
+        "2\\cdot\\frac12\\div\\sqrt2": "両辺に角 B の正弦を掛け、角 A の正弦で割ろう。",
+        "2\\cdot2\\cdot\\sqrt2": "両辺に角 B の正弦を掛け、角 A の正弦で割ろう。"
+      }
+    },
+    "gm-step-79-31-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{2\\pm2\\sqrt3}2",
+      "wrongReasons": {
+        "\\frac{2\\pm\\sqrt3}2": "判別式の平方根から2を取り出そう。",
+        "\\frac{-2\\pm2\\sqrt3}2": "判別式の平方根から2を取り出そう。"
+      }
+    },
+    "gm-step-80-22-1-q1": {
+      "validator": "exact",
+      "answer": "(25+9-49)k^2",
+      "wrongReasons": {
+        "(25+9+49)k^2": "各項の係数も2乗してから共通因数をくくろう。",
+        "(5+3-7)k^2": "各項の係数も2乗してから共通因数をくくろう。"
+      }
+    },
+    "gm-step-80-28-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{-15k^2}{30k^2}",
+      "wrongReasons": {
+        "\\frac{30k^2}{-15k^2}": "余弦定理の分子 N と分母 D の順に置こう。",
+        "\\frac{15k^2}{30k^2}": "余弦定理の分子 N と分母 D の順に置こう。"
+      }
+    },
+    "gm-step-82-9-1-q1": {
+      "validator": "exact",
+      "answer": "6\\cdot\\frac{\\sqrt3}2",
+      "wrongReasons": {
+        "6\\cdot\\frac12": "BC と角 B の正弦を代入しよう。",
+        "8\\cdot\\frac{\\sqrt3}2": "BC と角 B の正弦を代入しよう。"
+      }
+    },
+    "gm-step-82-14-1-q1": {
+      "validator": "exact",
+      "answer": "\\sqrt3",
+      "wrongReasons": {
+        "3": "分母の2と係数24を約分しよう。",
+        "\\sqrt2": "分母の2と係数24を約分しよう。"
+      }
+    },
+    "gm-step-83-9-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-135^\\circ",
+      "wrongReasons": {
+        "180^\\circ-45^\\circ": "辺を延長した直線上で補角をつくろう。",
+        "180^\\circ+135^\\circ": "辺を延長した直線上で補角をつくろう。"
+      }
+    },
+    "gm-step-83-13-1-q1": {
+      "validator": "exact",
+      "answer": "BC\\sin\\angle HCB",
+      "wrongReasons": {
+        "BC\\cos C": "直角三角形 BCH で斜辺 BC と角 C の対辺を使おう。",
+        "AC\\sin C": "直角三角形 BCH で斜辺 BC と角 C の対辺を使おう。"
+      }
+    },
+    "gm-step-83-17-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt2}{\\sqrt2}",
+      "wrongReasons": {
+        "\\frac22": "根号を消すには分子と分母に同じ平方根を掛ける。",
+        "\\frac{\\sqrt2}2": "根号を消すには分子と分母に同じ平方根を掛ける。"
+      }
+    },
+    "gm-step-83-17-1-q2": {
+      "validator": "exact",
+      "answer": "\\frac{10\\sqrt2}2",
+      "wrongReasons": {
+        "\\frac{10\\sqrt2}4": "根号を消すには分子と分母に同じ平方根を掛ける。",
+        "\\frac{10}2": "根号を消すには分子と分母に同じ平方根を掛ける。"
+      }
+    },
+    "gm-step-84-6-1-q1": {
+      "validator": "exact",
+      "answer": "49+25-64",
+      "wrongReasons": {
+        "49+25+64": "各辺の長さを2乗してから足し引きしよう。",
+        "49+10-64": "各辺の長さを2乗してから足し引きしよう。"
+      }
+    },
+    "gm-step-84-8-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{10}{70}",
+      "wrongReasons": {
+        "\\frac{70}{10}": "求めた分子と分母をもとの式に戻そう。",
+        "\\frac{10}{35}": "求めた分子と分母をもとの式に戻そう。"
+      }
+    },
+    "gm-step-84-11-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{49-1}{49}",
+      "wrongReasons": {
+        "\\frac{7-1}7": "1 を分母49の分数に直そう。",
+        "\\frac{49+1}{49}": "1 を分母49の分数に直そう。"
+      }
+    },
+    "gm-step-84-15-1-q1": {
+      "validator": "exact",
+      "answer": "16\\cdot3",
+      "wrongReasons": {
+        "8\\cdot3": "48 を平方数の倍数で表そう。",
+        "16+3": "48 を平方数の倍数で表そう。"
+      }
+    },
+    "gm-step-84-15-1-q2": {
+      "validator": "exact",
+      "answer": "4\\sqrt3",
+      "wrongReasons": {
+        "8\\sqrt3": "48 を平方数の倍数で表そう。",
+        "16\\sqrt3": "48 を平方数の倍数で表そう。"
+      }
+    },
+    "gm-step-84-20-1-q1": {
+      "validator": "exact",
+      "answer": "5\\cdot2\\sqrt3",
+      "wrongReasons": {
+        "5\\cdot4\\sqrt3": "35 と7、4 と2をそれぞれ約分しよう。",
+        "7\\cdot2\\sqrt3": "35 と7、4 と2をそれぞれ約分しよう。"
+      }
+    },
+    "gm-step-85-7-1-q1": {
+      "validator": "exact",
+      "answer": "16+36-10",
+      "wrongReasons": {
+        "16+36+10": "根号の2乗はすでに10と求めたね。",
+        "8+12-10": "根号の2乗はすでに10と求めたね。"
+      }
+    },
+    "gm-step-85-9-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{42\\div6}{48\\div6}",
+      "wrongReasons": {
+        "\\frac{42-6}{48-6}": "分子と分母を最大公約数で割ろう。",
+        "\\frac{48\\div6}{42\\div6}": "分子と分母を最大公約数で割ろう。"
+      }
+    },
+    "gm-step-85-12-1-q1": {
+      "validator": "exact",
+      "answer": "1-\\frac{49}{64}",
+      "wrongReasons": {
+        "1-\\frac7{64}": "平方を求め、1 と分母をそろえよう。",
+        "1-\\frac{49}8": "平方を求め、1 と分母をそろえよう。"
+      }
+    },
+    "gm-step-85-12-1-q2": {
+      "validator": "exact",
+      "answer": "\\frac{64-49}{64}",
+      "wrongReasons": {
+        "\\frac{64-7}{64}": "平方を求め、1 と分母をそろえよう。",
+        "\\frac{49-64}{64}": "平方を求め、1 と分母をそろえよう。"
+      }
+    },
+    "gm-step-85-21-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt{15}}8",
+      "wrongReasons": {
+        "\\frac78": "面積の式には角 C の正弦を使おう。",
+        "\\frac{15}{64}": "面積の式には角 C の正弦を使おう。"
+      }
+    },
+    "gm-step-85-21-2-q1": {
+      "validator": "exact",
+      "answer": "12\\div4",
+      "wrongReasons": {
+        "12-4": "分子と分母を同じ数で割ろう。",
+        "12\\div2": "分子と分母を同じ数で割ろう。"
+      }
+    },
+    "gm-step-87-28-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac6{\\sqrt3}",
+      "wrongReasons": {
+        "\\frac6{2\\sqrt3}": "分母で2と2分の1を掛けよう。",
+        "\\frac3{\\sqrt3}": "分母で2と2分の1を掛けよう。"
+      }
+    },
+    "gm-step-87-28-2-q1": {
+      "validator": "exact",
+      "answer": "3",
+      "wrongReasons": {
+        "6": "分子と分母に同じ平方根を掛けよう。",
+        "\\sqrt3": "分子と分母に同じ平方根を掛けよう。"
+      }
+    },
+    "gm-step-87-31-1-q1": {
+      "validator": "exact",
+      "answer": "OH^2+AH^2",
+      "wrongReasons": {
+        "OH^2-AH^2": "直角三角形 OHA の斜辺は OA だよ。",
+        "AH^2-OH^2": "直角三角形 OHA の斜辺は OA だよ。"
+      }
+    },
+    "gm-step-87-34-1-q1": {
+      "validator": "exact",
+      "answer": "2^2\\cdot3",
+      "wrongReasons": {
+        "2\\cdot3": "係数の2も2乗しよう。",
+        "2^2\\cdot9": "係数の2も2乗しよう。"
+      }
+    },
+    "gm-step-87-36-1-q1": {
+      "validator": "exact",
+      "answer": "4^2-12",
+      "wrongReasons": {
+        "4^2+12": "斜辺 OA と AH の平方を代入しよう。",
+        "6^2-12": "斜辺 OA と AH の平方を代入しよう。"
+      }
+    },
+    "gm-step-87-44-1-q1": {
+      "validator": "exact",
+      "answer": "18\\cdot\\frac{\\sqrt3}2",
+      "wrongReasons": {
+        "36\\cdot\\frac{\\sqrt3}2": "2辺の積を先に半分にしよう。",
+        "18\\cdot\\frac12": "2辺の積を先に半分にしよう。"
+      }
+    },
+    "gm-step-87-48-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac13\\cdot9\\sqrt3\\cdot2",
+      "wrongReasons": {
+        "\\frac13\\cdot9\\sqrt3\\cdot4": "高さには底面に垂直な OH を使おう。",
+        "\\frac12\\cdot9\\sqrt3\\cdot2": "高さには底面に垂直な OH を使おう。"
+      }
+    },
+    "gm-step-90-21-1-q1": {
+      "validator": "exact",
+      "answer": "36\\times3",
+      "wrongReasons": {
+        "18\\times3": "根号の外に出せる平方数を見つけよう。",
+        "36+3": "根号の外に出せる平方数を見つけよう。"
+      }
+    },
+    "gm-step-91-12-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac12br",
+      "wrongReasons": {
+        "\\frac12ar": "それぞれ CA と AB を底辺にすると、高さは共通だよ。",
+        "\\frac12cr": "それぞれ CA と AB を底辺にすると、高さは共通だよ。"
+      }
+    },
+    "gm-step-91-12-1-q2": {
+      "validator": "exact",
+      "answer": "\\frac12cr",
+      "wrongReasons": {
+        "\\frac12br": "それぞれ CA と AB を底辺にすると、高さは共通だよ。",
+        "\\frac12ar": "それぞれ CA と AB を底辺にすると、高さは共通だよ。"
+      }
+    },
+    "gm-step-91-16-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{7+5+8}2",
+      "wrongReasons": {
+        "7+5+8": "半周の長さを求めよう。",
+        "\\frac{7+5}2": "半周の長さを求めよう。"
+      }
+    },
+    "gm-step-91-20-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{10\\sqrt3}{10}",
+      "wrongReasons": {
+        "10\\sqrt3-10": "両辺を半周の長さで割ろう。",
+        "\\frac{10}{10\\sqrt3}": "両辺を半周の長さで割ろう。"
+      }
+    },
+    "gm-step-92-16-1-q1": {
+      "validator": "exact",
+      "answer": "abc",
+      "wrongReasons": {
+        "bc": "代入した2つの分数の分子どうしを掛けよう。",
+        "ab": "代入した2つの分数の分子どうしを掛けよう。"
+      }
+    },
+    "gm-step-93-12-1-q1": {
+      "validator": "exact",
+      "answer": "8R^3",
+      "wrongReasons": {
+        "6R^3": "2 も R も3乗しよう。",
+        "2R^3": "2 も R も3乗しよう。"
+      }
+    },
+    "gm-step-93-12-2-q1": {
+      "validator": "exact",
+      "answer": "3-1",
+      "wrongReasons": {
+        "3": "同じ底の累乗を割るときは指数を引こう。",
+        "3+1": "同じ底の累乗を割るときは指数を引こう。"
+      }
+    },
+    "gm-step-94-24-1-q1": {
+      "validator": "exact",
+      "answer": "(x+y)u",
+      "wrongReasons": {
+        "(x+y)v": "初めの2項に共通する文字をくくろう。",
+        "xyu": "初めの2項に共通する文字をくくろう。"
+      }
+    },
+    "gm-step-94-24-2-q1": {
+      "validator": "exact",
+      "answer": "(x+y)v",
+      "wrongReasons": {
+        "(x+y)u": "後ろの2項も同じかっこができるようにしよう。",
+        "xyv": "後ろの2項も同じかっこができるようにしよう。"
+      }
+    },
+    "gm-step-95-6-1-q1": {
+      "validator": "exact",
+      "answer": "AB^2+AD^2",
+      "wrongReasons": {
+        "AB^2-AD^2": "面 ABD で直角を挟む2辺を選ぼう。",
+        "AD^2+AE^2": "面 ABD で直角を挟む2辺を選ぼう。"
+      }
+    },
+    "gm-step-95-6-1-q2": {
+      "validator": "exact",
+      "answer": "2^2+1^2",
+      "wrongReasons": {
+        "2^2-1^2": "面 ABD で直角を挟む2辺を選ぼう。",
+        "1^2+3^2": "面 ABD で直角を挟む2辺を選ぼう。"
+      }
+    },
+    "gm-step-95-8-1-q1": {
+      "validator": "exact",
+      "answer": "AD^2+AE^2",
+      "wrongReasons": {
+        "AB^2+AE^2": "三角形 ADE の斜辺に注目しよう。",
+        "AE^2-AD^2": "三角形 ADE の斜辺に注目しよう。"
+      }
+    },
+    "gm-step-95-8-1-q2": {
+      "validator": "exact",
+      "answer": "1^2+3^2",
+      "wrongReasons": {
+        "2^2+3^2": "三角形 ADE の斜辺に注目しよう。",
+        "3^2-1^2": "三角形 ADE の斜辺に注目しよう。"
+      }
+    },
+    "gm-step-95-10-1-q1": {
+      "validator": "exact",
+      "answer": "AE^2+AB^2",
+      "wrongReasons": {
+        "AE^2+AD^2": "三角形 ABE で三平方の定理を使おう。",
+        "AE^2-AB^2": "三角形 ABE で三平方の定理を使おう。"
+      }
+    },
+    "gm-step-95-10-1-q2": {
+      "validator": "exact",
+      "answer": "3^2+2^2",
+      "wrongReasons": {
+        "3^2+1^2": "三角形 ABE で三平方の定理を使おう。",
+        "3^2-2^2": "三角形 ABE で三平方の定理を使おう。"
+      }
+    },
+    "gm-step-95-31-1-q1": {
+      "validator": "exact",
+      "answer": "2",
+      "wrongReasons": {
+        "8": "50 を25と2の積に分けよう。",
+        "28": "50 を25と2の積に分けよう。"
+      }
+    },
+    "gm-step-95-31-1-q2": {
+      "validator": "exact",
+      "answer": "5\\sqrt2",
+      "wrongReasons": {
+        "2\\sqrt5": "50 を25と2の積に分けよう。",
+        "5\\sqrt5": "50 を25と2の積に分けよう。"
+      }
+    },
+    "gm-step-95-31-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac1{5\\sqrt2}",
+      "wrongReasons": {
+        "\\frac1{10\\sqrt2}": "分子と分母を2で割ろう。",
+        "\\frac2{5\\sqrt2}": "分子と分母を2で割ろう。"
+      }
+    },
+    "gm-step-95-31-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt2}{\\sqrt2}",
+      "wrongReasons": {
+        "\\frac22": "分母の根号を消す形の1を選ぼう。",
+        "\\frac2{\\sqrt2}": "分母の根号を消す形の1を選ぼう。"
+      }
+    },
+    "gm-step-96-5-1-q1": {
+      "validator": "exact",
+      "answer": "1-\\cos^2\\theta",
+      "wrongReasons": {
+        "1+\\cos^2\\theta": "正弦と余弦の平方の和は1だよ。",
+        "1-\\cos\\theta": "正弦と余弦の平方の和は1だよ。"
+      }
+    },
+    "gm-step-96-5-2-q1": {
+      "validator": "exact",
+      "answer": "1-\\frac2{100}",
+      "wrongReasons": {
+        "1-\\frac2{10}": "根号と分母をそれぞれ2乗しよう。",
+        "1-\\frac4{100}": "根号と分母をそれぞれ2乗しよう。"
+      }
+    },
+    "gm-step-96-7-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac7{5\\sqrt2}",
+      "wrongReasons": {
+        "\\frac7{25}": "50 の平方根は25の平方根と2の平方根の積だよ。",
+        "\\frac{49}{5\\sqrt2}": "50 の平方根は25の平方根と2の平方根の積だよ。"
+      }
+    },
+    "gm-step-96-10-1-q1": {
+      "validator": "exact",
+      "answer": "\\sqrt{100}",
+      "wrongReasons": {
+        "\\sqrt{17}": "根号の中で3つの数を掛けよう。",
+        "\\sqrt{50}": "根号の中で3つの数を掛けよう。"
+      }
+    },
+    "gm-step-96-10-1-q2": {
+      "validator": "exact",
+      "answer": "10",
+      "wrongReasons": {
+        "5": "根号の中で3つの数を掛けよう。",
+        "100": "根号の中で3つの数を掛けよう。"
+      }
+    },
+    "gm-step-97-5-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac12\\cdot2\\cdot1",
+      "wrongReasons": {
+        "2\\cdot1": "底辺 AB に垂直な AD を高さにしよう。",
+        "\\frac12\\cdot2\\cdot3": "底辺 AB に垂直な AD を高さにしよう。"
+      }
+    },
+    "gm-step-97-9-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac13 S_{ABD}\\cdot EA",
+      "wrongReasons": {
+        "\\frac12 S_{ABD}\\cdot EA": "三角錐の体積は底面積と高さの積の3分の1だよ。",
+        "S_{ABD}\\cdot EA": "三角錐の体積は底面積と高さの積の3分の1だよ。"
+      }
+    },
+    "gm-step-97-9-1-q2": {
+      "validator": "exact",
+      "answer": "\\frac13\\cdot1\\cdot3",
+      "wrongReasons": {
+        "\\frac12\\cdot1\\cdot3": "三角錐の体積は底面積と高さの積の3分の1だよ。",
+        "1\\cdot3": "三角錐の体積は底面積と高さの積の3分の1だよ。"
+      }
+    },
+    "gm-step-97-13-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac13\\cdot\\frac72h",
+      "wrongReasons": {
+        "\\frac13\\cdot1h": "底面を BDE に替えたときの面積を使おう。",
+        "\\frac12\\cdot\\frac72h": "底面を BDE に替えたときの面積を使おう。"
+      }
+    },
+    "gm-step-97-15-1-q1": {
+      "validator": "exact",
+      "answer": "1\\div\\frac76",
+      "wrongReasons": {
+        "1\\times\\frac76": "高さの係数で両辺を割ろう。",
+        "1-\\frac76": "高さの係数で両辺を割ろう。"
+      }
+    },
+    "gm-step-98-21-1-q1": {
+      "validator": "exact",
+      "answer": "10000+3600",
+      "wrongReasons": {
+        "10000+360": "60 の2乗では10の2乗も掛けよう。",
+        "1000+3600": "60 の2乗では10の2乗も掛けよう。"
+      }
+    },
+    "gm-step-98-26-1-q1": {
+      "validator": "exact",
+      "answer": "13600-6000",
+      "wrongReasons": {
+        "13600+6000": "余弦を含む項を平方の和から引こう。",
+        "13600-12000": "余弦を含む項を平方の和から引こう。"
+      }
+    },
+    "gm-step-98-28-1-q1": {
+      "validator": "exact",
+      "answer": "400\\cdot19",
+      "wrongReasons": {
+        "40\\cdot19": "7600 から平方数を取り出そう。",
+        "20\\cdot19": "7600 から平方数を取り出そう。"
+      }
+    },
+    "gm-step-100-6-1-q1": {
+      "validator": "exact",
+      "answer": "(180^\\circ-30^\\circ)\\div2",
+      "wrongReasons": {
+        "180^\\circ-30^\\circ": "頂角を引いた残りを等しい2つの底角に分けよう。",
+        "90^\\circ-30^\\circ": "頂角を引いた残りを等しい2つの底角に分けよう。"
+      }
+    },
+    "gm-step-100-10-1-q1": {
+      "validator": "exact",
+      "answer": "\\angle ABC-\\angle ABH",
+      "wrongReasons": {
+        "\\angle ABC+\\angle ABH": "B の角を分ける BH に注目しよう。",
+        "\\angle ABH-\\angle ABC": "B の角を分ける BH に注目しよう。"
+      }
+    },
+    "gm-step-100-18-1-q1": {
+      "validator": "exact",
+      "answer": "2\\cdot\\frac12",
+      "wrongReasons": {
+        "2\\cdot\\frac{\\sqrt3}2": "斜辺に30度の正弦を掛けよう。",
+        "2\\div\\frac12": "斜辺に30度の正弦を掛けよう。"
+      }
+    },
+    "gm-step-100-22-1-q1": {
+      "validator": "exact",
+      "answer": "2\\cdot\\frac{\\sqrt3}2",
+      "wrongReasons": {
+        "2\\cdot\\frac12": "隣辺を求めるには余弦を使おう。",
+        "2\\div\\frac{\\sqrt3}2": "隣辺を求めるには余弦を使おう。"
+      }
+    },
+    "gm-step-100-25-1-q1": {
+      "validator": "exact",
+      "answer": "AC-AH",
+      "wrongReasons": {
+        "AC+AH": "A から C の間に H がある。",
+        "AB-BH": "A から C の間に H がある。"
+      }
+    },
+    "gm-step-101-17-1-q1": {
+      "validator": "exact",
+      "answer": "x^2+64-16",
+      "wrongReasons": {
+        "x^2+64+16": "余弦の項を左に移し、両辺から4の平方を引こう。",
+        "16-x^2-64": "余弦の項を左に移し、両辺から4の平方を引こう。"
+      }
+    },
+    "gm-step-101-30-1-q1": {
+      "validator": "exact",
+      "answer": "x^2+36-8",
+      "wrongReasons": {
+        "x^2+36+8": "同じように余弦の項だけを左に残そう。",
+        "8-x^2-36": "同じように余弦の項だけを左に残そう。"
+      }
+    },
+    "gm-step-101-37-1-q1": {
+      "validator": "exact",
+      "answer": "144",
+      "wrongReasons": {
+        "48": "かっこの両方の項に外の数を掛けよう。",
+        "96": "かっこの両方の項に外の数を掛けよう。"
+      }
+    },
+    "gm-step-101-37-1-q2": {
+      "validator": "exact",
+      "answer": "112",
+      "wrongReasons": {
+        "28": "かっこの両方の項に外の数を掛けよう。",
+        "84": "かっこの両方の項に外の数を掛けよう。"
+      }
+    },
+    "gm-step-101-37-2-q1": {
+      "validator": "exact",
+      "answer": "144-112",
+      "wrongReasons": {
+        "112-144": "文字を含む項と定数項を別々の辺に集めよう。",
+        "144+112": "文字を含む項と定数項を別々の辺に集めよう。"
+      }
+    },
+    "gm-step-101-39-1-q1": {
+      "validator": "exact",
+      "answer": "16\\times2",
+      "wrongReasons": {
+        "8\\times2": "根号から取り出せる最大の平方数を探そう。",
+        "16+2": "根号から取り出せる最大の平方数を探そう。"
+      }
+    },
+    "gm-step-102-11-1-q1": {
+      "validator": "exact",
+      "answer": "180^\\circ-(105^\\circ+45^\\circ)",
+      "wrongReasons": {
+        "180^\\circ-105^\\circ": "三角形 ABH の内角の和を使おう。",
+        "105^\\circ-45^\\circ": "三角形 ABH の内角の和を使おう。"
+      }
+    },
+    "gm-step-102-18-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt2}2",
+      "wrongReasons": {
+        "\\frac12": "45度の正弦を代入しよう。",
+        "\\frac{\\sqrt3}2": "45度の正弦を代入しよう。"
+      }
+    },
+    "gm-step-102-31-1-q1": {
+      "validator": "exact",
+      "answer": "6\\sqrt2\\cdot\\sqrt3",
+      "wrongReasons": {
+        "6\\sqrt2\\div\\sqrt3": "BH と正接の値を掛けよう。",
+        "6\\sqrt2\\cdot3": "BH と正接の値を掛けよう。"
+      }
+    },
+    "gm-step-104-16-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt2}2",
+      "wrongReasons": {
+        "\\frac12": "角 AOC の正弦を代入しよう。",
+        "\\frac{\\sqrt3}2": "角 AOC の正弦を代入しよう。"
+      }
+    },
+    "gm-step-104-19-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac12\\cdot5\\cdot OC\\sin30^\\circ",
+      "wrongReasons": {
+        "\\frac12\\cdot7\\cdot OC\\sin30^\\circ": "角 BOC を挟む辺は OB と OC だよ。",
+        "\\frac12\\cdot5\\cdot OC\\cos30^\\circ": "角 BOC を挟む辺は OB と OC だよ。"
+      }
+    },
+    "gm-step-104-22-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{OC}4",
+      "wrongReasons": {
+        "\\frac{OC}7": "分子と分母で共通する長さと分母の4を探そう。",
+        "\\frac5{OC}": "分子と分母で共通する長さと分母の4を探そう。"
+      }
+    },
+    "gm-step-105-6-1-q1": {
+      "validator": "exact",
+      "answer": "5\\sqrt5",
+      "wrongReasons": {
+        "10\\sqrt5": "直径は半径の2倍だよ。",
+        "\\frac{5\\sqrt5}4": "直径は半径の2倍だよ。"
+      }
+    },
+    "gm-step-105-6-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac1{\\sqrt5}",
+      "wrongReasons": {
+        "\\sqrt5": "分子と分母の共通因数を消そう。",
+        "\\frac15": "分子と分母の共通因数を消そう。"
+      }
+    },
+    "gm-step-105-6-4-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt5}{\\sqrt5}",
+      "wrongReasons": {
+        "\\frac55": "分母を有理化しよう。",
+        "\\frac5{\\sqrt5}": "分母を有理化しよう。"
+      }
+    },
+    "gm-step-105-8-2-q1": {
+      "validator": "exact",
+      "answer": "1-\\frac9{25}",
+      "wrongReasons": {
+        "1-\\frac35": "分数を2乗してから1から引こう。",
+        "1+\\frac9{25}": "分数を2乗してから1から引こう。"
+      }
+    },
+    "gm-step-105-8-2-q2": {
+      "validator": "exact",
+      "answer": "\\frac{16}{25}",
+      "wrongReasons": {
+        "\\frac25": "分数を2乗してから1から引こう。",
+        "\\frac{34}{25}": "分数を2乗してから1から引こう。"
+      }
+    },
+    "gm-step-105-17-1-q1": {
+      "validator": "exact",
+      "answer": "4^2\\cdot5",
+      "wrongReasons": {
+        "4\\cdot5": "辺 b の係数と根号をそれぞれ2乗しよう。",
+        "4^2\\cdot25": "辺 b の係数と根号をそれぞれ2乗しよう。"
+      }
+    },
+    "gm-step-105-18-1-q1": {
+      "validator": "exact",
+      "answer": "6c",
+      "wrongReasons": {
+        "3c": "5 を約分して残る係数を掛けよう。",
+        "10c": "5 を約分して残る係数を掛けよう。"
+      }
+    },
+    "gm-step-105-18-2-q1": {
+      "validator": "exact",
+      "answer": "25-80",
+      "wrongReasons": {
+        "80-25": "左辺の80を右辺に移項しよう。",
+        "25+80": "左辺の80を右辺に移項しよう。"
+      }
+    },
+    "gm-step-105-22-1-q1": {
+      "validator": "exact",
+      "answer": "11,-5",
+      "wrongReasons": {
+        "5,-11": "各因数が0になる値を調べ、正の解を残そう。",
+        "11,5": "各因数が0になる値を調べ、正の解を残そう。"
+      }
+    },
+    "gm-step-106-4-2-q1": {
+      "validator": "exact",
+      "answer": "2\\cdot11",
+      "wrongReasons": {
+        "4\\cdot11": "5 を約分し、4 の半分を考えよう。",
+        "11\\div2": "5 を約分し、4 の半分を考えよう。"
+      }
+    },
+    "gm-step-106-8-2-q1": {
+      "validator": "exact",
+      "answer": "16+4\\sqrt5",
+      "wrongReasons": {
+        "16+\\sqrt5": "分母の整数を足し、分子と分母を4で割ろう。",
+        "20\\sqrt5": "分母の整数を足し、分子と分母を4で割ろう。"
+      }
+    },
+    "gm-step-106-10-2-q1": {
+      "validator": "exact",
+      "answer": "4^2-5",
+      "wrongReasons": {
+        "4^2+5": "和と差の積では、真ん中の項が消える。",
+        "4-5": "和と差の積では、真ん中の項が消える。"
+      }
+    },
+    "gm-step-106-10-2-q2": {
+      "validator": "exact",
+      "answer": "11",
+      "wrongReasons": {
+        "21": "和と差の積では、真ん中の項が消える。",
+        "-1": "和と差の積では、真ん中の項が消える。"
+      }
+    },
+    "gm-step-107-22-1-q1": {
+      "validator": "exact",
+      "answer": "41-149",
+      "wrongReasons": {
+        "149-41": "余弦の項を右辺、定数項を左辺にまとめよう。",
+        "41+149": "余弦の項を右辺、定数項を左辺にまとめよう。"
+      }
+    },
+    "gm-step-107-23-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{-108}{180}",
+      "wrongReasons": {
+        "\\frac{108}{180}": "定数の差を計算し、両辺を180で割ろう。",
+        "\\frac{-180}{108}": "定数の差を計算し、両辺を180で割ろう。"
+      }
+    },
+    "gm-step-107-25-2-q1": {
+      "validator": "exact",
+      "answer": "24",
+      "wrongReasons": {
+        "8": "40 を5で割って3倍し、負号が2つあることに注意しよう。",
+        "40": "40 を5で割って3倍し、負号が2つあることに注意しよう。"
+      }
+    },
+    "gm-step-108-5-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac9{25}",
+      "wrongReasons": {
+        "-\\frac9{25}": "負の数を2乗すると正になる。",
+        "\\frac6{10}": "負の数を2乗すると正になる。"
+      }
+    },
+    "gm-step-108-5-2-q2": {
+      "validator": "exact",
+      "answer": "\\frac{16}{25}",
+      "wrongReasons": {
+        "\\frac{34}{25}": "負の数を2乗すると正になる。",
+        "\\frac25": "負の数を2乗すると正になる。"
+      }
+    },
+    "gm-step-108-7-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac58",
+      "wrongReasons": {
+        "\\frac85": "分母の分数を逆数にして掛けよう。",
+        "\\frac52": "分母の分数を逆数にして掛けよう。"
+      }
+    },
+    "gm-step-109-7-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac12 AB\\cdot BC\\sin\\theta",
+      "wrongReasons": {
+        "\\frac12 AB\\cdot AC\\sin\\theta": "角 B を挟む2辺を選ぼう。",
+        "\\frac12 AB\\cdot BC\\cos\\theta": "角 B を挟む2辺を選ぼう。"
+      }
+    },
+    "gm-step-109-7-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac12 CD\\cdot DA\\sin\\theta",
+      "wrongReasons": {
+        "\\frac12 CD\\cdot DA\\cos\\theta": "角 D の正弦を、その補角の正弦に置き換えよう。",
+        "\\frac12 AC\\cdot DA\\sin\\theta": "角 D の正弦を、その補角の正弦に置き換えよう。"
+      }
+    },
+    "gm-step-109-7-3-q1": {
+      "validator": "exact",
+      "answer": "10",
+      "wrongReasons": {
+        "9": "共通の正弦をくくった後の係数を、三角形ごとに求めよう。",
+        "20": "共通の正弦をくくった後の係数を、三角形ごとに求めよう。"
+      }
+    },
+    "gm-step-109-7-3-q2": {
+      "validator": "exact",
+      "answer": "35",
+      "wrongReasons": {
+        "17": "共通の正弦をくくった後の係数を、三角形ごとに求めよう。",
+        "70": "共通の正弦をくくった後の係数を、三角形ごとに求めよう。"
+      }
+    },
+    "gm-step-110-7-1-q1": {
+      "validator": "exact",
+      "answer": "x",
+      "wrongReasons": {
+        "OC\\tan60^\\circ": "両辺に OB を掛けて分母を消そう。",
+        "BC": "両辺に OB を掛けて分母を消そう。"
+      }
+    },
+    "gm-step-110-15-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac{x^2}3",
+      "wrongReasons": {
+        "\\frac x3": "分子も分母も2乗しよう。",
+        "\\frac{x^2}{\\sqrt3}": "分子も分母も2乗しよう。"
+      }
+    },
+    "gm-step-110-15-3-q1": {
+      "validator": "exact",
+      "answer": "x^2",
+      "wrongReasons": {
+        "2x^2": "2 と根号をそれぞれ約分し、x の積を残そう。",
+        "3x^2": "2 と根号をそれぞれ約分し、x の積を残そう。"
+      }
+    },
+    "gm-step-110-17-1-q1": {
+      "validator": "exact",
+      "answer": "100\\times3",
+      "wrongReasons": {
+        "100\\div3": "分母を消すために両辺に3を掛けよう。",
+        "100+3": "分母を消すために両辺に3を掛けよう。"
+      }
+    },
+    "gm-step-110-19-1-q1": {
+      "validator": "exact",
+      "answer": "100\\times3",
+      "wrongReasons": {
+        "10\\times3": "根号の外に出せる平方数を探そう。",
+        "100+3": "根号の外に出せる平方数を探そう。"
+      }
+    },
+    "gm-step-111-7-3-q1": {
+      "validator": "exact",
+      "answer": "4",
+      "wrongReasons": {
+        "2": "面積公式の2分の1と正弦の2分の1を掛けよう。",
+        "8": "面積公式の2分の1と正弦の2分の1を掛けよう。"
+      }
+    },
+    "gm-step-112-5-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{OB}{AB}",
+      "wrongReasons": {
+        "\\frac{AB}{OB}": "三角形 ABO で角 B の隣辺を斜辺で割ろう。",
+        "\\frac{OA}{AB}": "三角形 ABO で角 B の隣辺を斜辺で割ろう。"
+      }
+    },
+    "gm-step-112-7-1-q1": {
+      "validator": "exact",
+      "answer": "\\sqrt2:1",
+      "wrongReasons": {
+        "1:\\sqrt2": "斜辺と直角を挟む辺の比を思い出そう。",
+        "2:1": "斜辺と直角を挟む辺の比を思い出そう。"
+      }
+    },
+    "gm-step-112-14-1-q1": {
+      "validator": "exact",
+      "answer": "100\\cdot6",
+      "wrongReasons": {
+        "10\\cdot6": "係数10も2乗しよう。",
+        "100\\cdot36": "係数10も2乗しよう。"
+      }
+    },
+    "gm-step-112-14-1-q2": {
+      "validator": "exact",
+      "answer": "600",
+      "wrongReasons": {
+        "60": "係数10も2乗しよう。",
+        "3600": "係数10も2乗しよう。"
+      }
+    },
+    "gm-step-112-14-2-q1": {
+      "validator": "exact",
+      "answer": "900",
+      "wrongReasons": {
+        "800": "対辺 BC の平方は引こう。",
+        "1100": "対辺 BC の平方は引こう。"
+      }
+    },
+    "gm-step-112-14-3-q1": {
+      "validator": "exact",
+      "answer": "400\\sqrt6",
+      "wrongReasons": {
+        "40\\sqrt6": "根号の前の係数を掛けよう。",
+        "200\\sqrt6": "根号の前の係数を掛けよう。"
+      }
+    },
+    "gm-step-112-14-4-q1": {
+      "validator": "exact",
+      "answer": "\\frac9{4\\sqrt6}",
+      "wrongReasons": {
+        "\\frac4{9\\sqrt6}": "分子と分母を100で割ろう。",
+        "\\frac9{40\\sqrt6}": "分子と分母を100で割ろう。"
+      }
+    },
+    "gm-step-112-14-5-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt6}{\\sqrt6}",
+      "wrongReasons": {
+        "\\frac66": "分子と分母に同じ根号を掛けて有理化しよう。",
+        "\\frac6{\\sqrt6}": "分子と分母に同じ根号を掛けて有理化しよう。"
+      }
+    },
+    "gm-step-112-14-5-q2": {
+      "validator": "exact",
+      "answer": "\\frac{9\\sqrt6}{24}",
+      "wrongReasons": {
+        "\\frac{9\\sqrt6}4": "分子と分母に同じ根号を掛けて有理化しよう。",
+        "\\frac{9\\sqrt6}{12}": "分子と分母に同じ根号を掛けて有理化しよう。"
+      }
+    },
+    "gm-step-112-16-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac{9\\cdot6}{64}",
+      "wrongReasons": {
+        "\\frac{3\\cdot6}{64}": "係数3、根号、分母8のすべてを2乗しよう。",
+        "\\frac{9\\cdot6}8": "係数3、根号、分母8のすべてを2乗しよう。"
+      }
+    },
+    "gm-step-112-16-2-q2": {
+      "validator": "exact",
+      "answer": "\\frac{54}{64}",
+      "wrongReasons": {
+        "\\frac{18}{64}": "係数3、根号、分母8のすべてを2乗しよう。",
+        "\\frac{54}8": "係数3、根号、分母8のすべてを2乗しよう。"
+      }
+    },
+    "gm-step-112-16-3-q1": {
+      "validator": "exact",
+      "answer": "\\frac{64-54}{64}",
+      "wrongReasons": {
+        "\\frac{64+54}{64}": "1 を64分の64にそろえよう。",
+        "\\frac{54-1}{64}": "1 を64分の64にそろえよう。"
+      }
+    },
+    "gm-step-112-16-3-q2": {
+      "validator": "exact",
+      "answer": "\\frac{10}{64}",
+      "wrongReasons": {
+        "\\frac{118}{64}": "1 を64分の64にそろえよう。",
+        "\\frac{53}{64}": "1 を64分の64にそろえよう。"
+      }
+    },
+    "gm-step-112-19-3-q1": {
+      "validator": "exact",
+      "answer": "2\\sqrt{15}",
+      "wrongReasons": {
+        "4\\sqrt{15}": "60 を4と15の積に分けよう。",
+        "2\\sqrt{30}": "60 を4と15の積に分けよう。"
+      }
+    },
+    "gm-step-113-5-2-q1": {
+      "validator": "exact",
+      "answer": "3",
+      "wrongReasons": {
+        "6": "2つの平方根を掛けて分母の3と約分しよう。",
+        "\\sqrt3": "2つの平方根を掛けて分母の3と約分しよう。"
+      }
+    },
+    "gm-step-113-11-1-q1": {
+      "validator": "exact",
+      "answer": "\\frac{30}{\\sqrt{15}}",
+      "wrongReasons": {
+        "\\frac{10}{\\sqrt{15}}": "分子と分母の係数を25で割ろう。",
+        "\\frac{30}{15}": "分子と分母の係数を25で割ろう。"
+      }
+    },
+    "gm-step-113-11-2-q1": {
+      "validator": "exact",
+      "answer": "\\frac{\\sqrt{15}}{\\sqrt{15}}",
+      "wrongReasons": {
+        "\\frac{15}{15}": "分母の根号を消すために同じ平方根を掛けよう。",
+        "\\frac{15}{\\sqrt{15}}": "分母の根号を消すために同じ平方根を掛けよう。"
+      }
+    },
+    "gm-step-113-11-2-q2": {
+      "validator": "exact",
+      "answer": "\\frac{30\\sqrt{15}}{15}",
+      "wrongReasons": {
+        "\\frac{30\\sqrt{15}}{30}": "分母の根号を消すために同じ平方根を掛けよう。",
+        "\\frac{30}{15}": "分母の根号を消すために同じ平方根を掛けよう。"
       }
     }
   }
