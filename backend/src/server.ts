@@ -1,3 +1,4 @@
+import { constructionPractice } from './constructionPractice'
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http'
 import { createReadStream, existsSync } from 'node:fs'
 import { extname, join, normalize } from 'node:path'
@@ -18,9 +19,13 @@ import { guidanceFor, listedForClient, nativeConfig, subcategoryForClient, verif
 verifyNativeQuestions(findPracticeQuestion)
 const practiceKnowledgeTitles = new Map<string, string>()
 function buildPracticeKnowledge(unit: (typeof loadedTextbookUnits)[number]['unit']) {
+  const sections = unit.sections.map(({ id, title, knowledgeGroups }) => ({ id, title, knowledgeGroups }))
+  if (unit.unitId === 'math-1a-geometric-properties' && !sections.some(s => s.id === constructionPractice.id)) {
+    sections.push(constructionPractice)
+  }
   return {
     unitId: unit.unitId,
-    sections: unit.sections.map(({ id, title, knowledgeGroups }) => ({
+    sections: sections.map(({ id, title, knowledgeGroups }) => ({
       id,
       title,
       groups: (knowledgeGroups ?? []).map((group) => ({
