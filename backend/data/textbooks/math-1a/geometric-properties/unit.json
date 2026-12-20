@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 18,
+  "revision": 19,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -1528,7 +1528,7 @@
           ]
         },
         {
-          "id": "gpv9-geo-q01-18",
+          "id": "geo-derive-1",
           "type": "paragraph",
           "parts": [
             {
@@ -1537,15 +1537,129 @@
             },
             {
               "type": "text",
-              "text": " より "
+              "text": " なので、"
             },
             {
               "type": "math",
-              "latex": "\\triangle BQC\\sim\\triangle BAE"
+              "latex": "\\angle BQC"
             },
             {
               "type": "text",
-              "text": "。対応する辺全体と、そこから小さい三角形の辺を除いた部分の比をとると、"
+              "text": " と等しい角は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-1-b1"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " の角も共通だから、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle BQC\\sim"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-3-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-4",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BC}{BE}="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-4-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-5",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両方の比を "
+            },
+            {
+              "type": "math",
+              "latex": "1"
+            },
+            {
+              "type": "text",
+              "text": " から引くと、残りの部分が全体に占める割合になる。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-6",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BE-BC}{BE}="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-6-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-7",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{EC}{BE}="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-7-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-8",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺の逆数をとり、"
+            },
+            {
+              "type": "math",
+              "latex": "AQ=AC"
+            },
+            {
+              "type": "text",
+              "text": " を使うと、"
             }
           ]
         },
@@ -2192,6 +2306,52 @@
           ]
         },
         {
+          "id": "geo-derive-9",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "左辺のかっこを外そう。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-10",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "geo-derive-10-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=3x"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-11",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "10="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-11-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-11-b2"
+            }
+          ]
+        },
+        {
           "id": "gpv9-geo-q02-36",
           "type": "formula",
           "parts": [
@@ -2748,6 +2908,44 @@
             {
               "type": "text",
               "text": " を二等分する。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-12",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "DM"
+            },
+            {
+              "type": "text",
+              "text": " が角を二等分する三角形は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-12-b1"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "EM"
+            },
+            {
+              "type": "text",
+              "text": " の場合は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-12-b2"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
@@ -3612,6 +3810,42 @@
           ]
         },
         {
+          "id": "geo-derive-13",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AM="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-13-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-14",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "GM:AM="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-14-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-14-b2"
+            }
+          ]
+        },
+        {
           "id": "gpv9-geo-q04-91",
           "type": "paragraph",
           "parts": [
@@ -4263,6 +4497,48 @@
           ]
         },
         {
+          "id": "geo-derive-15",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle AOC"
+            },
+            {
+              "type": "text",
+              "text": " の内角の和を使うと、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-16",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle AOC+\\angle OAC+\\angle ACO="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-16-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-17",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle AOC="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-17-b1"
+            }
+          ]
+        },
+        {
           "id": "gpv9-geo-q05-118",
           "type": "formula",
           "parts": [
@@ -4307,6 +4583,20 @@
             {
               "type": "text",
               "text": " のまわりを一周すると、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-18",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle AOB+\\angle BOC+\\angle COA="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-18-b1"
             }
           ]
         },
@@ -4418,7 +4708,7 @@
           ]
         },
         {
-          "id": "gpv9-geo-s1e03-1-124",
+          "id": "geo-derive-19",
           "type": "paragraph",
           "parts": [
             {
@@ -4427,7 +4717,59 @@
             },
             {
               "type": "text",
-              "text": " が鋭角ならこの弧は半円より短く、中心は直線 "
+              "text": " が鋭角のとき、"
+            },
+            {
+              "type": "math",
+              "latex": "2\\angle A"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "180^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " の大小を比べよう。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-20",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "2\\angle A"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-20-b1"
+            },
+            {
+              "type": "math",
+              "latex": "180^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-21",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "弧 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " は半円より短く、中心は直線 "
             },
             {
               "type": "math",
@@ -4443,7 +4785,53 @@
             },
             {
               "type": "text",
-              "text": " と同じ側にある。鈍角なら半円より長く、中心は反対側にある。"
+              "text": " と "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-21-b1"
+            },
+            {
+              "type": "text",
+              "text": " にある。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-22",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle A"
+            },
+            {
+              "type": "text",
+              "text": " が鈍角なら、この弧の長さは半円の弧の長さと比べて "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-22-b1"
+            },
+            {
+              "type": "text",
+              "text": "。中心は "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-22-b2"
+            },
+            {
+              "type": "text",
+              "text": " にある。"
             }
           ]
         },
@@ -5570,6 +5958,20 @@
             {
               "type": "text",
               "text": " はそれぞれ内角を二等分するので、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-23",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC+\\angle ACB="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-23-b1"
             }
           ]
         },
@@ -8069,6 +8471,20 @@
           ]
         },
         {
+          "id": "geo-derive-24",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-24-b1"
+            }
+          ]
+        },
+        {
           "id": "gp13-r80",
           "type": "formula",
           "parts": [
@@ -8566,6 +8982,50 @@
           ]
         },
         {
+          "id": "geo-derive-25",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3本が1点で交わるので、"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-25-b1"
+            },
+            {
+              "type": "text",
+              "text": " を使う。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-26",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-26-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-26-b2"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
           "id": "gp13-r100",
           "type": "paragraph",
           "parts": [
@@ -8620,6 +9080,20 @@
             {
               "type": "math",
               "latex": "x=1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-27",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-27-b1"
             }
           ]
         },
@@ -9550,6 +10024,32 @@
           ]
         },
         {
+          "id": "geo-derive-28",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3点 "
+            },
+            {
+              "type": "math",
+              "latex": "P,Q,R"
+            },
+            {
+              "type": "text",
+              "text": " が一直線上にあるので、"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-28-b1"
+            },
+            {
+              "type": "text",
+              "text": " を使う。"
+            }
+          ]
+        },
+        {
           "id": "gp13-r154",
           "type": "paragraph",
           "parts": [
@@ -9662,6 +10162,20 @@
           ]
         },
         {
+          "id": "geo-derive-29",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac16\\cdot\\frac32="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-29-b1"
+            }
+          ]
+        },
+        {
           "id": "gp13-r158",
           "type": "formula",
           "parts": [
@@ -9672,6 +10186,20 @@
             {
               "type": "math",
               "latex": "x=1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-30",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-30-b1"
             }
           ]
         },
@@ -10099,6 +10627,20 @@
           ]
         },
         {
+          "id": "geo-derive-31",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-31-b1"
+            }
+          ]
+        },
+        {
           "id": "gp13-r179",
           "type": "formula",
           "parts": [
@@ -10246,6 +10788,24 @@
           ]
         },
         {
+          "id": "geo-derive-32",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot\\frac{CQ}{QA}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-32-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
           "id": "gp13-r187",
           "type": "formula",
           "parts": [
@@ -10274,6 +10834,20 @@
             {
               "type": "math",
               "latex": "y=1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-33",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "y="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-33-b1"
             }
           ]
         },
@@ -10568,6 +11142,20 @@
           ]
         },
         {
+          "id": "geo-derive-34",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-34-b1"
+            }
+          ]
+        },
+        {
           "id": "gp13-r202",
           "type": "formula",
           "parts": [
@@ -10733,6 +11321,20 @@
           ]
         },
         {
+          "id": "geo-derive-35",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "y="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-35-b1"
+            }
+          ]
+        },
+        {
           "id": "gp13-r211",
           "type": "formula",
           "parts": [
@@ -10786,7 +11388,51 @@
           ]
         },
         {
-          "id": "gp13-r214",
+          "id": "geo-derive-36",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "C,A"
+            },
+            {
+              "type": "text",
+              "text": " から直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BX"
+            },
+            {
+              "type": "text",
+              "text": " までの距離をそれぞれ "
+            },
+            {
+              "type": "math",
+              "latex": "h_C,h_A"
+            },
+            {
+              "type": "text",
+              "text": " とする。共通の底辺を使うと、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-37",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{S_{XBC}}{S_{XAB}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-37-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-38",
           "type": "paragraph",
           "parts": [
             {
@@ -10815,7 +11461,23 @@
             },
             {
               "type": "math",
-              "latex": "A,C"
+              "latex": "AC\\perp BX"
+            },
+            {
+              "type": "text",
+              "text": " なら "
+            },
+            {
+              "type": "math",
+              "latex": "CQ,QA"
+            },
+            {
+              "type": "text",
+              "text": " がそのまま高さになる。ここでは図のように斜めに交わる場合を考える。"
+            },
+            {
+              "type": "math",
+              "latex": "C,A"
             },
             {
               "type": "text",
@@ -10827,7 +11489,7 @@
             },
             {
               "type": "text",
-              "text": " に垂線を下ろすと、"
+              "text": " に垂線を下ろすと、できる2つの直角三角形は "
             },
             {
               "type": "math",
@@ -10835,7 +11497,41 @@
             },
             {
               "type": "text",
-              "text": " の対頂角が等しいので2つの直角三角形は相似になる。"
+              "text": " での角も等しいので "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-38-b1"
+            },
+            {
+              "type": "text",
+              "text": " になる。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-39",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "高さを "
+            },
+            {
+              "type": "math",
+              "latex": "h_C,h_A"
+            },
+            {
+              "type": "text",
+              "text": " とする2つの直角三角形の斜辺は、それぞれ "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-39-b1"
+            },
+            {
+              "type": "text",
+              "text": " だから、"
             }
           ]
         },
@@ -13082,8 +13778,83 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-1-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\angle BEA$",
+            "$\\angle ABE$",
+            "$\\angle BAE$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "BQ と BA は同じ向きで、QC と AE は平行だよ。"
+          ],
+          "prompt": "$QC\\parallel AE$ なので、$\\angle BQC$ と等しい角は □。",
+          "label": "4"
+        },
+        {
+          "id": "geo-derive-3-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\triangle BEA$",
+            "$\\triangle BAE$",
+            "$\\triangle ABE$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "等しい角の頂点を同じ順に並べよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "5"
+        },
+        {
+          "id": "geo-derive-4-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\frac{BA}{BQ}$",
+            "$\\frac{AQ}{BA}$",
+            "$\\frac{BQ}{BA}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "小さい三角形の辺を分子、対応する大きい三角形の辺を分母に置こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "6"
+        },
+        {
+          "id": "geo-derive-6-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\frac{BQ}{BA}$",
+            "$\\frac{BA-BQ}{BA}$",
+            "$\\frac{BA}{BA-BQ}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "全体から小さい三角形の辺を引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "7"
+        },
+        {
+          "id": "geo-derive-7-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\frac{BQ}{BA}$",
+            "$\\frac{BA}{AQ}$",
+            "$\\frac{AQ}{BA}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "点の順序は B、Q、A だよ。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "8"
+        },
+        {
           "id": "gpv9-geo-q01-19-b1",
-          "label": "4",
+          "label": "9",
           "prompt": "$BE:EC=BA:{}$ 空欄 $={}$ 空欄 。",
           "choices": [
             "$AQ$",
@@ -13098,7 +13869,7 @@
         },
         {
           "id": "gpv9-geo-q01-19-b2",
-          "label": "5",
+          "label": "10",
           "prompt": "$BE:EC=BA:{}$ 空欄 $={}$ 空欄 。",
           "choices": [
             "$AC:AB$",
@@ -13113,7 +13884,7 @@
         },
         {
           "id": "gpv9-geo-q01-20-b1",
-          "label": "6",
+          "label": "11",
           "prompt": "逆に $BE:EC=AB:AC$ とする。同じ平行線の関係から $BA:AQ=AB:AC$ なので、$AQ={}$ 空欄 。",
           "choices": [
             "$AC$",
@@ -13472,8 +14243,53 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-10-b1",
+          "answerType": "text",
+          "choices": [
+            "$10+2x$",
+            "$10+x$",
+            "$5+2x$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "2 を 5 と x の両方に掛けよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "16"
+        },
+        {
+          "id": "geo-derive-11-b1",
+          "answerType": "text",
+          "choices": [
+            "$3x+2x$",
+            "$3x-2$",
+            "$3x-2x$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺から 2x を引き、同類項をまとめよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "17"
+        },
+        {
+          "id": "geo-derive-11-b2",
+          "answerType": "text",
+          "choices": [
+            "$5x$",
+            "$x$",
+            "$2x$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺から 2x を引き、同類項をまとめよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "18"
+        },
+        {
           "id": "gpv9-geo-q02-36-b1",
-          "label": "16",
+          "label": "19",
           "prompt": "$CE=x={}$ 空欄 ",
           "choices": [
             "$5$",
@@ -13488,7 +14304,7 @@
         },
         {
           "id": "gpv9-geo-q02-37-b1",
-          "label": "17",
+          "label": "20",
           "prompt": "$DE={}$ 空欄 $={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$DC+CE$",
@@ -13503,7 +14319,7 @@
         },
         {
           "id": "gpv9-geo-q02-37-b2",
-          "label": "18",
+          "label": "21",
           "prompt": "$DE={}$ 空欄 $={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$3+10$",
@@ -13518,7 +14334,7 @@
         },
         {
           "id": "gpv9-geo-q02-37-b3",
-          "label": "19",
+          "label": "22",
           "prompt": "$DE={}$ 空欄 $={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$13$",
@@ -13742,8 +14558,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-12-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\triangle AMB$",
+            "$\\triangle AMC$",
+            "$\\triangle ABC$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "頂点 M から伸びる角の両辺をたどろう。"
+          ],
+          "prompt": "$DM$ が角を二等分する三角形は □、$EM$ の場合は □ である。",
+          "label": "1"
+        },
+        {
+          "id": "geo-derive-12-b2",
+          "answerType": "text",
+          "choices": [
+            "$\\triangle AMB$",
+            "$\\triangle AMC$",
+            "$\\triangle ABC$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "頂点 M から伸びる角の両辺をたどろう。"
+          ],
+          "prompt": "$DM$ が角を二等分する三角形は □、$EM$ の場合は □ である。",
+          "label": "2"
+        },
+        {
           "id": "gpv9-geo-s1e01-52-b1",
-          "label": "1",
+          "label": "3",
           "prompt": "$AD:DB={}$ 空欄 、$AE:EC={}$ 空欄 。",
           "choices": [
             "$BM:AM$",
@@ -13758,7 +14604,7 @@
         },
         {
           "id": "gpv9-geo-s1e01-52-b2",
-          "label": "2",
+          "label": "4",
           "prompt": "$AD:DB={}$ 空欄 、$AE:EC={}$ 空欄 。",
           "choices": [
             "$AM:CM$",
@@ -13773,7 +14619,7 @@
         },
         {
           "id": "gpv9-geo-s1e01-53-b1",
-          "label": "3",
+          "label": "5",
           "prompt": "$M$ は中点だから  空欄 。したがって $AD:DB={}$ 空欄 。",
           "choices": [
             "$AM=BM$",
@@ -13788,7 +14634,7 @@
         },
         {
           "id": "gpv9-geo-s1e01-53-b2",
-          "label": "4",
+          "label": "6",
           "prompt": "$M$ は中点だから  空欄 。したがって $AD:DB={}$ 空欄 。",
           "choices": [
             "$AE:EC$",
@@ -13803,7 +14649,7 @@
         },
         {
           "id": "gpv9-geo-s1e01-54-b1",
-          "label": "5",
+          "label": "7",
           "prompt": "平行線と線分の比の性質の逆より、 空欄 。",
           "choices": [
             "$DE\\perp BC$",
@@ -14072,8 +14918,53 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-13-b1",
+          "answerType": "text",
+          "choices": [
+            "$AG+GM$",
+            "$AG-GM$",
+            "$2GM$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "A、G、M の順に並ぶ。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
+          "id": "geo-derive-14-b1",
+          "answerType": "text",
+          "choices": [
+            "$1:2$",
+            "$2:(2+1)$",
+            "$1:(2+1)$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "AG を2、GM を1とみて、全体の長さと比べよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "4"
+        },
+        {
+          "id": "geo-derive-14-b2",
+          "answerType": "text",
+          "choices": [
+            "$1:2$",
+            "$2:3$",
+            "$1:3$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "AG を2、GM を1とみて、全体の長さと比べよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "5"
+        },
+        {
           "id": "gpv9-geo-q04-92-b1",
-          "label": "3",
+          "label": "6",
           "prompt": "$\\frac{S_{GBC}}{S_{ABC}}=\\frac{GM}{AM}={}$ 空欄 ",
           "choices": [
             "$\\frac23$",
@@ -14088,7 +14979,7 @@
         },
         {
           "id": "gpv9-geo-q04-93-b1",
-          "label": "4",
+          "label": "7",
           "prompt": "$S_{GBC}={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$24\\times\\frac13$",
@@ -14103,7 +14994,7 @@
         },
         {
           "id": "gpv9-geo-q04-93-b2",
-          "label": "5",
+          "label": "8",
           "prompt": "$S_{GBC}={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$16$",
@@ -14327,8 +15218,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-16-b1",
+          "answerType": "text",
+          "choices": [
+            "$180^\\circ$",
+            "$360^\\circ$",
+            "$90^\\circ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "三角形の3つの内角を足そう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
+          "id": "geo-derive-17-b1",
+          "answerType": "text",
+          "choices": [
+            "$180^\\circ-\\angle ACO$",
+            "$180^\\circ+2\\angle ACO$",
+            "$180^\\circ-2\\angle ACO$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "等しい底角が2つある。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "4"
+        },
+        {
           "id": "gpv9-geo-q05-118-b1",
-          "label": "3",
+          "label": "5",
           "prompt": "$\\angle AOC={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$180^\\circ-20^\\circ$",
@@ -14343,7 +15264,7 @@
         },
         {
           "id": "gpv9-geo-q05-118-b2",
-          "label": "4",
+          "label": "6",
           "prompt": "$\\angle AOC={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$140^\\circ$",
@@ -14357,8 +15278,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-18-b1",
+          "answerType": "text",
+          "choices": [
+            "$180^\\circ$",
+            "$360^\\circ$",
+            "$270^\\circ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "点 O のまわりの3つの角で一周する。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "7"
+        },
+        {
           "id": "gpv9-geo-q05-120-b1",
-          "label": "5",
+          "label": "8",
           "prompt": "$\\angle BOC={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$360^\\circ-80^\\circ-140^\\circ$",
@@ -14373,7 +15309,7 @@
         },
         {
           "id": "gpv9-geo-q05-120-b2",
-          "label": "6",
+          "label": "9",
           "prompt": "$\\angle BOC={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$100^\\circ$",
@@ -14417,8 +15353,68 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-20-b1",
+          "answerType": "text",
+          "choices": [
+            "$>$",
+            "$=$",
+            "$<$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "鋭角は90度より小さい。両方を2倍しよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
+          "id": "geo-derive-21-b1",
+          "answerType": "text",
+          "choices": [
+            "反対側",
+            "直線上",
+            "同じ側"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "A を含まない弧 BC が短いとき、長い弧の側に中心がある。"
+          ],
+          "prompt": "弧 $BC$ は半円より短く、中心は直線 $BC$ に対して $A$ と □ にある。",
+          "label": "4"
+        },
+        {
+          "id": "geo-derive-22-b1",
+          "answerType": "text",
+          "choices": [
+            "短い",
+            "長い",
+            "等しい"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "2倍した角が180度を超えるとき、長い弧の側にあるのは中心と A のどちらかな。"
+          ],
+          "prompt": "$\\angle A$ が鈍角なら、この弧の長さは半円の弧の長さと比べて □。中心は $A$ と □ にある。",
+          "label": "5"
+        },
+        {
+          "id": "geo-derive-22-b2",
+          "answerType": "text",
+          "choices": [
+            "同じ側",
+            "反対側",
+            "直線上"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "2倍した角が180度を超えるとき、長い弧の側にあるのは中心と A のどちらかな。"
+          ],
+          "prompt": "$\\angle A$ が鈍角なら、この弧の長さは半円の弧の長さと比べて □。中心は $A$ と □ にある。",
+          "label": "6"
+        },
+        {
           "id": "gpv9-geo-s1e03-1-125-b1",
-          "label": "3",
+          "label": "7",
           "prompt": "三つの角がすべて鋭角なら、中心は各辺に対して向かいの頂点と同じ側にある。よって鋭角三角形の外心は  空欄 、鈍角三角形の外心は  空欄  にある。",
           "choices": [
             "内部",
@@ -14433,7 +15429,7 @@
         },
         {
           "id": "gpv9-geo-s1e03-1-125-b2",
-          "label": "4",
+          "label": "8",
           "prompt": "三つの角がすべて鋭角なら、中心は各辺に対して向かいの頂点と同じ側にある。よって鋭角三角形の外心は  空欄 、鈍角三角形の外心は  空欄  にある。",
           "choices": [
             "内部",
@@ -14897,8 +15893,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-23-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\angle IBC+\\angle ICB$",
+            "$2(\\angle IBC+\\angle ICB)$",
+            "$2\\angle IBC+\\angle ICB$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "B と C の両方で、半分の角を元に戻そう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
           "id": "gpv9-geo-q06-176-b1",
-          "label": "3",
+          "label": "4",
           "prompt": "$\\angle ABC+\\angle ACB={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$40^\\circ/2$",
@@ -14913,7 +15924,7 @@
         },
         {
           "id": "gpv9-geo-q06-176-b2",
-          "label": "4",
+          "label": "5",
           "prompt": "$\\angle ABC+\\angle ACB={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$80^\\circ$",
@@ -14928,7 +15939,7 @@
         },
         {
           "id": "gpv9-geo-q06-177-b1",
-          "label": "5",
+          "label": "6",
           "prompt": "$\\angle A={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$180^\\circ-40^\\circ$",
@@ -14943,7 +15954,7 @@
         },
         {
           "id": "gpv9-geo-q06-177-b2",
-          "label": "6",
+          "label": "7",
           "prompt": "$\\angle A={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$100^\\circ$",
@@ -14958,7 +15969,7 @@
         },
         {
           "id": "gpv9-geo-q06-179-b1",
-          "label": "7",
+          "label": "8",
           "prompt": "$\\angle BIC=180^\\circ-{}$ 空欄 ",
           "choices": [
             "$\\frac{\\angle B+\\angle C}{2}$",
@@ -14973,7 +15984,7 @@
         },
         {
           "id": "gpv9-geo-q06-180-b1",
-          "label": "8",
+          "label": "9",
           "prompt": "$\\angle B+\\angle C={}$ 空欄  を代入すると、",
           "choices": [
             "$180^\\circ+\\angle A$",
@@ -14988,7 +15999,7 @@
         },
         {
           "id": "gpv9-geo-q06-181-b1",
-          "label": "9",
+          "label": "10",
           "prompt": "$\\angle BIC=180^\\circ-\\frac{180^\\circ-\\angle A}{2}={}$ 空欄 。",
           "choices": [
             "$90^\\circ-\\frac{\\angle A}2$",
@@ -15982,8 +16993,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-24-b1",
+          "answerType": "text",
+          "choices": [
+            "$1\\times\\frac12$",
+            "$1\\div\\frac12$",
+            "$1-\\frac12$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺を x の係数で割ろう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "5"
+        },
+        {
           "id": "gp13-r80-b1",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac12$",
@@ -15998,7 +17024,7 @@
         },
         {
           "id": "gp13-r81-b1",
-          "label": "6",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$1$",
@@ -16013,7 +17039,7 @@
         },
         {
           "id": "gp13-r81-b2",
-          "label": "7",
+          "label": "8",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$2$",
@@ -16132,8 +17158,53 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-25-b1",
+          "answerType": "text",
+          "choices": [
+            "チェバの定理",
+            "メネラウスの定理",
+            "三平方の定理"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "3点が一直線上にある場合と区別しよう。"
+          ],
+          "prompt": "3本が1点で交わるので、□ を使う。",
+          "label": "2"
+        },
+        {
+          "id": "geo-derive-26-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\frac{QA}{CQ}$",
+            "$\\frac{CQ}{QA}$",
+            "$\\frac{CQ}{CA}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "B から C、A を経て B に戻る順に辺をたどろう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
+          "id": "geo-derive-26-b2",
+          "answerType": "text",
+          "choices": [
+            "$\\frac{RB}{AR}$",
+            "$\\frac{AR}{AB}$",
+            "$\\frac{AR}{RB}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "B から C、A を経て B に戻る順に辺をたどろう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "4"
+        },
+        {
           "id": "gp13-r101-b1",
-          "label": "2",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac35$",
@@ -16148,7 +17219,7 @@
         },
         {
           "id": "gp13-r101-b2",
-          "label": "3",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac21$",
@@ -16163,7 +17234,7 @@
         },
         {
           "id": "gp13-r102-b1",
-          "label": "4",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac56$",
@@ -16177,8 +17248,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-27-b1",
+          "answerType": "text",
+          "choices": [
+            "$1\\div\\frac3{10}$",
+            "$1-\\frac{10}{3}$",
+            "$1\\div\\frac{10}{3}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺を x の係数で割ろう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "8"
+        },
+        {
           "id": "gp13-r103-b1",
-          "label": "5",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac{10}3$",
@@ -16193,7 +17279,7 @@
         },
         {
           "id": "gp13-r104-b1",
-          "label": "6",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$10:3$",
@@ -16447,8 +17533,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-28-b1",
+          "answerType": "text",
+          "choices": [
+            "チェバの定理",
+            "三平方の定理",
+            "メネラウスの定理"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "三角形を横切る直線に注目しよう。"
+          ],
+          "prompt": "3点 $P,Q,R$ が一直線上にあるので、□ を使う。",
+          "label": "3"
+        },
+        {
           "id": "gp13-r155-b1",
-          "label": "3",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac{RA}{CR}$",
@@ -16463,7 +17564,7 @@
         },
         {
           "id": "gp13-r155-b2",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac{QB}{AQ}$",
@@ -16478,7 +17579,7 @@
         },
         {
           "id": "gp13-r157-b1",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac16$",
@@ -16493,7 +17594,7 @@
         },
         {
           "id": "gp13-r157-b2",
-          "label": "6",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac23$",
@@ -16507,8 +17608,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-29-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\frac3{12}$",
+            "$\\frac38$",
+            "$\\frac26$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "分子どうし、分母どうしを掛けよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "8"
+        },
+        {
           "id": "gp13-r158-b1",
-          "label": "7",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac19$",
@@ -16522,8 +17638,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-30-b1",
+          "answerType": "text",
+          "choices": [
+            "$1\\times\\frac14$",
+            "$1\\div\\frac14$",
+            "$1-\\frac14$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺を x の係数で割ろう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "10"
+        },
+        {
           "id": "gp13-r159-b1",
-          "label": "8",
+          "label": "11",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac14$",
@@ -16538,7 +17669,7 @@
         },
         {
           "id": "gp13-r160-b1",
-          "label": "9",
+          "label": "12",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$1:4$",
@@ -16687,8 +17818,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-31-b1",
+          "answerType": "text",
+          "choices": [
+            "$1\\times\\frac{10}3$",
+            "$1\\times\\frac3{10}$",
+            "$1-\\frac3{10}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺に係数の逆数を掛けよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "8"
+        },
+        {
           "id": "gp13-r179-b1",
-          "label": "8",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac{10}3$",
@@ -16703,7 +17849,7 @@
         },
         {
           "id": "gp13-r181-b1",
-          "label": "9",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$10+3$",
@@ -16718,7 +17864,7 @@
         },
         {
           "id": "gp13-r181-b2",
-          "label": "10",
+          "label": "11",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$13$",
@@ -16733,7 +17879,7 @@
         },
         {
           "id": "gp13-r182-b1",
-          "label": "11",
+          "label": "12",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$3:7$",
@@ -16748,7 +17894,7 @@
         },
         {
           "id": "gp13-r185-b1",
-          "label": "12",
+          "label": "13",
           "prompt": "三角形 $ABC$ に戻る。$AP,BQ,CR$ が $X$ で交わるので、□ を使う。",
           "choices": [
             "チェバの定理",
@@ -16762,8 +17908,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-32-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\frac{RA}{AB}$",
+            "$\\frac{RB}{AR}$",
+            "$\\frac{AR}{RB}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "今度は三角形 ABC の辺上の比を使う。AB 全体と RB を区別しよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "14"
+        },
+        {
           "id": "gp13-r187-b1",
-          "label": "13",
+          "label": "15",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac37$",
@@ -16778,7 +17939,7 @@
         },
         {
           "id": "gp13-r188-b1",
-          "label": "14",
+          "label": "16",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac74$",
@@ -16792,8 +17953,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-33-b1",
+          "answerType": "text",
+          "choices": [
+            "$1\\div\\frac47$",
+            "$1\\times\\frac47$",
+            "$1-\\frac47$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "左辺を y だけにするには、何で割ればいいかな。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "17"
+        },
+        {
           "id": "gp13-r189-b1",
-          "label": "15",
+          "label": "18",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac47$",
@@ -16808,7 +17984,7 @@
         },
         {
           "id": "gp13-r191-b1",
-          "label": "16",
+          "label": "19",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$7:4$",
@@ -16927,8 +18103,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-34-b1",
+          "answerType": "text",
+          "choices": [
+            "$1\\div\\frac67$",
+            "$1\\times\\frac67$",
+            "$1-\\frac67$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺を x の係数で割ろう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "8"
+        },
+        {
           "id": "gp13-r202-b1",
-          "label": "8",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac76$",
@@ -16943,7 +18134,7 @@
         },
         {
           "id": "gp13-r204-b1",
-          "label": "9",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$7+6$",
@@ -16958,7 +18149,7 @@
         },
         {
           "id": "gp13-r204-b2",
-          "label": "10",
+          "label": "11",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$13$",
@@ -16973,7 +18164,7 @@
         },
         {
           "id": "gp13-r205-b1",
-          "label": "11",
+          "label": "12",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$7:6$",
@@ -16988,7 +18179,7 @@
         },
         {
           "id": "gp13-r209-b1",
-          "label": "12",
+          "label": "13",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac76$",
@@ -17003,7 +18194,7 @@
         },
         {
           "id": "gp13-r209-b2",
-          "label": "13",
+          "label": "14",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac23$",
@@ -17018,7 +18209,7 @@
         },
         {
           "id": "gp13-r210-b1",
-          "label": "14",
+          "label": "15",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac19$",
@@ -17032,8 +18223,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-35-b1",
+          "answerType": "text",
+          "choices": [
+            "$1\\times\\frac14$",
+            "$1\\div\\frac14$",
+            "$1-\\frac14$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "係数の逆数を掛けよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "16"
+        },
+        {
           "id": "gp13-r211-b1",
-          "label": "15",
+          "label": "17",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac14$",
@@ -17048,7 +18254,7 @@
         },
         {
           "id": "gp13-r213-b1",
-          "label": "16",
+          "label": "18",
           "prompt": "2つの三角形の共通の底辺は □。$A,C$ から直線 $BX$ までの高さを比べたい。",
           "choices": [
             "$BC$",
@@ -17062,8 +18268,53 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-37-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\frac{h_A}{h_C}$",
+            "$\\frac{h_C}{h_A}$",
+            "$\\frac{BC}{AB}$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "分子の三角形で底辺 BX に向かい合う頂点は C だよ。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "19"
+        },
+        {
+          "id": "geo-derive-38-b1",
+          "answerType": "text",
+          "choices": [
+            "相似",
+            "合同",
+            "正三角形"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "2組の角がそれぞれ等しい。大きさまで同じとは限らない。"
+          ],
+          "prompt": "$Q$ は直線 $BX$ と辺 $AC$ の交点である。$AC\\perp BX$ なら $CQ,QA$ がそのまま高さになる。ここでは図のように斜めに交わる場合を考える。$C,A$ から直線 $BX$ に垂線を下ろすと、できる2つの直角三角形は $Q$ での角も等しいので □ になる。",
+          "label": "20"
+        },
+        {
+          "id": "geo-derive-39-b1",
+          "answerType": "text",
+          "choices": [
+            "$CB,AB$",
+            "$CX,AX$",
+            "$CQ,QA$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "直角の向かいにある、Q から C と A までの辺を見よう。"
+          ],
+          "prompt": "高さを $h_C,h_A$ とする2つの直角三角形の斜辺は、それぞれ □ だから、",
+          "label": "21"
+        },
+        {
           "id": "gp13-r215-b1",
-          "label": "17",
+          "label": "22",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac{QA}{CQ}$",
@@ -17078,7 +18329,7 @@
         },
         {
           "id": "gp13-r215-b2",
-          "label": "18",
+          "label": "23",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac14$",
@@ -17093,7 +18344,7 @@
         },
         {
           "id": "gp13-r216-b1",
-          "label": "19",
+          "label": "24",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$4:1$",
@@ -21853,7 +23104,7 @@
           "figureId": "geo-q13-1-reviewed-11"
         },
         {
-          "id": "gp21-r151",
+          "id": "geo-derive-40",
           "type": "paragraph",
           "parts": [
             {
@@ -21870,7 +23121,7 @@
             },
             {
               "type": "text",
-              "text": " まで延ばしてできる外角が "
+              "text": " まで延ばしてできる角 "
             },
             {
               "type": "math",
@@ -21878,7 +23129,15 @@
             },
             {
               "type": "text",
-              "text": " である。"
+              "text": " は、"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-40-b1"
+            },
+            {
+              "type": "text",
+              "text": " の外角である。"
             }
           ]
         },
@@ -21893,6 +23152,52 @@
             {
               "type": "choice",
               "itemId": "gp21-r152-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-41",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " から見て "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " は同じ方向にあるから、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ACD="
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-41-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
@@ -22055,6 +23360,20 @@
           ]
         },
         {
+          "id": "geo-derive-42",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "2\\angle ACE="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-42-b1"
+            }
+          ]
+        },
+        {
           "id": "gp21-r163",
           "type": "formula",
           "parts": [
@@ -22190,16 +23509,50 @@
           "figureId": "geo-q13-2-reviewed-12"
         },
         {
-          "id": "gp21-r170",
+          "id": "geo-derive-43",
           "type": "paragraph",
           "parts": [
             {
+              "type": "text",
+              "text": "半円に対する円周角だから、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-44",
+          "type": "formula",
+          "parts": [
+            {
               "type": "math",
-              "latex": "\\angle BCE=\\beta+\\angle ACE"
+              "latex": "\\angle BCE="
             },
             {
-              "type": "text",
-              "text": " より、"
+              "type": "choice",
+              "itemId": "geo-derive-44-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-45",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\beta+\\angle ACE=\\angle BCE"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-46",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\beta="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-46-b1"
             }
           ]
         },
@@ -24799,20 +26152,40 @@
           ]
         },
         {
-          "id": "gp22-r150",
+          "id": "geo-derive-47",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle ABC"
+            },
+            {
+              "type": "text",
+              "text": " の内角の和を使うと、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-48",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\alpha="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-48-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-49",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三角形 "
-            },
-            {
-              "type": "math",
-              "latex": "ABC"
-            },
-            {
-              "type": "text",
-              "text": " で、分かっている2つの角を足す。"
+              "text": "まず、分かっている2つの角を足そう。"
             }
           ]
         },
@@ -24963,6 +26336,42 @@
             {
               "type": "choice",
               "itemId": "gp22-r158-b2"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-50",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle DCE"
+            },
+            {
+              "type": "text",
+              "text": " の頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " にある角は、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-51",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\alpha="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-51-b1"
             }
           ]
         },
@@ -25193,7 +26602,7 @@
           "text": "② 1つ目の円を描く"
         },
         {
-          "id": "gp22-r171",
+          "id": "geo-derive-52",
           "type": "paragraph",
           "parts": [
             {
@@ -25202,11 +26611,25 @@
             },
             {
               "type": "choice",
-              "itemId": "gp22-r171-b1"
+              "itemId": "geo-derive-52-b1"
             },
             {
               "type": "text",
-              "text": "。これを直径とする円の上に、"
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-53",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "geo-derive-53-b1"
+            },
+            {
+              "type": "text",
+              "text": " より、"
             },
             {
               "type": "math",
@@ -25214,7 +26637,7 @@
             },
             {
               "type": "text",
-              "text": " がある。"
+              "text": " はこの線分を直径とする円の上にある。"
             }
           ]
         },
@@ -25583,24 +27006,38 @@
           ]
         },
         {
-          "id": "gp22-r194",
+          "id": "geo-derive-54",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APQ"
+            },
+            {
+              "type": "text",
+              "text": " と向かい合う内角は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-54-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-55",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "この外角が向かい合う内角 "
-            },
-            {
-              "type": "math",
-              "latex": "\\angle BCQ"
-            },
-            {
-              "type": "text",
-              "text": " に等しい。よって "
+              "text": "外角と向かい合う内角が等しいので、"
             },
             {
               "type": "choice",
-              "itemId": "gp22-r194-b1"
+              "itemId": "geo-derive-55-b1"
             },
             {
               "type": "text",
@@ -26491,32 +27928,78 @@
           "figureId": "gp23-example"
         },
         {
-          "id": "gp23-r57",
+          "id": "geo-derive-56",
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "OA\\perp PA"
-            },
-            {
               "type": "text",
-              "text": " なので、三角形 "
+              "text": "接線と接点に引いた半径は垂直だから、"
             },
             {
               "type": "math",
-              "latex": "OAP"
+              "latex": "\\angle OAP="
             },
             {
               "type": "text",
-              "text": " は "
+              "text": " "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-56-b1"
+            },
+            {
+              "type": "text",
+              "text": "。斜辺は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-56-b2"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-57",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三平方の定理より、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-58",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OP^2=OA^2+"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-58-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-59",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺から "
             },
             {
               "type": "math",
-              "latex": "OP"
+              "latex": "OA^2"
             },
             {
               "type": "text",
-              "text": " を斜辺とする直角三角形である。三平方の定理を使おう。"
+              "text": " を引くと、"
             }
           ]
         },
@@ -27444,12 +28927,28 @@
           "text": "同じ辺にある線分をまとめる"
         },
         {
-          "id": "gp23-r126",
+          "id": "geo-derive-60",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AB+CD=(BQ+CQ)+(DS+AS)"
+              "latex": "AB+CD=(BQ+"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-60-b1"
+            },
+            {
+              "type": "math",
+              "latex": ")+(DS+"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-60-b2"
+            },
+            {
+              "type": "math",
+              "latex": ")"
             }
           ]
         },
@@ -29707,16 +31206,44 @@
           "figureId": "gp24-secondline"
         },
         {
-          "id": "gp24-r129",
+          "id": "geo-derive-61",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "\\angle SAC,\\angle CAB,\\angle BAT"
+              "latex": "S,A,T"
             },
             {
               "type": "text",
-              "text": " を合わせると一直線になる。まず分かっている角を足そう。"
+              "text": " は一直線上に並ぶので、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-62",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle SAC+\\angle CAB+\\angle BAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-62-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-63",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle SAC="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-63-b1"
             }
           ]
         },
@@ -29957,6 +31484,20 @@
           "text": "2つの底角を求める"
         },
         {
+          "id": "geo-derive-64",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle TAB+\\angle TBA="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-64-b1"
+            }
+          ]
+        },
+        {
           "id": "gp24-r145",
           "type": "formula",
           "parts": [
@@ -29975,6 +31516,20 @@
             {
               "type": "choice",
               "itemId": "gp24-r145-b2"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-65",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "2\\angle TAB="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-65-b1"
             }
           ]
         },
@@ -31350,6 +32905,54 @@
           "figureId": "geo-q21-1-reviewed-2"
         },
         {
+          "id": "geo-derive-66",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "交点を "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": "、横の弦の両端を "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": "、斜めの弦の両端を "
+            },
+            {
+              "type": "math",
+              "latex": "C,D"
+            },
+            {
+              "type": "text",
+              "text": " とする。方べきの定理より、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-67",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA\\cdot PB="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-67-b1"
+            }
+          ]
+        },
+        {
           "id": "gp25-r53",
           "type": "paragraph",
           "parts": [
@@ -31520,6 +33123,54 @@
           "type": "marker",
           "kind": "proof",
           "text": "2つの積を等しくする"
+        },
+        {
+          "id": "geo-derive-68",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円外の点を "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": "、斜めの割線の交点を近い順に "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": "、横の割線の交点を近い順に "
+            },
+            {
+              "type": "math",
+              "latex": "C,D"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-69",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA\\cdot PB="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-69-b1"
+            }
+          ]
         },
         {
           "id": "gp25-r66",
@@ -32151,6 +33802,20 @@
           ]
         },
         {
+          "id": "geo-derive-70",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PT^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-70-b1"
+            }
+          ]
+        },
+        {
           "id": "gp25-r102",
           "type": "formula",
           "parts": [
@@ -32222,6 +33887,62 @@
           "id": "geo-q23-1-reviewed-2-block",
           "type": "figure",
           "figureId": "geo-q23-1-reviewed-2"
+        },
+        {
+          "id": "geo-derive-71",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円外の点を "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": "、割線と円との交点を近い順に "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            },
+            {
+              "type": "math",
+              "latex": "x"
+            },
+            {
+              "type": "text",
+              "text": " が表す線分は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-71-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-72",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PT^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-72-b1"
+            }
+          ]
         },
         {
           "id": "gp25-r107",
@@ -32341,6 +34062,46 @@
           "type": "marker",
           "kind": "proof",
           "text": "接線の長さを求める"
+        },
+        {
+          "id": "geo-derive-73",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円外の点を "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " とし、上の割線と円との交点を近い順に "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-74",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "y^2=PT^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-74-b1"
+            }
+          ]
         },
         {
           "id": "gp25-r115",
@@ -32482,7 +34243,39 @@
           ]
         },
         {
-          "id": "gp25-r124",
+          "id": "geo-derive-75",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "中心を通る割線と円との交点を近い順に "
+            },
+            {
+              "type": "math",
+              "latex": "C,D"
+            },
+            {
+              "type": "text",
+              "text": " とする。接線は同じなので、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-76",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "y^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-76-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-77",
           "type": "paragraph",
           "parts": [
             {
@@ -32495,7 +34288,7 @@
             },
             {
               "type": "text",
-              "text": " を使うと、"
+              "text": " と、今求めた長さを代入すると、"
             }
           ]
         },
@@ -34422,7 +36215,97 @@
           ]
         },
         {
-          "id": "gp26-r80",
+          "id": "geo-derive-78",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OH"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " と平行で、"
+            },
+            {
+              "type": "math",
+              "latex": "O'B"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " に垂直だから、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle OHO'="
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-78-b1"
+            },
+            {
+              "type": "text",
+              "text": "。斜辺は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-78-b2"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-79",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OO'^2=OH^2+"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-79-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-80",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OH^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-80-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-81",
           "type": "formula",
           "parts": [
             {
@@ -34431,7 +36314,21 @@
             },
             {
               "type": "choice",
-              "itemId": "gp26-r80-b1"
+              "itemId": "geo-derive-81-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-82",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-82-b1"
             },
             {
               "type": "math",
@@ -34439,7 +36336,7 @@
             },
             {
               "type": "choice",
-              "itemId": "gp26-r80-b2"
+              "itemId": "geo-derive-82-b2"
             }
           ]
         },
@@ -34503,7 +36400,51 @@
           ]
         },
         {
-          "id": "gp26-r86",
+          "id": "geo-derive-83",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "H"
+            },
+            {
+              "type": "text",
+              "text": " が半径の延長上に移っても、直角は "
+            },
+            {
+              "type": "math",
+              "latex": "H"
+            },
+            {
+              "type": "text",
+              "text": " にある。"
+            },
+            {
+              "type": "math",
+              "latex": "AB=OH"
+            },
+            {
+              "type": "text",
+              "text": " を使うと、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-84",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB^2=OH^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-84-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-85",
           "type": "formula",
           "parts": [
             {
@@ -34512,7 +36453,21 @@
             },
             {
               "type": "choice",
-              "itemId": "gp26-r86-b1"
+              "itemId": "geo-derive-85-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-86",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-86-b1"
             },
             {
               "type": "math",
@@ -34520,7 +36475,7 @@
             },
             {
               "type": "choice",
-              "itemId": "gp26-r86-b2"
+              "itemId": "geo-derive-86-b2"
             }
           ]
         },
@@ -34846,6 +36801,34 @@
             {
               "type": "text",
               "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-87",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OO'^2=OH^2+"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-87-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-88",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OH^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-88-b1"
             }
           ]
         },
@@ -35603,16 +37586,48 @@
           "text": "三平方の定理を使う"
         },
         {
-          "id": "gp26-r141",
+          "id": "geo-derive-89",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "どちらの直角三角形でも斜辺は "
+              "text": "上の図で "
             },
             {
               "type": "math",
-              "latex": "OO'=10"
+              "latex": "OH\\parallel AB"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "O'B\\perp AB"
+            },
+            {
+              "type": "text",
+              "text": " だから、直角は頂点 "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-89-b1"
+            },
+            {
+              "type": "text",
+              "text": " にある。"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle OO'H"
+            },
+            {
+              "type": "text",
+              "text": " の斜辺は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-89-b2"
             },
             {
               "type": "text",
@@ -35621,7 +37636,69 @@
           ]
         },
         {
-          "id": "gp26-r142",
+          "id": "geo-derive-90",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OO'^2=OH^2+"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-90-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-91",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OH^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-91-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-92",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "長方形で "
+            },
+            {
+              "type": "math",
+              "latex": "AB=OH"
+            },
+            {
+              "type": "text",
+              "text": " と分かっているので、"
+            },
+            {
+              "type": "math",
+              "latex": "OO'=10"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "O'H=7"
+            },
+            {
+              "type": "text",
+              "text": " を代入しよう。"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-93",
           "type": "formula",
           "parts": [
             {
@@ -35630,7 +37707,21 @@
             },
             {
               "type": "choice",
-              "itemId": "gp26-r142-b1"
+              "itemId": "geo-derive-93-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-94",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-94-b1"
             },
             {
               "type": "math",
@@ -35638,7 +37729,7 @@
             },
             {
               "type": "choice",
-              "itemId": "gp26-r142-b2"
+              "itemId": "geo-derive-94-b2"
             }
           ]
         },
@@ -35657,7 +37748,69 @@
           ]
         },
         {
-          "id": "gp26-r144",
+          "id": "geo-derive-95",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "下の図では "
+            },
+            {
+              "type": "math",
+              "latex": "CD=OK"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle OO'K"
+            },
+            {
+              "type": "text",
+              "text": " で直角を挟む2辺は "
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-95-b1"
+            },
+            {
+              "type": "text",
+              "text": " だから、"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-96",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OO'^2=OK^2+"
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-96-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-97",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CD^2=OK^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-97-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-98",
           "type": "formula",
           "parts": [
             {
@@ -35666,7 +37819,21 @@
             },
             {
               "type": "choice",
-              "itemId": "gp26-r144-b1"
+              "itemId": "geo-derive-98-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-99",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CD^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "geo-derive-99-b1"
             },
             {
               "type": "math",
@@ -35674,7 +37841,7 @@
             },
             {
               "type": "choice",
-              "itemId": "gp26-r144-b2"
+              "itemId": "geo-derive-99-b2"
             }
           ]
         },
@@ -36595,8 +38762,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-40-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\triangle ACD$",
+            "$\\triangle ACB$",
+            "$\\triangle AEB$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "延ばす前の辺 CD と、頂点 D に集まるもう一辺を確かめよう。"
+          ],
+          "prompt": "$CD$ を $B$ まで延ばしてできる角 $\\beta$ は、□ の外角である。",
+          "label": "4"
+        },
+        {
           "id": "gp21-r152-b1",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\angle CAD-\\angle ACD$",
@@ -36610,8 +38792,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-41-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\alpha$",
+            "$\\beta$",
+            "$\\angle CAD$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "角 ACB と角 ACD の2辺を比べよう。"
+          ],
+          "prompt": "$C$ から見て $D$ と $B$ は同じ方向にあるから、$\\angle ACD=$ □ である。",
+          "label": "6"
+        },
+        {
           "id": "gp21-r153-b1",
-          "label": "5",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$55^\\circ-33^\\circ$",
@@ -36626,7 +38823,7 @@
         },
         {
           "id": "gp21-r153-b2",
-          "label": "6",
+          "label": "8",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$22^\\circ$",
@@ -36655,8 +38852,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-42-b1",
+          "answerType": "text",
+          "choices": [
+            "$90^\\circ$",
+            "$48^\\circ$",
+            "$180^\\circ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "等しい2つの角を合わせた角が ACD だよ。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "2"
+        },
+        {
           "id": "gp21-r163-b1",
-          "label": "2",
+          "label": "3",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$48^\\circ\\times2$",
@@ -36671,7 +38883,7 @@
         },
         {
           "id": "gp21-r163-b2",
-          "label": "3",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$24^\\circ$",
@@ -36686,7 +38898,7 @@
         },
         {
           "id": "gp21-r165-b1",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\angle ACE$",
@@ -36701,7 +38913,7 @@
         },
         {
           "id": "gp21-r165-b2",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$48^\\circ$",
@@ -36716,7 +38928,7 @@
         },
         {
           "id": "gp21-r168-b1",
-          "label": "6",
+          "label": "7",
           "prompt": "弦 $BE$ は中心 $O$ を通る。点 $C$ で直径 $BE$ を見込む角は □ である。",
           "choices": [
             "$\\angle BCE$",
@@ -36730,8 +38942,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-44-b1",
+          "answerType": "text",
+          "choices": [
+            "$180^\\circ$",
+            "$48^\\circ$",
+            "$90^\\circ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "直径 BE に対する円周角の大きさを思い出そう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "8"
+        },
+        {
+          "id": "geo-derive-46-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\angle BCE+\\angle ACE$",
+            "$\\angle BCE-\\angle ACE$",
+            "$\\angle ACE-\\angle BCE$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "全体の角から、すでに分かっている部分を引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "9"
+        },
+        {
           "id": "gp21-r171-b1",
-          "label": "7",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$90^\\circ-48^\\circ$",
@@ -36746,7 +38988,7 @@
         },
         {
           "id": "gp21-r171-b2",
-          "label": "8",
+          "label": "11",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$42^\\circ$",
@@ -37690,8 +39932,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-48-b1",
+          "answerType": "text",
+          "choices": [
+            "$180^\\circ-\\angle BAC$",
+            "$\\angle BAC+\\angle BCA$",
+            "$180^\\circ-(\\angle BAC+\\angle BCA)$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "求めたい角は B の角だよ。残りの2つを180度から引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "2"
+        },
+        {
           "id": "gp22-r151-b1",
-          "label": "2",
+          "label": "3",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$40^\\circ-30^\\circ$",
@@ -37706,7 +39963,7 @@
         },
         {
           "id": "gp22-r151-b2",
-          "label": "3",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$80^\\circ$",
@@ -37721,7 +39978,7 @@
         },
         {
           "id": "gp22-r152-b1",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$180^\\circ-70^\\circ$",
@@ -37736,7 +39993,7 @@
         },
         {
           "id": "gp22-r152-b2",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$120^\\circ$",
@@ -37780,8 +40037,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-51-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\angle DCE+\\angle CDE$",
+            "$180^\\circ-\\angle CDE$",
+            "$180^\\circ-(\\angle DCE+\\angle CDE)$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "3つの内角の和が180度になるようにしよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
           "id": "gp22-r159-b1",
-          "label": "3",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$80^\\circ-65^\\circ$",
@@ -37796,7 +40068,7 @@
         },
         {
           "id": "gp22-r159-b2",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$155^\\circ$",
@@ -37811,7 +40083,7 @@
         },
         {
           "id": "gp22-r160-b1",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$180^\\circ-145^\\circ$",
@@ -37826,7 +40098,7 @@
         },
         {
           "id": "gp22-r160-b2",
-          "label": "6",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$45^\\circ$",
@@ -37870,23 +40142,38 @@
           "retryOnWrong": true
         },
         {
-          "id": "gp22-r171-b1",
-          "label": "3",
-          "prompt": "2つの直角が見込む線分は □。これを直径とする円の上に、$P,Q$ がある。",
-          "choices": [
-            "$PQ$",
-            "$AD$",
-            "$AH$"
-          ],
+          "id": "geo-derive-52-b1",
           "answerType": "text",
-          "hints": [
-            "2つの角の名前の両端を比べよう。"
+          "choices": [
+            "$AP$",
+            "$DQ$",
+            "$AD$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "角 APD と角 AQD の名前の両端を比べよう。"
+          ],
+          "prompt": "2つの直角が見込む線分は □。",
+          "label": "3"
+        },
+        {
+          "id": "geo-derive-53-b1",
+          "answerType": "text",
+          "choices": [
+            "接弦定理",
+            "半円に対する円周角の定理の逆",
+            "方べきの定理"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "直角から逆に直径を決められる性質を使おう。"
+          ],
+          "prompt": "□ より、$P,Q$ はこの線分を直径とする円の上にある。",
+          "label": "4"
         },
         {
           "id": "gp22-r176-b1",
-          "label": "4",
+          "label": "5",
           "prompt": "$\\angle DPQ$ が見込む弧の両端は □ である。",
           "choices": [
             "$D,Q$",
@@ -37901,7 +40188,7 @@
         },
         {
           "id": "gp22-r178-b1",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\angle DAP$",
@@ -37916,7 +40203,7 @@
         },
         {
           "id": "gp22-r180-b1",
-          "label": "6",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\angle CAH$",
@@ -37931,7 +40218,7 @@
         },
         {
           "id": "gp22-r184-b1",
-          "label": "7",
+          "label": "8",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$90^\\circ-\\angle DPQ$",
@@ -37946,7 +40233,7 @@
         },
         {
           "id": "gp22-r186-b1",
-          "label": "8",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$90^\\circ+\\angle CAH$",
@@ -37961,7 +40248,7 @@
         },
         {
           "id": "gp22-r188-b1",
-          "label": "9",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\angle ACH$",
@@ -37976,7 +40263,7 @@
         },
         {
           "id": "gp22-r192-b1",
-          "label": "10",
+          "label": "11",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\angle CBP$",
@@ -37991,7 +40278,7 @@
         },
         {
           "id": "gp22-r193-b1",
-          "label": "11",
+          "label": "12",
           "prompt": "$A,P,B$ は一直線上にあるから、$\\angle APQ$ は四角形 $PBCQ$ の頂点 □ の外角である。",
           "choices": [
             "$B$",
@@ -38005,19 +40292,34 @@
           "retryOnWrong": true
         },
         {
-          "id": "gp22-r194-b1",
-          "label": "12",
-          "prompt": "この外角が向かい合う内角 $\\angle BCQ$ に等しい。よって □ により、4点 $P,B,C,Q$ は同一円周上にある。",
+          "id": "geo-derive-54-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\angle PBC$",
+            "$\\angle BCQ$",
+            "$\\angle CQP$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "四角形 PBCQ で P の向かいの頂点を探そう。"
+          ],
+          "prompt": "$\\angle APQ$ と向かい合う内角は □ である。",
+          "label": "13"
+        },
+        {
+          "id": "geo-derive-55-b1",
+          "answerType": "text",
           "choices": [
             "外角と対角による判定",
-            "対辺の長さの比較",
-            "三角形の合同条件"
+            "接線の長さの定理",
+            "三平方の定理"
           ],
-          "answerType": "text",
+          "retryOnWrong": true,
           "hints": [
-            "外角と向かいの内角が等しいことから円を描けるか考えよう。"
+            "外角が対角と等しい四角形は円に内接する。"
           ],
-          "retryOnWrong": true
+          "prompt": "外角と向かい合う内角が等しいので、□ により、4点 $P,B,C,Q$ は同一円周上にある。",
+          "label": "14"
         },
         {
           "id": "gp23-r11-b1",
@@ -38275,8 +40577,53 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-56-b1",
+          "answerType": "text",
+          "choices": [
+            "$45^\\circ$",
+            "$180^\\circ$",
+            "$90^\\circ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "接点 A にある直角の向かい側を見よう。"
+          ],
+          "prompt": "接線と接点に引いた半径は垂直だから、$\\angle OAP=$ □。斜辺は □ である。",
+          "label": "1"
+        },
+        {
+          "id": "geo-derive-56-b2",
+          "answerType": "text",
+          "choices": [
+            "$OA$",
+            "$PA$",
+            "$OP$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "接点 A にある直角の向かい側を見よう。"
+          ],
+          "prompt": "接線と接点に引いた半径は垂直だから、$\\angle OAP=$ □。斜辺は □ である。",
+          "label": "2"
+        },
+        {
+          "id": "geo-derive-58-b1",
+          "answerType": "text",
+          "choices": [
+            "$PA^2$",
+            "$OP^2$",
+            "$2PA$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "直角を挟む2辺の長さをそれぞれ2乗しよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
           "id": "gp23-r58-b1",
-          "label": "1",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$OP^2-OA^2$",
@@ -38291,7 +40638,7 @@
         },
         {
           "id": "gp23-r60-b1",
-          "label": "2",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$13^2-5^2$",
@@ -38306,7 +40653,7 @@
         },
         {
           "id": "gp23-r61-b1",
-          "label": "3",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$156$",
@@ -38321,7 +40668,7 @@
         },
         {
           "id": "gp23-r61-b2",
-          "label": "4",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$10$",
@@ -38336,7 +40683,7 @@
         },
         {
           "id": "gp23-r61-b3",
-          "label": "5",
+          "label": "8",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$134$",
@@ -38351,7 +40698,7 @@
         },
         {
           "id": "gp23-r63-b1",
-          "label": "6",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$12$",
@@ -38366,7 +40713,7 @@
         },
         {
           "id": "gp23-r65-b1",
-          "label": "7",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$12$",
@@ -38755,8 +41102,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-60-b1",
+          "answerType": "text",
+          "choices": [
+            "$AS$",
+            "$DS$",
+            "$CQ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "点 Q は辺 BC 上、点 S は辺 DA 上にある。同じ辺の部分をまとめよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "8"
+        },
+        {
+          "id": "geo-derive-60-b2",
+          "answerType": "text",
+          "choices": [
+            "$AS$",
+            "$BQ$",
+            "$CQ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "点 Q は辺 BC 上、点 S は辺 DA 上にある。同じ辺の部分をまとめよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "9"
+        },
+        {
           "id": "gp23-r128-b1",
-          "label": "8",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$BC$",
@@ -38771,7 +41148,7 @@
         },
         {
           "id": "gp23-r128-b2",
-          "label": "9",
+          "label": "11",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$AB$",
@@ -39550,8 +41927,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-62-b1",
+          "answerType": "text",
+          "choices": [
+            "$180^\\circ$",
+            "$90^\\circ$",
+            "$360^\\circ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "接線の片側に並ぶ3つの角を合わせよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
+          "id": "geo-derive-63-b1",
+          "answerType": "text",
+          "choices": [
+            "$\\angle CAB+\\angle BAT$",
+            "$180^\\circ-(\\angle CAB+\\angle BAT)$",
+            "$180^\\circ-\\angle BAT$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "一直線の角から、分かっている2つの角を引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "4"
+        },
+        {
           "id": "gp24-r130-b1",
-          "label": "3",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$75^\\circ-50^\\circ$",
@@ -39566,7 +41973,7 @@
         },
         {
           "id": "gp24-r130-b2",
-          "label": "4",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$125^\\circ$",
@@ -39581,7 +41988,7 @@
         },
         {
           "id": "gp24-r131-b1",
-          "label": "5",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$180^\\circ-125^\\circ$",
@@ -39596,7 +42003,7 @@
         },
         {
           "id": "gp24-r131-b2",
-          "label": "6",
+          "label": "8",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$65^\\circ$",
@@ -39611,7 +42018,7 @@
         },
         {
           "id": "gp24-r133-b1",
-          "label": "7",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\angle CAB$",
@@ -39626,7 +42033,7 @@
         },
         {
           "id": "gp24-r133-b2",
-          "label": "8",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$55^\\circ$",
@@ -39685,8 +42092,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-64-b1",
+          "answerType": "text",
+          "choices": [
+            "$180^\\circ+\\angle ATB$",
+            "$180^\\circ-\\angle ATB$",
+            "$90^\\circ-\\angle ATB$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "三角形 TAB の内角の和から頂角を引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "4"
+        },
+        {
           "id": "gp24-r145-b1",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$90^\\circ-50^\\circ$",
@@ -39701,7 +42123,7 @@
         },
         {
           "id": "gp24-r145-b2",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$140^\\circ$",
@@ -39715,8 +42137,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-65-b1",
+          "answerType": "text",
+          "choices": [
+            "$50^\\circ$",
+            "$180^\\circ$",
+            "$130^\\circ$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "底角は互いに等しいので、和を一方の角の2倍で表そう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "7"
+        },
+        {
           "id": "gp24-r146-b1",
-          "label": "6",
+          "label": "8",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$130^\\circ\\div2$",
@@ -39731,7 +42168,7 @@
         },
         {
           "id": "gp24-r146-b2",
-          "label": "7",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$80^\\circ$",
@@ -39746,7 +42183,7 @@
         },
         {
           "id": "gp24-r149-b1",
-          "label": "8",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\angle ATB$",
@@ -39761,7 +42198,7 @@
         },
         {
           "id": "gp24-r149-b2",
-          "label": "9",
+          "label": "11",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$50^\\circ$",
@@ -40405,8 +42842,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-67-b1",
+          "answerType": "text",
+          "choices": [
+            "$PC\\cdot PD$",
+            "$PA\\cdot PC$",
+            "$PC+PD$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "P から同じ弦の両端までの長さを掛けよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "1"
+        },
+        {
           "id": "gp25-r53-b1",
-          "label": "1",
+          "label": "2",
           "prompt": "横の弦で $x$ と掛け合わせる長さは □ である。",
           "choices": [
             "$3$",
@@ -40421,7 +42873,7 @@
         },
         {
           "id": "gp25-r54-b1",
-          "label": "2",
+          "label": "3",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$3\\times6$",
@@ -40436,7 +42888,7 @@
         },
         {
           "id": "gp25-r54-b2",
-          "label": "3",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$18$",
@@ -40451,7 +42903,7 @@
         },
         {
           "id": "gp25-r55-b1",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac{18}{4}$",
@@ -40466,7 +42918,7 @@
         },
         {
           "id": "gp25-r55-b2",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\frac29$",
@@ -40540,8 +42992,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-69-b1",
+          "answerType": "text",
+          "choices": [
+            "$PC\\cdot CD$",
+            "$PC\\cdot PD$",
+            "$PA\\cdot AB$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両方とも、近い交点と遠い交点までの長さを P から測ろう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "5"
+        },
+        {
           "id": "gp25-r66-b1",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$x\\cdot 2x$",
@@ -40556,7 +43023,7 @@
         },
         {
           "id": "gp25-r67-b1",
-          "label": "6",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$7$",
@@ -40571,7 +43038,7 @@
         },
         {
           "id": "gp25-r67-b2",
-          "label": "7",
+          "label": "8",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$2x$",
@@ -40586,7 +43053,7 @@
         },
         {
           "id": "gp25-r68-b1",
-          "label": "8",
+          "label": "9",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$10-2$",
@@ -40601,7 +43068,7 @@
         },
         {
           "id": "gp25-r68-b2",
-          "label": "9",
+          "label": "10",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$8$",
@@ -40616,7 +43083,7 @@
         },
         {
           "id": "gp25-r70-b1",
-          "label": "10",
+          "label": "11",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$-\\sqrt5$",
@@ -40825,8 +43292,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-70-b1",
+          "answerType": "text",
+          "choices": [
+            "$PA\\cdot PB$",
+            "$PA\\cdot AB$",
+            "$AB\\cdot PB$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "割線上の2つの距離はどちらも P から測る。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "3"
+        },
+        {
           "id": "gp25-r102-b1",
-          "label": "3",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$4\\times9$",
@@ -40841,7 +43323,7 @@
         },
         {
           "id": "gp25-r102-b2",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$20$",
@@ -40856,7 +43338,7 @@
         },
         {
           "id": "gp25-r103-b1",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$18$",
@@ -40870,8 +43352,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-71-b1",
+          "answerType": "text",
+          "choices": [
+            "$PB$",
+            "$PA$",
+            "$AB$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "x の両端がどちらも円周上にあるか確かめよう。"
+          ],
+          "prompt": "円外の点を $P$、割線と円との交点を近い順に $A,B$ とする。$x$ が表す線分は □ である。",
+          "label": "1"
+        },
+        {
+          "id": "geo-derive-72-b1",
+          "answerType": "text",
+          "choices": [
+            "$PA\\cdot AB$",
+            "$PA\\cdot PB$",
+            "$PB\\cdot AB$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "接線の長さの2乗を、P から測った2つの長さの積で表そう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "2"
+        },
+        {
           "id": "gp25-r107-b1",
-          "label": "1",
+          "label": "3",
           "prompt": "円外の点から遠い交点までの長さは □ である。",
           "choices": [
             "$1+x$",
@@ -40886,7 +43398,7 @@
         },
         {
           "id": "gp25-r108-b1",
-          "label": "2",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$1\\cdot x$",
@@ -40901,7 +43413,7 @@
         },
         {
           "id": "gp25-r109-b1",
-          "label": "3",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$2$",
@@ -40916,7 +43428,7 @@
         },
         {
           "id": "gp25-r110-b1",
-          "label": "4",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$4+1$",
@@ -40931,7 +43443,7 @@
         },
         {
           "id": "gp25-r110-b2",
-          "label": "5",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$5$",
@@ -40945,8 +43457,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-74-b1",
+          "answerType": "text",
+          "choices": [
+            "$PA\\cdot AB$",
+            "$PA\\cdot PB$",
+            "$PB\\cdot AB$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "接線と割線に方べきの定理を使おう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "1"
+        },
+        {
           "id": "gp25-r116-b1",
-          "label": "1",
+          "label": "2",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$3-1$",
@@ -40961,7 +43488,7 @@
         },
         {
           "id": "gp25-r116-b2",
-          "label": "2",
+          "label": "3",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$4$",
@@ -40976,7 +43503,7 @@
         },
         {
           "id": "gp25-r117-b1",
-          "label": "3",
+          "label": "4",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$3\\times1$",
@@ -40991,7 +43518,7 @@
         },
         {
           "id": "gp25-r117-b2",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$3$",
@@ -41006,7 +43533,7 @@
         },
         {
           "id": "gp25-r118-b1",
-          "label": "5",
+          "label": "6",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$\\sqrt6$",
@@ -41021,7 +43548,7 @@
         },
         {
           "id": "gp25-r118-b2",
-          "label": "6",
+          "label": "7",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$3\\sqrt2$",
@@ -41036,7 +43563,7 @@
         },
         {
           "id": "gp25-r122-b1",
-          "label": "7",
+          "label": "8",
           "prompt": "円の中にできる弦は □ なので、その長さは □ である。",
           "choices": [
             "直径",
@@ -41051,7 +43578,7 @@
         },
         {
           "id": "gp25-r122-b2",
-          "label": "8",
+          "label": "9",
           "prompt": "円の中にできる弦は □ なので、その長さは □ である。",
           "choices": [
             "$r$",
@@ -41066,7 +43593,7 @@
         },
         {
           "id": "gp25-r123-b1",
-          "label": "9",
+          "label": "10",
           "prompt": "円外の点から遠い交点までの長さは □ となる。",
           "choices": [
             "$2+2r$",
@@ -41080,8 +43607,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-76-b1",
+          "answerType": "text",
+          "choices": [
+            "$PC\\cdot PD$",
+            "$PC\\cdot CD$",
+            "$PC\\cdot PO$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "D は中心 O の先にある遠い交点だよ。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "11"
+        },
+        {
           "id": "gp25-r125-b1",
-          "label": "10",
+          "label": "12",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$2(2+2r)$",
@@ -41096,7 +43638,7 @@
         },
         {
           "id": "gp25-r126-b1",
-          "label": "11",
+          "label": "13",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$4+2r$",
@@ -41111,7 +43653,7 @@
         },
         {
           "id": "gp25-r127-b1",
-          "label": "12",
+          "label": "14",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$12-4$",
@@ -41126,7 +43668,7 @@
         },
         {
           "id": "gp25-r127-b2",
-          "label": "13",
+          "label": "15",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$16$",
@@ -41141,7 +43683,7 @@
         },
         {
           "id": "gp25-r128-b1",
-          "label": "14",
+          "label": "16",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$8-4$",
@@ -41156,7 +43698,7 @@
         },
         {
           "id": "gp25-r128-b2",
-          "label": "15",
+          "label": "17",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$2$",
@@ -41980,38 +44522,113 @@
           "retryOnWrong": true
         },
         {
-          "id": "gp26-r80-b1",
-          "label": "7",
-          "prompt": "式の空欄に入る数や式を選ぼう。",
-          "choices": [
-            "$10^2+2^2$",
-            "$10^2-8^2$",
-            "$10^2-2^2$"
-          ],
+          "id": "geo-derive-78-b1",
           "answerType": "text",
-          "hints": [
-            "直角三角形の斜辺は OO' だよ。"
+          "choices": [
+            "$90^\\circ$",
+            "$45^\\circ$",
+            "$180^\\circ$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "H で交わる2辺と、その向かい側の辺を見よう。"
+          ],
+          "prompt": "$OH$ は $AB$ と平行で、$O'B$ は $AB$ に垂直だから、$\\angle OHO'=$ □。斜辺は □ である。",
+          "label": "7"
         },
         {
-          "id": "gp26-r80-b2",
-          "label": "8",
+          "id": "geo-derive-78-b2",
+          "answerType": "text",
+          "choices": [
+            "$OH$",
+            "$OO'$",
+            "$O'H$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "H で交わる2辺と、その向かい側の辺を見よう。"
+          ],
+          "prompt": "$OH$ は $AB$ と平行で、$O'B$ は $AB$ に垂直だから、$\\angle OHO'=$ □。斜辺は □ である。",
+          "label": "8"
+        },
+        {
+          "id": "geo-derive-79-b1",
+          "answerType": "text",
+          "choices": [
+            "$OO'^2$",
+            "$BH^2$",
+            "$O'H^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "直角を挟む2辺の2乗を足そう。"
+          ],
           "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "9"
+        },
+        {
+          "id": "geo-derive-80-b1",
+          "answerType": "text",
+          "choices": [
+            "$OO'^2+O'H^2$",
+            "$OO'^2-O'H^2$",
+            "$O'H^2-OO'^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺から短い方の辺の2乗を引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "10"
+        },
+        {
+          "id": "geo-derive-81-b1",
+          "answerType": "text",
+          "choices": [
+            "$10^2-2^2$",
+            "$10^2+2^2$",
+            "$10^2-8^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "斜辺と、半径の差から求めた長さを代入しよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "11"
+        },
+        {
+          "id": "geo-derive-82-b1",
+          "answerType": "text",
+          "choices": [
+            "$100-4$",
+            "$100+4$",
+            "$100-64$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "先にそれぞれを2乗しよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "12"
+        },
+        {
+          "id": "geo-derive-82-b2",
+          "answerType": "text",
           "choices": [
             "$104$",
             "$36$",
             "$96$"
           ],
-          "answerType": "text",
+          "retryOnWrong": true,
           "hints": [
-            "直角三角形の斜辺は OO' だよ。"
+            "先にそれぞれを2乗しよう。"
           ],
-          "retryOnWrong": true
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "13"
         },
         {
           "id": "gp26-r81-b1",
-          "label": "9",
+          "label": "14",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$2\\sqrt6$",
@@ -42026,7 +44643,7 @@
         },
         {
           "id": "gp26-r85-b1",
-          "label": "10",
+          "label": "15",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$5-3$",
@@ -42041,7 +44658,7 @@
         },
         {
           "id": "gp26-r85-b2",
-          "label": "11",
+          "label": "16",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$2$",
@@ -42055,38 +44672,68 @@
           "retryOnWrong": true
         },
         {
-          "id": "gp26-r86-b1",
-          "label": "12",
-          "prompt": "式の空欄に入る数や式を選ぼう。",
-          "choices": [
-            "$10^2-8^2$",
-            "$10^2-2^2$",
-            "$10^2+8^2$"
-          ],
+          "id": "geo-derive-84-b1",
           "answerType": "text",
-          "hints": [
-            "斜辺は同じでも、もう一辺の長さが変わる。"
+          "choices": [
+            "$OO'^2-O'H^2$",
+            "$OO'^2+O'H^2$",
+            "$O'H^2-OO'^2$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "位置が変わっても斜辺は中心を結ぶ線分だよ。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "17"
         },
         {
-          "id": "gp26-r86-b2",
-          "label": "13",
+          "id": "geo-derive-85-b1",
+          "answerType": "text",
+          "choices": [
+            "$10^2-2^2$",
+            "$10^2-8^2$",
+            "$10^2+8^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "今度は半径の和を使おう。"
+          ],
           "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "18"
+        },
+        {
+          "id": "geo-derive-86-b1",
+          "answerType": "text",
+          "choices": [
+            "$100-64$",
+            "$100-4$",
+            "$100+64$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "8 の2乗を計算してから引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "19"
+        },
+        {
+          "id": "geo-derive-86-b2",
+          "answerType": "text",
           "choices": [
             "$36$",
             "$96$",
             "$164$"
           ],
-          "answerType": "text",
+          "retryOnWrong": true,
           "hints": [
-            "斜辺は同じでも、もう一辺の長さが変わる。"
+            "8 の2乗を計算してから引こう。"
           ],
-          "retryOnWrong": true
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "20"
         },
         {
           "id": "gp26-r87-b1",
-          "label": "14",
+          "label": "21",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$18$",
@@ -42235,8 +44882,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "geo-derive-87-b1",
+          "answerType": "text",
+          "choices": [
+            "$O'H^2$",
+            "$BH^2$",
+            "$OO'^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "斜辺以外の2辺を確かめよう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "10"
+        },
+        {
+          "id": "geo-derive-88-b1",
+          "answerType": "text",
+          "choices": [
+            "$OO'^2+O'H^2$",
+            "$O'H^2-OO'^2$",
+            "$OO'^2-O'H^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺から O'H の2乗を引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "11"
+        },
+        {
           "id": "gp26-r105-b1",
-          "label": "10",
+          "label": "12",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$7^2+3^2$",
@@ -42251,7 +44928,7 @@
         },
         {
           "id": "gp26-r106-b1",
-          "label": "11",
+          "label": "13",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$49+9$",
@@ -42266,7 +44943,7 @@
         },
         {
           "id": "gp26-r106-b2",
-          "label": "12",
+          "label": "14",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$58$",
@@ -42281,7 +44958,7 @@
         },
         {
           "id": "gp26-r107-b1",
-          "label": "13",
+          "label": "15",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$2\\sqrt{10}$",
@@ -42610,38 +45287,113 @@
           "retryOnWrong": true
         },
         {
-          "id": "gp26-r142-b1",
-          "label": "11",
-          "prompt": "式の空欄に入る数や式を選ぼう。",
-          "choices": [
-            "$10^2-1^2$",
-            "$10^2-7^2$",
-            "$10^2+7^2$"
-          ],
+          "id": "geo-derive-89-b1",
           "answerType": "text",
-          "hints": [
-            "上の図の O'H は7。100 から 49 を引こう。"
+          "choices": [
+            "$O$",
+            "$O'$",
+            "$H$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "補助線と半径の延長が交わる点を探し、その向かいの辺を見よう。"
+          ],
+          "prompt": "上の図で $OH\\parallel AB$、$O'B\\perp AB$ だから、直角は頂点 □ にある。$\\triangle OO'H$ の斜辺は □ である。",
+          "label": "11"
         },
         {
-          "id": "gp26-r142-b2",
-          "label": "12",
-          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "id": "geo-derive-89-b2",
+          "answerType": "text",
           "choices": [
-            "$99$",
+            "$OO'$",
+            "$OH$",
+            "$O'H$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "補助線と半径の延長が交わる点を探し、その向かいの辺を見よう。"
+          ],
+          "prompt": "上の図で $OH\\parallel AB$、$O'B\\perp AB$ だから、直角は頂点 □ にある。$\\triangle OO'H$ の斜辺は □ である。",
+          "label": "12"
+        },
+        {
+          "id": "geo-derive-90-b1",
+          "answerType": "text",
+          "choices": [
+            "$OO'^2$",
+            "$BH^2$",
+            "$O'H^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "直角を挟む2辺の2乗を足そう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "13"
+        },
+        {
+          "id": "geo-derive-91-b1",
+          "answerType": "text",
+          "choices": [
+            "$OO'^2+O'H^2$",
+            "$OO'^2-O'H^2$",
+            "$O'H^2-OO'^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "OH の2乗だけを残すには、両辺から何を引けばいいかな。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "14"
+        },
+        {
+          "id": "geo-derive-93-b1",
+          "answerType": "text",
+          "choices": [
+            "$10^2-7^2$",
+            "$10^2-1^2$",
+            "$10^2+7^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "上の図では2つの半径の和が O'H だよ。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "15"
+        },
+        {
+          "id": "geo-derive-94-b1",
+          "answerType": "text",
+          "choices": [
+            "$100-49$",
+            "$100-14$",
+            "$100+49$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "10 と 7 をそれぞれ2乗してから引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "16"
+        },
+        {
+          "id": "geo-derive-94-b2",
+          "answerType": "text",
+          "choices": [
             "$51$",
+            "$86$",
             "$149$"
           ],
-          "answerType": "text",
+          "retryOnWrong": true,
           "hints": [
-            "上の図の O'H は7。100 から 49 を引こう。"
+            "10 と 7 をそれぞれ2乗してから引こう。"
           ],
-          "retryOnWrong": true
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "17"
         },
         {
           "id": "gp26-r143-b1",
-          "label": "13",
+          "label": "18",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$51$",
@@ -42655,38 +45407,98 @@
           "retryOnWrong": true
         },
         {
-          "id": "gp26-r144-b1",
-          "label": "14",
-          "prompt": "式の空欄に入る数や式を選ぼう。",
-          "choices": [
-            "$10^2-1^2$",
-            "$10^2-7^2$",
-            "$10^2+1^2$"
-          ],
+          "id": "geo-derive-95-b1",
           "answerType": "text",
-          "hints": [
-            "下の図の O'K は1。100 から 1 を引こう。"
+          "choices": [
+            "OO′ と OK",
+            "OO′ と O′K",
+            "OK と O′K"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "K を端点とする2辺を見よう。"
+          ],
+          "prompt": "下の図では $CD=OK$ である。$\\triangle OO'K$ で直角を挟む2辺は □ だから、",
+          "label": "19"
         },
         {
-          "id": "gp26-r144-b2",
-          "label": "15",
+          "id": "geo-derive-96-b1",
+          "answerType": "text",
+          "choices": [
+            "$O'K^2$",
+            "$DK^2$",
+            "$OO'^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "直角の向かい側にあるのは OO' だよ。"
+          ],
           "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "20"
+        },
+        {
+          "id": "geo-derive-97-b1",
+          "answerType": "text",
+          "choices": [
+            "$OO'^2+O'K^2$",
+            "$OO'^2-O'K^2$",
+            "$O'K^2-OO'^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "両辺から O'K の2乗を引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "21"
+        },
+        {
+          "id": "geo-derive-98-b1",
+          "answerType": "text",
+          "choices": [
+            "$10^2-7^2$",
+            "$10^2+1^2$",
+            "$10^2-1^2$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "下の図では半径の差が O'K だよ。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "22"
+        },
+        {
+          "id": "geo-derive-99-b1",
+          "answerType": "text",
+          "choices": [
+            "$100-49$",
+            "$100-1$",
+            "$100+1$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "1 を2乗した値を引こう。"
+          ],
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "23"
+        },
+        {
+          "id": "geo-derive-99-b2",
+          "answerType": "text",
           "choices": [
             "$51$",
             "$101$",
             "$99$"
           ],
-          "answerType": "text",
+          "retryOnWrong": true,
           "hints": [
-            "下の図の O'K は1。100 から 1 を引こう。"
+            "1 を2乗した値を引こう。"
           ],
-          "retryOnWrong": true
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "label": "24"
         },
         {
           "id": "gp26-r145-b1",
-          "label": "16",
+          "label": "25",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
             "$9\\sqrt{11}$",
