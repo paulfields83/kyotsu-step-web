@@ -1,14 +1,6 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-geo-c11-r2-equal": {
-      "validator": "exact",
-      "answer": "$\\angle BAT=\\angle BCA$",
-      "wrongReasons": {
-        "$\\angle BAT=\\angle BAC$": "同じなのはBACそのものではなく、90度から引いた角。",
-        "$\\angle BAT=90^\\circ$": "直角なのは接線と半径であり、接線と任意の弦ではない。"
-      }
-    },
     "math-geo-c12-r2-product": {
       "validator": "exact",
       "answer": "$PA\\cdot PB=PC\\cdot PD$",
@@ -361,114 +353,6 @@
         "$1/6=(1/3)(\\sqrt3/2)AG$": "高さは底面までのAPであり、立方体の対角線AG全体ではない。"
       }
     },
-    "properties-q19-right-q19-right-1": {
-      "validator": "exact",
-      "answer": "円 O の直径",
-      "wrongReasons": {
-        "円 O の半径": "A と B はどちらも円周上にある。",
-        "円 O の接線": "AB は円周と A、B の2点で交わる。",
-        "弧 AB": "AB は A と B を結ぶ線分だ。"
-      }
-    },
-    "properties-q19-right-q19-right-2": {
-      "validator": "exact",
-      "answer": "∠APB は半円に対する円周角だから",
-      "wrongReasons": {
-        "∠APB は中心角だから": "頂点 P は円周上にある。",
-        "P は接点だから": "接点は A だ。",
-        "∠APB と ∠BAT は隣り合うから": "2つの角の頂点は P と A だ。"
-      }
-    },
-    "properties-q19-obtuse-q19-obtuse-1": {
-      "validator": "exact",
-      "answer": "∠CAT と ∠APC",
-      "wrongReasons": {
-        "∠BAT と ∠APB": "ここでは ∠BAT は鈍角だ。",
-        "∠BAC と ∠BPC": "これらは BC を見込む角だ。",
-        "∠CAT と ∠BAC": "AC の両端を円周上の P から見た角を探そう。"
-      }
-    },
-    "properties-q19-obtuse-q19-obtuse-2": {
-      "validator": "exact",
-      "answer": "∠BAC＋∠CAT",
-      "wrongReasons": {
-        "∠CAT−∠BAC": "∠BAT は直角より大きい。2つの角を合わせよう。",
-        "∠BAC": "∠BAC と直角を合わせよう。",
-        "∠CAT": "∠CAT は直角の部分だ。"
-      }
-    },
-    "properties-q19-obtuse-q19-obtuse-3": {
-      "validator": "exact",
-      "answer": "∠BPC",
-      "wrongReasons": {
-        "∠APB": "∠APB は分ける前の角全体だ。",
-        "∠APC": "∠APC の隣の部分を探そう。",
-        "∠CBP": "その角の頂点は B だ。頂点 P で分けた部分を探そう。"
-      }
-    },
-    "properties-q19-obtuse-q19-obtuse-4": {
-      "validator": "exact",
-      "answer": "弧 BC",
-      "wrongReasons": {
-        "弧 AB": "角の両側が B と C に向かっている。",
-        "弧 BP": "頂点 P と弧の端点を区別しよう。",
-        "弧 AC": "弧 AC に対する ∠APC は直角だ。"
-      }
-    },
-    "properties-q20-1-q20-1-1": {
-      "validator": "exact",
-      "answer": "55",
-      "wrongReasons": {
-        "30": "30° は弦 AC に対する円周角だ。",
-        "85": "弦 AB と右側の接線がつくる一つの角を見よう。",
-        "125": "図の右向きの接線との角を読もう。"
-      }
-    },
-    "properties-q20-1-q20-1-2": {
-      "validator": "exact",
-      "answer": "∠ABC",
-      "wrongReasons": {
-        "∠ACB": "∠ACB に対する弦は AB だ。",
-        "∠BAC": "頂点 A は接点だ。弦 AC を見込む別の円周上の点を探そう。",
-        "接線 ℓ と弦 AB の右側の角": "対応する弦は AB だ。β をつくる弦 AC を見よう。"
-      }
-    },
-    "properties-q20-2-q20-2-1": {
-      "validator": "exact",
-      "answer": "50",
-      "wrongReasons": {
-        "55": "弦 AB と右側の接線との角を見よう。",
-        "75": "75° は頂点 A の ∠CAB だ。",
-        "130": "右側の接線と弦 AB の角に注目しよう。"
-      }
-    },
-    "properties-q20-2-q20-2-2": {
-      "validator": "exact",
-      "answer": "55",
-      "wrongReasons": {
-        "50": "50° は弦 AB と右向きの接線がつくる角だ。",
-        "105": "75° と50°を両方引こう。",
-        "125": "125° は既知の2つの角の和だ。"
-      }
-    },
-    "properties-q20-3-q20-3-1": {
-      "validator": "exact",
-      "answer": "∠OBA",
-      "wrongReasons": {
-        "∠AOB": "∠AOB は頂点 O の角だ。",
-        "∠OAP": "この三角形の A の内角では、射線 AB を使う。",
-        "∠OBP": "P はこの三角形の頂点ではない。"
-      }
-    },
-    "properties-q20-3-q20-3-2": {
-      "validator": "exact",
-      "answer": "65",
-      "wrongReasons": {
-        "25": "頂角を内角の和から引こう。",
-        "50": "50° は頂点 O の角だ。",
-        "130": "130° は底角2つの和だ。"
-      }
-    },
     "properties-q21-1-q21-1-1": {
       "validator": "exact",
       "answer": "x×4＝3×6",
@@ -638,60 +522,6 @@
         "4": "三平方の定理では、2乗の差 7²−3² を求めてから平方根を取る。",
         "√58": "斜辺が 7 なので、7² から 3² を引こう。",
         "√10": "40＝4×10。√4 を根号の外に出そう。"
-      }
-    },
-    "properties-review-1a-review-1a-1": {
-      "validator": "exact",
-      "answer": "∠ABD",
-      "wrongReasons": {
-        "∠ADB": "∠ADB が見込む弦は AB だ。",
-        "∠BCD": "∠BCD が見込む弦は BD だ。",
-        "∠ABD＋∠ADB": "必要なのは弦 AD を見込む一つの角だ。"
-      }
-    },
-    "properties-review-1a-review-1a-2": {
-      "validator": "exact",
-      "answer": "85",
-      "wrongReasons": {
-        "95": "95° は二つの既知角の和だ。",
-        "110": "25° も引こう。",
-        "155": "70° も引こう。"
-      }
-    },
-    "properties-review-1a-review-1a-3": {
-      "validator": "exact",
-      "answer": "95",
-      "wrongReasons": {
-        "85": "85° は A の角だ。",
-        "90": "向かい合う内角の和が 180° になる。",
-        "105": "引くのは ∠BAD＝85° だ。"
-      }
-    },
-    "properties-review-1b-review-1b-1": {
-      "validator": "exact",
-      "answer": "40",
-      "wrongReasons": {
-        "50": "この段階で求めるのは弦 AD に対する角だ。",
-        "90": "90° は ∠DAB だ。",
-        "140": "図で示された鋭角を使う。"
-      }
-    },
-    "properties-review-1b-review-1b-2": {
-      "validator": "exact",
-      "answer": "50",
-      "wrongReasons": {
-        "40": "40° は B の角だ。",
-        "90": "90° は A の角だ。",
-        "130": "130° は A、B の角を合わせた値だ。"
-      }
-    },
-    "properties-review-1b-review-1b-3": {
-      "validator": "exact",
-      "answer": "∠ADB",
-      "wrongReasons": {
-        "∠DAB": "∠DAB の弦は DB だ。",
-        "∠ABD": "∠ABD の弦は AD だ。",
-        "∠CBD": "∠CBD が見込む弦は CD だ。"
       }
     },
     "properties-review-3-review-3-1": {
@@ -1008,22 +838,6 @@
       "wrongReasons": {
         "15": "求めるのは3と12の和ではなく積。",
         "144": "各三角形の面積にはそれぞれ1/2が必要。"
-      }
-    },
-    "pg-chord-step-1": {
-      "validator": "exact",
-      "answer": "∠APB",
-      "wrongReasons": {
-        "∠PAB": "弦 AB の両端が角の両辺に来るようにしよう。",
-        "∠ABP": "頂点は弦の端ではない。"
-      }
-    },
-    "pg-chord-step-2": {
-      "validator": "exact",
-      "answer": "45°",
-      "wrongReasons": {
-        "90°": "直角になるのは接線と接点への半径。",
-        "135°": "P は T と弦の反対側にある。"
       }
     },
     "pg-bisect-step-1": {
@@ -5525,6 +5339,670 @@
       "wrongReasons": {
         "$18$": "右辺にある5を左辺の和から引こう。",
         "$7$": "右辺にある5を左辺の和から引こう。"
+      }
+    },
+    "gp24-r9-b1": {
+      "validator": "exact",
+      "answer": "$A$",
+      "wrongReasons": {
+        "$B$": "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。",
+        "$T$": "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。"
+      }
+    },
+    "gp24-r9-b2": {
+      "validator": "exact",
+      "answer": "$AT$",
+      "wrongReasons": {
+        "$AB$": "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。",
+        "$BT$": "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。"
+      }
+    },
+    "gp24-r9-b3": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$AT$": "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。",
+        "$BT$": "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。"
+      }
+    },
+    "gp24-r10-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAT$",
+      "wrongReasons": {
+        "$\\angle ABT$": "角の名前の中央に接点を置こう。",
+        "$\\angle ATB$": "角の名前の中央に接点を置こう。"
+      }
+    },
+    "gp24-r14-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ$": "AS と AT は同じ直線上で反対向きに伸びている。",
+        "$360^\\circ$": "AS と AT は同じ直線上で反対向きに伸びている。"
+      }
+    },
+    "gp24-r20-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "A から C へ向かう直線は中心 O を通る。",
+        "$45^\\circ$": "A から C へ向かう直線は中心 O を通る。"
+      }
+    },
+    "gp24-r23-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "直角を2つに分けているよ。",
+        "$360^\\circ$": "直角を2つに分けているよ。"
+      }
+    },
+    "gp24-r24-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ-x$",
+      "wrongReasons": {
+        "$90^\\circ+x$": "両辺から x を引こう。",
+        "$180^\\circ-x$": "両辺から x を引こう。"
+      }
+    },
+    "gp24-r27-b1": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$AB$": "角の頂点 B から2本の辺をたどろう。",
+        "$BC$": "角の頂点 B から2本の辺をたどろう。"
+      }
+    },
+    "gp24-r29-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "半円に対する円周角の大きさを思い出そう。",
+        "$45^\\circ$": "半円に対する円周角の大きさを思い出そう。"
+      }
+    },
+    "gp24-r31-b1": {
+      "validator": "exact",
+      "answer": "$(90^\\circ+x)$",
+      "wrongReasons": {
+        "$(90^\\circ-x)$": "頂点 B と頂点 A の内角を足してから引こう。",
+        "$2x$": "頂点 B と頂点 A の内角を足してから引こう。"
+      }
+    },
+    "gp24-r32-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ-x$",
+      "wrongReasons": {
+        "$90^\\circ+x$": "かっこの前のマイナスに注意して整理しよう。",
+        "$180^\\circ-x$": "かっこの前のマイナスに注意して整理しよう。"
+      }
+    },
+    "gp24-r36-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BCA$",
+      "wrongReasons": {
+        "$\\angle ABC$": "直角から同じ角を引いた結果を比べよう。",
+        "$\\angle BAC$": "直角から同じ角を引いた結果を比べよう。"
+      }
+    },
+    "gp24-r39-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$BC$": "2つの角の両辺が通る共通の2点を見よう。",
+        "$CA$": "2つの角の両辺が通る共通の2点を見よう。"
+      }
+    },
+    "gp24-r41-b1": {
+      "validator": "exact",
+      "answer": "$\\angle APB$",
+      "wrongReasons": {
+        "$\\angle PAB$": "頂点を P に移しても、弧の両端は変わらない。",
+        "$\\angle ABP$": "頂点を P に移しても、弧の両端は変わらない。"
+      }
+    },
+    "gp24-r52-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAT$",
+      "wrongReasons": {
+        "$\\angle ABT$": "接点 A で弦 AB と半直線 AT がつくる角を読もう。",
+        "$\\angle ATB$": "接点 A で弦 AB と半直線 AT がつくる角を読もう。"
+      }
+    },
+    "gp24-r52-b2": {
+      "validator": "exact",
+      "answer": "$45^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ$": "接点 A で弦 AB と半直線 AT がつくる角を読もう。",
+        "$135^\\circ$": "接点 A で弦 AB と半直線 AT がつくる角を読もう。"
+      }
+    },
+    "gp24-r59-b1": {
+      "validator": "exact",
+      "answer": "$P$",
+      "wrongReasons": {
+        "$Q$": "A と B を通る破線の両側を見よう。B は境目にある。",
+        "$B$": "A と B を通る破線の両側を見よう。B は境目にある。"
+      }
+    },
+    "gp24-r60-b1": {
+      "validator": "exact",
+      "answer": "$\\angle APB$",
+      "wrongReasons": {
+        "$\\angle AQB$": "選んだ頂点と、弧の両端 A、B を使おう。",
+        "$\\angle PAB$": "選んだ頂点と、弧の両端 A、B を使おう。"
+      }
+    },
+    "gp24-r63-b1": {
+      "validator": "exact",
+      "answer": "$Q$",
+      "wrongReasons": {
+        "$P$": "接線上の点を S に変えると、対応する頂点も変わる。",
+        "$A$": "接線上の点を S に変えると、対応する頂点も変わる。"
+      }
+    },
+    "gp24-r64-b1": {
+      "validator": "exact",
+      "answer": "$\\angle AQB$",
+      "wrongReasons": {
+        "$\\angle APB$": "今度は大弧 AB を見込む角だよ。",
+        "$\\angle QAB$": "今度は大弧 AB を見込む角だよ。"
+      }
+    },
+    "gp24-r68-b1": {
+      "validator": "exact",
+      "answer": "$35^\\circ$",
+      "wrongReasons": {
+        "$145^\\circ$": "接線と弦の角をそのまま対応する円周角に移そう。",
+        "$70^\\circ$": "接線と弦の角をそのまま対応する円周角に移そう。"
+      }
+    },
+    "gp24-r70-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-35^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ-35^\\circ$": "2つの角を合わせると一直線になる。",
+        "$180^\\circ+35^\\circ$": "2つの角を合わせると一直線になる。"
+      }
+    },
+    "gp24-r70-b2": {
+      "validator": "exact",
+      "answer": "$145^\\circ$",
+      "wrongReasons": {
+        "$155^\\circ$": "2つの角を合わせると一直線になる。",
+        "$55^\\circ$": "2つの角を合わせると一直線になる。"
+      }
+    },
+    "gp24-r71-b1": {
+      "validator": "exact",
+      "answer": "$145^\\circ$",
+      "wrongReasons": {
+        "$35^\\circ$": "半直線 AS と弦 AB がつくる角を使おう。",
+        "$70^\\circ$": "半直線 AS と弦 AB がつくる角を使おう。"
+      }
+    },
+    "gp24-r77-b1": {
+      "validator": "exact",
+      "answer": "$\\perp$",
+      "wrongReasons": {
+        "$\\parallel$": "半径には接線の性質を使い、弦には問題の条件を使おう。",
+        "$=$": "半径には接線の性質を使い、弦には問題の条件を使おう。"
+      }
+    },
+    "gp24-r77-b2": {
+      "validator": "exact",
+      "answer": "$\\perp$",
+      "wrongReasons": {
+        "$\\parallel$": "半径には接線の性質を使い、弦には問題の条件を使おう。",
+        "$=$": "半径には接線の性質を使い、弦には問題の条件を使おう。"
+      }
+    },
+    "gp24-r78-b1": {
+      "validator": "exact",
+      "answer": "直径",
+      "wrongReasons": {
+        "半径": "中心を通る弦の名前を思い出そう。",
+        "接線": "中心を通る弦の名前を思い出そう。"
+      }
+    },
+    "gp24-r81-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "P から直径 AB を見込んでいる。",
+        "$45^\\circ$": "P から直径 AB を見込んでいる。"
+      }
+    },
+    "gp24-r90-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "接点 A と、直径 AC を見込む頂点 P で直角を探そう。",
+        "$45^\\circ$": "接点 A と、直径 AC を見込む頂点 P で直角を探そう。"
+      }
+    },
+    "gp24-r90-b2": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "接点 A と、直径 AC を見込む頂点 P で直角を探そう。",
+        "$180^\\circ$": "接点 A と、直径 AC を見込む頂点 P で直角を探そう。"
+      }
+    },
+    "gp24-r94-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAC+\\angle CAT$",
+      "wrongReasons": {
+        "$\\angle CAT-\\angle BAC$": "A から伸びる3本の半直線を AB、AC、AT の順に見よう。",
+        "$\\angle BAC+\\angle APC+\\angle BPC$": "A から伸びる3本の半直線を AB、AC、AT の順に見よう。"
+      }
+    },
+    "gp24-r96-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BPC$",
+      "wrongReasons": {
+        "$\\angle BAC+\\angle BPC$": "どちらも頂点が P の角になる。",
+        "$\\angle ABP$": "どちらも頂点が P の角になる。"
+      }
+    },
+    "gp24-r98-b1": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$AB$": "角の両辺が通る共通の2点を確認しよう。",
+        "$AC$": "角の両辺が通る共通の2点を確認しよう。"
+      }
+    },
+    "gp24-r102-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BPC+\\angle APC$",
+      "wrongReasons": {
+        "$\\angle APC-\\angle BPC$": "A で分けた2つの角を、P での対応する角に置き換えよう。",
+        "$\\angle BPC+\\angle ABP$": "A で分けた2つの角を、P での対応する角に置き換えよう。"
+      }
+    },
+    "gp24-r107-b1": {
+      "validator": "exact",
+      "answer": "$\\angle APB$",
+      "wrongReasons": {
+        "$\\angle ABP$": "弦 AB を見込む、頂点 P の角を使おう。",
+        "$\\angle PAB$": "弦 AB を見込む、頂点 P の角を使おう。"
+      }
+    },
+    "gp24-r107-b2": {
+      "validator": "exact",
+      "answer": "$65^\\circ$",
+      "wrongReasons": {
+        "$115^\\circ$": "弦 AB を見込む、頂点 P の角を使おう。",
+        "$130^\\circ$": "弦 AB を見込む、頂点 P の角を使おう。"
+      }
+    },
+    "gp24-r109-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-65^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ-65^\\circ$": "平角から、先に求めた角を引こう。",
+        "$180^\\circ+65^\\circ$": "平角から、先に求めた角を引こう。"
+      }
+    },
+    "gp24-r109-b2": {
+      "validator": "exact",
+      "answer": "$115^\\circ$",
+      "wrongReasons": {
+        "$125^\\circ$": "平角から、先に求めた角を引こう。",
+        "$25^\\circ$": "平角から、先に求めた角を引こう。"
+      }
+    },
+    "gp24-r114-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$AC$": "接点 A から、右側の角の辺をたどろう。",
+        "$BC$": "接点 A から、右側の角の辺をたどろう。"
+      }
+    },
+    "gp24-r117-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAT$",
+      "wrongReasons": {
+        "$\\angle BAS$": "直線 AB を境に C と反対側にあるのは T だよ。",
+        "$\\angle CAT$": "直線 AB を境に C と反対側にあるのは T だよ。"
+      }
+    },
+    "gp24-r117-b2": {
+      "validator": "exact",
+      "answer": "$55^\\circ$",
+      "wrongReasons": {
+        "$30^\\circ$": "直線 AB を境に C と反対側にあるのは T だよ。",
+        "$125^\\circ$": "直線 AB を境に C と反対側にあるのは T だよ。"
+      }
+    },
+    "gp24-r120-b1": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$AB$": "今度は半直線 AS と組になる弦を探そう。",
+        "$BC$": "今度は半直線 AS と組になる弦を探そう。"
+      }
+    },
+    "gp24-r121-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ABC$",
+      "wrongReasons": {
+        "$\\angle ACB$": "弦 AC を見込む角の頂点は B だよ。",
+        "$\\angle BAC$": "弦 AC を見込む角の頂点は B だよ。"
+      }
+    },
+    "gp24-r121-b2": {
+      "validator": "exact",
+      "answer": "$30^\\circ$",
+      "wrongReasons": {
+        "$55^\\circ$": "弦 AC を見込む角の頂点は B だよ。",
+        "$150^\\circ$": "弦 AC を見込む角の頂点は B だよ。"
+      }
+    },
+    "gp24-r126-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAT$",
+      "wrongReasons": {
+        "$\\angle BAC$": "C と反対側の半直線 AT を使おう。",
+        "$\\angle BAS$": "C と反対側の半直線 AT を使おう。"
+      }
+    },
+    "gp24-r126-b2": {
+      "validator": "exact",
+      "answer": "$50^\\circ$",
+      "wrongReasons": {
+        "$75^\\circ$": "C と反対側の半直線 AT を使おう。",
+        "$130^\\circ$": "C と反対側の半直線 AT を使おう。"
+      }
+    },
+    "gp24-r130-b1": {
+      "validator": "exact",
+      "answer": "$75^\\circ+50^\\circ$",
+      "wrongReasons": {
+        "$75^\\circ-50^\\circ$": "接点で隣り合う2つの角を足そう。",
+        "$90^\\circ+50^\\circ$": "接点で隣り合う2つの角を足そう。"
+      }
+    },
+    "gp24-r130-b2": {
+      "validator": "exact",
+      "answer": "$125^\\circ$",
+      "wrongReasons": {
+        "$115^\\circ$": "接点で隣り合う2つの角を足そう。",
+        "$25^\\circ$": "接点で隣り合う2つの角を足そう。"
+      }
+    },
+    "gp24-r131-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-125^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-75^\\circ$": "一直線の角から今求めた和を引こう。",
+        "$180^\\circ-50^\\circ$": "一直線の角から今求めた和を引こう。"
+      }
+    },
+    "gp24-r131-b2": {
+      "validator": "exact",
+      "answer": "$55^\\circ$",
+      "wrongReasons": {
+        "$65^\\circ$": "一直線の角から今求めた和を引こう。",
+        "$105^\\circ$": "一直線の角から今求めた和を引こう。"
+      }
+    },
+    "gp24-r133-b1": {
+      "validator": "exact",
+      "answer": "$\\angle SAC$",
+      "wrongReasons": {
+        "$\\angle CAB$": "直線 AC を境に B と反対側にあるのは S だよ。",
+        "$\\angle BAT$": "直線 AC を境に B と反対側にあるのは S だよ。"
+      }
+    },
+    "gp24-r133-b2": {
+      "validator": "exact",
+      "answer": "$55^\\circ$",
+      "wrongReasons": {
+        "$75^\\circ$": "直線 AC を境に B と反対側にあるのは S だよ。",
+        "$50^\\circ$": "直線 AC を境に B と反対側にあるのは S だよ。"
+      }
+    },
+    "gp24-r138-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$AT$": "円周上にある2つの点を結ぼう。",
+        "$BT$": "円周上にある2つの点を結ぼう。"
+      }
+    },
+    "gp24-r141-b1": {
+      "validator": "exact",
+      "answer": "$TB$",
+      "wrongReasons": {
+        "$AB$": "出発点 T からもう一方の接点までの線分を選ぼう。",
+        "$AP$": "出発点 T からもう一方の接点までの線分を選ぼう。"
+      }
+    },
+    "gp24-r143-b1": {
+      "validator": "exact",
+      "answer": "$\\angle TBA$",
+      "wrongReasons": {
+        "$\\angle ATB$": "底辺 AB の両端にある角を比べよう。",
+        "$\\angle PAB$": "底辺 AB の両端にある角を比べよう。"
+      }
+    },
+    "gp24-r145-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-50^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ-50^\\circ$": "内角の和から頂角を引こう。",
+        "$180^\\circ+50^\\circ$": "内角の和から頂角を引こう。"
+      }
+    },
+    "gp24-r145-b2": {
+      "validator": "exact",
+      "answer": "$130^\\circ$",
+      "wrongReasons": {
+        "$140^\\circ$": "内角の和から頂角を引こう。",
+        "$40^\\circ$": "内角の和から頂角を引こう。"
+      }
+    },
+    "gp24-r146-b1": {
+      "validator": "exact",
+      "answer": "$130^\\circ\\div2$",
+      "wrongReasons": {
+        "$130^\\circ-50^\\circ$": "2つの底角は等しいので、和を半分にしよう。",
+        "$50^\\circ\\div2$": "2つの底角は等しいので、和を半分にしよう。"
+      }
+    },
+    "gp24-r146-b2": {
+      "validator": "exact",
+      "answer": "$65^\\circ$",
+      "wrongReasons": {
+        "$80^\\circ$": "2つの底角は等しいので、和を半分にしよう。",
+        "$25^\\circ$": "2つの底角は等しいので、和を半分にしよう。"
+      }
+    },
+    "gp24-r149-b1": {
+      "validator": "exact",
+      "answer": "$\\angle TAB$",
+      "wrongReasons": {
+        "$\\angle ATB$": "接点 A で接線と弦 AB がつくる角を使おう。",
+        "$\\angle PAB$": "接点 A で接線と弦 AB がつくる角を使おう。"
+      }
+    },
+    "gp24-r149-b2": {
+      "validator": "exact",
+      "answer": "$65^\\circ$",
+      "wrongReasons": {
+        "$50^\\circ$": "接点 A で接線と弦 AB がつくる角を使おう。",
+        "$115^\\circ$": "接点 A で接線と弦 AB がつくる角を使おう。"
+      }
+    },
+    "gp24-r154-b1": {
+      "validator": "exact",
+      "answer": "$AD$",
+      "wrongReasons": {
+        "$AB$": "接点から70°の角の辺をたどろう。",
+        "$BD$": "接点から70°の角の辺をたどろう。"
+      }
+    },
+    "gp24-r156-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ABD$",
+      "wrongReasons": {
+        "$\\angle ADB$": "弦の両端を角の名前の両端に置き、接弦定理を使おう。",
+        "$\\angle BAD$": "弦の両端を角の名前の両端に置き、接弦定理を使おう。"
+      }
+    },
+    "gp24-r156-b2": {
+      "validator": "exact",
+      "answer": "$70^\\circ$",
+      "wrongReasons": {
+        "$25^\\circ$": "弦の両端を角の名前の両端に置き、接弦定理を使おう。",
+        "$110^\\circ$": "弦の両端を角の名前の両端に置き、接弦定理を使おう。"
+      }
+    },
+    "gp24-r159-b1": {
+      "validator": "exact",
+      "answer": "$70^\\circ+25^\\circ$",
+      "wrongReasons": {
+        "$70^\\circ-25^\\circ$": "B と D の角を足そう。",
+        "$110^\\circ+25^\\circ$": "B と D の角を足そう。"
+      }
+    },
+    "gp24-r159-b2": {
+      "validator": "exact",
+      "answer": "$95^\\circ$",
+      "wrongReasons": {
+        "$85^\\circ$": "B と D の角を足そう。",
+        "$45^\\circ$": "B と D の角を足そう。"
+      }
+    },
+    "gp24-r160-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-95^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-70^\\circ$": "三角形の内角の和から引こう。",
+        "$180^\\circ-25^\\circ$": "三角形の内角の和から引こう。"
+      }
+    },
+    "gp24-r160-b2": {
+      "validator": "exact",
+      "answer": "$85^\\circ$",
+      "wrongReasons": {
+        "$95^\\circ$": "三角形の内角の和から引こう。",
+        "$110^\\circ$": "三角形の内角の和から引こう。"
+      }
+    },
+    "gp24-r163-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAD$",
+      "wrongReasons": {
+        "$\\angle ABD$": "頂点 C と対角線で結ばれる頂点を探そう。",
+        "$\\angle ADB$": "頂点 C と対角線で結ばれる頂点を探そう。"
+      }
+    },
+    "gp24-r164-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-85^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-95^\\circ$": "向かい合う内角の和は180°になる。",
+        "$90^\\circ-85^\\circ$": "向かい合う内角の和は180°になる。"
+      }
+    },
+    "gp24-r164-b2": {
+      "validator": "exact",
+      "answer": "$95^\\circ$",
+      "wrongReasons": {
+        "$85^\\circ$": "向かい合う内角の和は180°になる。",
+        "$5^\\circ$": "向かい合う内角の和は180°になる。"
+      }
+    },
+    "gp24-r170-b1": {
+      "validator": "exact",
+      "answer": "$BD$",
+      "wrongReasons": {
+        "$AD$": "すでに AD がある。直径のもう一方の端点と A を結ぼう。",
+        "$AC$": "すでに AD がある。直径のもう一方の端点と A を結ぼう。"
+      }
+    },
+    "gp24-r170-b2": {
+      "validator": "exact",
+      "answer": "$B$",
+      "wrongReasons": {
+        "$O$": "すでに AD がある。直径のもう一方の端点と A を結ぼう。",
+        "$C$": "すでに AD がある。直径のもう一方の端点と A を結ぼう。"
+      }
+    },
+    "gp24-r173-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$40^\\circ$": "直径 BD がつくる半円に注目しよう。",
+        "$180^\\circ$": "直径 BD がつくる半円に注目しよう。"
+      }
+    },
+    "gp24-r175-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ABD$",
+      "wrongReasons": {
+        "$\\angle ADB$": "弦 AD の両端を見込む頂点を探そう。",
+        "$\\angle DAB$": "弦 AD の両端を見込む頂点を探そう。"
+      }
+    },
+    "gp24-r177-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ+40^\\circ$",
+      "wrongReasons": {
+        "$90^\\circ-40^\\circ$": "直角と、接弦定理で求めた角を足そう。",
+        "$180^\\circ-40^\\circ$": "直角と、接弦定理で求めた角を足そう。"
+      }
+    },
+    "gp24-r177-b2": {
+      "validator": "exact",
+      "answer": "$130^\\circ$",
+      "wrongReasons": {
+        "$140^\\circ$": "直角と、接弦定理で求めた角を足そう。",
+        "$50^\\circ$": "直角と、接弦定理で求めた角を足そう。"
+      }
+    },
+    "gp24-r178-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-130^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-140^\\circ$": "三角形の内角の和から引こう。",
+        "$90^\\circ-130^\\circ$": "三角形の内角の和から引こう。"
+      }
+    },
+    "gp24-r178-b2": {
+      "validator": "exact",
+      "answer": "$50^\\circ$",
+      "wrongReasons": {
+        "$40^\\circ$": "三角形の内角の和から引こう。",
+        "$60^\\circ$": "三角形の内角の和から引こう。"
+      }
+    },
+    "gp24-r180-b1": {
+      "validator": "exact",
+      "answer": "$A,B$",
+      "wrongReasons": {
+        "$A,D$": "C から2本の弦をたどろう。",
+        "$B,D$": "C から2本の弦をたどろう。"
+      }
+    },
+    "gp24-r181-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ADB$",
+      "wrongReasons": {
+        "$\\angle ABD$": "同じ弧 AB を見込む頂点 D の角に注目しよう。",
+        "$\\angle DAB$": "同じ弧 AB を見込む頂点 D の角に注目しよう。"
+      }
+    },
+    "gp24-r181-b2": {
+      "validator": "exact",
+      "answer": "$50^\\circ$",
+      "wrongReasons": {
+        "$40^\\circ$": "同じ弧 AB を見込む頂点 D の角に注目しよう。",
+        "$90^\\circ$": "同じ弧 AB を見込む頂点 D の角に注目しよう。"
       }
     }
   }
