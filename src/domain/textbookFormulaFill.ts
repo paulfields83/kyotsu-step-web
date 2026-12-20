@@ -21,7 +21,13 @@ const superscripts: Record<string, string> = {
 const mathHolePattern = /\\square\b|\\underline\{[^}]*\}/g
 
 function answerAsLatex(value: string): string {
-  const candidate = value.trim()
+  // A choice may carry its own math delimiters. The enclosing formula already supplies math mode.
+  const trimmed = value.trim()
+  const math = trimmed.match(/^\$\$([^$]+)\$\$$/u)?.[1]
+    ?? trimmed.match(/^\$([^$]+)\$$/u)?.[1]
+    ?? trimmed.match(/^\\\((.+)\\\)$/u)?.[1]
+    ?? trimmed
+  const candidate = math.trim()
     .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, digits => '^{' + [...digits].map(c => superscripts[c]).join('') + '}')
     .replace(/[−–—]/g, '-')
     .replace(/×/g, '\\times ')
@@ -33,7 +39,7 @@ function answerAsLatex(value: string): string {
     return candidate
   } catch {
     // Japanese prose, or another non-math value, stays readable in a formula.
-    return '\\text{' + value.replace(/\\/g, '\\textbackslash ')
+    return '\\text{' + math.replace(/\\/g, '\\textbackslash ')
       .replace(/[{}$%&#_^~]/g, c => '\\' + c) + '}'
   }
 }
