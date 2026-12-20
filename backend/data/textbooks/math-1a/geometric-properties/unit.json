@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 15,
+  "revision": 16,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -19148,6 +19148,141 @@
           "id": "gp23-quadpairs",
           "src": "assets/gp23-quadpairs.svg",
           "alt": "同じ頂点から接点までの線分を色と印で示した図"
+        },
+        {
+          "id": "gp24-intro",
+          "src": "assets/gp24-intro.svg",
+          "alt": "接点 A の角 BAT は45度。円周角 APB を求める"
+        },
+        {
+          "id": "gp24-parts",
+          "src": "assets/gp24-parts.svg",
+          "alt": "接点 A、弦 AB と接線 AT"
+        },
+        {
+          "id": "gp24-directions",
+          "src": "assets/gp24-directions.svg",
+          "alt": "一直線に並ぶ S、A、T と弦 AB"
+        },
+        {
+          "id": "gp24-diam",
+          "src": "assets/gp24-diam.svg",
+          "alt": "接点 A から引いた直径 AC と接線 AT"
+        },
+        {
+          "id": "gp24-split",
+          "src": "assets/gp24-split.svg",
+          "alt": "直角 CAT を弦 AB で分けた図"
+        },
+        {
+          "id": "gp24-triangle",
+          "src": "assets/gp24-triangle.svg",
+          "alt": "直径 AC と直角三角形 ABC"
+        },
+        {
+          "id": "gp24-match",
+          "src": "assets/gp24-match.svg",
+          "alt": "直角から x を引いて得られる角 BAT と角 BCA"
+        },
+        {
+          "id": "gp24-transfer",
+          "src": "assets/gp24-transfer.svg",
+          "alt": "弧 AB を見込む角 BCA と角 APB"
+        },
+        {
+          "id": "gp24-theorem",
+          "src": "assets/gp24-theorem.svg",
+          "alt": "接線と弦の角 BAT と弧 AB に対する角 APB"
+        },
+        {
+          "id": "gp24-both",
+          "src": "assets/gp24-both.svg",
+          "alt": "弦 AB の両側にある P と Q"
+        },
+        {
+          "id": "gp24-small",
+          "src": "assets/gp24-small.svg",
+          "alt": "半直線 AT と弦 AB、小弧 AB を見込む角"
+        },
+        {
+          "id": "gp24-large",
+          "src": "assets/gp24-large.svg",
+          "alt": "半直線 AS と弦 AB、大弧 AB を見込む角"
+        },
+        {
+          "id": "gp24-check",
+          "src": "assets/gp24-check.svg",
+          "alt": "角 BAT が35度のときの2つの円周角"
+        },
+        {
+          "id": "gp24-right",
+          "src": "assets/gp24-right.svg",
+          "alt": "弦 AB が接線 AT に垂直な場合"
+        },
+        {
+          "id": "gp24-rightproof",
+          "src": "assets/gp24-rightproof.svg",
+          "alt": "弦 AB が接線 AT に垂直な場合"
+        },
+        {
+          "id": "gp24-obtuse",
+          "src": "assets/gp24-obtuse.svg",
+          "alt": "角 BAT が鈍角となる場合"
+        },
+        {
+          "id": "gp24-obtuseaux",
+          "src": "assets/gp24-obtuseaux.svg",
+          "alt": "直径 AC と補助線 PC で直角を2つ作る"
+        },
+        {
+          "id": "gp24-obtusesplit",
+          "src": "assets/gp24-obtusesplit.svg",
+          "alt": "直角と弧 BC に対する円周角に分けた図"
+        },
+        {
+          "id": "gp24-reverse",
+          "src": "assets/gp24-reverse.svg",
+          "alt": "円周角 APB が65度。A での2つの角を求める"
+        },
+        {
+          "id": "gp24-first",
+          "src": "assets/gp24-first.svg",
+          "alt": "弦 AB と右側の接線がつくる角は55度。角 ABC は30度"
+        },
+        {
+          "id": "gp24-firstab",
+          "src": "assets/gp24-firstab.svg",
+          "alt": "弦 AB と右側の接線がつくる角は55度。角 ABC は30度"
+        },
+        {
+          "id": "gp24-firstac",
+          "src": "assets/gp24-firstac.svg",
+          "alt": "弦 AB と右側の接線がつくる角は55度。角 ABC は30度"
+        },
+        {
+          "id": "gp24-second",
+          "src": "assets/gp24-second.svg",
+          "alt": "接点 A の内角が75度、接線と弦 AB の角が50度"
+        },
+        {
+          "id": "gp24-secondline",
+          "src": "assets/gp24-secondline.svg",
+          "alt": "接点 A の内角が75度、接線と弦 AB の角が50度"
+        },
+        {
+          "id": "gp24-twotangents",
+          "src": "assets/gp24-twotangents.svg",
+          "alt": "点 T からの2本の接線。頂角は50度"
+        },
+        {
+          "id": "gp24-joined",
+          "src": "assets/gp24-joined.svg",
+          "alt": "接点 A、B を結んだ二等辺三角形 TAB"
+        },
+        {
+          "id": "gp24-joinedmatch",
+          "src": "assets/gp24-joinedmatch.svg",
+          "alt": "接点 A の角と弧 AB を見込む円周角"
         }
       ],
       "readingFlow": [
@@ -27362,101 +27497,18 @@
           ]
         },
         {
-          "type": "topic",
           "id": "pg-chord-topic",
-          "role": "application",
-          "text": "導入例　接線と弦から円周角を読む"
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-chord-stem",
-          "parts": [
-            {
-              "type": "text",
-              "text": "円の点 A で接線 AT を引く。∠TAB＝45°。弦 AB に対し、点 P は T と反対側の円周上にある。"
-            }
-          ]
-        },
-        {
-          "type": "figure",
-          "id": "pg-chord-display",
-          "figureId": "pg-chord-fig"
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-chord-step-1-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "接弦定理で ∠TAB に対応する円周角はどれか。"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-chord-step-1"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-chord-step-2-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "この図で ∠APB は何度か。"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-chord-step-2"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-chord-reason",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角をつくる接線の向きと、円周上の頂点の側を確かめる。"
-            }
-          ]
-        },
-        {
-          "type": "formula",
-          "id": "pg-chord-calculation",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\angle APB=\\angle TAB=45^\\circ"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-chord-close",
-          "parts": [
-            {
-              "type": "text",
-              "text": "弦 AB をはさんで P と T が反対側にあるので ∠APB＝∠TAB。接線の逆向きの半直線を選ぶと、接線と弦の角はその補角になる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c11-topic",
           "type": "topic",
-          "text": "2.12 接線と弦のなす角を円周角へ移す"
+          "text": "導入例　接線と弦の角から円周角を求めよう",
+          "role": "application"
         },
         {
-          "id": "geo-c11-source",
-          "type": "note",
-          "text": "深進数学A 教科書ガイド 新規著述の導入・原ガイド参照（p.85 / PDF 87）"
-        },
-        {
-          "id": "geo-c11-r2-p1",
+          "id": "gp24-r2-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "円の接点 "
+              "text": "円周上の点 "
             },
             {
               "type": "math",
@@ -27464,11 +27516,1133 @@
             },
             {
               "type": "text",
-              "text": " で接線 "
+              "text": " で接線を引き、その上に点 "
             },
             {
               "type": "math",
-              "latex": "AT"
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " をとる。図のように、円周上の点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " の反対側にある。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT=45^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " のとき、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle APB"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r3",
+          "figureId": "gp24-intro"
+        },
+        {
+          "id": "gp24-r4",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円周角を求めたいけど、中心角の大きさが分からないね。"
+            }
+          ],
+          "speaker": "taro",
+          "text": "円周角を求めたいけど、中心角の大きさが分からないね。"
+        },
+        {
+          "id": "gp24-r5",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接点まで半径を引くと直角ができるよ。これを使えないかな。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "接点まで半径を引くと直角ができるよ。これを使えないかな。"
+        },
+        {
+          "id": "gp24-r6",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "その前に、どの直線とどの弦が角をつくっているか、確かめておこう。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "その前に、どの直線とどの弦が角をつくっているか、確かめておこう。"
+        },
+        {
+          "id": "gp24-parts-topic",
+          "type": "topic",
+          "text": "接線と弦がつくる2つの角"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r8",
+          "figureId": "gp24-parts"
+        },
+        {
+          "id": "gp24-r9",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "図の接点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r9-b1"
+            },
+            {
+              "type": "text",
+              "text": "、接線は直線 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r9-b2"
+            },
+            {
+              "type": "text",
+              "text": "、青い弦は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r9-b3"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r10",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接点を頂点とする赤い印の角は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r10-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r11",
+          "type": "marker",
+          "kind": "proof",
+          "text": "接線のどちら側を使うか"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r12",
+          "figureId": "gp24-directions"
+        },
+        {
+          "id": "gp24-r13",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接線上に "
+            },
+            {
+              "type": "math",
+              "latex": "S,A,T"
+            },
+            {
+              "type": "text",
+              "text": " がこの順に並んでいる。弦 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " で分けられた2つの角を合わせると、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r14",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT+\\angle BAS="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r14-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-c11-topic",
+          "type": "topic",
+          "text": "接弦定理を導く"
+        },
+        {
+          "id": "gp24-r16",
+          "type": "marker",
+          "kind": "proof",
+          "text": "接点を通る直径を引く"
+        },
+        {
+          "id": "gp24-r17",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "まず "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT"
+            },
+            {
+              "type": "text",
+              "text": " が鋭角の場合を考える。接点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " と中心 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " を結び、円周まで延ばして直径 "
+            },
+            {
+              "type": "math",
+              "latex": "AC"
+            },
+            {
+              "type": "text",
+              "text": " を引こう。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r18",
+          "figureId": "gp24-diam"
+        },
+        {
+          "id": "gp24-r19",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接線は接点を通る半径に垂直なので、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r20",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle CAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r20-b1"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r21",
+          "figureId": "gp24-split"
+        },
+        {
+          "id": "gp24-r22",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAC=x"
+            },
+            {
+              "type": "text",
+              "text": " とおく。"
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " で分けた2つの角の和から、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT"
+            },
+            {
+              "type": "text",
+              "text": " を表そう。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r23",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT+x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r23-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r24",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r24-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r25",
+          "type": "marker",
+          "kind": "proof",
+          "text": "もう1つの直角を見つける"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r26",
+          "figureId": "gp24-triangle"
+        },
+        {
+          "id": "gp24-r27",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " を結ぶ。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ABC"
+            },
+            {
+              "type": "text",
+              "text": " が見込む弦は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r27-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r28",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この弦は直径だから、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r29",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ABC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r29-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r30",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABC"
+            },
+            {
+              "type": "text",
+              "text": " の内角の和から、残りの角を求める。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r31",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BCA=180^\\circ-"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r31-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r32",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BCA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r32-b1"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r33",
+          "figureId": "gp24-match"
+        },
+        {
+          "id": "gp24-r34",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "どちらも直角から "
+            },
+            {
+              "type": "math",
+              "latex": "x"
+            },
+            {
+              "type": "text",
+              "text": " を引いた角なんだね。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "どちらも直角から $x$ を引いた角なんだね。"
+        },
+        {
+          "id": "gp24-r35",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r36",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r36-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r37",
+          "type": "marker",
+          "kind": "proof",
+          "text": "円周上の点 P に移す"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r38",
+          "figureId": "gp24-transfer"
+        },
+        {
+          "id": "gp24-r39",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " を直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " に関して "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " と反対側の円周上にとる。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BCA"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle APB"
+            },
+            {
+              "type": "text",
+              "text": " は、どちらも弧 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r39-b1"
+            },
+            {
+              "type": "text",
+              "text": " を見込む。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r40",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じ弧に対する円周角は等しいから、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r41",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT=\\angle BCA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r41-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r42",
+          "type": "marker",
+          "kind": "definition",
+          "text": "接弦定理"
+        },
+        {
+          "id": "gp24-r43",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接線と、接点を端点とする弦のなす角は、その角の内部にある弧に対する円周角に等しい。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r44",
+          "figureId": "gp24-theorem"
+        },
+        {
+          "id": "gp24-r45",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " を境にして "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " が反対側にあるとき、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r46",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT=\\angle APB"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r47",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直角と鈍角の場合は、問19で確かめよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-return-topic",
+          "type": "topic",
+          "text": "導入例に戻ろう",
+          "role": "application"
+        },
+        {
+          "id": "gp24-r49-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接点を "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " とし、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT=45^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " とする。図の "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle APB"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r50",
+          "figureId": "gp24-intro"
+        },
+        {
+          "id": "gp24-r51",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " の反対側にある。接弦定理を使うと、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r52",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r52-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r52-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp24-side-topic",
+          "type": "topic",
+          "text": "どの円周角と等しいか"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r54",
+          "figureId": "gp24-both"
+        },
+        {
+          "id": "gp24-r55",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "弦 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " を見ている角が2つあるけど、どちらを選べばいいの？"
+            }
+          ],
+          "speaker": "taro",
+          "text": "弦 $AB$ を見ている角が2つあるけど、どちらを選べばいいの？"
+        },
+        {
+          "id": "gp24-r56",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "弦 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " を直線に延ばしてみよう。使う接線上の点と反対側にある頂点を探すといいよ。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "弦 $AB$ を直線に延ばしてみよう。使う接線上の点と反対側にある頂点を探すといいよ。"
+        },
+        {
+          "id": "gp24-r57",
+          "type": "marker",
+          "kind": "proof",
+          "text": "半直線 AT を使うとき"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r58",
+          "figureId": "gp24-small"
+        },
+        {
+          "id": "gp24-r59",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " を境にして、"
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " と反対側にある円周上の点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r59-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r60",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r60-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r61",
+          "type": "marker",
+          "kind": "proof",
+          "text": "半直線 AS を使うとき"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r62",
+          "figureId": "gp24-large"
+        },
+        {
+          "id": "gp24-r63",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S"
+            },
+            {
+              "type": "text",
+              "text": " と反対側にある円周上の点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r63-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r64",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAS="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r64-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r65",
+          "type": "marker",
+          "kind": "proof",
+          "text": "角度を計算して確かめる"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r66",
+          "figureId": "gp24-check"
+        },
+        {
+          "id": "gp24-r67",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT=35^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " のとき、接弦定理より、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r68",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r68-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r69",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "反対向きの半直線を使うと、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r70",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAS="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r70-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r70-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r71",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "したがって、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle AQB"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r71-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r72",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P,Q"
+            },
+            {
+              "type": "text",
+              "text": " は円に内接する四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "APBQ"
+            },
+            {
+              "type": "text",
+              "text": " の向かい合う頂点。"
+            },
+            {
+              "type": "math",
+              "latex": "35^\\circ+145^\\circ=180^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " となり、対角の和でも確かめられる。"
+            }
+          ]
+        },
+        {
+          "id": "geo-q19-1-topic",
+          "type": "topic",
+          "text": "問19（1）接線と弦のなす角が直角の場合",
+          "role": "application"
+        },
+        {
+          "id": "gp24-r74-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " で円に接する直線上に点 "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " がある。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT=90^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " のとき、図の "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT=\\angle APB"
+            },
+            {
+              "type": "text",
+              "text": " を証明せよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r75",
+          "figureId": "gp24-right"
+        },
+        {
+          "id": "gp24-r76",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "半径 "
+            },
+            {
+              "type": "math",
+              "latex": "OA"
             },
             {
               "type": "text",
@@ -27480,8 +28654,220 @@
             },
             {
               "type": "text",
-              "text": " が作る角を、円周上の角へ移したい。まず接線と弦の角が鋭角の場合を考え、"
+              "text": " のそれぞれについて、接線との関係を答えよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r77",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OA"
             },
+            {
+              "type": "choice",
+              "itemId": "gp24-r77-b1"
+            },
+            {
+              "type": "math",
+              "latex": "AT,\\quad AB"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r77-b2"
+            },
+            {
+              "type": "math",
+              "latex": "AT"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r78",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " を通って直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AT"
+            },
+            {
+              "type": "text",
+              "text": " に垂直な直線は1本だけである。したがって、弦 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " は中心 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " を通るので "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r78-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r79",
+          "figureId": "gp24-rightproof"
+        },
+        {
+          "id": "gp24-r80",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "半円に対する円周角だから、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r81",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r81-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r82",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "よって、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle APB"
+            },
+            {
+              "type": "text",
+              "text": " はともに直角であり、等しい。"
+            }
+          ]
+        },
+        {
+          "id": "geo-q19-2-topic",
+          "type": "topic",
+          "text": "問19（2）接線と弦のなす角が鈍角の場合",
+          "role": "application"
+        },
+        {
+          "id": "gp24-r84-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接点を "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " とし、"
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " の反対側にある。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT"
+            },
+            {
+              "type": "text",
+              "text": " が鈍角のとき、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT=\\angle APB"
+            },
+            {
+              "type": "text",
+              "text": " を証明せよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r85",
+          "figureId": "gp24-obtuse"
+        },
+        {
+          "id": "gp24-r86",
+          "type": "marker",
+          "kind": "proof",
+          "text": "直径を引いて2つの直角を作る"
+        },
+        {
+          "id": "gp24-r87",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "math",
               "latex": "A"
@@ -27496,11 +28882,453 @@
             },
             {
               "type": "text",
-              "text": " を引く。接線と半径は垂直なので "
+              "text": " を引き、"
             },
             {
               "type": "math",
-              "latex": "\\angle CAT=90^\\circ"
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " を結ぶ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r88",
+          "figureId": "gp24-obtuseaux"
+        },
+        {
+          "id": "gp24-r89",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接線と半径は垂直であり、直径を見込む円周角は直角である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r90",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle CAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r90-b1"
+            },
+            {
+              "type": "math",
+              "latex": ",\\quad\\angle APC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r90-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r91",
+          "type": "marker",
+          "kind": "proof",
+          "text": "鈍角を2つに分ける"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r92",
+          "figureId": "gp24-obtusesplit"
+        },
+        {
+          "id": "gp24-r93",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " では、直径 "
+            },
+            {
+              "type": "math",
+              "latex": "AC"
+            },
+            {
+              "type": "text",
+              "text": " が角の内側を通る。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r94",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r94-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r95",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " では、線分 "
+            },
+            {
+              "type": "math",
+              "latex": "PC"
+            },
+            {
+              "type": "text",
+              "text": " で分けて考える。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r96",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle APB=\\angle APC+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r96-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r97",
+          "type": "marker",
+          "kind": "proof",
+          "text": "直角以外の部分を比べる"
+        },
+        {
+          "id": "gp24-r98",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAC"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BPC"
+            },
+            {
+              "type": "text",
+              "text": " はともに弧 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r98-b1"
+            },
+            {
+              "type": "text",
+              "text": " を見込むので等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r99",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じ大きさの角に直角を足す。まず A の角を表そう。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r100",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT=\\angle BAC+90^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r101",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "次に、等しい角に置き換えよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r102",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r102-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=\\angle APB"
+            }
+          ]
+        },
+        {
+          "id": "gp24-example-topic",
+          "type": "topic",
+          "text": "例題　円周角から接線と弦の角を求める",
+          "role": "application"
+        },
+        {
+          "id": "gp24-r104-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円周上の3点 "
+            },
+            {
+              "type": "math",
+              "latex": "A,B,P"
+            },
+            {
+              "type": "text",
+              "text": " について "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle APB=65^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " である。接点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " をはさんで接線上に "
+            },
+            {
+              "type": "math",
+              "latex": "S,T"
+            },
+            {
+              "type": "text",
+              "text": " をとる。"
+            },
+            {
+              "type": "math",
+              "latex": "P,T"
+            },
+            {
+              "type": "text",
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " の反対側にある。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAT,\\angle BAS"
+            },
+            {
+              "type": "text",
+              "text": " を求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r105",
+          "figureId": "gp24-reverse"
+        },
+        {
+          "id": "gp24-r106",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "まず "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " と反対側にある頂点を使って、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r107",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r107-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r107-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r108",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "次に、一直線上の角の和から、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r109",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle BAS="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r109-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r109-b2"
+            }
+          ]
+        },
+        {
+          "id": "geo-q20-1-topic",
+          "type": "topic",
+          "text": "問20（1）2本の弦を見分ける",
+          "role": "application"
+        },
+        {
+          "id": "gp24-r111-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "図のように、円と直線 "
+            },
+            {
+              "type": "math",
+              "latex": "ST"
+            },
+            {
+              "type": "text",
+              "text": " が点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " で接している。角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha,\\beta"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r112",
+          "figureId": "gp24-first"
+        },
+        {
+          "id": "gp24-r113",
+          "type": "marker",
+          "kind": "proof",
+          "text": "右側の接線と弦に注目する"
+        },
+        {
+          "id": "gp24-r114",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "55^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " の角をつくる弦は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r114-b1"
             },
             {
               "type": "text",
@@ -27509,63 +29337,161 @@
           ]
         },
         {
-          "id": "geo-c11-figure-0-0-1-block",
           "type": "figure",
-          "figureId": "geo-c11-figure-0-0-1"
+          "id": "gp24-r115",
+          "figureId": "gp24-firstab"
         },
         {
-          "id": "geo-c11-r2-p3",
-          "type": "marker",
-          "kind": "proof",
-          "text": "二つの直角で同じ余角を作る"
-        },
-        {
-          "id": "geo-c11-r2-p4",
+          "id": "gp24-r116",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "半円に対する円周角から "
+              "text": "その弦を見込む、頂点 "
             },
             {
               "type": "math",
-              "latex": "\\angle ABC=90^\\circ"
+              "latex": "C"
             },
             {
               "type": "text",
-              "text": "。よって三角形 "
-            },
+              "text": " の円周角を使う。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r117",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "ABC"
-            },
-            {
-              "type": "text",
-              "text": " で "
-            },
-            {
-              "type": "math",
-              "latex": "\\angle BCA=90^\\circ-\\angle BAC"
-            },
-            {
-              "type": "text",
-              "text": "。一方、接線側でも "
-            },
-            {
-              "type": "math",
-              "latex": "\\angle BAT=90^\\circ-\\angle BAC"
-            },
-            {
-              "type": "text",
-              "text": " なので "
+              "latex": "\\alpha="
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c11-r2-equal"
+              "itemId": "gp24-r117-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r117-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r118",
+          "type": "marker",
+          "kind": "proof",
+          "text": "左側の接線と弦に注目する"
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r119",
+          "figureId": "gp24-firstac"
+        },
+        {
+          "id": "gp24-r120",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\beta"
             },
             {
               "type": "text",
-              "text": "。同じ弧 "
+              "text": " をつくる弦は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r120-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r121",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\beta="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r121-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r121-b2"
+            }
+          ]
+        },
+        {
+          "id": "geo-q20-2-topic",
+          "type": "topic",
+          "text": "問20（2）接線上の3つの角",
+          "role": "application"
+        },
+        {
+          "id": "gp24-r123-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "図のように、円と直線 "
+            },
+            {
+              "type": "math",
+              "latex": "ST"
+            },
+            {
+              "type": "text",
+              "text": " が点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " で接している。角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha,\\beta"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r124",
+          "figureId": "gp24-second"
+        },
+        {
+          "id": "gp24-r125",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\alpha"
+            },
+            {
+              "type": "text",
+              "text": " は弦 "
             },
             {
               "type": "math",
@@ -27573,615 +29499,395 @@
             },
             {
               "type": "text",
-              "text": " を見込む別の円周角にも、この等しさを移せる。"
+              "text": " を見込む円周角である。接弦定理より、"
             }
           ]
         },
         {
-          "id": "geo-c11-r2-p5",
-          "type": "paragraph",
+          "id": "gp24-r126",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "このように接線と弦が作る角は、その角の内側の弧に対する円周角と等しい。これを接弦定理という。向きを取り違えると補角を選んでしまうので、どちらの接線の半直線と、どちらの弧を見ているかを合わせる。直角・鈍角の場合は問19で確かめる。"
+              "type": "math",
+              "latex": "\\alpha="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r126-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r126-b2"
             }
           ]
         },
         {
-          "id": "geo-c11-r2-p6",
+          "id": "gp24-r127",
           "type": "marker",
-          "kind": "example",
-          "text": "接線の角を円周角へ"
+          "kind": "proof",
+          "text": "接点 A のまわりを見る"
         },
         {
-          "id": "geo-c11-r2-p7",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "接線と弦の鋭角が35°であれば、対応する弧を見る円周角も35°である。接線を反対向きに取れば角は145°に変わるので、円周上でも反対側の弧に対応する角を選ぶ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-1-topic",
-          "type": "topic",
-          "text": "2.13 問19 直角の場合の証明",
-          "role": "application"
-        },
-        {
-          "id": "geo-q19-1-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "次の定理13において、∠BAT が直角の場合を証明せよ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-1-reviewed-2-block",
           "type": "figure",
-          "figureId": "geo-q19-1-reviewed-2"
+          "id": "gp24-r128",
+          "figureId": "gp24-secondline"
         },
         {
-          "id": "geo-q19-1-reviewed-3",
-          "type": "heading",
-          "text": "定理13　接線と弦のなす角"
-        },
-        {
-          "id": "geo-q19-1-reviewed-4",
+          "id": "gp24-r129",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "\\angle SAC,\\angle CAB,\\angle BAT"
+            },
+            {
               "type": "text",
-              "text": "弦 AB と点 A での接線 ℓ がつくる ∠BAT は、その角の内部にある弧 AB に対する円周角 ∠APB に等しい。図は定理の通例を示す。"
+              "text": " を合わせると一直線になる。まず分かっている角を足そう。"
             }
           ]
         },
         {
-          "id": "geo-q19-1-reviewed-5",
-          "type": "heading",
-          "text": "直角の場合"
-        },
-        {
-          "id": "geo-q19-1-reviewed-6",
-          "type": "paragraph",
+          "id": "gp24-r130",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "∠BAT＝90° とする。半径 OA も接線 ℓ に垂直で、AB と OA は同じ点 A を通る。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-1-reviewed-7-block",
-          "type": "figure",
-          "figureId": "geo-q19-1-reviewed-7"
-        },
-        {
-          "id": "geo-q19-1-reviewed-8",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "このとき、点 O を通る弦 AB は"
+              "type": "math",
+              "latex": "\\angle CAB+\\angle BAT="
             },
             {
               "type": "choice",
-              "itemId": "properties-q19-right-q19-right-1"
+              "itemId": "gp24-r130-b1"
             },
             {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-1-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "∠APB＝90° といえるのは、"
+              "type": "math",
+              "latex": "="
             },
             {
               "type": "choice",
-              "itemId": "properties-q19-right-q19-right-2"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "itemId": "gp24-r130-b2"
             }
           ]
         },
         {
-          "id": "geo-q19-1-reviewed-10-block",
-          "type": "figure",
-          "figureId": "geo-q19-1-reviewed-10"
-        },
-        {
-          "id": "geo-q19-1-reviewed-11",
-          "type": "paragraph",
+          "id": "gp24-r131",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "∠BAT と ∠APB はどちらも90°である。よって、∠BAT＝∠APB。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-topic",
-          "type": "topic",
-          "text": "2.14 問19 鈍角の場合の証明",
-          "role": "application"
-        },
-        {
-          "id": "geo-q19-2-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "定理13において、∠BAT が鈍角の場合を証明せよ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-reviewed-2",
-          "type": "heading",
-          "text": "直径を引く"
-        },
-        {
-          "id": "geo-q19-2-reviewed-3",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "A と反対側の円周上に C をとって直径 AC を引き、P と C を結ぶ。接線と半径の関係、直径に対する円周角に注目しよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-reviewed-4-block",
-          "type": "figure",
-          "figureId": "geo-q19-2-reviewed-4"
-        },
-        {
-          "id": "geo-q19-2-reviewed-5",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "ともに90°の角の組は"
+              "type": "math",
+              "latex": "\\angle SAC="
             },
             {
               "type": "choice",
-              "itemId": "properties-q19-obtuse-q19-obtuse-1"
+              "itemId": "gp24-r131-b1"
             },
             {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-reviewed-6",
-          "type": "heading",
-          "text": "頂点 A で分ける"
-        },
-        {
-          "id": "geo-q19-2-reviewed-7",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "鈍角 ∠BAT は、直径 AC で2つの角に分かれる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-reviewed-8",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "頂点 A で、∠BAT＝"
+              "type": "math",
+              "latex": "="
             },
             {
               "type": "choice",
-              "itemId": "properties-q19-obtuse-q19-obtuse-2"
+              "itemId": "gp24-r131-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r132",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\beta"
             },
             {
               "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-reviewed-9",
-          "type": "heading",
-          "text": "頂点 P で分ける"
-        },
-        {
-          "id": "geo-q19-2-reviewed-10",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "点 P でも、∠APB を2つに分けよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-reviewed-11",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "点 P で ∠APB を分けると、∠APB＝∠APC＋"
+              "text": " は弦 "
             },
             {
-              "type": "choice",
-              "itemId": "properties-q19-obtuse-q19-obtuse-3"
+              "type": "math",
+              "latex": "AC"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " を見込む円周角なので、"
             }
           ]
         },
         {
-          "id": "geo-q19-2-reviewed-12",
-          "type": "heading",
-          "text": "同じ弧を見る"
-        },
-        {
-          "id": "geo-q19-2-reviewed-13",
-          "type": "paragraph",
+          "id": "gp24-r133",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "残った ∠BAC と ∠BPC を比べよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-reviewed-14",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "∠BAC と ∠BPC が等しいのは、どちらも"
+              "type": "math",
+              "latex": "\\beta="
             },
             {
               "type": "choice",
-              "itemId": "properties-q19-obtuse-q19-obtuse-4"
+              "itemId": "gp24-r133-b1"
             },
             {
-              "type": "text",
-              "text": "に対する円周角だからだ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q19-2-reviewed-15",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "∠CAT＝∠APC＝90°、∠BAC＝∠BPC だから、∠BAT＝∠BAC＋∠CAT＝∠BPC＋∠APC＝∠APB。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-1-topic",
-          "type": "topic",
-          "text": "2.15 問20 (1) 接線と弦の角",
-          "role": "application"
-        },
-        {
-          "id": "geo-q20-1-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "次の図のように円と直線が接しているとき、角の大きさ α、β を求めよ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-1-reviewed-2-block",
-          "type": "figure",
-          "figureId": "geo-q20-1-reviewed-2"
-        },
-        {
-          "id": "geo-q20-1-reviewed-3",
-          "type": "heading",
-          "text": "弦 AB を見る"
-        },
-        {
-          "id": "geo-q20-1-reviewed-4",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "α は ∠ACB である。弦 AB と接線 ℓ がつくる右側の角に注目しよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-1-reviewed-5",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "接線と弦のなす角の定理より、α＝"
+              "type": "math",
+              "latex": "="
             },
             {
               "type": "choice",
-              "itemId": "properties-q20-1-q20-1-1"
-            },
-            {
-              "type": "text",
-              "text": "°。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-1-reviewed-6",
-          "type": "heading",
-          "text": "弦 AC を見る"
-        },
-        {
-          "id": "geo-q20-1-reviewed-7",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "β は弦 AC と接線 ℓ の左向きの部分がつくる角だ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-1-reviewed-8",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "β と等しい円周角は"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-q20-1-q20-1-2"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-1-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "したがって、α＝55°、β＝30° である。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-2-topic",
-          "type": "topic",
-          "text": "2.16 問20 (2) 接線と弦の角",
-          "role": "application"
-        },
-        {
-          "id": "geo-q20-2-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "次の図のように円と直線が接しているとき、角の大きさ α、β を求めよ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-2-reviewed-2-block",
-          "type": "figure",
-          "figureId": "geo-q20-2-reviewed-2"
-        },
-        {
-          "id": "geo-q20-2-reviewed-3",
-          "type": "heading",
-          "text": "弦 AB と角 α"
-        },
-        {
-          "id": "geo-q20-2-reviewed-4",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "α は ∠ACB である。弦 AB と接線 ℓ の右向きの部分がつくる角は50°だ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-2-reviewed-5",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "接線と弦のなす角の定理より、α＝"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-q20-2-q20-2-1"
-            },
-            {
-              "type": "text",
-              "text": "°。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-2-reviewed-6",
-          "type": "heading",
-          "text": "弦 AC と角 β"
-        },
-        {
-          "id": "geo-q20-2-reviewed-7",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "接線の上側は180°だ。A の角75°と右側の50°を引くと、左向きの接線と弦 AC の角が求まる。この角は ∠ABC＝β に等しい。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-2-reviewed-8",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "β＝180°−(75°＋50°)＝"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-q20-2-q20-2-2"
-            },
-            {
-              "type": "text",
-              "text": "°。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-2-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "したがって、α＝50°、β＝55° である。"
+              "itemId": "gp24-r133-b2"
             }
           ]
         },
         {
           "id": "geo-q20-3-topic",
           "type": "topic",
-          "text": "2.17 問20 (3) 接線と弦の角",
+          "text": "問20（3）2本の接線から円周角を求める",
           "role": "application"
         },
         {
-          "id": "geo-q20-3-reviewed-1-stem",
+          "id": "gp24-r135-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "円と2本の直線が接している。図の角 α の大きさを求めよ。"
+              "text": "円の外の点 "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " から接線 "
+            },
+            {
+              "type": "math",
+              "latex": "TA,TB"
+            },
+            {
+              "type": "text",
+              "text": " を引く。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ATB=50^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " のとき、図の角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha"
+            },
+            {
+              "type": "text",
+              "text": " を求めよ。"
             }
           ]
         },
         {
-          "id": "geo-q20-3-reviewed-2-block",
           "type": "figure",
-          "figureId": "geo-q20-3-reviewed-2"
+          "id": "gp24-r136",
+          "figureId": "gp24-twotangents"
         },
         {
-          "id": "geo-q20-3-reviewed-3",
-          "type": "heading",
+          "id": "gp24-r137",
+          "type": "marker",
+          "kind": "proof",
           "text": "接点を結ぶ"
         },
         {
-          "id": "geo-q20-3-reviewed-4",
+          "id": "gp24-r138",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "\\alpha"
+            },
+            {
               "type": "text",
-              "text": "点 A、B を結ぶ。円の外の点 O からの接線の長さは等しいので、OA＝OB である。"
+              "text": " の両辺が通る2つの接点を結び、弦 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r138-b1"
+            },
+            {
+              "type": "text",
+              "text": " を引こう。"
             }
           ]
         },
         {
-          "id": "geo-q20-3-reviewed-5-block",
           "type": "figure",
-          "figureId": "geo-q20-3-reviewed-5"
+          "id": "gp24-r139",
+          "figureId": "gp24-joined"
         },
         {
-          "id": "geo-q20-3-reviewed-6",
+          "id": "gp24-r140",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "三角形 OAB の等しい2つの底角は ∠OAB と"
+              "text": "同じ点から引いた2本の接線の長さは等しいので、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r141",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "TA="
             },
             {
               "type": "choice",
-              "itemId": "properties-q20-3-q20-3-1"
+              "itemId": "gp24-r141-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r142",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "TAB"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " は二等辺三角形だから、"
             }
           ]
         },
         {
-          "id": "geo-q20-3-reviewed-7",
-          "type": "heading",
-          "text": "角 α に戻る"
-        },
-        {
-          "id": "geo-q20-3-reviewed-8",
-          "type": "paragraph",
+          "id": "gp24-r143",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "二等辺三角形 OAB で、∠OAB＝(180°−50°)÷2。接線 ℓ と弦 AB の角 ∠OAB は、円周角 ∠APB＝α に等しい。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q20-3-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "α＝(180°−50°)÷2＝"
+              "type": "math",
+              "latex": "\\angle TAB="
             },
             {
               "type": "choice",
-              "itemId": "properties-q20-3-q20-3-2"
-            },
-            {
-              "type": "text",
-              "text": "°。"
+              "itemId": "gp24-r143-b1"
             }
           ]
         },
         {
-          "id": "geo-q20-3-reviewed-10",
+          "id": "gp24-r144",
+          "type": "marker",
+          "kind": "proof",
+          "text": "2つの底角を求める"
+        },
+        {
+          "id": "gp24-r145",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle TAB+\\angle TBA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r145-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r145-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r146",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle TAB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r146-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r146-b2"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp24-r147",
+          "figureId": "gp24-joinedmatch"
+        },
+        {
+          "id": "gp24-r148",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "したがって、α＝65° である。"
+              "text": "接弦定理から、円周角は"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r149",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\alpha=\\angle APB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r149-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r149-b2"
             }
           ]
         },
         {
           "id": "geo-s2e01-1-topic",
           "type": "topic",
-          "text": "2.27 第2節末問題1 (1) 接線と内接四角形",
+          "text": "第2節末問題1（1）接線と内接四角形",
           "role": "application"
         },
         {
-          "id": "geo-s2e01-1-reviewed-1-stem",
+          "id": "gp24-r151-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "円と直線が接している。図の角 α の大きさを求めよ。"
+              "text": "円と直線が接している。図の角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
             }
           ]
         },
@@ -28191,17 +29897,42 @@
           "figureId": "geo-s2e01-1-reviewed-2"
         },
         {
-          "id": "geo-s2e01-1-reviewed-3",
-          "type": "heading",
-          "text": "接線と弦"
+          "id": "gp24-r153",
+          "type": "marker",
+          "kind": "proof",
+          "text": "接弦定理を使う"
         },
         {
-          "id": "geo-s2e01-1-reviewed-4",
+          "id": "gp24-r154",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "接点 A から D までの弦 AD を見よう。接線と弦 AD のなす 70° に等しい円周角を探す。"
+              "text": "接点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " で、接線と "
+            },
+            {
+              "type": "math",
+              "latex": "70^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " の角をつくる弦は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r154-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
@@ -28211,20 +29942,36 @@
           "figureId": "geo-s2e01-1-reviewed-5"
         },
         {
-          "id": "geo-s2e01-1-reviewed-6",
+          "id": "gp24-r156",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "弦 AD に対する円周角で、70° に等しい角は"
+              "text": "頂点 "
             },
             {
-              "type": "choice",
-              "itemId": "properties-review-1a-review-1a-1"
+              "type": "math",
+              "latex": "B"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " でこの弦を見込む円周角は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r156-b1"
+            },
+            {
+              "type": "text",
+              "text": " だから、その大きさは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r156-b2"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
@@ -28234,35 +29981,52 @@
           "figureId": "geo-s2e01-1-reviewed-7"
         },
         {
-          "id": "geo-s2e01-1-reviewed-8",
-          "type": "paragraph",
+          "id": "gp24-r158",
+          "type": "marker",
+          "kind": "proof",
+          "text": "三角形 ABD の内角を求める"
+        },
+        {
+          "id": "gp24-r159",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "△ABD で ∠ABD＝70°、∠ADB＝25° だから、∠BAD＝"
+              "type": "math",
+              "latex": "\\angle ABD+\\angle ADB="
             },
             {
               "type": "choice",
-              "itemId": "properties-review-1a-review-1a-2"
+              "itemId": "gp24-r159-b1"
             },
             {
-              "type": "text",
-              "text": "°。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r159-b2"
             }
           ]
         },
         {
-          "id": "geo-s2e01-1-reviewed-9",
-          "type": "heading",
-          "text": "内接四角形"
-        },
-        {
-          "id": "geo-s2e01-1-reviewed-10",
-          "type": "paragraph",
+          "id": "gp24-r160",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "四角形 ABCD の向かい合う内角の和は 180° になる。"
+              "type": "math",
+              "latex": "\\angle BAD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r160-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r160-b2"
             }
           ]
         },
@@ -28272,20 +30036,64 @@
           "figureId": "geo-s2e01-1-reviewed-11"
         },
         {
-          "id": "geo-s2e01-1-reviewed-12",
+          "id": "gp24-r162",
+          "type": "marker",
+          "kind": "proof",
+          "text": "向かい合う内角を比べる"
+        },
+        {
+          "id": "gp24-r163",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "α＝∠BCD は ∠BAD と向かい合う。α＝180°−85°＝"
+              "text": "円に内接する四角形 "
             },
             {
-              "type": "choice",
-              "itemId": "properties-review-1a-review-1a-3"
+              "type": "math",
+              "latex": "ABCD"
             },
             {
               "type": "text",
-              "text": "°。"
+              "text": " で、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BCD"
+            },
+            {
+              "type": "text",
+              "text": " と向かい合う内角は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r163-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r164",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\alpha="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r164-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r164-b2"
             }
           ]
         },
@@ -28295,28 +30103,34 @@
           "figureId": "geo-s2e01-1-reviewed-13"
         },
         {
-          "id": "geo-s2e01-1-reviewed-14",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "答えは α＝95°。"
-            }
-          ]
-        },
-        {
           "id": "geo-s2e01-2-topic",
           "type": "topic",
-          "text": "2.28 第2節末問題1 (2) 直径を使う補助線",
+          "text": "第2節末問題1（2）直径を使う補助線",
           "role": "application"
         },
         {
-          "id": "geo-s2e01-2-reviewed-1-stem",
+          "id": "gp24-r167-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "円と直線が接している。O を円の中心として、図の角 α の大きさを求めよ。"
+              "text": "円と直線が接している。"
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " を円の中心として、図の角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha"
+            },
+            {
+              "type": "text",
+              "text": " の大きさを求めよ。"
             }
           ]
         },
@@ -28326,17 +30140,58 @@
           "figureId": "geo-s2e01-2-reviewed-2"
         },
         {
-          "id": "geo-s2e01-2-reviewed-3",
-          "type": "heading",
-          "text": "半円と接線"
+          "id": "gp24-r169",
+          "type": "marker",
+          "kind": "proof",
+          "text": "直径から直角を作る"
         },
         {
-          "id": "geo-s2e01-2-reviewed-4",
+          "id": "gp24-r170",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "A と B を結ぶ。直径 BD を見込む ∠DAB は 90°。弦 AD と接線のなす角は 40° である。"
+              "text": "中心 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " を通る弦は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r170-b1"
+            },
+            {
+              "type": "text",
+              "text": "。この直径を見込む角を接点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " に作るために、"
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r170-b2"
+            },
+            {
+              "type": "text",
+              "text": " を結ぼう。"
             }
           ]
         },
@@ -28346,81 +30201,186 @@
           "figureId": "geo-s2e01-2-reviewed-5"
         },
         {
-          "id": "geo-s2e01-2-reviewed-6",
+          "id": "gp24-r172",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "弦 AD に対する円周角は ∠ABD だから、∠ABD＝"
+              "text": "半円に対する円周角だから、"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r173",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle DAB="
             },
             {
               "type": "choice",
-              "itemId": "properties-review-1b-review-1b-1"
-            },
-            {
-              "type": "text",
-              "text": "°。"
+              "itemId": "gp24-r173-b1"
             }
           ]
         },
         {
-          "id": "geo-s2e01-2-reviewed-7",
+          "id": "gp24-r174",
+          "type": "marker",
+          "kind": "proof",
+          "text": "接弦定理を使う"
+        },
+        {
+          "id": "gp24-r175",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "△ABD で ∠ADB＝180°−(90°＋40°)＝"
+              "text": "弦 "
+            },
+            {
+              "type": "math",
+              "latex": "AD"
+            },
+            {
+              "type": "text",
+              "text": " と接線のなす角は "
+            },
+            {
+              "type": "math",
+              "latex": "40^\\circ"
+            },
+            {
+              "type": "text",
+              "text": "。これと等しい三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABD"
+            },
+            {
+              "type": "text",
+              "text": " の内角は "
             },
             {
               "type": "choice",
-              "itemId": "properties-review-1b-review-1b-2"
+              "itemId": "gp24-r175-b1"
             },
             {
               "type": "text",
-              "text": "°。"
+              "text": " である。"
             }
           ]
         },
         {
-          "id": "geo-s2e01-2-reviewed-8",
-          "type": "heading",
-          "text": "同じ弧"
-        },
-        {
-          "id": "geo-s2e01-2-reviewed-9",
+          "id": "gp24-r176",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "α＝∠ACB と △ADB にある角のうち、弦 AB を見込む角を比べる。"
+              "text": "三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABD"
+            },
+            {
+              "type": "text",
+              "text": " の2つの角を足す。"
             }
           ]
         },
         {
-          "id": "geo-s2e01-2-reviewed-10",
-          "type": "paragraph",
+          "id": "gp24-r177",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "α と同じ弧 AB に対する円周角は"
+              "type": "math",
+              "latex": "\\angle DAB+\\angle ABD="
             },
             {
               "type": "choice",
-              "itemId": "properties-review-1b-review-1b-3"
+              "itemId": "gp24-r177-b1"
             },
             {
-              "type": "text",
-              "text": "。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r177-b2"
             }
           ]
         },
         {
-          "id": "geo-s2e01-2-reviewed-11",
+          "id": "gp24-r178",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r178-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r178-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r179",
+          "type": "marker",
+          "kind": "proof",
+          "text": "同じ弧を見る円周角を探す"
+        },
+        {
+          "id": "gp24-r180",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "\\alpha=\\angle ACB"
+            },
+            {
               "type": "text",
-              "text": "答えは α＝∠ADB＝50°。"
+              "text": " が見込む弧の両端は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r180-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp24-r181",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\alpha="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r181-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp24-r181-b2"
             }
           ]
         },
@@ -30059,18 +32019,6 @@
       ],
       "items": [
         {
-          "id": "math-geo-c11-r2-equal",
-          "label": "1",
-          "prompt": "共通の余角から等角を導く",
-          "answerType": "text",
-          "choices": [
-            "$\\angle BAT=\\angle BAC$",
-            "$\\angle BAT=90^\\circ$",
-            "$\\angle BAT=\\angle BCA$"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "math-geo-c12-r2-product",
           "label": "1",
           "prompt": "相似の比例式から不変の積を作る",
@@ -30103,162 +32051,6 @@
             "$R-r\\le d\\le R+r$",
             "$R-r<d<R+r$",
             "$0<d<R+r$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q19-right-q19-right-1",
-          "label": "1",
-          "prompt": "このとき、点 O を通る弦 AB は空欄。",
-          "answerType": "text",
-          "choices": [
-            "円 O の半径",
-            "円 O の直径",
-            "円 O の接線",
-            "弧 AB"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q19-right-q19-right-2",
-          "label": "2",
-          "prompt": "∠APB＝90° といえるのは、空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠APB は中心角だから",
-            "P は接点だから",
-            "∠APB は半円に対する円周角だから",
-            "∠APB と ∠BAT は隣り合うから"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q19-obtuse-q19-obtuse-1",
-          "label": "1",
-          "prompt": "ともに90°の角の組は空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠BAT と ∠APB",
-            "∠BAC と ∠BPC",
-            "∠CAT と ∠APC",
-            "∠CAT と ∠BAC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q19-obtuse-q19-obtuse-2",
-          "label": "2",
-          "prompt": "頂点 A で、∠BAT＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠CAT−∠BAC",
-            "∠BAC＋∠CAT",
-            "∠BAC",
-            "∠CAT"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q19-obtuse-q19-obtuse-3",
-          "label": "3",
-          "prompt": "点 P で ∠APB を分けると、∠APB＝∠APC＋空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠APB",
-            "∠APC",
-            "∠CBP",
-            "∠BPC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q19-obtuse-q19-obtuse-4",
-          "label": "4",
-          "prompt": "∠BAC と ∠BPC が等しいのは、どちらも空欄に対する円周角だからだ。",
-          "answerType": "text",
-          "choices": [
-            "弧 AB",
-            "弧 BP",
-            "弧 BC",
-            "弧 AC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q20-1-q20-1-1",
-          "label": "1",
-          "prompt": "接線と弦のなす角の定理より、α＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "30",
-            "55",
-            "85",
-            "125"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q20-1-q20-1-2",
-          "label": "2",
-          "prompt": "β と等しい円周角は空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠ACB",
-            "∠BAC",
-            "∠ABC",
-            "接線 ℓ と弦 AB の右側の角"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q20-2-q20-2-1",
-          "label": "1",
-          "prompt": "接線と弦のなす角の定理より、α＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "75",
-            "130",
-            "50",
-            "55"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q20-2-q20-2-2",
-          "label": "2",
-          "prompt": "β＝180°−(75°＋50°)＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "55",
-            "125",
-            "105",
-            "50"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q20-3-q20-3-1",
-          "label": "1",
-          "prompt": "三角形 OAB の等しい2つの底角は ∠OAB と空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠AOB",
-            "∠OBA",
-            "∠OAP",
-            "∠OBP"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q20-3-q20-3-2",
-          "label": "2",
-          "prompt": "α＝(180°−50°)÷2＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "50",
-            "25",
-            "130",
-            "65"
           ],
           "retryOnWrong": true
         },
@@ -30510,84 +32302,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "properties-review-1a-review-1a-1",
-          "label": "1",
-          "prompt": "弦 AD に対する円周角で、70° に等しい角は空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠ADB",
-            "∠ABD",
-            "∠BCD",
-            "∠ABD＋∠ADB"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-1a-review-1a-2",
-          "label": "2",
-          "prompt": "△ABD で ∠ABD＝70°、∠ADB＝25° だから、∠BAD＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "85",
-            "95",
-            "110",
-            "155"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-1a-review-1a-3",
-          "label": "3",
-          "prompt": "α＝∠BCD は ∠BAD と向かい合う。α＝180°−85°＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "85",
-            "90",
-            "95",
-            "105"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-1b-review-1b-1",
-          "label": "1",
-          "prompt": "弦 AD に対する円周角は ∠ABD だから、∠ABD＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "90",
-            "50",
-            "40",
-            "140"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-1b-review-1b-2",
-          "label": "2",
-          "prompt": "△ABD で ∠ADB＝180°−(90°＋40°)＝空欄°。",
-          "answerType": "text",
-          "choices": [
-            "40",
-            "50",
-            "90",
-            "130"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-1b-review-1b-3",
-          "label": "3",
-          "prompt": "α と同じ弧 AB に対する円周角は空欄。",
-          "answerType": "text",
-          "choices": [
-            "∠DAB",
-            "∠ABD",
-            "∠CBD",
-            "∠ADB"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "properties-review-3-review-3-1",
           "label": "1",
           "prompt": "(PC, PD)＝空欄。",
@@ -30688,30 +32402,6 @@
             "9",
             "√101",
             "3√11"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-chord-step-1",
-          "label": "1",
-          "prompt": "接弦定理で ∠TAB に対応する円周角はどれか。",
-          "answerType": "text",
-          "choices": [
-            "∠PAB",
-            "∠ABP",
-            "∠APB"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-chord-step-2",
-          "label": "2",
-          "prompt": "この図で ∠APB は何度か。",
-          "answerType": "text",
-          "choices": [
-            "45°",
-            "90°",
-            "135°"
           ],
           "retryOnWrong": true
         },
@@ -33912,6 +35602,1251 @@
             "右辺にある5を左辺の和から引こう。"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r9-b1",
+          "label": "1",
+          "prompt": "図の接点は □、接線は直線 □、青い弦は □ である。",
+          "choices": [
+            "$B$",
+            "$A$",
+            "$T$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r9-b2",
+          "label": "2",
+          "prompt": "図の接点は □、接線は直線 □、青い弦は □ である。",
+          "choices": [
+            "$AB$",
+            "$AT$",
+            "$BT$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r9-b3",
+          "label": "3",
+          "prompt": "図の接点は □、接線は直線 □、青い弦は □ である。",
+          "choices": [
+            "$AB$",
+            "$AT$",
+            "$BT$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周と直線が触れる点を見つけよう。弦は両端が円周上にある線分だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r10-b1",
+          "label": "4",
+          "prompt": "接点を頂点とする赤い印の角は □ である。",
+          "choices": [
+            "$\\angle ABT$",
+            "$\\angle BAT$",
+            "$\\angle ATB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "角の名前の中央に接点を置こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r14-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ$",
+            "$90^\\circ$",
+            "$360^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AS と AT は同じ直線上で反対向きに伸びている。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r20-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ$",
+            "$45^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A から C へ向かう直線は中心 O を通る。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r23-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$180^\\circ$",
+            "$360^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角を2つに分けているよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r24-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ+x$",
+            "$90^\\circ-x$",
+            "$180^\\circ-x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺から x を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r27-b1",
+          "label": "4",
+          "prompt": "$B$ と $C$ を結ぶ。$\\angle ABC$ が見込む弦は □ である。",
+          "choices": [
+            "$AB$",
+            "$AC$",
+            "$BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "角の頂点 B から2本の辺をたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r29-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$180^\\circ$",
+            "$45^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半円に対する円周角の大きさを思い出そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r31-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$(90^\\circ-x)$",
+            "$(90^\\circ+x)$",
+            "$2x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 B と頂点 A の内角を足してから引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r32-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ+x$",
+            "$90^\\circ-x$",
+            "$180^\\circ-x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "かっこの前のマイナスに注意して整理しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r36-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ABC$",
+            "$\\angle BCA$",
+            "$\\angle BAC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角から同じ角を引いた結果を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r39-b1",
+          "label": "9",
+          "prompt": "$P$ を直線 $AB$ に関して $T$ と反対側の円周上にとる。$\\angle BCA$ と $\\angle APB$ は、どちらも弧 □ を見込む。",
+          "choices": [
+            "$BC$",
+            "$CA$",
+            "$AB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの角の両辺が通る共通の2点を見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r41-b1",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle APB$",
+            "$\\angle PAB$",
+            "$\\angle ABP$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点を P に移しても、弧の両端は変わらない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r52-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ABT$",
+            "$\\angle ATB$",
+            "$\\angle BAT$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A で弦 AB と半直線 AT がつくる角を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r52-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$135^\\circ$",
+            "$45^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A で弦 AB と半直線 AT がつくる角を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r59-b1",
+          "label": "1",
+          "prompt": "直線 $AB$ を境にして、$T$ と反対側にある円周上の点は □ である。",
+          "choices": [
+            "$P$",
+            "$Q$",
+            "$B$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A と B を通る破線の両側を見よう。B は境目にある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r60-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle APB$",
+            "$\\angle AQB$",
+            "$\\angle PAB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "選んだ頂点と、弧の両端 A、B を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r63-b1",
+          "label": "3",
+          "prompt": "$S$ と反対側にある円周上の点は □ である。",
+          "choices": [
+            "$P$",
+            "$Q$",
+            "$A$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接線上の点を S に変えると、対応する頂点も変わる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r64-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle APB$",
+            "$\\angle QAB$",
+            "$\\angle AQB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "今度は大弧 AB を見込む角だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r68-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$145^\\circ$",
+            "$35^\\circ$",
+            "$70^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接線と弦の角をそのまま対応する円周角に移そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r70-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-35^\\circ$",
+            "$90^\\circ-35^\\circ$",
+            "$180^\\circ+35^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの角を合わせると一直線になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r70-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$145^\\circ$",
+            "$155^\\circ$",
+            "$55^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの角を合わせると一直線になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r71-b1",
+          "label": "8",
+          "prompt": "したがって、$\\angle AQB$ は □ である。",
+          "choices": [
+            "$145^\\circ$",
+            "$35^\\circ$",
+            "$70^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半直線 AS と弦 AB がつくる角を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r77-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\parallel$",
+            "$\\perp$",
+            "$=$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径には接線の性質を使い、弦には問題の条件を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r77-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\parallel$",
+            "$=$",
+            "$\\perp$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径には接線の性質を使い、弦には問題の条件を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r78-b1",
+          "label": "3",
+          "prompt": "点 $A$ を通って直線 $AT$ に垂直な直線は1本だけである。したがって、弦 $AB$ は中心 $O$ を通るので □ である。",
+          "choices": [
+            "半径",
+            "接線",
+            "直径"
+          ],
+          "answerType": "text",
+          "hints": [
+            "中心を通る弦の名前を思い出そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r81-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$180^\\circ$",
+            "$45^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P から直径 AB を見込んでいる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r90-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ$",
+            "$90^\\circ$",
+            "$45^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A と、直径 AC を見込む頂点 P で直角を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r90-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$45^\\circ$",
+            "$180^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A と、直径 AC を見込む頂点 P で直角を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r94-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle CAT-\\angle BAC$",
+            "$\\angle BAC+\\angle APC+\\angle BPC$",
+            "$\\angle BAC+\\angle CAT$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A から伸びる3本の半直線を AB、AC、AT の順に見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r96-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BAC+\\angle BPC$",
+            "$\\angle ABP$",
+            "$\\angle BPC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "どちらも頂点が P の角になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r98-b1",
+          "label": "5",
+          "prompt": "$\\angle BAC$ と $\\angle BPC$ はともに弧 □ を見込むので等しい。",
+          "choices": [
+            "$AB$",
+            "$AC$",
+            "$BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "角の両辺が通る共通の2点を確認しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r102-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle APC-\\angle BPC$",
+            "$\\angle BPC+\\angle ABP$",
+            "$\\angle BPC+\\angle APC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A で分けた2つの角を、P での対応する角に置き換えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r107-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ABP$",
+            "$\\angle APB$",
+            "$\\angle PAB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "弦 AB を見込む、頂点 P の角を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r107-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$65^\\circ$",
+            "$115^\\circ$",
+            "$130^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "弦 AB を見込む、頂点 P の角を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r109-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ-65^\\circ$",
+            "$180^\\circ-65^\\circ$",
+            "$180^\\circ+65^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "平角から、先に求めた角を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r109-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$125^\\circ$",
+            "$115^\\circ$",
+            "$25^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "平角から、先に求めた角を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r114-b1",
+          "label": "1",
+          "prompt": "$55^\\circ$ の角をつくる弦は □ である。",
+          "choices": [
+            "$AC$",
+            "$AB$",
+            "$BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A から、右側の角の辺をたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r117-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BAT$",
+            "$\\angle BAS$",
+            "$\\angle CAT$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直線 AB を境に C と反対側にあるのは T だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r117-b2",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$30^\\circ$",
+            "$125^\\circ$",
+            "$55^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直線 AB を境に C と反対側にあるのは T だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r120-b1",
+          "label": "4",
+          "prompt": "$\\beta$ をつくる弦は □ である。",
+          "choices": [
+            "$AB$",
+            "$AC$",
+            "$BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "今度は半直線 AS と組になる弦を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r121-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ACB$",
+            "$\\angle BAC$",
+            "$\\angle ABC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "弦 AC を見込む角の頂点は B だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r121-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$55^\\circ$",
+            "$150^\\circ$",
+            "$30^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "弦 AC を見込む角の頂点は B だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r126-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle BAC$",
+            "$\\angle BAS$",
+            "$\\angle BAT$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C と反対側の半直線 AT を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r126-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$75^\\circ$",
+            "$130^\\circ$",
+            "$50^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C と反対側の半直線 AT を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r130-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$75^\\circ-50^\\circ$",
+            "$75^\\circ+50^\\circ$",
+            "$90^\\circ+50^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点で隣り合う2つの角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r130-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$125^\\circ$",
+            "$115^\\circ$",
+            "$25^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点で隣り合う2つの角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r131-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-125^\\circ$",
+            "$180^\\circ-75^\\circ$",
+            "$180^\\circ-50^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "一直線の角から今求めた和を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r131-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$65^\\circ$",
+            "$105^\\circ$",
+            "$55^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "一直線の角から今求めた和を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r133-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle CAB$",
+            "$\\angle SAC$",
+            "$\\angle BAT$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直線 AC を境に B と反対側にあるのは S だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r133-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$55^\\circ$",
+            "$75^\\circ$",
+            "$50^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直線 AC を境に B と反対側にあるのは S だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r138-b1",
+          "label": "1",
+          "prompt": "$\\alpha$ の両辺が通る2つの接点を結び、弦 □ を引こう。",
+          "choices": [
+            "$AT$",
+            "$BT$",
+            "$AB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周上にある2つの点を結ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r141-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AB$",
+            "$AP$",
+            "$TB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "出発点 T からもう一方の接点までの線分を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r143-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ATB$",
+            "$\\angle PAB$",
+            "$\\angle TBA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "底辺 AB の両端にある角を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r145-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ-50^\\circ$",
+            "$180^\\circ+50^\\circ$",
+            "$180^\\circ-50^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "内角の和から頂角を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r145-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$140^\\circ$",
+            "$40^\\circ$",
+            "$130^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "内角の和から頂角を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r146-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$130^\\circ\\div2$",
+            "$130^\\circ-50^\\circ$",
+            "$50^\\circ\\div2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの底角は等しいので、和を半分にしよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r146-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$80^\\circ$",
+            "$25^\\circ$",
+            "$65^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの底角は等しいので、和を半分にしよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r149-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ATB$",
+            "$\\angle PAB$",
+            "$\\angle TAB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A で接線と弦 AB がつくる角を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r149-b2",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$50^\\circ$",
+            "$115^\\circ$",
+            "$65^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A で接線と弦 AB がつくる角を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r154-b1",
+          "label": "1",
+          "prompt": "接点 $A$ で、接線と $70^\\circ$ の角をつくる弦は □ である。",
+          "choices": [
+            "$AB$",
+            "$AD$",
+            "$BD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点から70°の角の辺をたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r156-b1",
+          "label": "2",
+          "prompt": "頂点 $B$ でこの弦を見込む円周角は □ だから、その大きさは □ である。",
+          "choices": [
+            "$\\angle ABD$",
+            "$\\angle ADB$",
+            "$\\angle BAD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "弦の両端を角の名前の両端に置き、接弦定理を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r156-b2",
+          "label": "3",
+          "prompt": "頂点 $B$ でこの弦を見込む円周角は □ だから、その大きさは □ である。",
+          "choices": [
+            "$25^\\circ$",
+            "$110^\\circ$",
+            "$70^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "弦の両端を角の名前の両端に置き、接弦定理を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r159-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$70^\\circ+25^\\circ$",
+            "$70^\\circ-25^\\circ$",
+            "$110^\\circ+25^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B と D の角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r159-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$95^\\circ$",
+            "$85^\\circ$",
+            "$45^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B と D の角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r160-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-70^\\circ$",
+            "$180^\\circ-95^\\circ$",
+            "$180^\\circ-25^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の内角の和から引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r160-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$85^\\circ$",
+            "$95^\\circ$",
+            "$110^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の内角の和から引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r163-b1",
+          "label": "8",
+          "prompt": "円に内接する四角形 $ABCD$ で、$\\angle BCD$ と向かい合う内角は □ である。",
+          "choices": [
+            "$\\angle ABD$",
+            "$\\angle ADB$",
+            "$\\angle BAD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 C と対角線で結ばれる頂点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r164-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-95^\\circ$",
+            "$180^\\circ-85^\\circ$",
+            "$90^\\circ-85^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "向かい合う内角の和は180°になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r164-b2",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$95^\\circ$",
+            "$85^\\circ$",
+            "$5^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "向かい合う内角の和は180°になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r170-b1",
+          "label": "1",
+          "prompt": "中心 $O$ を通る弦は □。この直径を見込む角を接点 $A$ に作るために、$A$ と □ を結ぼう。",
+          "choices": [
+            "$AD$",
+            "$BD$",
+            "$AC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "すでに AD がある。直径のもう一方の端点と A を結ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r170-b2",
+          "label": "2",
+          "prompt": "中心 $O$ を通る弦は □。この直径を見込む角を接点 $A$ に作るために、$A$ と □ を結ぼう。",
+          "choices": [
+            "$O$",
+            "$B$",
+            "$C$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "すでに AD がある。直径のもう一方の端点と A を結ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r173-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$40^\\circ$",
+            "$180^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直径 BD がつくる半円に注目しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r175-b1",
+          "label": "4",
+          "prompt": "弦 $AD$ と接線のなす角は $40^\\circ$。これと等しい三角形 $ABD$ の内角は □ である。",
+          "choices": [
+            "$\\angle ABD$",
+            "$\\angle ADB$",
+            "$\\angle DAB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "弦 AD の両端を見込む頂点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r177-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ+40^\\circ$",
+            "$90^\\circ-40^\\circ$",
+            "$180^\\circ-40^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角と、接弦定理で求めた角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r177-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$130^\\circ$",
+            "$140^\\circ$",
+            "$50^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角と、接弦定理で求めた角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r178-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$180^\\circ-140^\\circ$",
+            "$90^\\circ-130^\\circ$",
+            "$180^\\circ-130^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の内角の和から引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r178-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$40^\\circ$",
+            "$50^\\circ$",
+            "$60^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形の内角の和から引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r180-b1",
+          "label": "9",
+          "prompt": "$\\alpha=\\angle ACB$ が見込む弧の両端は □ である。",
+          "choices": [
+            "$A,D$",
+            "$B,D$",
+            "$A,B$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C から2本の弦をたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r181-b1",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\angle ADB$",
+            "$\\angle ABD$",
+            "$\\angle DAB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ弧 AB を見込む頂点 D の角に注目しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp24-r181-b2",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$40^\\circ$",
+            "$50^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ弧 AB を見込む頂点 D の角に注目しよう。"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -34039,9 +36974,13 @@
           "title": "接線と弦のなす角",
           "topicIds": [
             "pg-chord-topic",
+            "gp24-parts-topic",
             "geo-c11-topic",
+            "gp24-return-topic",
+            "gp24-side-topic",
             "geo-q19-1-topic",
             "geo-q19-2-topic",
+            "gp24-example-topic",
             "geo-q20-1-topic",
             "geo-q20-2-topic",
             "geo-q20-3-topic",
