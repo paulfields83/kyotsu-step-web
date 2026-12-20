@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 21,
+  "revision": 22,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -53757,22 +53757,68 @@
           ]
         },
         {
-          "id": "gp-guide-5-0-3",
+          "id": "gp22-gp-guide-5-0-3-1",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "2\\cdot6=3\\cdot PD"
+              "latex": "2\\cdot6="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-0-3-1-q"
             }
           ]
         },
         {
-          "id": "gp-guide-5-0-4",
+          "id": "gp22-gp-guide-5-0-3-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "PD=\\frac{2\\cdot6}3="
+              "latex": "3\\cdot PD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-0-3-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-0-4-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PD"
+            },
+            {
+              "type": "text",
+              "text": "だけを残すには、両辺を3で割る。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-0-4-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-0-4-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-0-4-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PD="
             },
             {
               "type": "choice",
@@ -53815,12 +53861,20 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-5-0-5-2",
+          "id": "gp22-gpr-gp-guide-5-0-5-2-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "同じように"
+              "text": "二つの面積を順に"
+            },
+            {
+              "type": "math",
+              "latex": "S_1,S_2"
+            },
+            {
+              "type": "text",
+              "text": "とする。"
             },
             {
               "type": "math",
@@ -53836,23 +53890,21 @@
             },
             {
               "type": "text",
-              "text": "が底辺、"
-            },
+              "text": "を底辺に取ろう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-0-5-2-2",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "PD"
+              "latex": "S_2="
             },
             {
-              "type": "text",
-              "text": "が高さになる。二つの面積を順に"
-            },
-            {
-              "type": "math",
-              "latex": "S_1,S_2"
-            },
-            {
-              "type": "text",
-              "text": "とする。"
+              "type": "choice",
+              "itemId": "gp22-gpr-gp-guide-5-0-5-2-2-q"
             }
           ]
         },
@@ -54123,12 +54175,16 @@
           ]
         },
         {
-          "id": "gp-guide-5-1-5",
+          "id": "gp22-gp-guide-5-1-5-1",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "AD:DB=1:2"
+            },
+            {
               "type": "text",
-              "text": "最後の分母は"
+              "text": "だから、"
             },
             {
               "type": "math",
@@ -54136,15 +54192,29 @@
             },
             {
               "type": "text",
-              "text": "ではなく、"
+              "text": "を1としたときの"
             },
             {
               "type": "math",
-              "latex": "BA=BD+DA"
+              "latex": "BA"
             },
             {
               "type": "text",
-              "text": "だ。"
+              "text": "は、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-1-5-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BA=BD+DA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-1-5-2-q"
             }
           ]
         },
@@ -54177,12 +54247,20 @@
           ]
         },
         {
-          "id": "gp-guide-5-1-8",
+          "id": "gp22-gp-guide-5-1-8-1",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\frac23\\cdot\\frac{CP}{PD}\\cdot\\frac23=1"
+              "latex": "\\frac{CP}{PD}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-1-8-1-q"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
             }
           ]
         },
@@ -54201,12 +54279,40 @@
           ]
         },
         {
-          "id": "gp-guide-5-1-10",
+          "id": "gp22-gp-guide-5-1-10-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CP/PD"
+            },
+            {
+              "type": "text",
+              "text": "の係数を1にするため、両辺に同じ数を掛けよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-1-10-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{CP}{PD}=1\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-1-10-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-1-10-3",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "両辺に係数の逆数を掛け、比で書くと、"
+              "text": "分子と分母を比の順に並べると、"
             }
           ]
         },
@@ -54381,12 +54487,48 @@
           ]
         },
         {
-          "id": "gp-guide-5-2-3",
+          "id": "gp22-gp-guide-5-2-3-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "DQ"
+            },
+            {
+              "type": "text",
+              "text": "に対応するのは"
+            },
+            {
+              "type": "math",
+              "latex": "DC"
+            },
+            {
+              "type": "text",
+              "text": "だ。同じ順で、もう一組の対応する辺を選ぼう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-3-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\frac{DQ}{DC}=\\frac{AD}{DB}="
+              "latex": "\\frac{DQ}{DC}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-2-3-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-3-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{DQ}{DC}="
             },
             {
               "type": "choice",
@@ -54395,7 +54537,7 @@
           ]
         },
         {
-          "id": "gp-guide-5-2-4",
+          "id": "gp22-gp-guide-5-2-4-1",
           "type": "paragraph",
           "parts": [
             {
@@ -54404,33 +54546,47 @@
             },
             {
               "type": "text",
-              "text": "を使う。"
+              "text": "で、"
             },
             {
               "type": "math",
-              "latex": "CD"
+              "latex": "CD=CP+PD"
             },
             {
               "type": "text",
-              "text": "全体は"
+              "text": "だ。比の一単位を"
             },
             {
               "type": "math",
-              "latex": "9+4"
+              "latex": "x"
             },
             {
               "type": "text",
-              "text": "にあたるので、"
+              "text": "とおくと、"
             }
           ]
         },
         {
-          "id": "gp-guide-5-2-5",
+          "id": "gp22-gp-guide-5-2-4-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\frac{CP}{CD}=\\frac9{9+4}="
+              "latex": "CD=9x+4x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-2-4-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-5-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{CP}{CD}=\\frac{9x}{13x}="
             },
             {
               "type": "choice",
@@ -54439,12 +54595,12 @@
           ]
         },
         {
-          "id": "gp-guide-5-2-6",
+          "id": "gp22-gp-guide-5-2-6-1",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\frac{PD}{CD}=\\frac4{9+4}="
+              "latex": "\\frac{PD}{CD}=\\frac{4x}{13x}="
             },
             {
               "type": "choice",
@@ -54505,12 +54661,82 @@
           ]
         },
         {
-          "id": "gp-guide-5-2-8",
+          "id": "gp22-gp-guide-5-2-8-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺を"
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": "で割ってから、それぞれの比を代入しよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-8-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{PQ}{CD}=\\frac{PD}{CD}+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-2-8-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-8-3",
           "type": "formula",
           "parts": [
             {
               "type": "math",
               "latex": "\\frac{PQ}{CD}=\\frac4{13}+\\frac12"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-8-4",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "分母を26にそろえよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-8-5",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac4{13}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-2-8-5-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-8-6",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac12="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-2-8-6-q"
             }
           ]
         },
@@ -54543,12 +54769,54 @@
           ]
         },
         {
-          "id": "gp-guide-5-2-11",
+          "id": "gp22-gp-guide-5-2-11-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "どちらも"
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": "を26等分した長さを単位にして比べよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-11-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "CP:PQ=18:21="
+              "latex": "CP:PQ=\\frac{18}{26}:\\frac{21}{26}"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-11-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CP:PQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-2-11-3-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-2-11-4",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CP:PQ="
             },
             {
               "type": "choice",
@@ -54751,7 +55019,7 @@
           "text": "三角形 DBI を見る"
         },
         {
-          "id": "gpr-geo-e02-reviewed-10-1",
+          "id": "gp22-gpr-geo-e02-reviewed-10-1-1",
           "type": "paragraph",
           "parts": [
             {
@@ -54760,23 +55028,37 @@
             },
             {
               "type": "text",
-              "text": "では、"
+              "text": "で"
             },
             {
               "type": "math",
-              "latex": "\\angle CBD=\\angle BCD"
+              "latex": "\\angle CBD"
             },
             {
               "type": "text",
-              "text": "だから、それぞれの対辺は等しく"
+              "text": "と"
             },
             {
               "type": "math",
-              "latex": "DB=DC"
+              "latex": "\\angle BCD"
             },
             {
               "type": "text",
-              "text": "となる。"
+              "text": "の大きさが等しい。等しい角の対辺を比べると、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-geo-e02-reviewed-10-1-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "DB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gpr-geo-e02-reviewed-10-1-2-q"
             }
           ]
         },
@@ -54854,24 +55136,28 @@
           ]
         },
         {
-          "id": "gp-guide-5-3-4",
+          "id": "gp22-gp-guide-5-3-4-1",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "先ほどの等式から"
+            },
             {
               "type": "math",
               "latex": "\\angle CBD=\\angle BAD"
             },
             {
               "type": "text",
-              "text": "であり、"
+              "text": "だ。半直線"
             },
             {
               "type": "math",
-              "latex": "I"
+              "latex": "AI"
             },
             {
               "type": "text",
-              "text": "は半直線"
+              "text": "と"
             },
             {
               "type": "math",
@@ -54879,25 +55165,83 @@
             },
             {
               "type": "text",
-              "text": "上だから、"
-            },
-            {
-              "type": "math",
-              "latex": "\\angle BAD=\\angle IAB"
-            },
-            {
-              "type": "text",
-              "text": "と書き直せる。"
+              "text": "は重なるので、"
             }
           ]
         },
         {
-          "id": "geo-e02-reviewed-12",
+          "id": "gp22-gp-guide-5-3-4-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle CBD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-3-4-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e02-reviewed-12-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "∠IBD＝∠IBC＋∠CBD である。これを三角形 ABI の A、B の角で表すと"
+              "text": "半直線"
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": "で"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle IBD"
+            },
+            {
+              "type": "text",
+              "text": "を二つに分けよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e02-reviewed-12-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle IBD=\\angle IBC+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-geo-e02-reviewed-12-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e02-reviewed-12-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二つの角をそれぞれ"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle ABI"
+            },
+            {
+              "type": "text",
+              "text": "の角に置き換えると、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle IBD="
             },
             {
               "type": "choice",
@@ -54979,12 +55323,42 @@
           ]
         },
         {
-          "id": "gpr-geo-e02-reviewed-14-3",
+          "id": "gp22-gpr-geo-e02-reviewed-14-3-1",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\angle BID=\\angle IBA+\\angle IAB=\\angle IBD"
+              "latex": "\\angle BID="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gpr-geo-e02-reviewed-14-3-1-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-geo-e02-reviewed-14-3-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "右辺は先ほど求めた"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle IBD"
+            },
+            {
+              "type": "text",
+              "text": "と同じだから、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BID=\\angle IBD"
+            },
+            {
+              "type": "text",
+              "text": "だ。"
             }
           ]
         },
@@ -55169,13 +55543,9 @@
           ]
         },
         {
-          "id": "gpr-geo-e03-reviewed-8-2",
+          "id": "gp22-gpr-geo-e03-reviewed-8-2-1",
           "type": "paragraph",
           "parts": [
-            {
-              "type": "text",
-              "text": "半直線"
-            },
             {
               "type": "math",
               "latex": "TA"
@@ -55190,15 +55560,31 @@
             },
             {
               "type": "text",
-              "text": "は重なるので、"
-            },
+              "text": "は同じ向きで、接線も共通だ。したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-geo-e03-reviewed-8-2-2",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "\\angle ATS=\\angle BTS"
+              "latex": "\\angle ATS="
             },
             {
+              "type": "choice",
+              "itemId": "gp22-gpr-geo-e03-reviewed-8-2-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-geo-e03-reviewed-8-2-3",
+          "type": "paragraph",
+          "parts": [
+            {
               "type": "text",
-              "text": "。ここまでの等式をつなぐと、"
+              "text": "二つの円で得た等式をつなごう。"
             }
           ]
         },
@@ -55317,12 +55703,26 @@
           ]
         },
         {
-          "id": "gp-guide-5-4-3",
+          "id": "gp22-gp-guide-5-4-3-1",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AT=AB+BT=5+6="
+              "latex": "AT="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-4-3-1-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-4-3-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AT=5+6="
             },
             {
               "type": "choice",
@@ -55345,12 +55745,16 @@
           ]
         },
         {
-          "id": "gp-guide-5-4-5",
+          "id": "gp22-gp-guide-5-4-5-1",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "6:11=7:AC"
+              "latex": "6:11="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-4-5-1-q"
             }
           ]
         },
@@ -55379,7 +55783,21 @@
           ]
         },
         {
-          "id": "gp-guide-5-4-8",
+          "id": "gp22-gp-guide-5-4-8-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "6\\cdot AC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-4-8-1-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-4-8-2",
           "type": "paragraph",
           "parts": [
             {
@@ -55575,7 +55993,7 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-5-5-5-1",
+          "id": "gp22-gpr-gp-guide-5-5-5-1-1",
           "type": "paragraph",
           "parts": [
             {
@@ -55584,7 +56002,7 @@
             },
             {
               "type": "text",
-              "text": "でも"
+              "text": "で、"
             },
             {
               "type": "math",
@@ -55592,15 +56010,39 @@
             },
             {
               "type": "text",
-              "text": "は二辺の中点なので、"
+              "text": "はそれぞれ"
             },
             {
               "type": "math",
-              "latex": "SR\\parallel AC"
+              "latex": "DA,DC"
             },
             {
               "type": "text",
-              "text": "で、"
+              "text": "の中点だ。中点連結定理をもう一度使うと、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-5-5-1-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "SR\\parallel"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gpr-gp-guide-5-5-5-1-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-5-5-1-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "長さについても、"
             }
           ]
         },
@@ -55619,12 +56061,24 @@
           ]
         },
         {
-          "id": "geo-e04-r2-p4",
+          "id": "gp22-geo-e04-r2-p4-1",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "PQ,SR"
+            },
+            {
               "type": "text",
-              "text": "従って四角形の一組の対辺について "
+              "text": "は同じ直線に平行で、長さもともに"
+            },
+            {
+              "type": "math",
+              "latex": "AC/2"
+            },
+            {
+              "type": "text",
+              "text": "だ。一組の対辺について"
             },
             {
               "type": "choice",
@@ -55632,15 +56086,51 @@
             },
             {
               "type": "text",
-              "text": " がそろう。平行な二直線 "
+              "text": "が成り立つ。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e04-r2-p4-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "ここで、四点が同じ平面上にあることも確かめよう。"
             },
             {
               "type": "math",
-              "latex": "PQ,SR"
+              "latex": "PQ"
             },
             {
               "type": "text",
-              "text": " は一つの平面に含まれるので、その平面内で一組の対辺が平行かつ等しい四角形となり、"
+              "text": "と"
+            },
+            {
+              "type": "math",
+              "latex": "SR"
+            },
+            {
+              "type": "text",
+              "text": "が一つの平面に含まれるのは、二直線が"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-geo-e04-r2-p4-2-q"
+            },
+            {
+              "type": "text",
+              "text": "だ。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e04-r2-p4-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この平面内で、一組の対辺が平行で長さも等しい。したがって四角形"
             },
             {
               "type": "math",
@@ -55648,7 +56138,7 @@
             },
             {
               "type": "text",
-              "text": " は平行四辺形である。"
+              "text": "は平行四辺形である。"
             }
           ]
         },
@@ -55773,12 +56263,38 @@
           ]
         },
         {
-          "id": "gp-guide-5-6-6",
+          "id": "gp22-gp-guide-5-6-6-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "近い点と遠い点までの長さを掛けよう。"
+              "text": "同じ始点"
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": "から、近い点と遠い点までの長さを掛ける。"
+            },
+            {
+              "type": "math",
+              "latex": "AD\\cdot AB"
+            },
+            {
+              "type": "text",
+              "text": "と比べるもう一方の積は、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-6-6-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-6-6-2-q"
             }
           ]
         },
@@ -56081,22 +56597,54 @@
           ]
         },
         {
-          "id": "gp-guide-5-6-13",
-          "type": "formula",
+          "id": "gp22-gp-guide-5-6-13-1",
+          "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "9:5=3:EF"
+              "latex": "BD=9,CE=5,DF=3"
+            },
+            {
+              "type": "text",
+              "text": "を対応する位置に入れよう。"
             }
           ]
         },
         {
-          "id": "gp-guide-5-6-14",
+          "id": "gp22-gp-guide-5-6-13-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "9\\cdot EF=5\\cdot3="
+              "latex": "9:5="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-6-13-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-6-13-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "9\\cdot EF="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-6-13-3-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-6-14-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "9\\cdot EF="
             },
             {
               "type": "choice",
@@ -56105,12 +56653,26 @@
           ]
         },
         {
-          "id": "gp-guide-5-6-15",
+          "id": "gp22-gp-guide-5-6-15-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "EF="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-6-15-1-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-6-15-2",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "両辺を9で割り、約分すると"
+              "text": "分子と分母を3で割ると、"
             },
             {
               "type": "math",
@@ -56295,16 +56857,12 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-5-7-1-2",
+          "id": "gp22-gpr-gp-guide-5-7-1-2-1",
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "PQ"
-            },
-            {
               "type": "text",
-              "text": "は半径から"
+              "text": "まず、半径と"
             },
             {
               "type": "math",
@@ -56312,23 +56870,35 @@
             },
             {
               "type": "text",
-              "text": "を引いた長さ、"
-            },
+              "text": "を使って表そう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-7-1-2-2",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "PR"
+              "latex": "PQ="
             },
             {
-              "type": "text",
-              "text": "は半径に"
-            },
+              "type": "choice",
+              "itemId": "gp22-gpr-gp-guide-5-7-1-2-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-7-1-2-3",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "OP"
+              "latex": "PR="
             },
             {
-              "type": "text",
-              "text": "を足した長さになる。"
+              "type": "choice",
+              "itemId": "gp22-gpr-gp-guide-5-7-1-2-3-q"
             }
           ]
         },
@@ -56451,13 +57021,9 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-5-7-5-2",
+          "id": "gp22-gpr-gp-guide-5-7-5-2-1",
           "type": "paragraph",
           "parts": [
-            {
-              "type": "text",
-              "text": "同じように、"
-            },
             {
               "type": "math",
               "latex": "\\triangle PBD"
@@ -56472,7 +57038,7 @@
             },
             {
               "type": "text",
-              "text": "を底辺にすると、高さは"
+              "text": "を底辺にすると、"
             },
             {
               "type": "math",
@@ -56480,27 +57046,77 @@
             },
             {
               "type": "text",
-              "text": "になる。"
+              "text": "が高さになる。それぞれの面積を式にしよう。"
             }
           ]
         },
         {
-          "id": "gp-guide-5-7-6",
+          "id": "gp22-gp-guide-5-7-6-1",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "S_1=\\frac{PA\\cdot PC}{2},\\quad S_2=\\frac{PB\\cdot PD}{2}"
+              "latex": "S_1="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-7-6-1-q"
             }
           ]
         },
         {
-          "id": "geo-e06-reviewed-8",
+          "id": "gp22-gp-guide-5-7-6-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-7-6-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e06-reviewed-8-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "S₁×S₂＝(PA×PC÷2)×(PB×PD÷2)。同じ弦の長さ同士をまとめると"
+              "text": "二つの面積を掛けたとき、分母はどうなるだろう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e06-reviewed-8-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_1S_2=\\frac{PA\\cdot PC\\cdot PB\\cdot PD}{"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-geo-e06-reviewed-8-2-q"
+            },
+            {
+              "type": "math",
+              "latex": "}"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e06-reviewed-8-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じ弦上の長さを組にして並べ直すと、"
+            },
+            {
+              "type": "math",
+              "latex": "S_1S_2="
             },
             {
               "type": "choice",
@@ -56509,6 +57125,50 @@
             {
               "type": "text",
               "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e06-reviewed-8-4",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA\\cdot PB"
+            },
+            {
+              "type": "text",
+              "text": "も"
+            },
+            {
+              "type": "math",
+              "latex": "PC\\cdot PD"
+            },
+            {
+              "type": "text",
+              "text": "も"
+            },
+            {
+              "type": "math",
+              "latex": "PQ\\cdot PR"
+            },
+            {
+              "type": "text",
+              "text": "に等しい。したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-geo-e06-reviewed-8-5",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_1S_2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-geo-e06-reviewed-8-5-q"
             }
           ]
         },
@@ -56772,12 +57432,58 @@
           ]
         },
         {
-          "id": "gp-guide-5-8-6",
+          "id": "gp22-gp-guide-5-8-6-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "左辺を展開し、右辺の積を計算しよう。"
+              "text": "まず右辺の積を計算しよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-8-6-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "2\\cdot5="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-8-6-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-8-6-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "次に左辺の括弧を外す。"
+            },
+            {
+              "type": "math",
+              "latex": "\\sqrt5"
+            },
+            {
+              "type": "text",
+              "text": "を二つの項にそれぞれ掛けよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-8-6-4",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sqrt5(\\sqrt5+x)=(\\sqrt5)^2+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-8-6-4-q"
             }
           ]
         },
@@ -56796,12 +57502,44 @@
           ]
         },
         {
-          "id": "gp-guide-5-8-8",
+          "id": "gp22-gp-guide-5-8-8-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺から5を引いて、"
+            },
+            {
+              "type": "math",
+              "latex": "x"
+            },
+            {
+              "type": "text",
+              "text": "を含む項だけを左辺に残そう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-8-8-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\sqrt5x=10-5="
+              "latex": "\\sqrt5x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-8-8-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-8-8-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sqrt5x="
             },
             {
               "type": "choice",
@@ -56810,7 +57548,7 @@
           ]
         },
         {
-          "id": "gp-guide-5-8-9",
+          "id": "gp22-gp-guide-5-8-9-1",
           "type": "paragraph",
           "parts": [
             {
@@ -56823,15 +57561,39 @@
             },
             {
               "type": "text",
-              "text": "で割る。"
+              "text": "で割ろう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-8-9-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-8-9-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-8-9-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "分子を"
             },
             {
               "type": "math",
-              "latex": "5=(\\sqrt5)^2"
+              "latex": "\\sqrt5\\cdot\\sqrt5"
             },
             {
               "type": "text",
-              "text": "だから、"
+              "text": "と書いて約分すれば、"
             },
             {
               "type": "math",
@@ -57074,7 +57836,7 @@
           ]
         },
         {
-          "id": "gp-guide-5-9-3",
+          "id": "gp22-gp-guide-5-9-3-1",
           "type": "formula",
           "parts": [
             {
@@ -57098,7 +57860,7 @@
           ]
         },
         {
-          "id": "gp-guide-5-9-5",
+          "id": "gp22-gp-guide-5-9-5-1",
           "type": "formula",
           "parts": [
             {
@@ -57108,17 +57870,35 @@
           ]
         },
         {
-          "id": "gp-guide-5-9-6",
+          "id": "gp22-gp-guide-5-9-6-1",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "DP/PE"
+            },
+            {
               "type": "text",
-              "text": "両辺を3倍すると、"
+              "text": "を一つの数と見て、両辺を3倍しよう。左辺の係数は、"
             }
           ]
         },
         {
-          "id": "gp-guide-5-9-7",
+          "id": "gp22-gp-guide-5-9-6-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "3\\cdot\\frac53="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-9-6-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-9-7-1",
           "type": "formula",
           "parts": [
             {
@@ -57132,12 +57912,36 @@
           ]
         },
         {
-          "id": "gp-guide-5-9-8",
+          "id": "gp22-gp-guide-5-9-8-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "両辺を5で割れば、"
+              "text": "両辺を同じ数で割って、左辺の係数を1にしよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-9-8-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{DP}{PE}=3\\div"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-9-8-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-9-8-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "したがって"
             },
             {
               "type": "math",
@@ -57353,16 +58157,30 @@
           ]
         },
         {
-          "id": "gp-guide-5-10-1",
+          "id": "gp22-gp-guide-5-10-1-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "EC=EB+BC"
+              "latex": "E,B,C"
             },
             {
               "type": "text",
-              "text": "で、二つの長さは等しい。"
+              "text": "はこの順に並ぶ。(1) の結果を使うと、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-1-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "EC=EB+BC=\\sqrt5+\\sqrt5="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-10-1-2-q"
             }
           ]
         },
@@ -57395,12 +58213,30 @@
           ]
         },
         {
-          "id": "gp-guide-5-10-4",
+          "id": "gp22-gp-guide-5-10-4-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "先ほどのメネラウスの式に二つの比を入れよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-4-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\frac{AP}{PB}\\cdot\\frac12\\cdot\\frac23=1"
+              "latex": "\\frac{AP}{PB}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-10-4-2-q"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
             }
           ]
         },
@@ -57437,7 +58273,7 @@
           ]
         },
         {
-          "id": "gp-guide-5-10-7",
+          "id": "gp22-gp-guide-5-10-7-1",
           "type": "paragraph",
           "parts": [
             {
@@ -57450,19 +58286,101 @@
             },
             {
               "type": "math",
-              "latex": "PA=5\\cdot3/(3+1)"
+              "latex": "PB=y"
             },
             {
               "type": "text",
-              "text": "、"
+              "text": "とすると、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-7-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-10-7-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-7-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA+PB=3y+y="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-10-7-3-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-7-4",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "したがって"
             },
             {
               "type": "math",
-              "latex": "PB=5\\cdot1/(3+1)"
+              "latex": "4y=5"
             },
             {
               "type": "text",
-              "text": "だから、順に"
+              "text": "だ。"
+            },
+            {
+              "type": "math",
+              "latex": "PA"
+            },
+            {
+              "type": "text",
+              "text": "は全体の何倍かを使って、先に式を作ろう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-7-5",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA=5\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-10-7-5-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-7-6",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PB"
+            },
+            {
+              "type": "text",
+              "text": "は残りの一単位だ。"
+            },
+            {
+              "type": "math",
+              "latex": "PA,PB"
+            },
+            {
+              "type": "text",
+              "text": "の長さは順に"
             },
             {
               "type": "choice",
@@ -57604,12 +58522,50 @@
           ]
         },
         {
-          "id": "gp-guide-5-10-10",
+          "id": "gp22-gp-guide-5-10-10-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じ積を二通りに表したので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-10-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
               "latex": "15t^2=\\frac{75}{16}"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-10-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "t^2"
+            },
+            {
+              "type": "text",
+              "text": "だけを残すには両辺に何を掛ければよいだろう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-10-4",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "t^2=\\frac{75}{16}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-10-10-4-q"
             }
           ]
         },
@@ -57628,7 +58584,7 @@
           ]
         },
         {
-          "id": "gp-guide-5-10-12",
+          "id": "gp22-gp-guide-5-10-12-1",
           "type": "paragraph",
           "parts": [
             {
@@ -57637,7 +58593,21 @@
             },
             {
               "type": "text",
-              "text": "だから正の平方根をとる。"
+              "text": "だから正の平方根をとる。分子と分母に分けると、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-12-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "t=\\sqrt{\\frac5{16}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-10-12-2-q"
             }
           ]
         },
@@ -57656,24 +58626,44 @@
           ]
         },
         {
-          "id": "gp-guide-5-10-14",
+          "id": "gp22-gp-guide-5-10-14-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PE=5t"
+            },
+            {
+              "type": "text",
+              "text": "に戻すと、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-14-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "EP="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-10-14-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-10-14-3",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "求める長さは"
+              "text": "したがって"
             },
             {
               "type": "math",
-              "latex": "t"
-            },
-            {
-              "type": "text",
-              "text": "の5倍なので、"
-            },
-            {
-              "type": "math",
-              "latex": "EP=5t="
+              "latex": "EP="
             },
             {
               "type": "choice",
@@ -57820,24 +58810,16 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-5-11-3-2",
+          "id": "gp22-gpr-gp-guide-5-11-3-2-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "C"
+              "latex": "CG"
             },
             {
               "type": "text",
-              "text": "から"
-            },
-            {
-              "type": "math",
-              "latex": "G"
-            },
-            {
-              "type": "text",
-              "text": "へ向かう辺は面"
+              "text": "は面"
             },
             {
               "type": "math",
@@ -57845,7 +58827,7 @@
             },
             {
               "type": "text",
-              "text": "に垂直だから、この面内の"
+              "text": "に垂直だ。"
             },
             {
               "type": "math",
@@ -57853,12 +58835,54 @@
             },
             {
               "type": "text",
-              "text": "とも直角をなす。"
+              "text": "はその面に含まれる。"
+            },
+            {
+              "type": "math",
+              "latex": "BD"
+            },
+            {
+              "type": "text",
+              "text": "と"
+            },
+            {
+              "type": "math",
+              "latex": "CG"
+            },
+            {
+              "type": "text",
+              "text": "のなす角を"
+            },
+            {
+              "type": "math",
+              "latex": "\\theta"
+            },
+            {
+              "type": "text",
+              "text": "としよう。"
             }
           ]
         },
         {
-          "id": "gp-guide-5-11-4",
+          "id": "gp22-gp-guide-5-11-4-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\theta="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-11-4-1-q"
+            },
+            {
+              "type": "math",
+              "latex": "^\\circ"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-11-4-2",
           "type": "formula",
           "parts": [
             {
@@ -57898,7 +58922,7 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-5-11-5-2",
+          "id": "gp22-gpr-gp-guide-5-11-5-2-1",
           "type": "paragraph",
           "parts": [
             {
@@ -57907,15 +58931,53 @@
             },
             {
               "type": "text",
-              "text": "はこの平面に垂直で、"
+              "text": "はこの平面内の交わる二直線に垂直だ。したがって"
             },
+            {
+              "type": "math",
+              "latex": "BD"
+            },
+            {
+              "type": "text",
+              "text": "と平面"
+            },
+            {
+              "type": "math",
+              "latex": "CGA"
+            },
+            {
+              "type": "text",
+              "text": "の関係は"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gpr-gp-guide-5-11-5-2-1-q"
+            },
+            {
+              "type": "text",
+              "text": "だ。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-11-5-2-2",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "math",
               "latex": "AG"
             },
             {
               "type": "text",
-              "text": "はこの平面に含まれる。したがって"
+              "text": "は平面"
+            },
+            {
+              "type": "math",
+              "latex": "CGA"
+            },
+            {
+              "type": "text",
+              "text": "に含まれるので、"
             },
             {
               "type": "math",
@@ -57994,7 +59056,7 @@
           ]
         },
         {
-          "id": "gp-guide-5-11-8",
+          "id": "gp22-gp-guide-5-11-8-1",
           "type": "formula",
           "parts": [
             {
@@ -58004,7 +59066,7 @@
           ]
         },
         {
-          "id": "gp-guide-5-11-9",
+          "id": "gp22-gp-guide-5-11-9-1",
           "type": "paragraph",
           "parts": [
             {
@@ -58013,7 +59075,7 @@
             },
             {
               "type": "text",
-              "text": "は"
+              "text": "が"
             },
             {
               "type": "math",
@@ -58021,15 +59083,7 @@
             },
             {
               "type": "text",
-              "text": "で交わり、平面"
-            },
-            {
-              "type": "math",
-              "latex": "FGA"
-            },
-            {
-              "type": "text",
-              "text": "を決める。したがって"
+              "text": "で交わるので、"
             },
             {
               "type": "math",
@@ -58037,15 +59091,59 @@
             },
             {
               "type": "text",
-              "text": "はこの平面に垂直で、"
+              "text": "が垂直になる平面は"
             },
             {
-              "type": "math",
-              "latex": "BE\\perp AG"
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-11-9-1-q"
             },
             {
               "type": "text",
-              "text": "も分かる。"
+              "text": "だ。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-11-9-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AG"
+            },
+            {
+              "type": "text",
+              "text": "はこの平面に含まれる。したがって"
+            },
+            {
+              "type": "math",
+              "latex": "BE"
+            },
+            {
+              "type": "text",
+              "text": "と"
+            },
+            {
+              "type": "math",
+              "latex": "AG"
+            },
+            {
+              "type": "text",
+              "text": "のなす角は、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-11-9-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-11-9-3-q"
+            },
+            {
+              "type": "math",
+              "latex": "^\\circ"
             }
           ]
         },
@@ -58236,7 +59334,35 @@
           ]
         },
         {
-          "id": "gp-guide-5-12-3",
+          "id": "gp22-gp-guide-5-12-3-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB\\perp AD"
+            },
+            {
+              "type": "text",
+              "text": "なので、底面積は、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-3-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{ABD}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-3-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-3-3",
           "type": "formula",
           "parts": [
             {
@@ -58250,7 +59376,21 @@
           ]
         },
         {
-          "id": "gp-guide-5-12-4",
+          "id": "gp22-gp-guide-5-12-4-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "V="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-4-1-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-4-2",
           "type": "formula",
           "parts": [
             {
@@ -58384,26 +59524,72 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-5-12-8-3",
+          "id": "gp22-gpr-gp-guide-5-12-8-3-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "DM=\\sqrt2/2"
+              "latex": "M"
             },
             {
               "type": "text",
-              "text": "を使うと、"
+              "text": "は"
+            },
+            {
+              "type": "math",
+              "latex": "DE"
+            },
+            {
+              "type": "text",
+              "text": "の中点だから、"
             }
           ]
         },
         {
-          "id": "gp-guide-5-12-9",
+          "id": "gp22-gpr-gp-guide-5-12-8-3-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "BM^2=BD^2-DM^2"
+              "latex": "DM=\\frac{DE}2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gpr-gp-guide-5-12-8-3-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-9-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BD^2=BM^2+DM^2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-9-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺から同じ項を引くと、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-9-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BM^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-9-3-q"
             }
           ]
         },
@@ -58436,12 +59622,40 @@
           ]
         },
         {
-          "id": "gp-guide-5-12-12",
+          "id": "gp22-gp-guide-5-12-12-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "長さなので正の平方根をとる。分母を平方数にそろえよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-12-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "BM=\\sqrt{\\frac32}="
+              "latex": "BM=\\sqrt{\\frac32}=\\sqrt{\\frac{"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-12-2-q"
+            },
+            {
+              "type": "math",
+              "latex": "}4}"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-12-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BM="
             },
             {
               "type": "choice",
@@ -58450,12 +59664,84 @@
           ]
         },
         {
-          "id": "gp-guide-5-12-13",
+          "id": "gp22-gp-guide-5-12-13-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "底辺を"
+            },
+            {
+              "type": "math",
+              "latex": "DE"
+            },
+            {
+              "type": "text",
+              "text": "とすると、高さは"
+            },
+            {
+              "type": "math",
+              "latex": "BM"
+            },
+            {
+              "type": "text",
+              "text": "だ。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-13-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{BDE}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-13-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-13-3",
           "type": "formula",
           "parts": [
             {
               "type": "math",
               "latex": "S_{BDE}=\\frac12\\cdot\\sqrt2\\cdot\\frac{\\sqrt6}2"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-13-4",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sqrt2\\cdot\\sqrt6=\\sqrt{"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-13-4-q"
+            },
+            {
+              "type": "math",
+              "latex": "}"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-13-5",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\sqrt{12}=\\sqrt{4\\cdot3}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-13-5-q"
             }
           ]
         },
@@ -58480,7 +59766,7 @@
           "text": "二つの体積の式をつなぐ"
         },
         {
-          "id": "gp-guide-5-12-16",
+          "id": "gp22-gp-guide-5-12-16-1",
           "type": "paragraph",
           "parts": [
             {
@@ -58497,7 +59783,7 @@
             },
             {
               "type": "text",
-              "text": "に垂直だから、この底面での高さは"
+              "text": "に垂直だから、高さは"
             },
             {
               "type": "math",
@@ -58505,15 +59791,31 @@
             },
             {
               "type": "text",
-              "text": "だ。"
-            },
+              "text": "だ。底面を替えても体積は変わらないので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-16-2",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "V=\\frac13 S_{BDE}\\cdot AP"
+              "latex": "V="
             },
             {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-16-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-16-3",
+          "type": "paragraph",
+          "parts": [
+            {
               "type": "text",
-              "text": "に代入すると、"
+              "text": "先に求めた体積と面積を代入すると、"
             }
           ]
         },
@@ -58528,12 +59830,40 @@
           ]
         },
         {
-          "id": "gp-guide-5-12-18",
+          "id": "gp22-gp-guide-5-12-18-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "両辺を6倍して分母を払おう。"
+              "text": "右辺の分数を一つにまとめよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-18-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac16=\\frac{\\sqrt3}{"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-18-2-q"
+            },
+            {
+              "type": "math",
+              "latex": "}\\cdot AP"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-18-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺を6倍して分母を払うと、"
             }
           ]
         },
@@ -58556,12 +59886,62 @@
           ]
         },
         {
-          "id": "gp-guide-5-12-20",
+          "id": "gp22-gp-guide-5-12-20-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺を"
+            },
+            {
+              "type": "math",
+              "latex": "\\sqrt3"
+            },
+            {
+              "type": "text",
+              "text": "で割ろう。"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-20-2",
           "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "AP=\\frac1{\\sqrt3}="
+              "latex": "AP="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp22-gp-guide-5-12-20-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-20-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "分母と分子に"
+            },
+            {
+              "type": "math",
+              "latex": "\\sqrt3"
+            },
+            {
+              "type": "text",
+              "text": "を掛けると、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-20-4",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AP=\\frac{1\\cdot\\sqrt3}{\\sqrt3\\cdot\\sqrt3}="
             },
             {
               "type": "choice",
@@ -58599,6 +59979,51 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-0-3-1-q",
+          "label": "3",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$2\\cdot PD$",
+            "$3\\cdot PD$",
+            "$6\\cdot PD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "右辺はもう一方の弦の両端までの距離の積だ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-0-3-2-q",
+          "label": "4",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$12$",
+            "$8$",
+            "$18$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺の積を求め、等式の左右を入れ替えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-0-4-2-q",
+          "label": "5",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{12}2$",
+            "$12\\cdot3$",
+            "$\\frac{12}3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "PD の係数で両辺を割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gp-guide-5-0-4-b1",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
@@ -58611,11 +60036,11 @@
             "両辺を PC の長さで割ろう。"
           ],
           "retryOnWrong": true,
-          "label": "3"
+          "label": "6"
         },
         {
           "id": "gpr-gp-guide-5-0-5-1-q",
-          "label": "4",
+          "label": "7",
           "prompt": "ここで直交する条件を使おう。$\\triangle APC$で底辺を$PA$とすると、高さは空欄だ。",
           "choices": [
             "$PC$",
@@ -58625,6 +60050,21 @@
           "answerType": "text",
           "hints": [
             "点 C から直線 PA に下ろした垂線を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-0-5-2-2-q",
+          "label": "8",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{PB\\cdot PC}2$",
+            "$PB\\cdot PD$",
+            "$\\frac{PB\\cdot PD}2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 D から直線 PB に下ろした垂線を高さに使おう。"
           ],
           "retryOnWrong": true
         },
@@ -58641,7 +60081,7 @@
             "PA と PC の積を半分にしよう。"
           ],
           "retryOnWrong": true,
-          "label": "5"
+          "label": "9"
         },
         {
           "id": "gp-guide-5-0-7-b1",
@@ -58656,11 +60096,11 @@
             "PB と PD の積を半分にしよう。"
           ],
           "retryOnWrong": true,
-          "label": "6"
+          "label": "10"
         },
         {
           "id": "pg-transfer-step-2",
-          "label": "7",
+          "label": "11",
           "prompt": "PD=4 が得られた。△APC と △BPD の面積の積は？",
           "answerType": "text",
           "choices": [
@@ -58746,6 +60186,21 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-1-5-2-q",
+          "label": "6",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$2\\cdot1$",
+            "$2+1$",
+            "$2-1$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A から B へ進むと途中に D がある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gp-guide-5-1-6-b1",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
@@ -58758,7 +60213,22 @@
             "DB を2としたときの BA 全体を分母にしよう。"
           ],
           "retryOnWrong": true,
-          "label": "6"
+          "label": "7"
+        },
+        {
+          "id": "gp22-gp-guide-5-1-8-1-q",
+          "label": "8",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\left(\\frac23\\cdot\\frac23\\right)$",
+            "$\\left(\\frac23+\\frac23\\right)$",
+            "$\\left(\\frac23\\cdot\\frac32\\right)$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AE/EC と DB/BA を、分子と分母の順を変えずに代入しよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-1-9-b0",
@@ -58773,11 +60243,26 @@
             "分子どうし、分母どうしを掛けよう。"
           ],
           "retryOnWrong": true,
-          "label": "7"
+          "label": "9"
+        },
+        {
+          "id": "gp22-gp-guide-5-1-10-2-q",
+          "label": "10",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac94$",
+            "$\\frac49$",
+            "$\\frac54$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "掛けて1になる数は係数の逆数だ。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-e01-a-r2-ratio",
-          "label": "8",
+          "label": "11",
           "prompt": "対象三角形を選び二つの比から未知比を出す",
           "answerType": "text",
           "choices": [
@@ -58818,6 +60303,21 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-2-3-2-q",
+          "label": "3",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{AD}{AB}$",
+            "$\\frac{AD}{DB}$",
+            "$\\frac{DB}{AD}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "D から A へ向かう辺に対応するのは、D から B へ向かう辺だ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gp-guide-5-2-3-b1",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
@@ -58830,7 +60330,22 @@
             "対応する辺を小さい三角形から順に並べよう。"
           ],
           "retryOnWrong": true,
-          "label": "3"
+          "label": "4"
+        },
+        {
+          "id": "gp22-gp-guide-5-2-4-2-q",
+          "label": "5",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$5x$",
+            "$36x$",
+            "$13x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ単位 x の係数を足そう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-2-5-b1",
@@ -58845,7 +60360,7 @@
             "分母は CD 全体、分子は CP の分だ。"
           ],
           "retryOnWrong": true,
-          "label": "4"
+          "label": "6"
         },
         {
           "id": "gp-guide-5-2-6-b1",
@@ -58860,11 +60375,11 @@
             "今度は PD の分を分子に置こう。"
           ],
           "retryOnWrong": true,
-          "label": "5"
+          "label": "7"
         },
         {
           "id": "gpr-gp-guide-5-2-7-1-q",
-          "label": "6",
+          "label": "8",
           "prompt": "$C$から$Q$へ向かうとき、点を通る順は空欄だ。",
           "choices": [
             "$C,P,Q,D$",
@@ -58879,13 +60394,58 @@
         },
         {
           "id": "math-geo-e01-b-r2-sum",
-          "label": "7",
+          "label": "9",
           "prompt": "図の点の順から必要な部分の和を作る",
           "answerType": "text",
           "choices": [
             "$CD+DQ$",
             "$PD+DQ$",
             "$PD-DQ$"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-2-8-2-q",
+          "label": "10",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{DQ}{PD}$",
+            "$\\frac{DQ}{CD}$",
+            "$\\frac{CD}{DQ}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "右辺の二つの長さをどちらも CD で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-2-8-5-q",
+          "label": "11",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac4{26}$",
+            "$\\frac{17}{26}$",
+            "$\\frac8{26}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母を2倍したら分子も2倍しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-2-8-6-q",
+          "label": "12",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{13}{26}$",
+            "$\\frac2{26}$",
+            "$\\frac1{26}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母の2を26にする倍率を分子にも掛けよう。"
           ],
           "retryOnWrong": true
         },
@@ -58902,7 +60462,7 @@
             "分母を26にそろえて分子を足そう。"
           ],
           "retryOnWrong": true,
-          "label": "8"
+          "label": "13"
         },
         {
           "id": "gp-guide-5-2-10-b1",
@@ -58917,7 +60477,22 @@
             "分子と分母を2倍しよう。"
           ],
           "retryOnWrong": true,
-          "label": "9"
+          "label": "14"
+        },
+        {
+          "id": "gp22-gp-guide-5-2-11-3-q",
+          "label": "15",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$21:18$",
+            "$18:26$",
+            "$18:21$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "比の両方に26を掛けよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-2-11-b1",
@@ -58932,7 +60507,7 @@
             "両方を最大公約数で割ろう。"
           ],
           "retryOnWrong": true,
-          "label": "10"
+          "label": "16"
         },
         {
           "id": "gpr-geo-e02-reviewed-4-1-q",
@@ -58976,8 +60551,23 @@
           "retryOnWrong": true
         },
         {
-          "id": "gpr-geo-e02-reviewed-11-block-1-q",
+          "id": "gp22-gpr-geo-e02-reviewed-10-1-2-q",
           "label": "4",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$DC$",
+            "$BC$",
+            "$BI$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 B を含まない辺を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gpr-geo-e02-reviewed-11-block-1-q",
+          "label": "5",
           "prompt": "$BI$が$\\angle ABC$を二等分するので、$\\angle IBC=$空欄。",
           "choices": [
             "$\\angle IBA$",
@@ -58991,8 +60581,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-3-4-2-q",
+          "label": "6",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\angle AIB$",
+            "$\\angle IAB$",
+            "$\\angle IBA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 A はそのままで、辺 AD を半直線 AI に置き換えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-geo-e02-reviewed-12-2-q",
+          "label": "7",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\angle BDC$",
+            "$\\angle CBD$",
+            "$\\angle BCD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 B から出る BC と BD の間の角を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "properties-end-2-end-2-3",
-          "label": "5",
+          "label": "8",
           "prompt": "∠IBD＝∠IBC＋∠CBD である。これを三角形 ABI の A、B の角で表すと空欄。",
           "answerType": "text",
           "choices": [
@@ -59005,7 +60625,7 @@
         },
         {
           "id": "gpr-geo-e02-reviewed-14-1-q",
-          "label": "6",
+          "label": "9",
           "prompt": "$AI$を$I$の先へ延ばすと$D$がある。したがって$\\angle BID$は$\\triangle ABI$の空欄だ。",
           "choices": [
             "内角",
@@ -59019,8 +60639,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gpr-geo-e02-reviewed-14-3-1-q",
+          "label": "10",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\angle IBA+\\angle IAB$",
+            "$\\angle IBA+\\angle AIB$",
+            "$\\angle IAB-\\angle IBA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "外角と隣り合わない二つの内角を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "properties-end-2-end-2-4",
-          "label": "7",
+          "label": "11",
           "prompt": "三角形 DBI で、等しい角 ∠IBD と ∠BID の対辺は空欄。",
           "answerType": "text",
           "choices": [
@@ -59060,8 +60695,23 @@
           "retryOnWrong": true
         },
         {
-          "id": "properties-end-3-end-3-2",
+          "id": "gp22-gpr-geo-e03-reviewed-8-2-2-q",
           "label": "3",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\angle TBS$",
+            "$\\angle BST$",
+            "$\\angle BTS$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 T と半直線 TS を固定して考えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "properties-end-3-end-3-2",
+          "label": "4",
           "prompt": "∠ACT と ∠BDT は同位角で、その大きさが等しい。よって AC と BD は空欄。",
           "answerType": "text",
           "choices": [
@@ -59074,7 +60724,7 @@
         },
         {
           "id": "gpr-geo-e03-reviewed-11-2-q",
-          "label": "4",
+          "label": "5",
           "prompt": "式の空欄に入るものを選ぼう。",
           "choices": [
             "$\\triangle ATC$",
@@ -59089,7 +60739,7 @@
         },
         {
           "id": "properties-end-3-end-3-3",
-          "label": "5",
+          "label": "6",
           "prompt": "三角形 TBD と三角形 TAC の対応から、BT：AT＝空欄。",
           "answerType": "text",
           "choices": [
@@ -59097,6 +60747,21 @@
             "BT：BD",
             "BD：AC",
             "AB：AC"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-4-3-1-q",
+          "label": "7",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$AB-BT$",
+            "$BT-AB$",
+            "$AB+BT$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A から T までを B で二つに分けよう。"
           ],
           "retryOnWrong": true
         },
@@ -59113,7 +60778,22 @@
             "二つの区間を合わせよう。"
           ],
           "retryOnWrong": true,
-          "label": "6"
+          "label": "8"
+        },
+        {
+          "id": "gp22-gp-guide-5-4-5-1-q",
+          "label": "9",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$5:AC$",
+            "$7:AC$",
+            "$AC:7$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺は小さい三角形から大きい三角形の順だ。右辺も同じ順にしよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-4-7-b1",
@@ -59128,11 +60808,26 @@
             "比例式の中央の二項を掛けよう。"
           ],
           "retryOnWrong": true,
-          "label": "7"
+          "label": "10"
+        },
+        {
+          "id": "gp22-gp-guide-5-4-8-1-q",
+          "label": "11",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$77$",
+            "$66$",
+            "$42$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "比例式の内側の二項の積を計算しよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "properties-end-3-end-3-4",
-          "label": "8",
+          "label": "12",
           "prompt": "6：11＝7：AC より、AC＝空欄。",
           "answerType": "text",
           "choices": [
@@ -59204,8 +60899,23 @@
           "label": "4"
         },
         {
-          "id": "gpr-gp-guide-5-5-5-2-q",
+          "id": "gp22-gpr-gp-guide-5-5-5-1-2-q",
           "label": "5",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$AC$",
+            "$AB$",
+            "$BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "中点を取っていない残りの一辺を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gpr-gp-guide-5-5-5-2-q",
+          "label": "6",
           "prompt": "式の空欄に入るものを選ぼう。",
           "choices": [
             "$\\frac12 DC$",
@@ -59220,7 +60930,7 @@
         },
         {
           "id": "math-geo-e04-r2-sides",
-          "label": "6",
+          "label": "7",
           "prompt": "二枚の面の中点連結を同一平面の四角形へまとめる",
           "answerType": "text",
           "choices": [
@@ -59228,6 +60938,21 @@
             "$PQ\\parallel SR$ かつ $PQ=SR$",
             "$PQ\\perp SR$ かつ $PQ=SR$"
           ]
+        },
+        {
+          "id": "gp22-geo-e04-r2-p4-2-q",
+          "label": "8",
+          "prompt": "ここで、四点が同じ平面上にあることも確かめよう。$PQ$と$SR$が一つの平面に含まれるのは、二直線が空欄だ。",
+          "choices": [
+            "それぞれ中点を結ぶから",
+            "平行だから",
+            "同じ長さだから"
+          ],
+          "answerType": "text",
+          "hints": [
+            "空間で長さが等しいだけの二つの線分は、ねじれの位置にも置ける。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-6-4-b1",
@@ -59260,6 +60985,21 @@
           "label": "2"
         },
         {
+          "id": "gp22-gp-guide-5-6-6-2-q",
+          "label": "3",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$AE\\cdot EC$",
+            "$EC\\cdot AC$",
+            "$AE\\cdot AC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "二本目の直線でも、両方の線分を A から測ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gp-guide-5-6-7-b1",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
@@ -59272,7 +61012,7 @@
             "同じ始点 A から測った長さを使おう。"
           ],
           "retryOnWrong": true,
-          "label": "3"
+          "label": "4"
         },
         {
           "id": "gp-guide-5-6-8-b1",
@@ -59287,11 +61027,11 @@
             "二本目でも A から測ろう。"
           ],
           "retryOnWrong": true,
-          "label": "4"
+          "label": "5"
         },
         {
           "id": "gpr-gp-guide-5-6-9-1-q",
-          "label": "5",
+          "label": "6",
           "prompt": "$A,D,B$と$A,E,C$の順に並び、$AD\\cdot AB=AE\\cdot AC$が成り立つ。ここから四点$D,B,C,E$が同一円周上にあるといえる根拠は空欄だ。",
           "choices": [
             "円周角の定理の逆",
@@ -59306,7 +61046,7 @@
         },
         {
           "id": "gpr-geo-e05-r2-p4-2-q",
-          "label": "6",
+          "label": "7",
           "prompt": "$F$は$BE$上なので、$\\angle DBF$は弧$DE$を見込む。$C$から同じ弧を見込む角は空欄だ。",
           "choices": [
             "$\\angle ECF$",
@@ -59321,7 +61061,7 @@
         },
         {
           "id": "gpr-geo-e05-r2-p4-3-q",
-          "label": "7",
+          "label": "8",
           "prompt": "また、$\\angle BFD$と$\\angle CFE$は空欄だから等しい。",
           "choices": [
             "対頂角",
@@ -59336,7 +61076,7 @@
         },
         {
           "id": "gpr-geo-e05-r2-p4-5-q",
-          "label": "8",
+          "label": "9",
           "prompt": "式の空欄に入るものを選ぼう。",
           "choices": [
             "$\\triangle ECF$",
@@ -59351,7 +61091,7 @@
         },
         {
           "id": "gpr-gp-guide-5-6-12-1-q",
-          "label": "9",
+          "label": "10",
           "prompt": "式の空欄に入るものを選ぼう。",
           "choices": [
             "$EF:DF$",
@@ -59361,6 +61101,36 @@
           "answerType": "text",
           "hints": [
             "左辺と同じ順に、D と F に対応する点を確かめよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-6-13-2-q",
+          "label": "11",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$3:5$",
+            "$3:EF$",
+            "$EF:3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "BD と同じ三角形にある DF を右の比の前に置こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-6-13-3-q",
+          "label": "12",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$9\\cdot3$",
+            "$5\\cdot9$",
+            "$5\\cdot3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "比例式の外側の積と内側の積が等しい。"
           ],
           "retryOnWrong": true
         },
@@ -59377,11 +61147,26 @@
             "比例式の内側の二項を掛けよう。"
           ],
           "retryOnWrong": true,
-          "label": "10"
+          "label": "13"
+        },
+        {
+          "id": "gp22-gp-guide-5-6-15-1-q",
+          "label": "14",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{15}9$",
+            "$\\frac9{15}$",
+            "$\\frac{15}5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "EF の係数で両辺を割ろう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "pg-e05-corrected-length",
-          "label": "11",
+          "label": "15",
           "prompt": "証明した円から相似を経て長さへ進む",
           "answerType": "text",
           "choices": [
@@ -59422,8 +61207,38 @@
           "retryOnWrong": true
         },
         {
-          "id": "properties-end-6-end-6-1",
+          "id": "gp22-gpr-gp-guide-5-7-1-2-2-q",
           "label": "3",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$OQ+OP$",
+            "$OP-OQ$",
+            "$OQ-OP$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "OQ は OP と PQ を合わせた長さだ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-7-1-2-3-q",
+          "label": "4",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$OP+OR$",
+            "$OR-OP$",
+            "$OP-OR$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P から R まで進むと途中に O がある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "properties-end-6-end-6-1",
+          "label": "5",
           "prompt": "PQ、PR の長さは、この順に空欄。",
           "answerType": "text",
           "choices": [
@@ -59436,7 +61251,7 @@
         },
         {
           "id": "gpr-geo-e06-reviewed-7-1-q",
-          "label": "4",
+          "label": "6",
           "prompt": "$P$を通る弦が変わっても、両端までの距離の積が一定になる根拠は空欄だ。",
           "choices": [
             "方べきの定理",
@@ -59451,7 +61266,7 @@
         },
         {
           "id": "properties-end-6-end-6-2",
-          "label": "5",
+          "label": "7",
           "prompt": "弦 AB と QR、弦 CD と QR を比べると、PA×PB＝PC×PD＝空欄。",
           "answerType": "text",
           "choices": [
@@ -59475,11 +61290,11 @@
             "先ほど求めた二つの長さを掛けよう。"
           ],
           "retryOnWrong": true,
-          "label": "6"
+          "label": "8"
         },
         {
           "id": "gpr-gp-guide-5-7-5-1-q",
-          "label": "7",
+          "label": "9",
           "prompt": "$\\triangle PAC$で$PA$を底辺にすると、高さは空欄だ。",
           "choices": [
             "$PD$",
@@ -59493,8 +61308,53 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-7-6-1-q",
+          "label": "10",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$PA\\cdot PC$",
+            "$\\frac{PA\\cdot PC}2$",
+            "$\\frac{PA\\cdot PB}2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角をはさむ二辺の積を半分にしよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-7-6-2-q",
+          "label": "11",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{PA\\cdot PD}2$",
+            "$\\frac{PB\\cdot PD}2$",
+            "$\\frac{PC\\cdot PD}2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "二つ目の三角形の底辺と高さを使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-geo-e06-reviewed-8-2-q",
+          "label": "12",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$4$",
+            "$2$",
+            "$8$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母どうしを掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "properties-end-6-end-6-3",
-          "label": "8",
+          "label": "13",
           "prompt": "S₁×S₂＝(PA×PC÷2)×(PB×PD÷2)。同じ弦の長さ同士をまとめると空欄。",
           "answerType": "text",
           "choices": [
@@ -59502,6 +61362,21 @@
             "(PA×PB)×(PC×PD)÷2",
             "(PA×PB＋PC×PD)÷4",
             "(PA×PB)÷(PC×PD)÷4"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-geo-e06-reviewed-8-5-q",
+          "label": "14",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{12+12}4$",
+            "$\\frac{12}4$",
+            "$\\frac{12^2}4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子には同じ値の積が二組ある。"
           ],
           "retryOnWrong": true
         },
@@ -59518,11 +61393,11 @@
             "二組の積はどちらも直径上で求めた積に等しい。"
           ],
           "retryOnWrong": true,
-          "label": "9"
+          "label": "15"
         },
         {
           "id": "properties-end-6-end-6-4",
-          "label": "10",
+          "label": "16",
           "prompt": "2つの積はどちらも 12 だから、S₁×S₂＝空欄。",
           "answerType": "text",
           "choices": [
@@ -59622,6 +61497,36 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-8-6-2-q",
+          "label": "7",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$7$",
+            "$25$",
+            "$10$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "CD と CA の長さを掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-8-6-4-q",
+          "label": "8",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$5x$",
+            "$\\sqrt5x$",
+            "$x$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "二つ目の項にも括弧の外の数を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gp-guide-5-8-7-b0",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
@@ -59634,7 +61539,22 @@
             "根号の数どうしを掛けた最初の項を求めよう。"
           ],
           "retryOnWrong": true,
-          "label": "7"
+          "label": "9"
+        },
+        {
+          "id": "gp22-gp-guide-5-8-8-2-q",
+          "label": "10",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$10-5$",
+            "$10+5$",
+            "$10\\div5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺で足されていた5を右辺でも引こう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-8-8-b1",
@@ -59649,11 +61569,26 @@
             "両辺から定数項を引こう。"
           ],
           "retryOnWrong": true,
-          "label": "8"
+          "label": "11"
+        },
+        {
+          "id": "gp22-gp-guide-5-8-9-2-q",
+          "label": "12",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac5{\\sqrt5}$",
+            "$\\frac{\\sqrt5}5$",
+            "$\\frac{5}5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "x に掛かっている数と同じ数で割ろう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "properties-end-7a-end-7a-2",
-          "label": "9",
+          "label": "13",
           "prompt": "√5×(√5＋x)＝10 なので、BE＝x＝空欄。",
           "answerType": "text",
           "choices": [
@@ -59753,6 +61688,21 @@
           "label": "6"
         },
         {
+          "id": "gp22-gp-guide-5-9-6-2-q",
+          "label": "7",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac59$",
+            "$5$",
+            "$15$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母の3と掛けた3を約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gp-guide-5-9-7-b1",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
@@ -59765,11 +61715,26 @@
             "右辺の1にも3を掛けよう。"
           ],
           "retryOnWrong": true,
-          "label": "7"
+          "label": "8"
+        },
+        {
+          "id": "gp22-gp-guide-5-9-8-2-q",
+          "label": "9",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$3$",
+            "$15$",
+            "$5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "DP/PE に掛かっている数を取り除こう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "properties-end-7b-end-7b-2",
-          "label": "8",
+          "label": "10",
           "prompt": "EB/BC＝1、CA/AD＝5/3 だから、DP/EP＝空欄。",
           "answerType": "text",
           "choices": [
@@ -59824,6 +61789,21 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-10-1-2-q",
+          "label": "4",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$5$",
+            "$2\\sqrt5$",
+            "$\\sqrt{10}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ根号の係数を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gp-guide-5-10-2-b1",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
@@ -59836,7 +61816,7 @@
             "上下の共通因数を約分しよう。"
           ],
           "retryOnWrong": true,
-          "label": "4"
+          "label": "5"
         },
         {
           "id": "gp-guide-5-10-3-b1",
@@ -59851,7 +61831,22 @@
             "CA 全体から DA を引いて CD を求めよう。"
           ],
           "retryOnWrong": true,
-          "label": "5"
+          "label": "6"
+        },
+        {
+          "id": "gp22-gp-guide-5-10-4-2-q",
+          "label": "7",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\left(\\frac12\\cdot\\frac32\\right)$",
+            "$\\left(2\\cdot\\frac23\\right)$",
+            "$\\left(\\frac12\\cdot\\frac23\\right)$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "BE/EC と CD/DA の順に代入しよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-10-5-b1",
@@ -59866,7 +61861,7 @@
             "二つの分数を掛けて2を約分しよう。"
           ],
           "retryOnWrong": true,
-          "label": "6"
+          "label": "8"
         },
         {
           "id": "gp-guide-5-10-6-b1",
@@ -59881,11 +61876,56 @@
             "両辺を3倍して比に戻そう。"
           ],
           "retryOnWrong": true,
-          "label": "7"
+          "label": "9"
+        },
+        {
+          "id": "gp22-gp-guide-5-10-7-2-q",
+          "label": "10",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$3y$",
+            "$\\frac y3$",
+            "$2y$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "比の一単位が PB だ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-10-7-3-q",
+          "label": "11",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$3y$",
+            "$2y$",
+            "$4y$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "二つの部分を足すと AB 全体になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-10-7-5-q",
+          "label": "12",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac34$",
+            "$\\frac31$",
+            "$\\frac14$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "全体の単位数を分母に、PA の単位数を分子に置こう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "properties-end-7c-end-7c-2",
-          "label": "8",
+          "label": "13",
           "prompt": "BE/EC＝1/2、CD/DA＝2/3 だから AP：PB＝3：1。AB＝5 を分けると、PA、PB は順に空欄。",
           "answerType": "text",
           "choices": [
@@ -59898,7 +61938,7 @@
         },
         {
           "id": "gpr-geo-e07-3-reviewed-8-1-q",
-          "label": "9",
+          "label": "14",
           "prompt": "$P$は円の内側にある。方べきの定理より、$PA\\cdot PB$に等しいのは空欄だ。",
           "choices": [
             "$PD\\cdot PE$",
@@ -59913,7 +61953,7 @@
         },
         {
           "id": "gpr-geo-e07-3-reviewed-8-2-q",
-          "label": "10",
+          "label": "15",
           "prompt": "(2) の$DP:EP=3:5$を使い、$PD=3t$とおく。このとき$PE=$空欄となる。$t>0$とする。",
           "choices": [
             "$8t$",
@@ -59928,7 +61968,7 @@
         },
         {
           "id": "properties-end-7c-end-7c-3",
-          "label": "11",
+          "label": "16",
           "prompt": "方べきの定理で PA×PB に等しい積は、t で表すと空欄。",
           "answerType": "text",
           "choices": [
@@ -59952,7 +61992,22 @@
             "分母の4どうしも掛けよう。"
           ],
           "retryOnWrong": true,
-          "label": "12"
+          "label": "17"
+        },
+        {
+          "id": "gp22-gp-guide-5-10-10-4-q",
+          "label": "18",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac1{75}$",
+            "$\\frac1{15}$",
+            "$15$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺の係数が1になるようにしよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-10-11-b1",
@@ -59967,7 +62022,22 @@
             "両辺を15で割り、分子と分母を約分しよう。"
           ],
           "retryOnWrong": true,
-          "label": "13"
+          "label": "19"
+        },
+        {
+          "id": "gp22-gp-guide-5-10-12-2-q",
+          "label": "20",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac5{\\sqrt{16}}$",
+            "$\\frac{\\sqrt5}{\\sqrt{16}}$",
+            "$\\frac{\\sqrt5}{16}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母も分子も平方根をとろう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-10-13-b1",
@@ -59982,11 +62052,26 @@
             "分母の16も平方根をとろう。"
           ],
           "retryOnWrong": true,
-          "label": "14"
+          "label": "21"
+        },
+        {
+          "id": "gp22-gp-guide-5-10-14-2-q",
+          "label": "22",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$5\\cdot\\frac{\\sqrt5}4$",
+            "$3\\cdot\\frac{\\sqrt5}4$",
+            "$\\frac{\\sqrt5}4\\div5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "PD と PE のどちらを求めるかに注意しよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "properties-end-7c-end-7c-4",
-          "label": "15",
+          "label": "23",
           "prompt": "(15/4)×(5/4)＝15t² より t＝√5/4。求める EP＝空欄。",
           "answerType": "text",
           "choices": [
@@ -60028,8 +62113,23 @@
           "retryOnWrong": true
         },
         {
-          "id": "gpr-gp-guide-5-11-5-1-q",
+          "id": "gp22-gp-guide-5-11-4-1-q",
           "label": "3",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$45$",
+            "$60$",
+            "$90$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "面に垂直な辺はその面内のどの方向とも直角をなす。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gpr-gp-guide-5-11-5-1-q",
+          "label": "4",
           "prompt": "$CA,CG$は$C$で交わる。この二直線が決める平面は空欄だ。",
           "choices": [
             "$BDE$",
@@ -60043,8 +62143,23 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gpr-gp-guide-5-11-5-2-1-q",
+          "label": "5",
+          "prompt": "$BD$はこの平面内の交わる二直線に垂直だ。したがって$BD$と平面$CGA$の関係は空欄だ。",
+          "choices": [
+            "平行",
+            "平面に含まれる",
+            "垂直"
+          ],
+          "answerType": "text",
+          "hints": [
+            "CA と CG の二方向に対して確かめたことを使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gpr-gp-guide-5-11-7-1-q",
-          "label": "4",
+          "label": "6",
           "prompt": "今度は正方形$ABFE$を見る。$BE$に直交する対角線$FA$と組にして、$AG$を含む平面を決める辺は空欄だ。",
           "choices": [
             "$FG$",
@@ -60058,8 +62173,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-11-9-1-q",
+          "label": "7",
+          "prompt": "$FA,FG$が$F$で交わるので、$BE$が垂直になる平面は空欄だ。",
+          "choices": [
+            "$BDE$",
+            "$FGA$",
+            "$ABF$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "FA と FG の両方を含む平面を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-11-9-3-q",
+          "label": "8",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$90$",
+            "$45$",
+            "$60$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "平面に垂直な直線と平面内の直線のなす角を考えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "math-geo-e08-1-r2-directions",
-          "label": "5",
+          "label": "9",
           "prompt": "補助平面で得た二つの垂直を目的の平面へ集める",
           "answerType": "text",
           "choices": [
@@ -60099,6 +62244,21 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp22-gp-guide-5-12-3-2-q",
+          "label": "3",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{AB\\cdot AD}2$",
+            "$\\frac{AB\\cdot BD}2$",
+            "$AB\\cdot AD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角をはさむ二辺を底辺と高さに使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
           "id": "gp-guide-5-12-3-b1",
           "prompt": "式の空欄に入る数や式を選ぼう。",
           "choices": [
@@ -60111,7 +62271,22 @@
             "直角をはさむ二辺は AB と AD だ。"
           ],
           "retryOnWrong": true,
-          "label": "3"
+          "label": "4"
+        },
+        {
+          "id": "gp22-gp-guide-5-12-4-1-q",
+          "label": "5",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$S_{ABD}\\cdot AE$",
+            "$\\frac13 S_{ABD}\\cdot AE$",
+            "$\\frac12 S_{ABD}\\cdot AE$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "四面体は三角錐だ。底面積と高さの積の何倍になるだろう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-12-4-b1",
@@ -60126,11 +62301,11 @@
             "底面積に高さを掛けて3で割ろう。"
           ],
           "retryOnWrong": true,
-          "label": "4"
+          "label": "6"
         },
         {
           "id": "gpr-gp-guide-5-12-6-1-q",
-          "label": "5",
+          "label": "7",
           "prompt": "$BD,DE,EB$はそれぞれ合同な正方形の対角線だ。したがって$\\triangle BDE$は空欄になる。",
           "choices": [
             "鈍角三角形",
@@ -60156,11 +62331,11 @@
             "直角三角形の斜辺の長さを求めよう。"
           ],
           "retryOnWrong": true,
-          "label": "6"
+          "label": "8"
         },
         {
           "id": "gpr-gp-guide-5-12-8-2-q",
-          "label": "7",
+          "label": "9",
           "prompt": "$BM$を求めるとき、直角三角形$BDM$の斜辺は空欄だ。",
           "choices": [
             "$BM$",
@@ -60170,6 +62345,36 @@
           "answerType": "text",
           "hints": [
             "直角の向かいにある辺を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-12-8-3-2-q",
+          "label": "10",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\sqrt{\\frac22}$",
+            "$2\\sqrt2$",
+            "$\\frac{\\sqrt2}2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "一辺の長さ全体を2で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-12-9-3-q",
+          "label": "11",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$BD^2+DM^2$",
+            "$BD^2-DM^2$",
+            "$DM^2-BD^2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺に BM の平方だけを残そう。"
           ],
           "retryOnWrong": true
         },
@@ -60186,7 +62391,7 @@
             "分母と分子をそれぞれ二乗しよう。"
           ],
           "retryOnWrong": true,
-          "label": "8"
+          "label": "12"
         },
         {
           "id": "gp-guide-5-12-11-b1",
@@ -60201,7 +62406,22 @@
             "2 を分母が2の分数に直そう。"
           ],
           "retryOnWrong": true,
-          "label": "9"
+          "label": "13"
+        },
+        {
+          "id": "gp22-gp-guide-5-12-12-2-q",
+          "label": "14",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$3$",
+            "$9$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "根号の中で分母と分子を2倍しよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-12-12-b1",
@@ -60216,7 +62436,52 @@
             "根号の中の分母と分子を2倍しよう。"
           ],
           "retryOnWrong": true,
-          "label": "10"
+          "label": "15"
+        },
+        {
+          "id": "gp22-gp-guide-5-12-13-2-q",
+          "label": "16",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac{DE\\cdot BM}2$",
+            "$\\frac{DE\\cdot BD}2$",
+            "$DE\\cdot BM$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "高さは底辺と直交する線分だ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-12-13-4-q",
+          "label": "17",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$8$",
+            "$4$",
+            "$12$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "二つの根号の中の数を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp22-gp-guide-5-12-13-5-q",
+          "label": "18",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$2\\sqrt3$",
+            "$4\\sqrt3$",
+            "$3\\sqrt2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "平方数の4を根号の外に出そう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-12-14-b1",
@@ -60231,11 +62496,26 @@
             "12 を4と3の積に分けて根号を簡単にしよう。"
           ],
           "retryOnWrong": true,
-          "label": "11"
+          "label": "19"
+        },
+        {
+          "id": "gp22-gp-guide-5-12-16-2-q",
+          "label": "20",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac12 S_{BDE}\\cdot AP$",
+            "$\\frac13 S_{BDE}\\cdot AP$",
+            "$\\frac13 S_{BDE}\\cdot AE$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "底面 BDE に対応する高さを選び、錐の体積の式に入れよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "math-geo-e08-2-r2-volume",
-          "label": "12",
+          "label": "21",
           "prompt": "証明済みの垂直を体積の高さへ使う",
           "answerType": "text",
           "choices": [
@@ -60243,6 +62523,21 @@
             "$1/6=(1/3)(\\sqrt3/2)AG$",
             "$1/6=(1/3)(\\sqrt3/2)AP$"
           ]
+        },
+        {
+          "id": "gp22-gp-guide-5-12-18-2-q",
+          "label": "22",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$3$",
+            "$6$",
+            "$5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母の3と2を掛けよう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-12-19-b1",
@@ -60257,7 +62552,22 @@
             "右辺の分母は3と2の積だ。"
           ],
           "retryOnWrong": true,
-          "label": "13"
+          "label": "23"
+        },
+        {
+          "id": "gp22-gp-guide-5-12-20-2-q",
+          "label": "24",
+          "prompt": "式の空欄に入るものを選ぼう。",
+          "choices": [
+            "$\\frac1{\\sqrt3}$",
+            "$\\sqrt3$",
+            "$\\frac13$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AP の係数で両辺を割ろう。"
+          ],
+          "retryOnWrong": true
         },
         {
           "id": "gp-guide-5-12-20-b1",
@@ -60272,7 +62582,7 @@
             "分母と分子に同じ平方根を掛けよう。"
           ],
           "retryOnWrong": true,
-          "label": "14"
+          "label": "25"
         }
       ],
       "knowledgeGroups": [
