@@ -1,38 +1,6 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-geo-c05-r2-product": {
-      "validator": "exact",
-      "answer": "$1$",
-      "wrongReasons": {
-        "$0$": "各面積は正で、約分して1が残る。",
-        "$3$": "三つの比を足すのでなく掛けて約分する。"
-      }
-    },
-    "math-geo-c05-r2-third": {
-      "validator": "exact",
-      "answer": "$1/3$",
-      "wrongReasons": {
-        "$3$": "前二比の積は3なので、残りはその逆数。",
-        "$2/3$": "二つの比2と3/2の両方を掛けて使う。"
-      }
-    },
-    "math-geo-c06-r2-product": {
-      "validator": "exact",
-      "answer": "$1$",
-      "wrongReasons": {
-        "$h_A+h_B+h_C$": "距離を足すのでなく三つの比を掛けて約分する。",
-        "$0$": "各高さは頂点が直線上にないので正。"
-      }
-    },
-    "math-geo-c06-r2-position": {
-      "validator": "exact",
-      "answer": "延長上の点の個数の条件",
-      "wrongReasons": {
-        "三角形の内角和": "問題は角の和ではなく三点の配置。",
-        "辺の長さが等しい条件": "正三角形であることは必要ない。"
-      }
-    },
     "math-geo-c07-r2-range": {
       "validator": "exact",
       "answer": "$|b-c|<a<b+c$",
@@ -449,78 +417,6 @@
         "$130^\\circ$": "中心角への倍化ではなく、向かい合う円周角の和を使う。"
       }
     },
-    "properties-guide-7-guide-7-read-concurrence": {
-      "validator": "exact",
-      "answer": "直線 $AP$、$BQ$、$CR$",
-      "wrongReasons": {
-        "直線 $AP$、$BQ$、$CQ$": "$CQ$ は辺 $CA$ 上にあります。頂点 $C$ から $X$ を通る直線をたどりましょう。",
-        "直線 $BP$、$BQ$、$CR$": "$BP$ は辺 $BC$ 上にあります。点 $P$ から $X$ を通って着く頂点を探しましょう。"
-      }
-    },
-    "properties-guide-7-guide-7-ceva-equation": {
-      "validator": "exact",
-      "answer": "$\\frac{5}{3}\\cdot x\\cdot\\frac{2}{1}=1$",
-      "wrongReasons": {
-        "$\\frac{5}{3}\\cdot x\\cdot\\frac{1}{2}=1$": "辺 $AB$ では $A$ から $R$ を通って $B$ へ進みます。$AR$ を分子に置きます。",
-        "$\\frac{3}{5}\\cdot x\\cdot\\frac{2}{1}=1$": "辺 $BC$ では $B$ から $P$ を通って $C$ へ進みます。$BP$ を分子に置きます。"
-      }
-    },
-    "properties-guide-7-guide-7-cq-qa-ratio": {
-      "validator": "exact",
-      "answer": "$3:10$",
-      "wrongReasons": {
-        "$10:3$": "$x$ に掛かっている数と、$x$ の値を区別しましょう。",
-        "$3:5$": "辺 $AB$ に対応する比も、$x$ に掛かっています。"
-      }
-    },
-    "properties-guide-8-guide-8-pc-length": {
-      "validator": "exact",
-      "answer": "$PB+BC$",
-      "wrongReasons": {
-        "$BC-PB$": "点 $B$ は $P$ と $C$ の間にあります。$B$ の手前と先の区間を両方通ります。",
-        "$BC$": "$BC$ は点 $B$ から始まる長さです。点 $P$ から $B$ までの区間も使います。"
-      }
-    },
-    "properties-guide-8-guide-8-menelaus-equation": {
-      "validator": "exact",
-      "answer": "$\\frac{1}{6}\\cdot\\frac{3}{2}\\cdot x=1$",
-      "wrongReasons": {
-        "$\\frac{1}{5}\\cdot\\frac{3}{2}\\cdot x=1$": "$5$ は $BC$ の長さです。辺 $BC$ に対応する分母は、交点 $P$ から $C$ までの長さです。",
-        "$\\frac{1}{6}\\cdot\\frac{2}{3}\\cdot x=1$": "辺 $CA$ は $C$ から $R$ を経て $A$ の順です。$CR$ を分子に置きます。"
-      }
-    },
-    "properties-guide-8-guide-8-aq-qb-ratio": {
-      "validator": "exact",
-      "answer": "$4:1$",
-      "wrongReasons": {
-        "$1:4$": "$x$ に掛かる数と、$x$ 自身の値を区別しましょう。",
-        "$2:1$": "$x$ の係数を求めるときは、分子同士、分母同士をそれぞれ掛けましょう。"
-      }
-    },
-    "properties-guide-9-guide-9-triangle": {
-      "validator": "exact",
-      "answer": "$\\triangle BCR$",
-      "wrongReasons": {
-        "$\\triangle ABC$": "$CR$ はこの三角形の辺ではありません。",
-        "$\\triangle ABP$": "辺 $CR$ がなく、$RX$ と $XC$ を辺の比として使えません。"
-      }
-    },
-    "properties-guide-9-guide-9-extension-ratio": {
-      "validator": "exact",
-      "answer": "$3:10$",
-      "wrongReasons": {
-        "$3:7$": "ここで必要なのは $RB$ との比ではなく、$AB$ との比です。",
-        "$10:3$": "$\\frac{10}{3}$ は既知の二つの比の積です。"
-      }
-    },
-    "properties-guide-9-guide-9-flip-last-ratio": {
-      "validator": "exact",
-      "answer": "$4:7$",
-      "wrongReasons": {
-        "$7:4$": "これは $CQ:QA$ の順の比です。",
-        "$3:7$": "これは辺 $AB$ 上の $AR:RB$ です。"
-      }
-    },
     "properties-guide-10-guide-10-acute-pair": {
       "validator": "exact",
       "answer": "$90^\\circ$",
@@ -567,22 +463,6 @@
       "wrongReasons": {
         "$x>-2$": "$4<x+2$ の条件も満たす必要があります。",
         "$x\\ge2$": "$x=2$ では $2+4=6$ となり、三角形になりません。"
-      }
-    },
-    "properties-guide-end-4-guide-end-4-transversal": {
-      "validator": "exact",
-      "answer": "$RC$",
-      "wrongReasons": {
-        "$BQ$": "$BQ$ は点 $R$ を通りません。",
-        "$AC$": "$AC$ は $R$ と $X$ を通りません。"
-      }
-    },
-    "properties-guide-end-4-guide-end-4-common-base": {
-      "validator": "exact",
-      "answer": "$BX$",
-      "wrongReasons": {
-        "$BC$": "$BC$ は三角形 $XAB$ の辺ではありません。",
-        "$XA$": "$XA$ は三角形 $XBC$ の辺ではありません。"
       }
     },
     "properties-guide-end-5-guide-end-5-inequality": {
@@ -1454,22 +1334,6 @@
         "3√5/4": "3t は PD の長さ。PE＝5t を使おう。",
         "√5/4": "√5/4 は t の値だ。EP はその 5 倍。",
         "5/4": "5/4 は PB。今は PE＝5t を使う。"
-      }
-    },
-    "pg-ceva-step-1": {
-      "validator": "exact",
-      "answer": "チェバの定理",
-      "wrongReasons": {
-        "メネラウスの定理": "こちらは一つの直線上の三点を扱う。いま与えられたのは三本の共点である。",
-        "方べきの定理": "円と二直線の条件は与えられていない。"
-      }
-    },
-    "pg-ceva-step-2": {
-      "validator": "exact",
-      "answer": "2:1",
-      "wrongReasons": {
-        "1:2": "前の積と同じ数ではなく、その逆数を掛ける。",
-        "3:2": "最初の辺だけではなく、二つの比の積を使おう。"
       }
     },
     "pg-inequality-step-1": {
@@ -3147,6 +3011,806 @@
         "内心": "辺の延長と、二等分された角を見よう。",
         "外心": "辺の延長と、二等分された角を見よう。",
         "垂心": "辺の延長と、二等分された角を見よう。"
+      }
+    },
+    "gp13-r13-b1": {
+      "validator": "exact",
+      "answer": "$h$",
+      "wrongReasons": {
+        "$2h$": "底辺と高さの積を2で割ろう。",
+        "$h/2$": "底辺と高さの積を2で割ろう。"
+      }
+    },
+    "gp13-r14-b1": {
+      "validator": "exact",
+      "answer": "$\\frac32h$",
+      "wrongReasons": {
+        "$3h$": "底辺は右側の3。高さは左と同じだよ。",
+        "$\\frac23h$": "底辺は右側の3。高さは左と同じだよ。"
+      }
+    },
+    "gp13-r16-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$1$": "左の面積と右の面積を同じ数で割ろう。",
+        "$3$": "左の面積と右の面積を同じ数で割ろう。"
+      }
+    },
+    "gp13-r16-b2": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$2$": "左の面積と右の面積を同じ数で割ろう。",
+        "$6$": "左の面積と右の面積を同じ数で割ろう。"
+      }
+    },
+    "gp13-r24-b1": {
+      "validator": "exact",
+      "answer": "$3a$",
+      "wrongReasons": {
+        "$6a$": "高さ6の半分を底辺に掛けよう。",
+        "$2a$": "高さ6の半分を底辺に掛けよう。"
+      }
+    },
+    "gp13-r25-b1": {
+      "validator": "exact",
+      "answer": "$2a$",
+      "wrongReasons": {
+        "$4a$": "頂点が X の三角形の高さを使おう。",
+        "$3a$": "頂点が X の三角形の高さを使おう。"
+      }
+    },
+    "gp13-r26-b1": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$2$": "共通の因数 a を消し、最も簡単な整数の比にしよう。",
+        "$6$": "共通の因数 a を消し、最も簡単な整数の比にしよう。"
+      }
+    },
+    "gp13-r26-b2": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$3$": "共通の因数 a を消し、最も簡単な整数の比にしよう。",
+        "$4$": "共通の因数 a を消し、最も簡単な整数の比にしよう。"
+      }
+    },
+    "gp13-r34-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{BP}{PC}$",
+      "wrongReasons": {
+        "$\\frac{PC}{BP}$": "底辺を直線 BC 上にとろう。",
+        "$\\frac{AB}{AC}$": "底辺を直線 BC 上にとろう。"
+      }
+    },
+    "gp13-r37-b1": {
+      "validator": "exact",
+      "answer": "$B$",
+      "wrongReasons": {
+        "$A$": "底辺に含まれない共通の頂点を探そう。",
+        "$P$": "底辺に含まれない共通の頂点を探そう。"
+      }
+    },
+    "gp13-r38-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{AX}{AP}$",
+      "wrongReasons": {
+        "$\\frac{AP}{AX}$": "小さい三角形の底辺を分子に置こう。",
+        "$\\frac{XP}{AP}$": "小さい三角形の底辺を分子に置こう。"
+      }
+    },
+    "gp13-r42-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{AX}{AP}$",
+      "wrongReasons": {
+        "$\\frac{XP}{AP}$": "右側でも底辺は AP から AX に変わる。",
+        "$\\frac{AP}{AX}$": "右側でも底辺は AP から AX に変わる。"
+      }
+    },
+    "gp13-r45-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{S_{ABP}}{S_{ACP}}$",
+      "wrongReasons": {
+        "$\\frac{S_{ACP}}{S_{ABP}}$": "分母と分子を同じ倍率で割り、最初の面積比に戻そう。",
+        "$\\frac{S_{XBP}}{S_{ACP}}$": "分母と分子を同じ倍率で割り、最初の面積比に戻そう。"
+      }
+    },
+    "gp13-r45-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{BP}{PC}$",
+      "wrongReasons": {
+        "$\\frac{PC}{BP}$": "分母と分子を同じ倍率で割り、最初の面積比に戻そう。",
+        "$\\frac{AB}{AC}$": "分母と分子を同じ倍率で割り、最初の面積比に戻そう。"
+      }
+    },
+    "gp13-r56-b1": {
+      "validator": "exact",
+      "answer": "$\\frac cb$",
+      "wrongReasons": {
+        "$\\frac bc$": "AP の両側で、B を含む面積を先に読もう。",
+        "$\\frac ca$": "AP の両側で、B を含む面積を先に読もう。"
+      }
+    },
+    "gp13-r59-b1": {
+      "validator": "exact",
+      "answer": "$\\frac ac$",
+      "wrongReasons": {
+        "$\\frac ca$": "BQ の両側で、C を含む面積を先に読もう。",
+        "$\\frac ab$": "BQ の両側で、C を含む面積を先に読もう。"
+      }
+    },
+    "gp13-r62-b1": {
+      "validator": "exact",
+      "answer": "$\\frac ba$",
+      "wrongReasons": {
+        "$\\frac ab$": "CR の両側で、A を含む面積を先に読もう。",
+        "$\\frac bc$": "CR の両側で、A を含む面積を先に読もう。"
+      }
+    },
+    "gp13-r65-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{abc}{abc}$",
+      "wrongReasons": {
+        "$\\frac{abc}{b^2c}$": "分子どうし、分母どうしを掛け、同じ因数を消そう。",
+        "$\\frac{ac^2}{abc}$": "分子どうし、分母どうしを掛け、同じ因数を消そう。"
+      }
+    },
+    "gp13-r65-b2": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$0$": "分子どうし、分母どうしを掛け、同じ因数を消そう。",
+        "$3$": "分子どうし、分母どうしを掛け、同じ因数を消そう。"
+      }
+    },
+    "gp13-r72-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{CQ}{QA}$",
+      "wrongReasons": {
+        "$\\frac{QA}{CQ}$": "直前の辺で到着した頂点が、次の辺の出発点になる。",
+        "$\\frac{CA}{AQ}$": "直前の辺で到着した頂点が、次の辺の出発点になる。"
+      }
+    },
+    "gp13-r72-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{AR}{RB}$",
+      "wrongReasons": {
+        "$\\frac{RB}{AR}$": "直前の辺で到着した頂点が、次の辺の出発点になる。",
+        "$\\frac{AB}{RB}$": "直前の辺で到着した頂点が、次の辺の出発点になる。"
+      }
+    },
+    "gp13-r77-b1": {
+      "validator": "exact",
+      "answer": "$\\frac23$",
+      "wrongReasons": {
+        "$\\frac32$": "BC、CA の順に、分割された2つの部分の比を読もう。",
+        "$\\frac25$": "BC、CA の順に、分割された2つの部分の比を読もう。"
+      }
+    },
+    "gp13-r77-b2": {
+      "validator": "exact",
+      "answer": "$\\frac34$",
+      "wrongReasons": {
+        "$\\frac43$": "BC、CA の順に、分割された2つの部分の比を読もう。",
+        "$\\frac37$": "BC、CA の順に、分割された2つの部分の比を読もう。"
+      }
+    },
+    "gp13-r78-b1": {
+      "validator": "exact",
+      "answer": "$\\frac6{12}$",
+      "wrongReasons": {
+        "$\\frac68$": "分子どうしと分母どうしをそれぞれ掛けよう。",
+        "$\\frac9{12}$": "分子どうしと分母どうしをそれぞれ掛けよう。"
+      }
+    },
+    "gp13-r79-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$\\frac23$": "分子と分母の最大公約数で割ろう。",
+        "$\\frac14$": "分子と分母の最大公約数で割ろう。"
+      }
+    },
+    "gp13-r80-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$\\frac12$": "両辺に係数の逆数を掛けよう。",
+        "$3$": "両辺に係数の逆数を掛けよう。"
+      }
+    },
+    "gp13-r81-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$1$": "比の値を最も簡単な整数の比に直そう。",
+        "$3$": "比の値を最も簡単な整数の比に直そう。"
+      }
+    },
+    "gp13-r81-b2": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$2$": "比の値を最も簡単な整数の比に直そう。",
+        "$3$": "比の値を最も簡単な整数の比に直そう。"
+      }
+    },
+    "gp13-r87-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{AR'}{R'B}$",
+      "wrongReasons": {
+        "$\\frac{R'B}{AR'}$": "直線 CX が AB と交わる点を使おう。",
+        "$\\frac{AX}{XP}$": "直線 CX が AB と交わる点を使おう。"
+      }
+    },
+    "gp13-r89-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{AR}{RB}$",
+      "wrongReasons": {
+        "$\\frac{RB}{AR}$": "最初の2つの比と積がそれぞれ等しい。",
+        "$\\frac{AB}{RB}$": "最初の2つの比と積がそれぞれ等しい。"
+      }
+    },
+    "gp13-r90-b1": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$2$": "内分比が決まると A からの距離も決まる。",
+        "$3$": "内分比が決まると A からの距離も決まる。"
+      }
+    },
+    "gp13-r95-b1": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$6$": "最初の2つを掛けて約分し、残りの比を掛けよう。",
+        "$2$": "最初の2つを掛けて約分し、残りの比を掛けよう。"
+      }
+    },
+    "gp13-r95-b2": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$3$": "最初の2つを掛けて約分し、残りの比を掛けよう。",
+        "$9$": "最初の2つを掛けて約分し、残りの比を掛けよう。"
+      }
+    },
+    "gp13-r96-b1": {
+      "validator": "exact",
+      "answer": "1点で交わる",
+      "wrongReasons": {
+        "1点では交わらない": "3点の位置と比の積を確認しよう。",
+        "すべて平行になる": "3点の位置と比の積を確認しよう。"
+      }
+    },
+    "gp13-r99-b1": {
+      "validator": "exact",
+      "answer": "$AP,BQ,CR$",
+      "wrongReasons": {
+        "$AB,BC,CA$": "各頂点から向かいの辺まで線をたどろう。",
+        "$PQ,QR,RP$": "各頂点から向かいの辺まで線をたどろう。"
+      }
+    },
+    "gp13-r101-b1": {
+      "validator": "exact",
+      "answer": "$\\frac53$",
+      "wrongReasons": {
+        "$\\frac35$": "辺 BC と辺 AB の分割比を順に入れよう。",
+        "$\\frac58$": "辺 BC と辺 AB の分割比を順に入れよう。"
+      }
+    },
+    "gp13-r101-b2": {
+      "validator": "exact",
+      "answer": "$\\frac21$",
+      "wrongReasons": {
+        "$\\frac12$": "辺 BC と辺 AB の分割比を順に入れよう。",
+        "$\\frac23$": "辺 BC と辺 AB の分割比を順に入れよう。"
+      }
+    },
+    "gp13-r102-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{10}3$",
+      "wrongReasons": {
+        "$\\frac56$": "既知の2つの分数を掛けよう。",
+        "$\\frac65$": "既知の2つの分数を掛けよう。"
+      }
+    },
+    "gp13-r103-b1": {
+      "validator": "exact",
+      "answer": "$\\frac3{10}$",
+      "wrongReasons": {
+        "$\\frac{10}3$": "両辺を x の係数で割ろう。",
+        "$\\frac35$": "両辺を x の係数で割ろう。"
+      }
+    },
+    "gp13-r104-b1": {
+      "validator": "exact",
+      "answer": "$3:10$",
+      "wrongReasons": {
+        "$10:3$": "求める順は CQ が先だよ。",
+        "$3:7$": "求める順は CQ が先だよ。"
+      }
+    },
+    "gp13-r108-b1": {
+      "validator": "exact",
+      "answer": "$P$",
+      "wrongReasons": {
+        "$Q$": "辺の両端の間にない交点を探そう。",
+        "$R$": "辺の両端の間にない交点を探そう。"
+      }
+    },
+    "gp13-r113-b1": {
+      "validator": "exact",
+      "answer": "相似",
+      "wrongReasons": {
+        "合同": "2組の角がそれぞれ等しいときの条件だよ。",
+        "正三角形": "2組の角がそれぞれ等しいときの条件だよ。"
+      }
+    },
+    "gp13-r115-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{h_B}{h_C}$",
+      "wrongReasons": {
+        "$\\frac{h_C}{h_B}$": "分子の B と分母の C に対応する垂線を読もう。",
+        "$\\frac{h_A}{h_C}$": "分子の B と分母の C に対応する垂線を読もう。"
+      }
+    },
+    "gp13-r117-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{h_C}{h_A}$",
+      "wrongReasons": {
+        "$\\frac{h_A}{h_C}$": "直線 CA 上の2つの部分を比べよう。",
+        "$\\frac{h_B}{h_A}$": "直線 CA 上の2つの部分を比べよう。"
+      }
+    },
+    "gp13-r118-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{h_A}{h_B}$",
+      "wrongReasons": {
+        "$\\frac{h_B}{h_A}$": "直線 AB 上の2つの部分を比べよう。",
+        "$\\frac{h_C}{h_B}$": "直線 AB 上の2つの部分を比べよう。"
+      }
+    },
+    "gp13-r120-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{h_B}{h_A}$",
+      "wrongReasons": {
+        "$\\frac{h_A}{h_B}$": "最初の2つに共通する高さを約分しよう。",
+        "$\\frac{h_C}{h_A}$": "最初の2つに共通する高さを約分しよう。"
+      }
+    },
+    "gp13-r121-b1": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$0$": "互いに逆数の2つの比を掛けよう。",
+        "$2$": "互いに逆数の2つの比を掛けよう。"
+      }
+    },
+    "gp13-r128-b1": {
+      "validator": "exact",
+      "answer": "一直線上にない",
+      "wrongReasons": {
+        "一直線上にある": "3つの中点を線分で結んだ形を見よう。",
+        "同じ点になる": "3つの中点を線分で結んだ形を見よう。"
+      }
+    },
+    "gp13-r131-b1": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$2$": "交点は合わせて3個ある。",
+        "$3$": "交点は合わせて3個ある。"
+      }
+    },
+    "gp13-r133-b1": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$2$": "辺の内部に交点があるかを調べよう。",
+        "$1$": "辺の内部に交点があるかを調べよう。"
+      }
+    },
+    "gp13-r141-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{BP}{PC}$",
+      "wrongReasons": {
+        "$\\frac{PC}{BP}$": "どちらの式にも Q と R に関する同じ因数がある。",
+        "$\\frac{BC}{PC}$": "どちらの式にも Q と R に関する同じ因数がある。"
+      }
+    },
+    "gp13-r147-b1": {
+      "validator": "exact",
+      "answer": "$\\frac23$",
+      "wrongReasons": {
+        "$\\frac16$": "左から順に掛けて約分しよう。",
+        "$\\frac32$": "左から順に掛けて約分しよう。"
+      }
+    },
+    "gp13-r147-b2": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$2$": "左から順に掛けて約分しよう。",
+        "$3$": "左から順に掛けて約分しよう。"
+      }
+    },
+    "gp13-r148-b1": {
+      "validator": "exact",
+      "answer": "一直線上にある",
+      "wrongReasons": {
+        "一直線上にない": "積と延長上の点の数を両方確かめよう。",
+        "すべて辺の中点である": "積と延長上の点の数を両方確かめよう。"
+      }
+    },
+    "gp13-r153-b1": {
+      "validator": "exact",
+      "answer": "$PB+BC$",
+      "wrongReasons": {
+        "$BC-PB$": "P から B を通って C まで進もう。",
+        "$PB\\cdot BC$": "P から B を通って C まで進もう。"
+      }
+    },
+    "gp13-r153-b2": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$4$": "P から B を通って C まで進もう。",
+        "$5$": "P から B を通って C まで進もう。"
+      }
+    },
+    "gp13-r155-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{CR}{RA}$",
+      "wrongReasons": {
+        "$\\frac{RA}{CR}$": "点の文字よりも、各辺の出発点と到着点を確認しよう。",
+        "$\\frac{AC}{RA}$": "点の文字よりも、各辺の出発点と到着点を確認しよう。"
+      }
+    },
+    "gp13-r155-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{AQ}{QB}$",
+      "wrongReasons": {
+        "$\\frac{QB}{AQ}$": "点の文字よりも、各辺の出発点と到着点を確認しよう。",
+        "$\\frac{AB}{QB}$": "点の文字よりも、各辺の出発点と到着点を確認しよう。"
+      }
+    },
+    "gp13-r157-b1": {
+      "validator": "exact",
+      "answer": "$\\frac16$",
+      "wrongReasons": {
+        "$\\frac15$": "PC は計算した全体の長さ。次は C から R までが分子だよ。",
+        "$\\frac14$": "PC は計算した全体の長さ。次は C から R までが分子だよ。"
+      }
+    },
+    "gp13-r157-b2": {
+      "validator": "exact",
+      "answer": "$\\frac32$",
+      "wrongReasons": {
+        "$\\frac23$": "PC は計算した全体の長さ。次は C から R までが分子だよ。",
+        "$\\frac35$": "PC は計算した全体の長さ。次は C から R までが分子だよ。"
+      }
+    },
+    "gp13-r158-b1": {
+      "validator": "exact",
+      "answer": "$\\frac14$",
+      "wrongReasons": {
+        "$\\frac19$": "分子と分母を掛けて約分しよう。",
+        "$\\frac13$": "分子と分母を掛けて約分しよう。"
+      }
+    },
+    "gp13-r159-b1": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$\\frac14$": "係数の逆数を掛けよう。",
+        "$3$": "係数の逆数を掛けよう。"
+      }
+    },
+    "gp13-r160-b1": {
+      "validator": "exact",
+      "answer": "$4:1$",
+      "wrongReasons": {
+        "$1:4$": "AQ を先にして整数の比で答えよう。",
+        "$3:1$": "AQ を先にして整数の比で答えよう。"
+      }
+    },
+    "gp13-r164-b1": {
+      "validator": "exact",
+      "answer": "チェバの定理",
+      "wrongReasons": {
+        "メネラウスの定理": "各頂点から引いた3本の線に注目しよう。",
+        "三平方の定理": "各頂点から引いた3本の線に注目しよう。"
+      }
+    },
+    "gp13-r166-b1": {
+      "validator": "exact",
+      "answer": "メネラウスの定理",
+      "wrongReasons": {
+        "チェバの定理": "三角形を横切る直線を探そう。",
+        "余弦定理": "三角形を横切る直線を探そう。"
+      }
+    },
+    "gp13-r171-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle BCR$",
+      "wrongReasons": {
+        "$\\triangle ABP$": "2辺の共通の頂点は C だよ。",
+        "$\\triangle ACQ$": "2辺の共通の頂点は C だよ。"
+      }
+    },
+    "gp13-r173-b1": {
+      "validator": "exact",
+      "answer": "$AP$",
+      "wrongReasons": {
+        "$BQ$": "P と X を通り、辺 RB の延長に届く直線を探そう。",
+        "$CR$": "P と X を通り、辺 RB の延長に届く直線を探そう。"
+      }
+    },
+    "gp13-r175-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{CX}{XR}$",
+      "wrongReasons": {
+        "$\\frac{RX}{XC}$": "最後は R から交点 A までと、A から B までの比だよ。",
+        "$\\frac{CR}{XR}$": "最後は R から交点 A までと、A から B までの比だよ。"
+      }
+    },
+    "gp13-r175-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{RA}{AB}$",
+      "wrongReasons": {
+        "$\\frac{AR}{RB}$": "最後は R から交点 A までと、A から B までの比だよ。",
+        "$\\frac{AB}{RA}$": "最後は R から交点 A までと、A から B までの比だよ。"
+      }
+    },
+    "gp13-r177-b1": {
+      "validator": "exact",
+      "answer": "$\\frac43$",
+      "wrongReasons": {
+        "$\\frac34$": "CR 上では C から X までが分子になる。",
+        "$\\frac47$": "CR 上では C から X までが分子になる。"
+      }
+    },
+    "gp13-r177-b2": {
+      "validator": "exact",
+      "answer": "$\\frac52$",
+      "wrongReasons": {
+        "$\\frac25$": "CR 上では C から X までが分子になる。",
+        "$\\frac57$": "CR 上では C から X までが分子になる。"
+      }
+    },
+    "gp13-r178-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{10}3$",
+      "wrongReasons": {
+        "$\\frac8{15}$": "2つの分数を掛け、約分しよう。",
+        "$\\frac{20}3$": "2つの分数を掛け、約分しよう。"
+      }
+    },
+    "gp13-r179-b1": {
+      "validator": "exact",
+      "answer": "$\\frac3{10}$",
+      "wrongReasons": {
+        "$\\frac{10}3$": "両辺を係数で割ろう。",
+        "$\\frac37$": "両辺を係数で割ろう。"
+      }
+    },
+    "gp13-r181-b1": {
+      "validator": "exact",
+      "answer": "$10-3$",
+      "wrongReasons": {
+        "$10+3$": "R は A と B の間にある。",
+        "$10\\div3$": "R は A と B の間にある。"
+      }
+    },
+    "gp13-r181-b2": {
+      "validator": "exact",
+      "answer": "$7$",
+      "wrongReasons": {
+        "$13$": "R は A と B の間にある。",
+        "$3$": "R は A と B の間にある。"
+      }
+    },
+    "gp13-r182-b1": {
+      "validator": "exact",
+      "answer": "$3:7$",
+      "wrongReasons": {
+        "$3:10$": "比べる相手が AB から RB に変わったよ。",
+        "$7:3$": "比べる相手が AB から RB に変わったよ。"
+      }
+    },
+    "gp13-r185-b1": {
+      "validator": "exact",
+      "answer": "チェバの定理",
+      "wrongReasons": {
+        "メネラウスの定理": "今度は3本が集まる点に着目しよう。",
+        "正弦定理": "今度は3本が集まる点に着目しよう。"
+      }
+    },
+    "gp13-r187-b1": {
+      "validator": "exact",
+      "answer": "$\\frac37$",
+      "wrongReasons": {
+        "$\\frac3{10}$": "（1）で求めた AR と RB の比を使おう。",
+        "$\\frac73$": "（1）で求めた AR と RB の比を使おう。"
+      }
+    },
+    "gp13-r188-b1": {
+      "validator": "exact",
+      "answer": "$\\frac47$",
+      "wrongReasons": {
+        "$\\frac74$": "3を約分しよう。",
+        "$\\frac25$": "3を約分しよう。"
+      }
+    },
+    "gp13-r189-b1": {
+      "validator": "exact",
+      "answer": "$\\frac74$",
+      "wrongReasons": {
+        "$\\frac47$": "両辺を係数で割ろう。",
+        "$\\frac72$": "両辺を係数で割ろう。"
+      }
+    },
+    "gp13-r191-b1": {
+      "validator": "exact",
+      "answer": "$4:7$",
+      "wrongReasons": {
+        "$7:4$": "y の分母にあった線分が先になる。",
+        "$4:3$": "y の分母にあった線分が先になる。"
+      }
+    },
+    "gp13-r195-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle ABP$",
+      "wrongReasons": {
+        "$\\triangle ABC$": "2つの比が書き込まれた線分を辺にとろう。",
+        "$\\triangle BCQ$": "2つの比が書き込まれた線分を辺にとろう。"
+      }
+    },
+    "gp13-r197-b1": {
+      "validator": "exact",
+      "answer": "$CR$",
+      "wrongReasons": {
+        "$AP$": "辺 BP を P の先まで延ばそう。",
+        "$BQ$": "辺 BP を P の先まで延ばそう。"
+      }
+    },
+    "gp13-r198-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{PX}{XA}$",
+      "wrongReasons": {
+        "$\\frac{AX}{XP}$": "B から P、P から A、A から B の順で読もう。",
+        "$\\frac{AP}{XA}$": "B から P、P から A、A から B の順で読もう。"
+      }
+    },
+    "gp13-r198-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{AR}{RB}$",
+      "wrongReasons": {
+        "$\\frac{RB}{AR}$": "B から P、P から A、A から B の順で読もう。",
+        "$\\frac{AB}{RB}$": "B から P、P から A、A から B の順で読もう。"
+      }
+    },
+    "gp13-r200-b1": {
+      "validator": "exact",
+      "answer": "$\\frac47$",
+      "wrongReasons": {
+        "$\\frac74$": "AX と XP は与えられた順と逆になる。",
+        "$\\frac4{11}$": "AX と XP は与えられた順と逆になる。"
+      }
+    },
+    "gp13-r200-b2": {
+      "validator": "exact",
+      "answer": "$\\frac32$",
+      "wrongReasons": {
+        "$\\frac23$": "AX と XP は与えられた順と逆になる。",
+        "$\\frac35$": "AX と XP は与えられた順と逆になる。"
+      }
+    },
+    "gp13-r201-b1": {
+      "validator": "exact",
+      "answer": "$\\frac67$",
+      "wrongReasons": {
+        "$\\frac76$": "既知の2つの分数を掛けて約分しよう。",
+        "$\\frac8{21}$": "既知の2つの分数を掛けて約分しよう。"
+      }
+    },
+    "gp13-r202-b1": {
+      "validator": "exact",
+      "answer": "$\\frac76$",
+      "wrongReasons": {
+        "$\\frac67$": "両辺を x の係数で割ろう。",
+        "$\\frac16$": "両辺を x の係数で割ろう。"
+      }
+    },
+    "gp13-r204-b1": {
+      "validator": "exact",
+      "answer": "$7-6$",
+      "wrongReasons": {
+        "$7+6$": "全体から PC を引こう。",
+        "$7\\div6$": "全体から PC を引こう。"
+      }
+    },
+    "gp13-r204-b2": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$13$": "全体から PC を引こう。",
+        "$6$": "全体から PC を引こう。"
+      }
+    },
+    "gp13-r205-b1": {
+      "validator": "exact",
+      "answer": "$1:6$",
+      "wrongReasons": {
+        "$7:6$": "求めるのは辺の2つの部分の比だよ。",
+        "$6:1$": "求めるのは辺の2つの部分の比だよ。"
+      }
+    },
+    "gp13-r209-b1": {
+      "validator": "exact",
+      "answer": "$\\frac16$",
+      "wrongReasons": {
+        "$\\frac76$": "（1）の比と、問題文の AR と RB の比を使おう。",
+        "$\\frac61$": "（1）の比と、問題文の AR と RB の比を使おう。"
+      }
+    },
+    "gp13-r209-b2": {
+      "validator": "exact",
+      "answer": "$\\frac32$",
+      "wrongReasons": {
+        "$\\frac23$": "（1）の比と、問題文の AR と RB の比を使おう。",
+        "$\\frac35$": "（1）の比と、問題文の AR と RB の比を使おう。"
+      }
+    },
+    "gp13-r210-b1": {
+      "validator": "exact",
+      "answer": "$\\frac14$",
+      "wrongReasons": {
+        "$\\frac19$": "分子と分母を掛けて約分しよう。",
+        "$\\frac74$": "分子と分母を掛けて約分しよう。"
+      }
+    },
+    "gp13-r211-b1": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$\\frac14$": "両辺に係数の逆数を掛けよう。",
+        "$6$": "両辺に係数の逆数を掛けよう。"
+      }
+    },
+    "gp13-r213-b1": {
+      "validator": "exact",
+      "answer": "$BX$",
+      "wrongReasons": {
+        "$BC$": "2つの三角形に共通する頂点を探そう。",
+        "$AB$": "2つの三角形に共通する頂点を探そう。"
+      }
+    },
+    "gp13-r215-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{CQ}{QA}$",
+      "wrongReasons": {
+        "$\\frac{QA}{CQ}$": "分子の頂点は C。相似な三角形の斜辺の比を使おう。",
+        "$\\frac{BP}{PC}$": "分子の頂点は C。相似な三角形の斜辺の比を使おう。"
+      }
+    },
+    "gp13-r215-b2": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$\\frac14$": "分子の頂点は C。相似な三角形の斜辺の比を使おう。",
+        "$6$": "分子の頂点は C。相似な三角形の斜辺の比を使おう。"
+      }
+    },
+    "gp13-r216-b1": {
+      "validator": "exact",
+      "answer": "$4:1$",
+      "wrongReasons": {
+        "$1:4$": "面積の比を最も簡単な整数の比にしよう。",
+        "$1:6$": "面積の比を最も簡単な整数の比にしよう。"
       }
     }
   }
