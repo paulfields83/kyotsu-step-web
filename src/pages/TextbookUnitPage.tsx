@@ -22,6 +22,7 @@ import { useI18n } from '../i18n/runtime'
 import { geometryComparablePrompt, geometryInstructionText, geometryMeasurementUnitId, geometryProblemStatementNumber, geometryProblemStatementRows, geometryReadingBlocks, geometrySourceNotes, isGeometryProblemStatement } from '../domain/geometryMeasurementReading'
 import './geometry-measurement-reading.css'
 
+const propertiesUnitId = 'math-1a-geometric-properties'
 const sineCosineRepeatedHeadings = new Set([
   'c3-18-1-side-heading',
   'c3-18-1-calculation-heading',
@@ -285,6 +286,12 @@ function renderPart(
   unitId?: string,
 ): ReactNode {
   if (part.type === 'text') {
+    if (unitId === propertiesUnitId && !part.emphasis && blockId && !blockId.endsWith('-stem')) {
+      const segments = part.text.split(/(外角の二等分線の定理|内角の二等分線の定理|三角形の成立条件|メネラウスの定理|チェバの定理|円周角の定理|接弦定理|方べきの定理|オイラーの定理|三垂線の定理)/u)
+      if (segments.length > 1) return segments.map((segment, i) => i % 2
+        ? <strong className="reading-emphasis" key={i}>{segment}</strong>
+        : <KeyConceptText key={i} value={segment} scope={scope} blockId={blockId} unitId={unitId} />)
+    }
     const content = <KeyConceptText value={part.text} scope={scope} blockId={blockId} unitId={unitId} />
     return part.emphasis === 'strong' ? <strong className="reading-emphasis">{content}</strong> : content
   }
@@ -335,13 +342,97 @@ function renderPart(
   if (!item) return null
   const record = progress?.answers[item.id]
   if (record?.resolved) {
-    if (unitId === geometryMeasurementUnitId) return (
+    if (unitId === geometryMeasurementUnitId || unitId === propertiesUnitId) return (
       <span className="geometry-filled-answer" data-testid={`resolved-${item.id}`}><GuidedChoiceValue value={record.value} /></span>
     )
     return renderResolvedChoice(item, record, !guidedDerivations.has(blockId ?? ''))
   }
   return renderActiveChoice(item, record?.value, Boolean(record && !record.resolved), onOpen, text,
-    unitId !== geometryMeasurementUnitId && !isNumbersZipUnit(unitId ?? ''))
+    unitId !== geometryMeasurementUnitId && unitId !== propertiesUnitId && !isNumbersZipUnit(unitId ?? ''))
+}
+
+// These original solid-geometry problems use p1 instead of the later -stem suffix.
+function propertiesStem(block: TextbookReadingBlock) {
+  return isGeometryProblemStatement(block) || (block.type === 'paragraph'
+    && /^geo-(?:q(?:28|29-\d|30-\d)|s4e0[12]-\d|s4e0[34]|e04|e08-[12])-r2-p1$/u.test(block.id)
+    && !blockItemIds(block).length)
+}
+
+// Some source lines put the complete calculation in a Japanese text run.
+// Keep the original characters (including units and punctuation) and identify
+// only bounded math runs. Never parse prose as an answer or change a choice ID.
+function propertiesParts(parts: TextbookReadingPart[]): TextbookReadingPart[] {
+  return parts.flatMap((part): TextbookReadingPart[] => {
+    if (part.type !== 'text') return [part]
+    const tokens = part.text.split(/([A-Za-z0-9αβγθπ′₁₂²³√∠△°：:＋+×÷−/()（）-]+[=＝∽][A-Za-z0-9αβγθπ′₁₂²³√∠△°＝=：:＋+×÷−/()（）∽-]*)/u)
+    return tokens.map((token, i) => {
+      if (i % 2 === 0 || token.replace(/[^（(]/gu, '').length !== token.replace(/[^）)]/gu, '').length
+        || /^[（(]\d+[)）]/u.test(token)) return { ...part, text: token }
+      const latex = token.replace(/＝/gu, '=').replace(/＋/gu, '+').replace(/：/gu, ':')
+        .replace(/−/gu, '-').replace(/×/gu, '\\times ').replace(/÷/gu, '\\div ')
+        .replace(/∠/gu, '\\angle ').replace(/△/gu, '\\triangle ').replace(/∽/gu, '\\sim ')
+        .replace(/°/gu, '^\\circ ').replace(/²/gu, '^2').replace(/³/gu, '^3')
+        .replace(/√\(([^()]+)\)/gu, '\\sqrt{$1}').replace(/√(\d+)/gu, '\\sqrt{$1}')
+      return { type: 'math' as const, latex }
+    }).filter(p => p.type !== 'text' || p.text)
+  })
+}
+
+// Format one topic at a time, before answer gating, so numbering is stable on
+// resume. Leave short references in prose and keep sentence endings attached.
+function propertiesLayout(blocks: TextbookReadingBlock[]): TextbookReadingBlock[] {
+  let number = 0
+  const output: TextbookReadingBlock[] = []
+  for (const block of blocks) {
+    if (block.type === 'formula') {
+      output.push({ ...block, equationNumber: String(++number) })
+      continue
+    }
+    if (block.type !== 'paragraph' || propertiesStem(block)) {
+      output.push(block)
+      continue
+    }
+    const parts = propertiesParts(block.parts).map(part => {
+      if (part.type !== 'math' || !part.latex.includes('/')) return part
+      // Only whole factors are safe to stack. Keep compound quotients intact.
+      const latex = part.latex.replace(/(^|[=(,+-])([A-Z]{2}|\d+)\/([A-Z]{2}|\d+)(?=$|[=),+-])/gu, '$1\\frac{$2}{$3}')
+      return { ...part, latex }
+    })
+    let start = 0
+    const emit = (end: number, display: boolean) => {
+      const line = parts.slice(start, end)
+      const id = start ? block.id + '-layout-' + start : block.id
+      if (line.some(p => p.type !== 'text' || p.text.trim())) {
+        output.push(display
+          ? { ...block, id, type: 'formula', parts: line, equationNumber: String(++number) }
+          : { ...block, id, parts: line })
+      }
+      start = end
+    }
+    for (let i = 0; i < parts.length; i++) {
+      const part = parts[i]
+      if (part.type !== 'math' || !/[=<>]|\\(?:sim|leq|geq)\b/u.test(part.latex)) continue
+      let end = i + 1
+      const space = parts[end]
+      if (space?.type === 'text' && !space.text.trim()) end++
+      const blank = parts[end]?.type === 'choice'
+      if (blank) end++
+      const tail = parts[end]
+      const ending = tail?.type === 'text' && tail.text.match(/^\s*°?(?:となる|である|です|になる)?。/u)?.[0]
+      const standalone = i === start && end === parts.length
+      const calculation = /[=<>].*[=<>]|\\(?:frac|dfrac|cdot|times|sqrt)|[+*/-]/u.test(part.latex)
+      if (!blank && !standalone && !(calculation && (ending || !tail))) continue
+      if (ending && tail.type === 'text') {
+        if (ending.length < tail.text.length) parts.splice(end + 1, 0, { ...tail, text: tail.text.slice(ending.length) })
+        parts[end++] = { ...tail, text: ending }
+      } else if (blank && tail?.type === 'text' && tail.text.trim() === '°') end++
+      emit(i, false)
+      emit(end, true)
+      i = end - 1
+    }
+    emit(parts.length, false)
+  }
+  return output
 }
 
 function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: {
@@ -356,7 +447,8 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const isGeometryMeasurement = unit.unitId === geometryMeasurementUnitId
   const isGeometryExtension = isGeometryMeasurement && section.id === 's2-geometry-measurement'
   const isSineCosine = isGeometryMeasurement && section.id === 's3-geometry-measurement'
-  const isGeometryUnit = isGeometryMeasurement || unit.unitId === 'math-1a-geometric-properties'
+  const properties = unit.unitId === propertiesUnitId
+  const isGeometryUnit = isGeometryMeasurement || properties
   const emphasisScope = textbookEmphasisScope(unit.subject, unit.unitId)
   const [activeItemId, setActiveItemId] = useState<string | null>(null)
   const [hintCounts, setHintCounts] = useState<Record<string, number>>({})
@@ -378,7 +470,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const selectedKnowledge = knowledgeGroups?.find((group) => group.id === selectedKnowledgeId)
     ?? (planeSection ? knowledgeGroups?.[0] : undefined)
   const planeReading = planeSection && selectedKnowledge?.id !== 'review-solid'
-  const sharedGeometry = isGeometryMeasurement || planeReading
+  const sharedGeometry = isGeometryUnit
 
   useEffect(() => {
     if (!numbersZip) setSelectedGroupIndex(0)
@@ -641,11 +733,12 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     if (block.type === 'heading') {
       const methodHeading = isGeometryMeasurement && block.id.startsWith('trig-l-trig-') && block.id.endsWith('-topic')
       const followupHeading = isGeometryMeasurement && block.id === 'trig-acute-cable-4-followup-heading'
+      if (properties && !block.id.endsWith('-topic')) return <h5 className="geometry-reasoning-heading" key={block.id}><MathText value={block.text} /></h5>
       if (isSineCosine) {
         if (sineCosineRepeatedHeadings.has(block.id)) return null
         if (!methodHeading) return <h5 className="geometry-reasoning-heading" key={block.id}>{block.text}</h5>
       }
-      const headingClass = methodHeading ? ' geometry-method-title' : followupHeading ? ' geometry-followup-title' : ''
+      const headingClass = (methodHeading || properties) ? ' geometry-method-title' : followupHeading ? ' geometry-followup-title' : ''
       return <h4 className={'reading-subheading' + headingClass} key={block.id}>{block.text}</h4>
     }
 
@@ -694,10 +787,10 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       return (
         <figure className="reading-figure" key={block.id}>
           {planeReading ? <a href={resolveAssetSrc(figure.src)} target="_blank" rel="noopener noreferrer" aria-label={text('図を拡大', '放大图形')}>
-            <img src={resolveAssetSrc(figure.src)} alt={figure.alt} style={{width:'100%',maxWidth:'32rem'}} />
+            <img src={resolveAssetSrc(figure.src)} alt={figure.alt} />
             <small>{text('図を拡大', '放大图形')}</small>
           </a> : <img src={resolveAssetSrc(figure.src)} alt={figure.alt} />}
-          {figure.caption && <figcaption>{revisedPhysics ? <PhysicsInlineText value={figure.caption}/> : figure.caption}</figcaption>}
+          {figure.caption && <figcaption>{revisedPhysics ? <PhysicsInlineText value={figure.caption}/> : properties ? <MathText value={figure.caption} /> : figure.caption}</figcaption>}
         </figure>
       )
     }
@@ -722,7 +815,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       (lastPart?.type === 'math' && lastPart.latex.startsWith('='))
     const delayedParts = firstUnansweredPart >= 0 && hasResultSuffix
       ? guidedDerivations.get(block.id) ?? 0 : 0
-    const keepSentenceEnding = sharedGeometry && block.type === 'paragraph'
+    const keepSentenceEnding = sharedGeometry && (block.type === 'paragraph' || properties)
       && block.parts.length === answerParts.length + 1 && lastPart?.type === 'text'
       && /^\s*(?:です|の行です|を使おう|で割ろう|となる|と同じ角です|に当たる|と分解できる)?。$/u.test(lastPart.text)
     const visibleParts = numbersZip
@@ -746,7 +839,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       && block.parts.slice(0, firstUnansweredPart).some(part => part.type === 'text' && part.text.trim())
     const hasQuestion = previous?.type === 'paragraph' && !previousHidden
       && /(?:[？?]|でしょうか。|ますか。|ですか。|と、)$/u.test(geometryInstructionText(previous))
-    const showInstruction = instruction && instructionKey && !hasCurrentInstruction
+    const showInstruction = !(properties && block.type === 'formula') && instruction && instructionKey && !hasCurrentInstruction
       && !framedByEquation && !embeddedInSentence && !hasQuestion
     const renderVisiblePart = (part: TextbookReadingPart, index: number): ReactNode => {
       if (numbersZip && firstUnansweredPart >= 0 && index > firstUnansweredPart) {
@@ -1043,7 +1136,8 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     ? displayedGroups[0]?.[0]?.id
     : undefined
 
-  const firstPendingGeometryGroup = sharedGeometry
+  // Solid geometry retains its original independent access to each problem.
+  const firstPendingGeometryGroup = (isGeometryMeasurement || planeReading)
     ? displayedGroups.findIndex((group) => readingGroupItemIds(group).some((id) => !progress?.answers[id]?.resolved))
     : -1
   const visibleGroups = firstPendingGeometryGroup < 0
@@ -1051,7 +1145,12 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
     : displayedGroups.slice(0, firstPendingGeometryGroup + 1)
 
   const readingContent = visibleGroups.map((group, visibleIndex) => {
-    const readingBlocks = sharedGeometry ? geometryReadingBlocks(planeReading ? group.filter(block => block.type !== 'note' || !block.id.endsWith('-source')) : group) : group
+    const source = properties ? group.filter(block => block.type !== 'note' || !block.id.endsWith('-source')) : group
+    const sourceNotes = properties && !planeReading
+      ? group.filter((b): b is Extract<TextbookReadingBlock, { type: 'note' }> => b.type === 'note' && b.id.endsWith('-source'))
+      : geometrySourceNotes(group)
+    const formatted = sharedGeometry ? geometryReadingBlocks(source) : group
+    const readingBlocks = properties ? propertiesLayout(formatted) : formatted
     // Keep each original problem's steps gated by its own answers.
     const unansweredBlock = unit.subject === 'math-1a'
       ? readingBlocks.findIndex((block) => (block.type === 'paragraph' || block.type === 'formula')
@@ -1083,7 +1182,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
       && sineCosineSubproblem(visibleGroups[visibleIndex - 1]?.[0]?.id)?.problemId === subproblem.problemId
     const geometryBody = isGeometryExtension ? mathVisibleGroup : subproblem ? visibleGroup.slice(1) : visibleGroup
     const statementBlocks = sharedGeometry && topic?.type === 'topic' && topic.role === 'application'
-      ? visibleGroup.filter(isGeometryProblemStatement) : []
+      ? visibleGroup.filter(properties ? propertiesStem : isGeometryProblemStatement) : []
     const renderGeometryBody = (blocks: TextbookReadingBlock[]) => isGeometryExtension
       ? renderExtensionSequence(blocks, isBlockVisible)
       : renderGeometrySequence(blocks)
@@ -1099,9 +1198,15 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         return firstPart && (firstPart.type === 'text' ? /^\s*[(（]\d+[)）]/u.test(firstPart.text)
           : firstPart.type === 'math' && /^\(\d+\)\\;/u.test(firstPart.latex))
       })
-      const number = geometryProblemStatementNumber(topic, hasNumberedRows)
+      const number = properties && topic?.type === 'topic'
+        ? topic.text.match(/(?:第\d+節末問題|章末問題|問)\d+(?:\s*\(\d+\))?/u)?.[0]
+        : geometryProblemStatementNumber(topic, hasNumberedRows)
       return [
-        ...renderGeometryBody(geometryBody.slice(0, firstIndex)),
+        ...renderGeometryBody(geometryBody.slice(0, firstIndex).map(block => {
+          if (!properties || block.type !== 'heading' || block.id !== topic.id) return block
+          const title = block.text.replace(/^\d+\.\d+\s+/u, '')
+          return { ...block, text: number ? title.slice(number.length).trim() || title : title }
+        })),
         <div className="geometry-problem-stem" data-testid="geometry-problem-stem" data-stem-id={first.id} key={first.id}>
           {number && <strong className="geometry-problem-stem__number">{number}</strong>}
           {rows.map(({ blockId, parts }, rowIndex) => (
@@ -1156,7 +1261,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
         )}
         {sharedGeometry ? renderGeometryProblem() : renderExampleSequence(visibleGroup)}
         {restartProperties}
-        {sharedGeometry && unansweredBlock < 0 && geometrySourceNotes(group).map((note) => (
+        {sharedGeometry && unansweredBlock < 0 && sourceNotes.map((note) => (
           <p className="geometry-source-note" key={note.id}>{note.text}</p>
         ))}
         {!knowledgeGroups && (completed || (numbersZip && hasTopicNavigation && !groupItemIds.length)) && groupIndex < groups.length - 1 && (
@@ -1174,7 +1279,7 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   })
 
   return (
-    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${sharedGeometry ? ' textbook-reading-flow--measurement' : ''}${isGeometryExtension ? ' textbook-reading-flow--geometry-extension' : ''}${isSineCosine ? ' textbook-reading-flow--sine-cosine' : ''}`} data-testid="textbook-reading-flow">
+    <article className={`textbook-reading-flow${isGeometryUnit ? ' textbook-reading-flow--geometry' : ''}${sharedGeometry ? ' textbook-reading-flow--measurement' : ''}${properties ? ' textbook-reading-flow--properties' : isGeometryExtension ? ' textbook-reading-flow--geometry-extension' : ''}${isSineCosine ? ' textbook-reading-flow--sine-cosine' : ''}`} data-testid="textbook-reading-flow">
       {knowledgePoints && (
         <KnowledgePointGrid label={text('知識項目', '知识点')} points={knowledgePoints}
           selectedId={selectedKnowledge?.id ?? null} onSelect={(id) => {
@@ -1515,7 +1620,7 @@ export function TextbookUnitPage() {
     ? progressForSection(groupedSection, progress)
     : textbookSectionProgress(unit, progress, currentSection.id))
   const focusedSection = Boolean(groupedSection || targetedSection || legacySection || crossParts)
-  const compactGeometry = unit.unitId === geometryMeasurementUnitId && focusedSection
+  const compactGeometry = (unit.unitId === geometryMeasurementUnitId || unit.unitId === propertiesUnitId) && focusedSection
   const targetSelected = Boolean(lessonTarget)
   const targetSummary = lessonTarget?.kind === 'unit' ? summary : sectionSummary
   const targetComplete = targetSummary.total > 0 && targetSummary.completed === targetSummary.total
@@ -1536,7 +1641,7 @@ export function TextbookUnitPage() {
       <header className="session-header">
         <div>
           {compactGeometry
-            ? <p className="eyebrow">{text('図形と計量', '图形与计量')}</p>
+            ? <p className="eyebrow">{unit.unitId === propertiesUnitId ? text('図形の性質', '图形的性质') : text('図形と計量', '图形与计量')}</p>
             : <p className="eyebrow">{unit.subject === 'math-1a' ? 'TEXTBOOK / MATH I・A' : 'TEXTBOOK / PHYSICS'}</p>}
           <h1>{compactGeometry ? currentSection.title
             : targetMatch ? `${targetMatch.chapter.label}：${targetMatch.lesson.label}`

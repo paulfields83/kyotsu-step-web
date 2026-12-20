@@ -291,3 +291,29 @@
     font-size: .79rem;
   }
 }
+
+.textbook-reading-flow--properties .geometry-reasoning-heading {
+  margin: .75rem 0 0;
+  color: var(--color-primary);
+  font-size: .95rem;
+  line-height: 1.45;
+}
+
+.textbook-reading-flow--properties :is(.reading-topic-card, .reading-subsection, .reading-figure, .reading-figure a, .reading-paragraph) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.textbook-reading-flow--properties .reading-figure a {
+  text-align: center;
+}
+
+.textbook-reading-flow--properties .geometry-math-content {
+  overflow-wrap: normal;
+}
+
+@media (max-width: 430px) {
+  .textbook-reading-flow--properties .reading-formula-line {
+    font-size: clamp(.875rem, 4.5vw, 1.04rem);
+  }
+}
