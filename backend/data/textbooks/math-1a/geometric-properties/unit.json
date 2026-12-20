@@ -327,8 +327,108 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "\\triangle ABC"
+            },
+            {
               "type": "text",
-              "text": "△ABC で AB=8、AC=4、BC=6。∠A の内角の二等分線と辺 BC の交点を D、外角の二等分線と BC の延長との交点を E とする。BD、CE、DE の長さを求めよう。"
+              "text": " で、"
+            },
+            {
+              "type": "math",
+              "latex": "AB=8"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "AC=4"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "BC=6"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle A"
+            },
+            {
+              "type": "text",
+              "text": " の二等分線と辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の交点を "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": "、頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " における外角の二等分線と辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の延長との交点を "
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            },
+            {
+              "type": "math",
+              "latex": "BD"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "CE"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "DE"
+            },
+            {
+              "type": "text",
+              "text": " の長さを求めよ。"
             }
           ]
         },
@@ -341,15 +441,49 @@
           "id": "gp11c1-hanako",
           "type": "dialogue",
           "speaker": "hanako",
-          "text": "D は辺の上だけど、E は辺を延ばした先にあるね。"
+          "text": "どちらも角を半分にしたのに、辺の上にあるのは片方の点だけだね。",
+          "parts": [
+            {
+              "type": "text",
+              "text": "どちらも角を半分にしたのに、辺の上にあるのは片方の点だけだね。"
+            }
+          ]
         },
         {
           "id": "gp11c1-sum-p",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "D"
+            },
+            {
               "type": "text",
-              "text": "B、D、C の順に並ぶので、BC は二つの線分の和 "
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " の間にある。したがって、"
+            },
+            {
+              "type": "math",
+              "latex": "BC={}"
+            },
+            {
+              "type": "text",
+              "text": " "
             },
             {
               "type": "choice",
@@ -357,7 +491,7 @@
             },
             {
               "type": "text",
-              "text": " で表せる。"
+              "text": "。"
             }
           ]
         },
@@ -367,7 +501,55 @@
           "parts": [
             {
               "type": "text",
-              "text": "D のように線分 BC の内部にある点で分けることを内分という。次に B、C、E の並びを見ると、BC は "
+              "text": "このとき、点 "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " は線分 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " を内分するという。一方、"
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " の先にある。"
+            },
+            {
+              "type": "math",
+              "latex": "BE"
+            },
+            {
+              "type": "text",
+              "text": " から延長した分を引くと、"
+            },
+            {
+              "type": "math",
+              "latex": "BC={}"
+            },
+            {
+              "type": "text",
+              "text": " "
             },
             {
               "type": "choice",
@@ -375,7 +557,7 @@
             },
             {
               "type": "text",
-              "text": " と表せる。"
+              "text": "。"
             }
           ]
         },
@@ -385,7 +567,39 @@
           "parts": [
             {
               "type": "text",
-              "text": "E のように線分の延長上の点で分けることを外分という。"
+              "text": "このように、点 "
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " が線分 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の延長上にあるとき、"
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " は線分 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " を外分するという。"
             }
           ]
         },
@@ -393,7 +607,33 @@
           "id": "gp11c1-taro",
           "type": "dialogue",
           "speaker": "taro",
-          "text": "和や差は分かったけれど、それだけではそれぞれの長さは決まらないね。"
+          "text": "$BD$ と $DC$ の和は $6$ だね。二つの長さの比も分かれば、それぞれの長さが求められそうだ。",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BD"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "DC"
+            },
+            {
+              "type": "text",
+              "text": " の和は "
+            },
+            {
+              "type": "math",
+              "latex": "6"
+            },
+            {
+              "type": "text",
+              "text": " だね。二つの長さの比も分かれば、それぞれの長さが求められそうだ。"
+            }
+          ]
         },
         {
           "id": "gp11c1-transition",
@@ -401,7 +641,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "長さを求めるために、角の二等分線が辺をどの比に分けるか調べよう。"
+              "text": "角を二等分することと、辺を分ける比には、どんな関係があるだろうか。"
             }
           ]
         },
@@ -420,40 +660,44 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "AD"
+            },
+            {
               "type": "text",
-              "text": "三角形 "
+              "text": " が "
             },
             {
               "type": "math",
-              "latex": "ABC"
+              "latex": "\\angle A"
             },
             {
               "type": "text",
-              "text": " で角 "
+              "text": " を二等分するとき、"
             },
             {
               "type": "math",
-              "latex": "A"
+              "latex": "BD:DC"
             },
             {
               "type": "text",
-              "text": " の二等分線が辺 "
+              "text": " を求める手がかりは、"
             },
             {
               "type": "math",
-              "latex": "BC"
+              "latex": "\\triangle ABD"
             },
             {
               "type": "text",
-              "text": " と交わる点を "
+              "text": " と "
             },
             {
               "type": "math",
-              "latex": "D"
+              "latex": "\\triangle ACD"
             },
             {
               "type": "text",
-              "text": " とする。角を半分にする線が、辺をどの比に分けるかを調べよう。"
+              "text": " の面積にある。"
             }
           ]
         },
@@ -595,12 +839,29 @@
           "text": "導入例に戻る"
         },
         {
+          "type": "figure",
+          "id": "gp11c1-repeat-16",
+          "figureId": "pg-ratio-fig"
+        },
+        {
           "id": "gp11c1-inner-ratio-p",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "AD"
+            },
+            {
               "type": "text",
-              "text": "AD は内角の二等分線だから、BD:DC=AB:AC= "
+              "text": " は内角の二等分線だから、"
+            },
+            {
+              "type": "math",
+              "latex": "BD:DC=AB:AC={}"
+            },
+            {
+              "type": "text",
+              "text": " "
             },
             {
               "type": "choice",
@@ -608,7 +869,7 @@
             },
             {
               "type": "text",
-              "text": " =2:1。"
+              "text": "。"
             }
           ]
         },
@@ -618,7 +879,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "BC=6 を 2:1 に内分すると、BD= "
+              "text": "比を簡単にすると "
+            },
+            {
+              "type": "math",
+              "latex": "2:1"
+            },
+            {
+              "type": "text",
+              "text": " になる。"
+            },
+            {
+              "type": "math",
+              "latex": "BC=6"
+            },
+            {
+              "type": "text",
+              "text": " をこの比に分けると、"
+            },
+            {
+              "type": "math",
+              "latex": "BD=6\\times\\frac{2}{2+1}={}"
+            },
+            {
+              "type": "text",
+              "text": " "
             },
             {
               "type": "choice",
@@ -636,7 +921,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "したがって DC=6−BD= "
+              "text": "残りの長さは "
+            },
+            {
+              "type": "math",
+              "latex": "DC=6-BD={}"
+            },
+            {
+              "type": "text",
+              "text": " "
             },
             {
               "type": "choice",
@@ -654,7 +947,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "次に E の位置を決めるため、外角の二等分線についても辺の比を調べよう。"
+              "text": "次は "
+            },
+            {
+              "type": "math",
+              "latex": "CE"
+            },
+            {
+              "type": "text",
+              "text": " を求めたい。外角を二等分したときにも、二辺の比を使えるだろうか。"
             }
           ]
         },
@@ -936,9 +1237,46 @@
           "parts": [
             {
               "type": "text",
-              "text": "外角の二等分線の定理：AB≠AC のとき、外角の二等分線は向かいの辺 BC を AB:AC に外分する。"
+              "text": "外角の二等分線の定理より、"
+            },
+            {
+              "type": "math",
+              "latex": "AB\\ne AC"
+            },
+            {
+              "type": "text",
+              "text": " のとき、頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " における外角の二等分線は辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " を "
+            },
+            {
+              "type": "math",
+              "latex": "AB:AC"
+            },
+            {
+              "type": "text",
+              "text": " に外分する。"
             }
           ]
+        },
+        {
+          "type": "figure",
+          "id": "gp11c1-repeat-30",
+          "figureId": "pg-ratio-fig"
         },
         {
           "id": "gp11c1-outer-ratio-p",
@@ -946,7 +1284,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "導入例では BE:EC=AB:AC= "
+              "text": "導入例の "
+            },
+            {
+              "type": "math",
+              "latex": "AB=8"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "AC=4"
+            },
+            {
+              "type": "text",
+              "text": " を使うと、"
+            },
+            {
+              "type": "math",
+              "latex": "BE:EC=AB:AC={}"
+            },
+            {
+              "type": "text",
+              "text": " "
             },
             {
               "type": "choice",
@@ -954,7 +1316,7 @@
             },
             {
               "type": "text",
-              "text": " =2:1。"
+              "text": "。"
             }
           ]
         },
@@ -963,8 +1325,44 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "BE:EC=2:1"
+            },
+            {
               "type": "text",
-              "text": "BE−CE=6 なので、比の差 2−1 に当たる CE は "
+              "text": " だから、"
+            },
+            {
+              "type": "math",
+              "latex": "BE=2CE"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
+            {
+              "type": "math",
+              "latex": "BE-CE=6"
+            },
+            {
+              "type": "text",
+              "text": " に代入すると、"
+            },
+            {
+              "type": "math",
+              "latex": "2CE-CE=6"
+            },
+            {
+              "type": "text",
+              "text": " より "
+            },
+            {
+              "type": "math",
+              "latex": "CE={}"
+            },
+            {
+              "type": "text",
+              "text": " "
             },
             {
               "type": "choice",
@@ -981,8 +1379,36 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "C"
+            },
+            {
               "type": "text",
-              "text": "D、C、E はこの順に並ぶので、DE=DC+CE=2+6= "
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "E"
+            },
+            {
+              "type": "text",
+              "text": " の間にあるから、"
+            },
+            {
+              "type": "math",
+              "latex": "DE=DC+CE=2+6={}"
+            },
+            {
+              "type": "text",
+              "text": " "
             },
             {
               "type": "choice",
@@ -1000,7 +1426,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "求める長さは BD=4、CE=6、DE=8。"
+              "text": "求める長さは "
+            },
+            {
+              "type": "math",
+              "latex": "BD=4"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "CE=6"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "DE=8"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
@@ -9332,7 +9782,7 @@
       "items": [
         {
           "id": "math-geo-c01-r2-bases",
-          "label": "2",
+          "label": "1",
           "prompt": "面積の共通の高さを使う",
           "answerType": "text",
           "choices": [
@@ -10310,31 +10760,37 @@
         },
         {
           "id": "gp11c1-sum",
-          "label": "",
+          "label": "1",
           "prompt": "辺BCと二つの線分",
           "answerType": "text",
           "choices": [
-            "$BD+DE$",
             "$BD+DC$",
+            "$BD+DE$",
             "$BE+CE$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "B から C まで、D を通る二つの線分をたどろう。"
+          ]
         },
         {
           "id": "gp11c1-diff",
-          "label": "",
+          "label": "2",
           "prompt": "延長した線分の関係",
           "answerType": "text",
           "choices": [
             "$CE-BE$",
-            "$BE-CE$",
-            "$BE+CE$"
+            "$BE+CE$",
+            "$BE-CE$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "BE のうち、C から先の部分を取り除こう。"
+          ]
         },
         {
           "id": "gp11c1-inner-ratio",
-          "label": "",
+          "label": "2",
           "prompt": "内角の二等分線を使う",
           "answerType": "text",
           "choices": [
@@ -10342,35 +10798,44 @@
             "$8:4$",
             "$6:4$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "AB、AC の順に長さを入れよう。"
+          ]
         },
         {
           "id": "gp11c1-bd",
-          "label": "",
+          "label": "3",
           "prompt": "内分した長さ",
           "answerType": "text",
           "choices": [
-            "$2$",
             "$4$",
+            "$2$",
             "$3$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "全体を 3 等分したうちの 2 つ分を求めよう。"
+          ]
         },
         {
           "id": "gp11c1-dc",
-          "label": "",
+          "label": "4",
           "prompt": "残りの長さ",
           "answerType": "text",
           "choices": [
             "$4$",
-            "$2$",
-            "$6$"
+            "$6$",
+            "$2$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "BC から BD を引こう。"
+          ]
         },
         {
           "id": "gp11c1-outer-ratio",
-          "label": "",
+          "label": "1",
           "prompt": "外角の二等分線を使う",
           "answerType": "text",
           "choices": [
@@ -10378,31 +10843,40 @@
             "$8:4$",
             "$8:6$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "BE に対応するのは AB、EC に対応するのは AC だ。"
+          ]
         },
         {
           "id": "gp11c1-ce",
-          "label": "",
+          "label": "2",
           "prompt": "外分した長さ",
           "answerType": "text",
           "choices": [
-            "$3$",
             "$6$",
+            "$3$",
             "$12$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "BE と CE の差が BC に等しい。"
+          ]
         },
         {
           "id": "gp11c1-de",
-          "label": "",
+          "label": "3",
           "prompt": "二つの線分の和",
           "answerType": "text",
           "choices": [
             "$6$",
-            "$8$",
-            "$10$"
+            "$10$",
+            "$8$"
           ],
-          "retryOnWrong": true
+          "retryOnWrong": true,
+          "hints": [
+            "DC と CE を足そう。"
+          ]
         }
       ],
       "knowledgeGroups": [
