@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 14,
+  "revision": 15,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -19043,6 +19043,111 @@
           "id": "gp22-qfinal",
           "src": "assets/gp22-qfinal.svg",
           "alt": "P、B、C、Q を通る円"
+        },
+        {
+          "id": "gp23-intro",
+          "src": "assets/gp23-intro.svg",
+          "alt": "四辺に円が接する四角形。AB は7、BC は5、CD は6"
+        },
+        {
+          "id": "gp23-three",
+          "src": "assets/gp23-three.svg",
+          "alt": "直線と円の共有点を3つの図で比べる"
+        },
+        {
+          "id": "gp23-contact",
+          "src": "assets/gp23-contact.svg",
+          "alt": "円 O と直線 ℓ の共有点 A"
+        },
+        {
+          "id": "gp23-radius",
+          "src": "assets/gp23-radius.svg",
+          "alt": "接点 A に引いた半径 OA"
+        },
+        {
+          "id": "gp23-nearest",
+          "src": "assets/gp23-nearest.svg",
+          "alt": "直線上の A、B と中心 O を結んだ図"
+        },
+        {
+          "id": "gp23-perp",
+          "src": "assets/gp23-perp.svg",
+          "alt": "半径 OA と接線のなす直角"
+        },
+        {
+          "id": "gp23-pair",
+          "src": "assets/gp23-pair.svg",
+          "alt": "外部の点 P と2つの接点 A、B"
+        },
+        {
+          "id": "gp23-proof",
+          "src": "assets/gp23-proof.svg",
+          "alt": "共通の斜辺 OP と半径 OA、OB"
+        },
+        {
+          "id": "gp23-sources",
+          "src": "assets/gp23-sources.svg",
+          "alt": "出発点 P と Q で接線の組を区別する"
+        },
+        {
+          "id": "gp23-example",
+          "src": "assets/gp23-example.svg",
+          "alt": "半径5、OPが13の円と接点 A、B"
+        },
+        {
+          "id": "gp23-triangle",
+          "src": "assets/gp23-triangle.svg",
+          "alt": "三角形 ABC とその内接円"
+        },
+        {
+          "id": "gp23-tripairs",
+          "src": "assets/gp23-tripairs.svg",
+          "alt": "頂点ごとに色と印を変えた3組の接線"
+        },
+        {
+          "id": "gp23-qstart",
+          "src": "assets/gp23-qstart.svg",
+          "alt": "AP が4、BC が9、AC が7の三角形"
+        },
+        {
+          "id": "gp23-qa",
+          "src": "assets/gp23-qa.svg",
+          "alt": "A からの接点 P と Q"
+        },
+        {
+          "id": "gp23-qc",
+          "src": "assets/gp23-qc.svg",
+          "alt": "AP と AQ が4のとき、C 側の長さを考える"
+        },
+        {
+          "id": "gp23-qb",
+          "src": "assets/gp23-qb.svg",
+          "alt": "C 側の長さを使って辺 BC を分ける"
+        },
+        {
+          "id": "gp23-qfinish",
+          "src": "assets/gp23-qfinish.svg",
+          "alt": "3組の接線の長さを記入した図"
+        },
+        {
+          "id": "gp23-compare",
+          "src": "assets/gp23-compare.svg",
+          "alt": "4頂点が円周上にある図と、4辺が円に接する図"
+        },
+        {
+          "id": "gp23-quad",
+          "src": "assets/gp23-quad.svg",
+          "alt": "四角形 ABCD の4辺に接する円"
+        },
+        {
+          "id": "gp23-quadpoints",
+          "src": "assets/gp23-quadpoints.svg",
+          "alt": "辺 AB、BC、CD、DA 上の接点 P、Q、R、S"
+        },
+        {
+          "id": "gp23-quadpairs",
+          "src": "assets/gp23-quadpairs.svg",
+          "alt": "同じ頂点から接点までの線分を色と印で示した図"
         }
       ],
       "readingFlow": [
@@ -25214,115 +25319,24 @@
         {
           "id": "pg-tangent-topic",
           "type": "topic",
-          "text": "導入例　同じ点から引いた接線を組にする",
+          "text": "導入例　残りの1辺の長さを求めよう",
           "role": "application"
         },
         {
-          "id": "pg-tangent-stem",
+          "id": "gp23-r2-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "円が凸四角形 ABCD の四辺に内接する。AB=7、BC=5、CD=6。各頂点から隣の二接点までの長さをそれぞれ a、b、c、d と書く。"
-            }
-          ]
-        },
-        {
-          "type": "figure",
-          "id": "pg-tangent-display",
-          "figureId": "pg-tangent-fig"
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-tangent-step-1-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "AB と CD に現れる四つの長さを、他のどの二辺の和で集められるか。"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-tangent-step-1"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-tangent-step-2-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "AB+CD=BC+DA から DA は？"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-tangent-step-2"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-tangent-reason",
-          "parts": [
-            {
-              "type": "text",
-              "text": "AB と CD の和にも、BC と DA の和にも、a、b、c、d が一度ずつ現れる。"
-            }
-          ]
-        },
-        {
-          "type": "formula",
-          "id": "pg-tangent-calculation",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "DA=AB+CD-BC=8"
-            }
-          ]
-        },
-        {
-          "id": "pg-tangent-close",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "一本ずつの辺が向かいの辺と等しい必要はない。各接線長の対応が等式の根拠である。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c10-topic",
-          "type": "topic",
-          "text": "2.9 同じ点から引いた接線の長さ"
-        },
-        {
-          "id": "geo-c10-source",
-          "type": "note",
-          "text": "深進数学A 教科書ガイド 新規著述の導入・原ガイド参照（p.84 / PDF 86）"
-        },
-        {
-          "id": "geo-c10-r2-p1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "円の外の点 "
+              "text": "図のように、四角形 "
             },
             {
               "type": "math",
-              "latex": "P"
+              "latex": "ABCD"
             },
             {
               "type": "text",
-              "text": " から二本の接線を引き、接点を "
-            },
-            {
-              "type": "math",
-              "latex": "A,B"
-            },
-            {
-              "type": "text",
-              "text": "、円の中心を "
+              "text": " の4辺すべてに円 "
             },
             {
               "type": "math",
@@ -25330,98 +25344,737 @@
             },
             {
               "type": "text",
-              "text": " とする。接点へ引く半径は接線に垂直だから、"
+              "text": " が接している。"
             },
             {
               "type": "math",
-              "latex": "\\triangle OAP,\\triangle OBP"
+              "latex": "AB=7"
             },
             {
               "type": "text",
-              "text": " は直角三角形になる。"
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "BC=5"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "CD=6"
+            },
+            {
+              "type": "text",
+              "text": " のとき、辺 "
+            },
+            {
+              "type": "math",
+              "latex": "DA"
+            },
+            {
+              "type": "text",
+              "text": " の長さを求めよ。"
             }
           ]
         },
         {
-          "id": "geo-c10-figure-0-0-1-block",
           "type": "figure",
-          "figureId": "geo-c10-figure-0-0-1"
+          "id": "gp23-r3",
+          "figureId": "gp23-intro"
         },
         {
-          "id": "geo-c10-r2-p3",
+          "id": "gp23-r4",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3辺の長さだけで、残りの1辺が求められるの？"
+            }
+          ],
+          "speaker": "taro",
+          "text": "3辺の長さだけで、残りの1辺が求められるの？"
+        },
+        {
+          "id": "gp23-r5",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "4つの辺が同じ円に接していることが関係しているのかな。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "4つの辺が同じ円に接していることが関係しているのかな。"
+        },
+        {
+          "id": "gp23-r6",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "まず、円に接する直線にはどんな性質があるのか調べてみよう。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "まず、円に接する直線にはどんな性質があるのか調べてみよう。"
+        },
+        {
+          "id": "gp23-contact-topic",
+          "type": "topic",
+          "text": "接線と接点"
+        },
+        {
+          "id": "gp23-r8",
           "type": "marker",
           "kind": "proof",
-          "text": "直角三角形の合同で長さを比べる"
+          "text": "円と直線の共有点を数える"
         },
         {
-          "id": "geo-c10-r2-p4",
+          "type": "figure",
+          "id": "gp23-r9",
+          "figureId": "gp23-three"
+        },
+        {
+          "id": "gp23-r10",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "この二つの三角形で斜辺は "
+              "text": "円と直線の両方にある点を共有点という。図①、②、③の順に、共有点がいくつあるか答えよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r11",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "① "
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c10-r2-common"
+              "itemId": "gp23-r11-b1"
             },
             {
               "type": "text",
-              "text": "。さらに "
+              "text": " 個　② "
             },
             {
-              "type": "math",
-              "latex": "OA=OB"
-            },
-            {
-              "type": "text",
-              "text": " は同じ円の半径なので、斜辺と他の一辺がそれぞれ等しい直角三角形として合同になる。対応する辺から "
-            },
-            {
-              "type": "math",
-              "latex": "PA=PB"
+              "type": "choice",
+              "itemId": "gp23-r11-b2"
             },
             {
               "type": "text",
-              "text": " が得られる。"
+              "text": " 個　③ "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r11-b3"
+            },
+            {
+              "type": "text",
+              "text": " 個"
             }
           ]
         },
         {
-          "id": "geo-c10-r2-p5",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "つまり、一つの外部点から同じ円へ引いた二本の接線の長さは等しい。違う外部点から引いた接線まで等しいとはいえない。長さをつなぐときは「どの点から引いた二本か」を毎回確かめる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c10-r2-p6",
+          "id": "gp23-r12",
           "type": "marker",
-          "kind": "example",
-          "text": "同じ出発点を見つける"
+          "kind": "definition",
+          "text": "接線と接点"
         },
         {
-          "id": "geo-c10-r2-p7",
+          "id": "gp23-r13",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "図②のように、円と直線がただ1つの共有点をもつとき、直線は円に接するという。この直線を接線、共有点を接点という。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r14",
+          "figureId": "gp23-contact"
+        },
+        {
+          "id": "gp23-r15",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "図の接線は直線 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r15-b1"
+            },
+            {
+              "type": "text",
+              "text": "、接点は点 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r15-b2"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-radius-topic",
+          "type": "topic",
+          "text": "接線と半径"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r17",
+          "figureId": "gp23-radius"
+        },
+        {
+          "id": "gp23-r18",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接点まで半径を引くと、直角に交わっているように見えるね。"
+            }
+          ],
+          "speaker": "taro",
+          "text": "接点まで半径を引くと、直角に交わっているように見えるね。"
+        },
+        {
+          "id": "gp23-r19",
+          "type": "marker",
+          "kind": "proof",
+          "text": "接線上で中心に最も近い点はどこか"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r20",
+          "figureId": "gp23-nearest"
+        },
+        {
+          "id": "gp23-r21",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接線 "
+            },
+            {
+              "type": "math",
+              "latex": "\\ell"
+            },
+            {
+              "type": "text",
+              "text": " 上に、接点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " とは異なる点 "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " をとる。"
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " は円の外にあるから、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r22",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OB"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r22-b1"
+            },
+            {
+              "type": "math",
+              "latex": "OA"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r23",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "PA=7"
+              "latex": "B"
             },
             {
               "type": "text",
-              "text": " であれば "
+              "text": " を接線上のどこにとっても、"
             },
             {
               "type": "math",
-              "latex": "PB=7"
+              "latex": "A"
             },
             {
               "type": "text",
-              "text": "。別の外部点 "
+              "text": " と異なればこの関係が成り立つ。したがって、中心 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " に最も近い点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r23-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r24",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "点から直線までの距離が最も短くなるのは、垂線の足までの距離をとったときである。よって、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r25",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OA"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r25-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\ell"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r26",
+          "type": "marker",
+          "kind": "definition",
+          "text": "接線と半径の性質"
+        },
+        {
+          "id": "gp23-r27",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円の接線は、接点を通る半径に垂直である。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r28",
+          "figureId": "gp23-perp"
+        },
+        {
+          "id": "gp23-r29",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "逆に、円周上の点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " を通り、半径 "
+            },
+            {
+              "type": "math",
+              "latex": "OA"
+            },
+            {
+              "type": "text",
+              "text": " に垂直な直線を引くと、"
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " 以外の点はすべて中心から半径より遠くなる。したがって、この直線は点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " で円に接する。"
+            }
+          ]
+        },
+        {
+          "id": "geo-c10-topic",
+          "type": "topic",
+          "text": "同じ点から引いた2本の接線"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r31",
+          "figureId": "gp23-pair"
+        },
+        {
+          "id": "gp23-r32",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円の外にある点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " から接線を引く。"
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " から接点までの線分の長さを、"
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " から引いた接線の長さという。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r33",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接点を "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": " とすると、"
+            },
+            {
+              "type": "math",
+              "latex": "PA"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "PB"
+            },
+            {
+              "type": "text",
+              "text": " は同じ長さに見えるね。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "接点を $A,B$ とすると、$PA$ と $PB$ は同じ長さに見えるね。"
+        },
+        {
+          "id": "gp23-r34",
+          "type": "marker",
+          "kind": "proof",
+          "text": "2つの直角三角形を作る"
+        },
+        {
+          "id": "gp23-r35",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "中心 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "A,B,P"
+            },
+            {
+              "type": "text",
+              "text": " をそれぞれ結ぼう。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r36",
+          "figureId": "gp23-proof"
+        },
+        {
+          "id": "gp23-r37",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接線と半径は垂直なので、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r38",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle OAP="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r38-b1"
+            },
+            {
+              "type": "math",
+              "latex": ",\\quad\\angle OBP="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r38-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r39",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle OAP"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle OBP"
+            },
+            {
+              "type": "text",
+              "text": " に共通する斜辺は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r39-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r40",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じ円の半径なので、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r41",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r41-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r42",
+          "type": "marker",
+          "kind": "proof",
+          "text": "合同条件を選ぶ"
+        },
+        {
+          "id": "gp23-r43",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この2つの直角三角形で、ここまでに等しいと分かったのは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r43-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r44",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "対応する頂点を同じ順に並べると、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r45",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle OAP\\equiv"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r45-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r46",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "合同な三角形の対応する辺は等しいから、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r47",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r47-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r48",
+          "type": "marker",
+          "kind": "definition",
+          "text": "接線の長さの定理"
+        },
+        {
+          "id": "gp23-r49",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円の外の1点から同じ円に引いた2本の接線の長さは等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r50",
+          "type": "marker",
+          "kind": "proof",
+          "text": "どの点から引いた接線か"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r51",
+          "figureId": "gp23-sources"
+        },
+        {
+          "id": "gp23-r52",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " からの接点を "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": "、点 "
             },
             {
               "type": "math",
@@ -25429,70 +26082,786 @@
             },
             {
               "type": "text",
-              "text": " からの接線の長さが5でも、"
+              "text": " からの接点を "
             },
             {
               "type": "math",
-              "latex": "PA=5"
+              "latex": "C,D"
             },
             {
               "type": "text",
-              "text": " とはならない。同じ出発点という仮定が、合同の共通斜辺を作っていたことを確認しよう。"
+              "text": " とする。等しい長さをもつ線分を選ぼう。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r53",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r53-b1"
+            },
+            {
+              "type": "math",
+              "latex": ",\\quad QC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r53-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp23-example-topic",
+          "type": "topic",
+          "text": "例題　半径と中心までの距離から接線の長さを求める",
+          "role": "application"
+        },
+        {
+          "id": "gp23-r55-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "半径5の円 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " の外に、"
+            },
+            {
+              "type": "math",
+              "latex": "OP=13"
+            },
+            {
+              "type": "text",
+              "text": " となる点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " がある。"
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " から円に2本の接線を引き、接点を "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            },
+            {
+              "type": "math",
+              "latex": "PA,PB"
+            },
+            {
+              "type": "text",
+              "text": " の長さを求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r56",
+          "figureId": "gp23-example"
+        },
+        {
+          "id": "gp23-r57",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OA\\perp PA"
+            },
+            {
+              "type": "text",
+              "text": " なので、三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "OAP"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "OP"
+            },
+            {
+              "type": "text",
+              "text": " を斜辺とする直角三角形である。三平方の定理を使おう。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r58",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r58-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r59",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "長さを代入して、それぞれの2乗を計算する。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r60",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r60-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r61",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r61-b1"
+            },
+            {
+              "type": "math",
+              "latex": "-"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r61-b2"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r61-b3"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r62",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA"
+            },
+            {
+              "type": "text",
+              "text": " は正の長さだから、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r63",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r63-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r64",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " から引いたもう1本の接線の長さは、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r65",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r65-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-triangle-topic",
+          "type": "topic",
+          "text": "三角形の内接円"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r67",
+          "figureId": "gp23-triangle"
+        },
+        {
+          "id": "gp23-r68",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形の3辺すべてに接する円を、この三角形の内接円という。三角形の五心のうち、この円の中心にあたるのは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r68-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r69",
+          "type": "marker",
+          "kind": "proof",
+          "text": "同じ頂点から引いた接線を探す"
+        },
+        {
+          "id": "gp23-r70",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AB,AC,BC"
+            },
+            {
+              "type": "text",
+              "text": " との接点を、それぞれ "
+            },
+            {
+              "type": "math",
+              "latex": "P,Q,R"
+            },
+            {
+              "type": "text",
+              "text": " とする。頂点ごとに、長さの等しい線分を組にしよう。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r71",
+          "figureId": "gp23-tripairs"
+        },
+        {
+          "id": "gp23-r72",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AP="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r72-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r73",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BP="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r73-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r74",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r74-b1"
             }
           ]
         },
         {
           "id": "geo-q17-topic",
           "type": "topic",
-          "text": "2.10 問17 内接円の接線の長さ",
+          "text": "問17　内接円の接線の長さ",
           "role": "application"
         },
         {
-          "id": "geo-q17-reviewed-1-stem",
+          "id": "gp23-r76-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "右の図のように、円 O は三角形 ABC に内接し、辺 AB と円 O の接点を P とする。AP＝4、BC＝9、AC＝7 のとき、辺 AB の長さを求めよ。"
+              "text": "図のように、円 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " は三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABC"
+            },
+            {
+              "type": "text",
+              "text": " に内接し、辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " との接点を "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            },
+            {
+              "type": "math",
+              "latex": "AP=4"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "BC=9"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "AC=7"
+            },
+            {
+              "type": "text",
+              "text": " のとき、辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " の長さを求めよ。"
             }
           ]
         },
         {
-          "id": "geo-q17-reviewed-2-block",
           "type": "figure",
-          "figureId": "geo-q17-reviewed-2"
+          "id": "gp23-r77",
+          "figureId": "gp23-qstart"
         },
         {
-          "id": "geo-q17-reviewed-3",
-          "type": "heading",
-          "text": "接線の長さ"
+          "id": "gp23-r78",
+          "type": "marker",
+          "kind": "proof",
+          "text": "頂点 A から出発する"
         },
         {
-          "id": "geo-q17-reviewed-4",
+          "id": "gp23-r79",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "円の外の同じ点から引いた2本の接線では、その点から接点までの長さが等しい。辺 AC、BC の接点をそれぞれ Q、R とする。"
+              "text": "辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AC,BC"
+            },
+            {
+              "type": "text",
+              "text": " との接点を、それぞれ "
+            },
+            {
+              "type": "math",
+              "latex": "Q,R"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
             }
           ]
         },
         {
-          "id": "geo-q17-reviewed-5-block",
           "type": "figure",
-          "figureId": "geo-q17-reviewed-5"
+          "id": "gp23-r80",
+          "figureId": "gp23-qa"
         },
         {
-          "id": "geo-q17-reviewed-6",
+          "id": "gp23-r81",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AQ=AP="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r81-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r82",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺 AC をたどって頂点 C へ"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r83",
+          "figureId": "gp23-qc"
+        },
+        {
+          "id": "gp23-r84",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AC"
+            },
+            {
+              "type": "text",
+              "text": " 全体から、分かった部分を引く。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r85",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r85-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r86",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r86-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r86-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r87",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "頂点 A からの2本の接線より、AQ＝"
+              "text": "同じ頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " から出るもう1本は、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r88",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CR=CQ="
             },
             {
               "type": "choice",
-              "itemId": "properties-q17-q17-1"
+              "itemId": "gp23-r88-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r89",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺 BC をたどって頂点 B へ"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r90",
+          "figureId": "gp23-qb"
+        },
+        {
+          "id": "gp23-r91",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " のうち、"
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " 側の長さを求める。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r92",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BR="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r92-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r93",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BR="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r93-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r93-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r94",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " から出る2本を比べると、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r95",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BP=BR="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r95-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r96",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺 AB に戻る"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r97",
+          "figureId": "gp23-qfinish"
+        },
+        {
+          "id": "gp23-r98",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "最後に、接点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " で分かれた2つの部分を足そう。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r99",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r99-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r100",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r100-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r100-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp23-compare-topic",
+          "type": "topic",
+          "text": "円に内接する四角形と外接する四角形"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r102",
+          "figureId": "gp23-compare"
+        },
+        {
+          "id": "gp23-r103",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "左の図では、4つの頂点が同じ円周上にある。この四角形は円に "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r103-b1"
             },
             {
               "type": "text",
@@ -25501,31 +26870,16 @@
           ]
         },
         {
-          "id": "geo-q17-reviewed-7",
-          "type": "heading",
-          "text": "頂点 C に移る"
-        },
-        {
-          "id": "geo-q17-reviewed-8",
+          "id": "gp23-r104",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "AQ＝AP＝4。AC＝7 だから、CQ＝7−4 である。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q17-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "頂点 C からの2本の接線より、CR＝CQ＝"
+              "text": "右の図では、4つの辺が内側の円に接している。この四角形は円に "
             },
             {
               "type": "choice",
-              "itemId": "properties-q17-q17-2"
+              "itemId": "gp23-r104-b1"
             },
             {
               "type": "text",
@@ -25534,180 +26888,476 @@
           ]
         },
         {
-          "id": "geo-q17-reviewed-10",
-          "type": "heading",
-          "text": "辺 AB を求める"
+          "id": "gp23-r105",
+          "type": "marker",
+          "kind": "definition",
+          "text": "円に外接する四角形"
         },
         {
-          "id": "geo-q17-reviewed-11",
+          "id": "gp23-r106",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "CR＝3 なので、BR＝9−3＝6。頂点 B からの2本の接線より BP＝BR＝6 である。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q17-reviewed-12",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "AB＝AP＋BP＝4＋6＝"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-q17-q17-3"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q17-reviewed-13",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "したがって、AB＝10 である。"
+              "text": "四角形の4辺すべてが内側の1つの円に接するとき、その四角形は円に外接するという。この円を四角形の内接円という。"
             }
           ]
         },
         {
           "id": "geo-q18-topic",
           "type": "topic",
-          "text": "2.11 問18 円に外接する四角形",
+          "text": "問18　円に外接する四角形",
           "role": "application"
         },
         {
-          "id": "geo-q18-reviewed-1-stem",
+          "id": "gp23-r108-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "四角形 ABCD が円に外接するとき、AB＋CD＝BC＋DA が成り立つことを示せ。"
+              "text": "四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABCD"
+            },
+            {
+              "type": "text",
+              "text": " が円に外接するとき、"
+            },
+            {
+              "type": "math",
+              "latex": "AB+CD=BC+DA"
+            },
+            {
+              "type": "text",
+              "text": " が成り立つことを示せ。"
             }
           ]
         },
         {
-          "id": "geo-q18-reviewed-2-block",
           "type": "figure",
-          "figureId": "geo-q18-reviewed-2"
+          "id": "gp23-r109",
+          "figureId": "gp23-quad"
         },
         {
-          "id": "geo-q18-reviewed-3",
-          "type": "heading",
-          "text": "円に外接する四角形"
-        },
-        {
-          "id": "geo-q18-reviewed-4",
+          "id": "gp23-r110",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "四辺すべてに接する円があるとき、その四角形は円に外接するという。辺 AB、BC、CD、DA の接点を順に P、Q、R、S とする。"
+              "text": "辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AB,BC,CD,DA"
+            },
+            {
+              "type": "text",
+              "text": " との接点を順に "
+            },
+            {
+              "type": "math",
+              "latex": "P,Q,R,S"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
             }
           ]
         },
         {
-          "id": "geo-q18-reviewed-5-block",
+          "id": "gp23-r111",
+          "type": "marker",
+          "kind": "proof",
+          "text": "等しい接線の長さを確認する"
+        },
+        {
           "type": "figure",
-          "figureId": "geo-q18-reviewed-5"
+          "id": "gp23-r112",
+          "figureId": "gp23-quadpoints"
         },
         {
-          "id": "geo-q18-reviewed-6",
+          "id": "gp23-r113",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "頂点 A からの2本の接線で、AP と等しいのは"
+              "text": "各頂点から隣の2つの接点までの長さを比べよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r114",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AP="
             },
             {
               "type": "choice",
-              "itemId": "properties-q18-q18-1"
+              "itemId": "gp23-r114-b1"
             },
             {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q18-reviewed-7",
-          "type": "heading",
-          "text": "接線の長さで書き換える"
-        },
-        {
-          "id": "geo-q18-reviewed-8",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "頂点ごとに AP＝AS、BP＝BQ、CR＝CQ、DR＝DS。AB＋CD＝AP＋BP＋CR＋DR と分ける。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q18-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "AP、BP、CR、DR を、それぞれ接点 Q または S までの線分に置き換えると"
+              "type": "math",
+              "latex": ",\\quad BP="
             },
             {
               "type": "choice",
-              "itemId": "properties-q18-q18-2"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "itemId": "gp23-r114-b2"
             }
           ]
         },
         {
-          "id": "geo-q18-reviewed-10",
-          "type": "heading",
-          "text": "同じ辺にまとめる"
-        },
-        {
-          "id": "geo-q18-reviewed-11",
-          "type": "paragraph",
+          "id": "gp23-r115",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "AS＋BQ＋CQ＋DS を、同じ辺にある2組にまとめよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q18-reviewed-12",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "BQ＋CQ が表す辺は"
+              "type": "math",
+              "latex": "CR="
             },
             {
               "type": "choice",
-              "itemId": "properties-q18-q18-3"
+              "itemId": "gp23-r115-b1"
             },
             {
-              "type": "text",
-              "text": "。"
+              "type": "math",
+              "latex": ",\\quad DR="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r115-b2"
             }
           ]
         },
         {
-          "id": "geo-q18-reviewed-13",
+          "id": "gp23-r116",
+          "type": "marker",
+          "kind": "proof",
+          "text": "向かい合う2辺を接点で分ける"
+        },
+        {
+          "id": "gp23-r117",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r117-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r118",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r118-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r119",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "DS＋AS＝DA だから、AB＋CD＝(BQ＋CQ)＋(DS＋AS)＝BC＋DA。"
+              "text": "したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r120",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB+CD=AP+BP+CR+DR"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r121",
+          "type": "marker",
+          "kind": "proof",
+          "text": "等しい線分に置き換える"
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r122",
+          "figureId": "gp23-quadpairs"
+        },
+        {
+          "id": "gp23-r123",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P,R"
+            },
+            {
+              "type": "text",
+              "text": " までの4つの線分を、同じ頂点から "
+            },
+            {
+              "type": "math",
+              "latex": "Q,S"
+            },
+            {
+              "type": "text",
+              "text": " までの線分に順番に置き換えよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r124",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB+CD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r124-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r125",
+          "type": "marker",
+          "kind": "proof",
+          "text": "同じ辺にある線分をまとめる"
+        },
+        {
+          "id": "gp23-r126",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB+CD=(BQ+CQ)+(DS+AS)"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r127",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "接点 "
+            },
+            {
+              "type": "math",
+              "latex": "Q"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "S"
+            },
+            {
+              "type": "text",
+              "text": " で分けた部分を、それぞれ1辺に戻そう。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r128",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB+CD="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r128-b1"
+            },
+            {
+              "type": "math",
+              "latex": "+"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r128-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r129",
+          "type": "marker",
+          "kind": "definition",
+          "text": "円に外接する四角形の性質"
+        },
+        {
+          "id": "gp23-r130",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "向かい合う2辺の長さの和は、もう1組の向かい合う2辺の長さの和に等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r131",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB+CD=BC+DA"
+            }
+          ]
+        },
+        {
+          "id": "gp23-return-topic",
+          "type": "topic",
+          "text": "導入例に戻ろう",
+          "role": "application"
+        },
+        {
+          "id": "gp23-r133-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円に外接する四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABCD"
+            },
+            {
+              "type": "text",
+              "text": " で、"
+            },
+            {
+              "type": "math",
+              "latex": "AB=7"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "BC=5"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "CD=6"
+            },
+            {
+              "type": "text",
+              "text": " のとき、"
+            },
+            {
+              "type": "math",
+              "latex": "DA"
+            },
+            {
+              "type": "text",
+              "text": " の長さを求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp23-r134",
+          "figureId": "gp23-intro"
+        },
+        {
+          "id": "gp23-r135",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "問18で示した等式 "
+            },
+            {
+              "type": "math",
+              "latex": "AB+CD=BC+DA"
+            },
+            {
+              "type": "text",
+              "text": " に、図の長さを代入しよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r136",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp23-r136-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=5+DA"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r137",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp23-r137-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=5+DA"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r138",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺から5を引くと、"
+            }
+          ]
+        },
+        {
+          "id": "gp23-r139",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "DA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r139-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp23-r139-b2"
             }
           ]
         },
@@ -28409,18 +30059,6 @@
       ],
       "items": [
         {
-          "id": "math-geo-c10-r2-common",
-          "label": "1",
-          "prompt": "合同に必要な共通斜辺を同定する",
-          "answerType": "text",
-          "choices": [
-            "$OP$",
-            "$OA$",
-            "$AB$"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "math-geo-c11-r2-equal",
           "label": "1",
           "prompt": "共通の余角から等角を導く",
@@ -28465,84 +30103,6 @@
             "$R-r\\le d\\le R+r$",
             "$R-r<d<R+r$",
             "$0<d<R+r$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q17-q17-1",
-          "label": "1",
-          "prompt": "頂点 A からの2本の接線より、AQ＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "BR",
-            "CQ",
-            "AP",
-            "BC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q17-q17-2",
-          "label": "2",
-          "prompt": "頂点 C からの2本の接線より、CR＝CQ＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "3",
-            "4",
-            "7",
-            "11"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q17-q17-3",
-          "label": "3",
-          "prompt": "AB＝AP＋BP＝4＋6＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "6",
-            "13",
-            "9",
-            "10"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q18-q18-1",
-          "label": "1",
-          "prompt": "頂点 A からの2本の接線で、AP と等しいのは空欄。",
-          "answerType": "text",
-          "choices": [
-            "DS",
-            "BP",
-            "CQ",
-            "AS"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q18-q18-2",
-          "label": "2",
-          "prompt": "AP、BP、CR、DR を、それぞれ接点 Q または S までの線分に置き換えると空欄。",
-          "answerType": "text",
-          "choices": [
-            "AS＋BQ＋BQ＋DS",
-            "AS＋BQ＋CQ＋DS",
-            "AS＋CQ＋CQ＋DS",
-            "AS＋BQ＋CQ＋AS"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q18-q18-3",
-          "label": "3",
-          "prompt": "BQ＋CQ が表す辺は空欄。",
-          "answerType": "text",
-          "choices": [
-            "AB",
-            "CD",
-            "BC",
-            "DA"
           ],
           "retryOnWrong": true
         },
@@ -29128,30 +30688,6 @@
             "9",
             "√101",
             "3√11"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-tangent-step-1",
-          "label": "1",
-          "prompt": "AB と CD に現れる四つの長さを、他のどの二辺の和で集められるか。",
-          "answerType": "text",
-          "choices": [
-            "BC+CD",
-            "BC+DA",
-            "AB+BC"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-tangent-step-2",
-          "label": "2",
-          "prompt": "AB+CD=BC+DA から DA は？",
-          "answerType": "text",
-          "choices": [
-            "8",
-            "6",
-            "18"
           ],
           "retryOnWrong": true
         },
@@ -31551,6 +33087,831 @@
             "外角と向かいの内角が等しいことから円を描けるか考えよう。"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r11-b1",
+          "label": "1",
+          "prompt": "① □ 個　② □ 個　③ □ 個",
+          "choices": [
+            "$1$",
+            "$0$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周と直線が出会う場所を、左の図から順に数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r11-b2",
+          "label": "2",
+          "prompt": "① □ 個　② □ 個　③ □ 個",
+          "choices": [
+            "$0$",
+            "$1$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周と直線が出会う場所を、左の図から順に数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r11-b3",
+          "label": "3",
+          "prompt": "① □ 個　② □ 個　③ □ 個",
+          "choices": [
+            "$2$",
+            "$1$",
+            "$0$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周と直線が出会う場所を、左の図から順に数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r15-b1",
+          "label": "4",
+          "prompt": "図の接線は直線 □、接点は点 □ である。",
+          "choices": [
+            "$OA$",
+            "$\\ell$",
+            "$OB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周に1点だけ触れる直線を探し、その点の名前を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r15-b2",
+          "label": "5",
+          "prompt": "図の接線は直線 □、接点は点 □ である。",
+          "choices": [
+            "$A$",
+            "$O$",
+            "$B$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周に1点だけ触れる直線を探し、その点の名前を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r22-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$<$",
+            "$=$",
+            "$>$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "OA は半径。O から B に向かうと、円周を通り過ぎてから B に着く。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r23-b1",
+          "label": "2",
+          "prompt": "$B$ を接線上のどこにとっても、$A$ と異なればこの関係が成り立つ。したがって、中心 $O$ に最も近い点は □ である。",
+          "choices": [
+            "$A$",
+            "$B$",
+            "$O$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接線上の点のうち、中心までの距離が半径と等しい点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r25-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\parallel$",
+            "$\\perp$",
+            "$=$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A は O から直線に下ろした垂線の足になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r38-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$45^\\circ$",
+            "$90^\\circ$",
+            "$180^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A と B で半径と接線がつくる角を考えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r38-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$90^\\circ$",
+            "$45^\\circ$",
+            "$180^\\circ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点 A と B で半径と接線がつくる角を考えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r39-b1",
+          "label": "3",
+          "prompt": "$\\triangle OAP$ と $\\triangle OBP$ に共通する斜辺は □ である。",
+          "choices": [
+            "$OA$",
+            "$OP$",
+            "$PB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "それぞれの直角の向かいにある辺を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r41-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$OP$",
+            "$OB$",
+            "$PA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "中心 O ともう1つの接点を結んだ線分を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r43-b1",
+          "label": "5",
+          "prompt": "この2つの直角三角形で、ここまでに等しいと分かったのは □ である。",
+          "choices": [
+            "斜辺と1つの鋭角",
+            "斜辺と他の1辺",
+            "斜辺以外の2辺"
+          ],
+          "answerType": "text",
+          "hints": [
+            "共通の辺と、半径にあたる辺を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r45-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\triangle OPB$",
+            "$\\triangle BOP$",
+            "$\\triangle OBP$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "O と P は共通で、直角の頂点 A に対応するのは B だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r47-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$PB$",
+            "$OB$",
+            "$OP$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P から接点までの辺どうしを比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r53-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$QC$",
+            "$QD$",
+            "$PB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "出発点が同じ2本を組にしよう。P と Q からの長さが等しいとは限らない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r53-b2",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$PA$",
+            "$PB$",
+            "$QD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "出発点が同じ2本を組にしよう。P と Q からの長さが等しいとは限らない。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r58-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$OP^2-OA^2$",
+            "$OP^2+OA^2$",
+            "$OA^2-OP^2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "斜辺の長さの2乗から、半径の2乗を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r60-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$13^2-5^2$",
+            "$13^2+5^2$",
+            "$(13-5)^2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "OP は13、OA は5。2乗してから引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r61-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$156$",
+            "$169$",
+            "$144$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "13と5をそれぞれ2回掛けてから、差を求めよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r61-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10$",
+            "$20$",
+            "$25$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "13と5をそれぞれ2回掛けてから、差を求めよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r61-b3",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$134$",
+            "$144$",
+            "$154$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "13と5をそれぞれ2回掛けてから、差を求めよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r63-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$12$",
+            "$-12$",
+            "$72$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2乗して144になる正の数を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r65-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$12$",
+            "$13$",
+            "$5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの接点までの長さを比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r68-b1",
+          "label": "1",
+          "prompt": "三角形の3辺すべてに接する円を、この三角形の内接円という。三角形の五心のうち、この円の中心にあたるのは □ である。",
+          "choices": [
+            "内心",
+            "外心",
+            "重心"
+          ],
+          "answerType": "text",
+          "hints": [
+            "3辺までの距離が等しい点を思い出そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r72-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BP$",
+            "$AQ$",
+            "$CQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "A から出発し、辺 AC 上の接点までたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r73-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$CR$",
+            "$AP$",
+            "$BR$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B から出発する2本を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r74-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BR$",
+            "$AQ$",
+            "$CR$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C から隣の2つの接点までの長さを比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r81-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4$",
+            "$7$",
+            "$9$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点 A から接点 P までの長さを図で確認しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r85-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AC+AQ$",
+            "$AC-AQ$",
+            "$BC-AQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "Q は A と C の間にある。AC を2つの部分に分けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r86-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7-4$",
+            "$9-4$",
+            "$7+4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 AC の長さから A 側の長さを引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r86-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5$",
+            "$11$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 AC の長さから A 側の長さを引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r88-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4$",
+            "$6$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C から接点 Q と R までの長さは等しい。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r92-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BC+CR$",
+            "$AC-CR$",
+            "$BC-CR$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "R は B と C の間にある。全体から C 側を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r93-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$9-4$",
+            "$7-3$",
+            "$9-3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "BC の長さと、今求めた CR の長さを使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r93-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5$",
+            "$6$",
+            "$4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "BC の長さと、今求めた CR の長さを使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r95-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$6$",
+            "$3$",
+            "$4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B から2つの接点までの長さを比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r99-b1",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BP-AP$",
+            "$AP+BP$",
+            "$AP+CQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 AB の上にある2つの線分を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r100-b1",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4+3$",
+            "$4+6$",
+            "$6-4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "図の A 側と B 側の長さを足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r100-b2",
+          "label": "12",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7$",
+            "$10$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "図の A 側と B 側の長さを足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r103-b1",
+          "label": "1",
+          "prompt": "左の図では、4つの頂点が同じ円周上にある。この四角形は円に □。",
+          "choices": [
+            "内接する",
+            "外接する",
+            "接しない"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円周上にあるのは頂点か、辺の途中の点かを見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r104-b1",
+          "label": "2",
+          "prompt": "右の図では、4つの辺が内側の円に接している。この四角形は円に □。",
+          "choices": [
+            "内接する",
+            "交わらない",
+            "外接する"
+          ],
+          "answerType": "text",
+          "hints": [
+            "四角形を主語にして、円を囲んでいる方を考えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r114-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BQ$",
+            "$AS$",
+            "$DS$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最初は A、次は B から出発する線分を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r114-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AS$",
+            "$CQ$",
+            "$BQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最初は A、次は B から出発する線分を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r115-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BQ$",
+            "$DS$",
+            "$CQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C と D から出る2本をそれぞれ組にしよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r115-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AS$",
+            "$CQ$",
+            "$DS$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "C と D から出る2本をそれぞれ組にしよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r117-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AP+CQ$",
+            "$AP-BP$",
+            "$AP+BP$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 AB 上の接点は P だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r118-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$CQ+AS$",
+            "$CR+DR$",
+            "$CR-DR$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 CD 上の接点は R だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r124-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AS+BQ+CQ+DS$",
+            "$AS+BQ+CQ+AS$",
+            "$DS+BQ+CQ+DS$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "同じ色の線分をたどり、出発点を A、B、C、D の順にそろえよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r128-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BC$",
+            "$AB$",
+            "$CD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "Q は辺 BC 上にあり、S は辺 DA 上にある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r128-b2",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$AB$",
+            "$CD$",
+            "$DA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "Q は辺 BC 上にあり、S は辺 DA 上にある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r136-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7+5$",
+            "$7+6$",
+            "$6+5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺には向かい合う2辺 AB と CD を入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r137-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$13$",
+            "$12$",
+            "$11$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺の和を計算しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r139-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$13+5$",
+            "$13-6$",
+            "$13-5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "右辺にある5を左辺の和から引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp23-r139-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$18$",
+            "$7$",
+            "$8$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "右辺にある5を左辺の和から引こう。"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -31649,9 +34010,15 @@
           "title": "接線の長さと内接円",
           "topicIds": [
             "pg-tangent-topic",
+            "gp23-contact-topic",
+            "gp23-radius-topic",
             "geo-c10-topic",
+            "gp23-example-topic",
+            "gp23-triangle-topic",
             "geo-q17-topic",
-            "geo-q18-topic"
+            "gp23-compare-topic",
+            "geo-q18-topic",
+            "gp23-return-topic"
           ],
           "practiceQuestionIds": [
             "math-geo-practice-practice-195-1",
