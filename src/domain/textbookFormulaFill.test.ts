@@ -3,6 +3,28 @@ import katex from 'katex'
 import { fillResolvedMathHoles, markMathHole } from './textbookFormulaFill'
 
 describe('textbook in-formula answer placement', () => {
+  it('restores wrapped choices inside a single formula without printing delimiters', () => {
+    const area = fillResolvedMathHoles('S_{ABM}=36\\times\\square=\\square', ['ratio', 'area'], {
+      ratio: { value: '$\\frac12$', resolved: true },
+      area: { value: '$18$', resolved: true },
+    })
+    expect(area).toBe('S_{ABM}=36\\times\\frac12=18')
+    expect(() => katex.renderToString(area, { throwOnError: true })).not.toThrow()
+    expect(fillResolvedMathHoles('BD:DC=\\square=\\square', ['a', 'b'], {
+      a: { value: ' $8:4$ ', resolved: true },
+      b: { value: '$2:1$', resolved: false },
+    })).toBe('BD:DC=8:4=\\square')
+  })
+
+  it('unwraps only a complete math choice and preserves mixed text', () => {
+    for (const value of ['$$x²$$', '\\(x²\\)']) {
+      expect(fillResolvedMathHoles('\\square', ['x'], { x: { value, resolved: true } })).toBe('x^{2}')
+    }
+    expect(fillResolvedMathHoles('\\square', ['x'], {
+      x: { value: '$A$ と $B$', resolved: true },
+    })).toBe('\\text{\\$A\\$ と \\$B\\$}')
+  })
+
   it('fills the original square instead of appending a separate answer', () => {
     const input = '-x^2y^2=\\square\\times x\\times x\\times y\\times y'
     const filled = fillResolvedMathHoles(input, ['math-revised-n01-question-01'], {
