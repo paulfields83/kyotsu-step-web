@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometry-measurement",
-  "revision": 12,
+  "revision": 13,
   "status": "published",
   "subject": "math-1a",
   "title": "数学I 図形と計量",
@@ -1213,48 +1213,6 @@
           "text": "もとの問題を解く"
         },
         {
-          "id": "gm-step-1-37-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " を基準に、"
-            },
-            {
-              "type": "math",
-              "latex": "\\sin A"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "\\cos A"
-            },
-            {
-              "type": "text",
-              "text": " の分母に共通するのは "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-1-37-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " の長さです。"
-            }
-          ]
-        },
-        {
           "id": "trig-acute-return",
           "type": "paragraph",
           "parts": [
@@ -1533,32 +1491,6 @@
             {
               "type": "text",
               "text": " が右側にあります。図の向きが変わっても、三角比の定義は同じです。"
-            }
-          ]
-        },
-        {
-          "id": "gm-step-2-5-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " の対辺は "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-2-5-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " です。"
             }
           ]
         },
@@ -1919,29 +1851,6 @@
           "id": "trig-acute-3-figure-tangent",
           "type": "figure",
           "figureId": "trig-acute-3-figure"
-        },
-        {
-          "id": "gm-step-3-12-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\tan A"
-            },
-            {
-              "type": "text",
-              "text": " の分母に使うのは "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-3-12-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ],
-          "derivationId": "trig-acute-3-tangent-blank"
         },
         {
           "id": "trig-acute-3-tangent-blank",
@@ -7618,19 +7527,6 @@
           ]
         },
         {
-          "id": "gm-step-15-9-1",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\cos(90^\\circ-A)=\\square ",
-              "holeIds": [
-                "gm-step-15-9-1-q1"
-              ]
-            }
-          ]
-        },
-        {
           "id": "trig-complement-9-part-2-rule-blank",
           "type": "formula",
           "parts": [
@@ -8774,7 +8670,7 @@
           "equationNumber": "1"
         },
         {
-          "id": "gm-step-18-9-1",
+          "id": "trig-acute-end-2-part-1-rearrange-guide",
           "type": "paragraph",
           "parts": [
             {
@@ -8784,29 +8680,14 @@
             {
               "type": "text",
               "text": " を代入すると、"
-            }
-          ]
-        },
-        {
-          "id": "gm-step-18-9-2",
-          "type": "formula",
-          "parts": [
+            },
             {
               "type": "math",
-              "latex": "\\frac{BC}{c}=\\square ",
-              "holeIds": [
-                "gm-step-18-9-2-q1"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "trig-acute-end-2-part-1-rearrange-guide",
-          "type": "paragraph",
-          "parts": [
+              "latex": "\\dfrac{BC}{c}=\\sin A"
+            },
             {
               "type": "text",
-              "text": "両辺に "
+              "text": " です。この式の両辺に "
             },
             {
               "type": "math",
@@ -8814,7 +8695,7 @@
             },
             {
               "type": "text",
-              "text": " を掛けます。"
+              "text": " をかけます。"
             }
           ]
         },
@@ -9207,19 +9088,6 @@
             {
               "type": "text",
               "text": " の二つの鋭角は余角の関係にあるので、"
-            }
-          ]
-        },
-        {
-          "id": "gm-step-19-15-1",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "A+\\angle CBD=\\square ",
-              "holeIds": [
-                "gm-step-19-15-1-q1"
-              ]
             }
           ]
         },
@@ -11262,42 +11130,6 @@
           ]
         },
         {
-          "id": "gm-step-25-5-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "もう一方の鋭角から見た隣辺は、角 "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " から見ると "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-25-5-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " になります。"
-            }
-          ]
-        },
-        {
-          "id": "gm-step-25-5-2",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "求めた分母を使って、分数を完成させましょう。"
-            }
-          ]
-        },
-        {
           "id": "trig-acute-end-4-complement-cosine-rule-blank",
           "type": "formula",
           "parts": [
@@ -11728,20 +11560,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-1-37-1-q1",
-          "label": "10",
-          "prompt": "角 A を基準に、\\sin A と \\cos A の分母に共通するのは □ の長さです。",
-          "choices": [
-            "斜辺",
-            "対辺",
-            "隣辺"
-          ],
-          "answerType": "text",
-          "hints": [
-            "2つの定義を比べて共通の部分を探そう。"
-          ]
-        },
-        {
           "id": "trig-acute-sine-side-numerator",
           "label": "正弦の分子に入る辺を選ぼう。",
           "prompt": "正弦の分子に入る辺を選ぼう。",
@@ -11884,20 +11702,6 @@
             "13"
           ],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-2-5-1-q1",
-          "label": "23",
-          "prompt": "角 A の対辺は □ です。",
-          "choices": [
-            "角 A に接しない辺",
-            "直角に向かい合う辺",
-            "角 A に接する直角辺"
-          ],
-          "answerType": "text",
-          "hints": [
-            "図の左右が変わっても、頂点 A を含むかどうかで判断できるよ。"
-          ]
         },
         {
           "id": "trig-acute-2-sine-side-numerator",
@@ -12150,20 +11954,6 @@
             "\\sqrt5"
           ],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-3-12-1-q1",
-          "label": "45",
-          "prompt": "\\tan A の分母に使うのは □ です。",
-          "choices": [
-            "角 A の隣辺",
-            "斜辺",
-            "角 A の対辺"
-          ],
-          "answerType": "text",
-          "hints": [
-            "正接は直角を挟む2辺の比だよ。"
-          ]
         },
         {
           "id": "trig-acute-3-tangent-side-numerator",
@@ -13631,20 +13421,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-15-9-1-q1",
-          "label": "170",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\sin A",
-            "\\cos A",
-            "-\\sin A"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "角をもう一方の鋭角に替えると対辺と隣辺が入れ替わる。"
-          ]
-        },
-        {
           "id": "trig-complement-9-part-2-rule",
           "label": "4° の三角比に書き換えよう。",
           "prompt": "4° の三角比に書き換えよう。",
@@ -13899,20 +13675,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-18-9-2-q1",
-          "label": "191",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\sin A",
-            "\\cos A",
-            "\\tan A"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "角 A の対辺を斜辺で割った比を使おう。"
-          ]
-        },
-        {
           "id": "trig-acute-end-2-part-1-length",
           "label": "BC を c と A で表そう。",
           "prompt": "BC を c と A で表そう。",
@@ -13971,20 +13733,6 @@
             "\\angle BAC"
           ],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-19-15-1-q1",
-          "label": "197",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "90^\\circ",
-            "180^\\circ",
-            "45^\\circ"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "三角形 ABC の内角の和から直角を除こう。"
-          ]
         },
         {
           "id": "trig-acute-end-2-part-2-complement",
@@ -14506,20 +14254,6 @@
             "\\dfrac{4}{5}"
           ],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-25-5-1-q1",
-          "label": "240",
-          "prompt": "もう一方の鋭角から見た隣辺は、角 A から見ると □ になります。",
-          "choices": [
-            "対辺",
-            "斜辺",
-            "隣辺"
-          ],
-          "answerType": "text",
-          "hints": [
-            "同じ直角三角形で、基準にする鋭角を入れ替えよう。"
-          ]
         },
         {
           "id": "trig-acute-end-4-complement-cosine-rule",
@@ -17525,15 +17259,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "余弦を求めるとき、単位円上の点の "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-32-7-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " に注目します。"
+              "text": "余弦には横の座標を使います。"
             }
           ]
         },
@@ -18090,28 +17816,6 @@
             }
           ],
           "equationNumber": "20"
-        },
-        {
-          "id": "gm-step-34-5-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "y"
-            },
-            {
-              "type": "text",
-              "text": " 軸について対称な2点では、"
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-34-5-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " が共通です。"
-            }
-          ]
         },
         {
           "id": "gm-r07-q11-b78",
@@ -19551,6 +19255,10 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "text",
+              "text": "二乗した値だけでは符号が決まりません。"
+            },
+            {
               "type": "math",
               "latex": "0^\\circ\\leq\\theta\\leq180^\\circ"
             },
@@ -19564,7 +19272,7 @@
             },
             {
               "type": "text",
-              "text": " なので、"
+              "text": " となるのは、"
             },
             {
               "type": "math",
@@ -19572,15 +19280,7 @@
             },
             {
               "type": "text",
-              "text": " は "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-36-9-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " です。"
+              "text": " が鈍角のときです。"
             }
           ]
         },
@@ -20754,40 +20454,6 @@
           ]
         },
         {
-          "id": "gm-step-41-6-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "余弦が正なので、点 "
-            },
-            {
-              "type": "math",
-              "latex": "P"
-            },
-            {
-              "type": "text",
-              "text": " は "
-            },
-            {
-              "type": "math",
-              "latex": "y"
-            },
-            {
-              "type": "text",
-              "text": " 軸の "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-41-6-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " にあります。"
-            }
-          ]
-        },
-        {
           "id": "gm-r07-q14-b42",
           "type": "formula",
           "parts": [
@@ -21220,44 +20886,6 @@
             {
               "type": "text",
               "text": " です。"
-            }
-          ]
-        },
-        {
-          "id": "gm-step-42-18-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "T=(1,1)"
-            },
-            {
-              "type": "text",
-              "text": " なので、"
-            },
-            {
-              "type": "math",
-              "latex": "O"
-            },
-            {
-              "type": "text",
-              "text": " から "
-            },
-            {
-              "type": "math",
-              "latex": "T"
-            },
-            {
-              "type": "text",
-              "text": " までの横と縦の移動量の比は "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-42-18-1-q1"
-            },
-            {
-              "type": "text",
-              "text": "。直角三角形の2つの鋭角は等しくなります。"
             }
           ]
         },
@@ -22641,31 +22269,11 @@
           "parts": [
             {
               "type": "text",
-              "text": "式(2)を使います。補角に対応する2点では、横の座標の符号が "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-48-3-1-q1"
+              "text": "式(2)を使います。"
             },
             {
               "type": "text",
-              "text": " ことを使いましょう。ただし、横の座標が "
-            },
-            {
-              "type": "math",
-              "latex": "0"
-            },
-            {
-              "type": "text",
-              "text": " ならどちらも "
-            },
-            {
-              "type": "math",
-              "latex": "0"
-            },
-            {
-              "type": "text",
-              "text": " です。"
+              "text": "補角の余弦の値は互いに反対の数です。"
             }
           ]
         },
@@ -23002,32 +22610,6 @@
             }
           ],
           "equationNumber": "2"
-        },
-        {
-          "id": "gm-step-50-6-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "正の余弦に対応する鋭角を "
-            },
-            {
-              "type": "math",
-              "latex": "\\alpha"
-            },
-            {
-              "type": "text",
-              "text": " とすると、負の余弦に対応する角は "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-50-6-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " です。"
-            }
-          ]
         },
         {
           "id": "gm-r07-end3-b7",
@@ -24183,20 +23765,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-32-7-1-q1",
-          "label": "42",
-          "prompt": "余弦を求めるとき、単位円上の点の □ に注目します。",
-          "choices": [
-            "横の座標",
-            "縦の座標",
-            "原点からの距離"
-          ],
-          "answerType": "text",
-          "hints": [
-            "余弦の定義に半径1を代入しよう。"
-          ]
-        },
-        {
           "id": "gm-r07-q11-q11-cosine-144-horizontal",
           "label": "11",
           "prompt": "余弦には横の座標を使います。図で、点 $P$ の横の座標を考えましょう。",
@@ -24317,20 +23885,6 @@
             "85^\\circ"
           ],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-34-5-1-q1",
-          "label": "53",
-          "prompt": "y 軸について対称な2点では、□ が共通です。",
-          "choices": [
-            "縦の座標",
-            "横の座標",
-            "原点から見た方向"
-          ],
-          "answerType": "text",
-          "hints": [
-            "点を左右に反転したときに変わらないものを考えよう。"
-          ]
         },
         {
           "id": "gm-r07-q11-q11-sine-105",
@@ -24679,20 +24233,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-36-9-1-q1",
-          "label": "82",
-          "prompt": "0^\\circ\\leq\\theta\\leq180^\\circ で \\tan\\theta=-3 なので、\\theta は □ です。",
-          "choices": [
-            "鈍角",
-            "鋭角",
-            "直角"
-          ],
-          "answerType": "text",
-          "hints": [
-            "半円の上で y が正、x が負になる範囲を考えよう。"
-          ]
-        },
-        {
           "id": "gm-r07-q13-q13-cos-sign",
           "label": "4",
           "prompt": "正の $y$ を $x$ で割ると $-3$ です。横の座標 $x$、つまり余弦の符号は何でしょうか。",
@@ -24953,20 +24493,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-41-6-1-q1",
-          "label": "104",
-          "prompt": "余弦が正なので、点 P は y 軸の □ にあります。",
-          "choices": [
-            "右側",
-            "左側",
-            "軸上"
-          ],
-          "answerType": "text",
-          "hints": [
-            "余弦は単位円上の点の x 座標だよ。"
-          ]
-        },
-        {
           "id": "gm-r07-q14-q14-four-angle",
           "label": "11",
           "prompt": "右側の垂直な直線は上半円と一点で交わります。対応する鋭角を求めましょう。",
@@ -25025,20 +24551,6 @@
             "(1,-1)"
           ],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-42-18-1-q1",
-          "label": "110",
-          "prompt": "T=(1,1) なので、O から T までの横と縦の移動量の比は □。直角三角形の2つの鋭角は等しくなります。",
-          "choices": [
-            "1:1",
-            "1:2",
-            "2:1"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "座標の変化をそれぞれ読み取ろう。"
-          ]
         },
         {
           "id": "gm-r07-q15-q15-one-angle",
@@ -25340,20 +24852,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-48-3-1-q1",
-          "label": "134",
-          "prompt": "式(2)を使います。補角に対応する2点では、横の座標の符号が □ ことを使いましょう。ただし、横の座標が 0 ならどちらも 0 です。",
-          "choices": [
-            "反対になる",
-            "常に同じになる",
-            "ともに正になる"
-          ],
-          "answerType": "text",
-          "hints": [
-            "単位円上で y 軸をはさんだ2点の位置を比べよう。"
-          ]
-        },
-        {
           "id": "gm-r07-end1-cosine-supplement",
           "label": "4",
           "prompt": "三角形の内角の和を使って $A+B$ を表しましょう。",
@@ -25501,20 +24999,6 @@
             "$\\pm\\dfrac{\\sqrt3}{2}$"
           ],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-50-6-1-q1",
-          "label": "147",
-          "prompt": "正の余弦に対応する鋭角を \\alpha とすると、負の余弦に対応する角は □ です。",
-          "choices": [
-            "180^\\circ-\\alpha",
-            "90^\\circ-\\alpha",
-            "180^\\circ+\\alpha"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "補角の余弦は符号だけが変わる。"
-          ]
         },
         {
           "id": "gm-r07-end3-end3-positive-cos-angle",
@@ -27308,10 +26792,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "2R=\\square ",
-              "holeIds": [
-                "gm-step-57-12-1-q1"
-              ]
+              "latex": "2R=\\frac c{\\sin C}"
             }
           ]
         },
@@ -30799,10 +30280,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "a^2=b^2+c^2-\\square ",
-              "holeIds": [
-                "gm-step-64-5-1-q1"
-              ]
+              "latex": "a^2=b^2+c^2-2bc\\cos A"
             }
           ]
         },
@@ -31055,14 +30533,6 @@
           "parts": [
             {
               "type": "math",
-              "latex": "0^\\circ<A<180^\\circ"
-            },
-            {
-              "type": "text",
-              "text": " で "
-            },
-            {
-              "type": "math",
               "latex": "\\cos A<0"
             },
             {
@@ -31075,15 +30545,7 @@
             },
             {
               "type": "text",
-              "text": " は "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-64-16-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " です。"
+              "text": " は鈍角です。"
             }
           ]
         },
@@ -31116,10 +30578,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\cos(180^\\circ-\\theta)=\\square ",
-              "holeIds": [
-                "gm-step-64-16-4-q1"
-              ]
+              "latex": "\\cos(180^\\circ-\\theta)=-\\cos\\theta"
             }
           ]
         },
@@ -32036,19 +31495,6 @@
           ]
         },
         {
-          "id": "gm-step-67-16-1",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\cos A\\square 0",
-              "holeIds": [
-                "gm-step-67-16-1-q1"
-              ]
-            }
-          ]
-        },
-        {
           "id": "c6-22-2-t25-blank",
           "type": "formula",
           "parts": [
@@ -32431,19 +31877,6 @@
             {
               "type": "text",
               "text": "を判定しましょう。"
-            }
-          ]
-        },
-        {
-          "id": "gm-step-68-24-1",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\cos C=\\frac{80-81}{2ab}\\square 0",
-              "holeIds": [
-                "gm-step-68-24-1-q1"
-              ]
             }
           ]
         },
@@ -34687,10 +34120,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AC^2=\\square ",
-              "holeIds": [
-                "gm-step-73-7-1-q1"
-              ]
+              "latex": "AC^2=AH^2+CH^2"
             }
           ]
         },
@@ -34997,10 +34427,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "BH=\\square ",
-              "holeIds": [
-                "gm-step-74-5-1-q1"
-              ]
+              "latex": "BH=BC+CH"
             }
           ]
         },
@@ -35040,10 +34467,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AB^2=\\square ",
-              "holeIds": [
-                "gm-step-74-7-1-q1"
-              ]
+              "latex": "AB^2=BH^2+AH^2"
             }
           ]
         },
@@ -35804,10 +35228,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "AM^2=AB^2+BM^2-\\square ",
-              "holeIds": [
-                "gm-step-77-11-1-q1"
-              ]
+              "latex": "AM^2=AB^2+BM^2-2AB\\cdot BM\\cos B"
             }
           ]
         },
@@ -36226,10 +35647,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\cos B=\\frac{c^2+a^2-b^2}{\\square }",
-              "holeIds": [
-                "gm-step-78-20-1-q1"
-              ]
+              "latex": "\\cos B=\\frac{c^2+a^2-b^2}{2ca }"
             }
           ]
         },
@@ -37600,20 +37018,6 @@
           ]
         },
         {
-          "id": "gm-step-57-12-1-q1",
-          "label": "14",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\frac c{\\sin C}",
-            "c\\sin C",
-            "\\frac c{\\cos C}"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "辺 c の向かいは角 C だよ。"
-          ]
-        },
-        {
           "id": "c3-18-1-diameter-rhs",
           "label": "与えられた辺の長さと角を使って、等号の右辺を選ぼう。",
           "prompt": "与えられた辺の長さと角を使って、等号の右辺を選ぼう。",
@@ -38706,20 +38110,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-64-5-1-q1",
-          "label": "96",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "2bc\\cos A",
-            "2ac\\cos B",
-            "2ab\\cos C"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "角 A を挟む2辺を選ぼう。"
-          ]
-        },
-        {
           "id": "c5-21-2-recall",
           "label": "余弦を含む項を左辺に移し、右辺に残る式を選びましょう。",
           "prompt": "余弦を含む項を左辺に移し、右辺に残る式を選びましょう。",
@@ -38916,20 +38306,6 @@
           ]
         },
         {
-          "id": "gm-step-64-16-1-q1",
-          "label": "111",
-          "prompt": "0^\\circ<A<180^\\circ で \\cos A<0 なので、A は □ です。",
-          "choices": [
-            "鈍角",
-            "鋭角",
-            "直角"
-          ],
-          "answerType": "text",
-          "hints": [
-            "余弦は単位円上の点の横座標に対応する。"
-          ]
-        },
-        {
           "id": "gm-step-64-16-3-q1",
           "label": "112",
           "prompt": "式の空欄に入る数や式を選びましょう。",
@@ -38941,20 +38317,6 @@
           "answerType": "formula",
           "hints": [
             "直角二等辺三角形の辺の比を思い出そう。"
-          ]
-        },
-        {
-          "id": "gm-step-64-16-4-q1",
-          "label": "113",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "-\\cos\\theta",
-            "\\cos\\theta",
-            "-\\sin\\theta"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "補角をとると横座標の符号が変わる。"
           ]
         },
         {
@@ -39236,20 +38598,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-67-16-1-q1",
-          "label": "135",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            ">",
-            "=",
-            "<"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "分母が正なので、分子の 41−36 の符号を見よう。"
-          ]
-        },
-        {
           "id": "c6-22-2-t25",
           "label": "大小関係から角 A の種類を選びましょう。",
           "prompt": "大小関係から角 A の種類を選びましょう。",
@@ -39368,20 +38716,6 @@
           ],
           "hints": [],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-68-24-1-q1",
-          "label": "145",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "<",
-            ">",
-            "="
-          ],
-          "answerType": "formula",
-          "hints": [
-            "分母の符号は正。分子の符号を調べよう。"
-          ]
         },
         {
           "id": "c6-23-t37",
@@ -40378,20 +39712,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-73-7-1-q1",
-          "label": "217",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "AH^2+CH^2",
-            "AH^2-CH^2",
-            "AB^2+CH^2"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "直角を挟む2辺を選ぼう。"
-          ]
-        },
-        {
           "id": "gm-step-73-7-2-q1",
           "label": "218",
           "prompt": "式の空欄に入る数や式を選びましょう。",
@@ -40517,20 +39837,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-74-5-1-q1",
-          "label": "227",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "BC+CH",
-            "BC-CH",
-            "BC+AH"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "B から C を通って H まで進もう。"
-          ]
-        },
-        {
           "id": "c9-end-1-t06",
           "label": "(2) 今度は斜辺 AB を求めたい。直角三角形 ABH の底辺 BH を先に出そう。",
           "prompt": "(2) 今度は斜辺 AB を求めたい。直角三角形 ABH の底辺 BH を先に出そう。",
@@ -40543,20 +39849,6 @@
           ],
           "hints": [],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-74-7-1-q1",
-          "label": "229",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "BH^2+AH^2",
-            "BH^2-AH^2",
-            "BC^2+AH^2"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "直角三角形 ABH の斜辺を確認しよう。"
-          ]
         },
         {
           "id": "gm-step-74-7-2-q1",
@@ -40903,20 +40195,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-77-11-1-q1",
-          "label": "255",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "2AB\\cdot BM\\cos B",
-            "2AB\\cdot AM\\cos B",
-            "2AB\\cdot BM\\sin B"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "角 B を挟む2辺に余弦定理を使おう。"
-          ]
-        },
-        {
           "id": "c9-end-2-t06",
           "label": "三角形 ABM で余弦定理を使う。二辺とその間の角を使う項の大きさを求めよう。",
           "prompt": "三角形 ABM で余弦定理を使う。二辺とその間の角を使う項の大きさを求めよう。",
@@ -41136,20 +40414,6 @@
           ],
           "hints": [],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-78-20-1-q1",
-          "label": "272",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "2ca",
-            "2ab",
-            "2bc"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "角 B を挟む2辺を使おう。"
-          ]
         },
         {
           "id": "gm-step-78-20-2-q1",
@@ -42890,10 +42154,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "BH=\\square ",
-              "holeIds": [
-                "gm-step-83-13-1-q1"
-              ]
+              "latex": "BH=BC\\sin\\angle HCB"
             }
           ],
           "derivationId": "c10-25-2-t03-blank"
@@ -44551,10 +43812,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "OA^2=\\square ",
-              "holeIds": [
-                "gm-step-87-31-1-q1"
-              ]
+              "latex": "OA^2=OH^2+AH^2"
             }
           ],
           "derivationId": "c12-27-t11-blank"
@@ -45917,11 +45175,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "S_{ICA}=\\square ,\\quad S_{IAB}=\\square ",
-              "holeIds": [
-                "gm-step-91-12-1-q1",
-                "gm-step-91-12-1-q2"
-              ]
+              "latex": "S_{ICA}=\\frac12br ,\\quad S_{IAB}=\\frac12cr"
             }
           ],
           "derivationId": "c13-incircle-1-t02-blank"
@@ -47124,9 +46378,8 @@
           "parts": [
             {
               "type": "math",
-              "latex": "BD^2=\\square =\\square ",
+              "latex": "BD^2=AB^2+AD^2 =\\square",
               "holeIds": [
-                "gm-step-95-6-1-q1",
                 "gm-step-95-6-1-q2"
               ]
             }
@@ -47190,9 +46443,8 @@
           "parts": [
             {
               "type": "math",
-              "latex": "DE^2=\\square =\\square ",
+              "latex": "DE^2=AD^2+AE^2 =\\square",
               "holeIds": [
-                "gm-step-95-8-1-q1",
                 "gm-step-95-8-1-q2"
               ]
             }
@@ -47240,9 +46492,8 @@
           "parts": [
             {
               "type": "math",
-              "latex": "EB^2=\\square =\\square ",
+              "latex": "EB^2=AE^2+AB^2 =\\square",
               "holeIds": [
-                "gm-step-95-10-1-q1",
                 "gm-step-95-10-1-q2"
               ]
             }
@@ -47975,9 +47226,8 @@
           "parts": [
             {
               "type": "math",
-              "latex": "V=\\square =\\square ",
+              "latex": "V=\\frac13 S_{ABD}\\cdot EA =\\square",
               "holeIds": [
-                "gm-step-97-9-1-q1",
                 "gm-step-97-9-1-q2"
               ]
             }
@@ -48992,10 +48242,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "\\angle CBH=\\square ",
-              "holeIds": [
-                "gm-step-100-10-1-q1"
-              ]
+              "latex": "\\angle CBH=\\angle ABC-\\angle ABH"
             }
           ],
           "derivationId": "c16-a-1-t01-blank"
@@ -49303,10 +48550,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "CH=\\square ",
-              "holeIds": [
-                "gm-step-100-25-1-q1"
-              ]
+              "latex": "CH=AC-AH"
             }
           ],
           "derivationId": "c16-a-1-t04-blank"
@@ -51392,20 +50636,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-83-13-1-q1",
-          "label": "18",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "BC\\sin\\angle HCB",
-            "BC\\cos C",
-            "AC\\sin C"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "直角三角形 BCH で斜辺 BC と角 C の対辺を使おう。"
-          ]
-        },
-        {
           "id": "c10-25-2-t05",
           "label": "直角三角形 BCH を見る。辺 BC と補角の正弦から、底辺に垂直な高さを求めよう。",
           "prompt": "直角三角形 BCH を見る。辺 BC と補角の正弦から、底辺に垂直な高さを求めよう。",
@@ -52180,20 +51410,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-87-31-1-q1",
-          "label": "75",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "OH^2+AH^2",
-            "OH^2-AH^2",
-            "AH^2-OH^2"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "直角三角形 OHA の斜辺は OA だよ。"
-          ]
-        },
-        {
           "id": "c12-27-t11",
           "label": "次に直角三角形 OAH で、三平方の定理を高さの平方について解こう。",
           "prompt": "次に直角三角形 OAH で、三平方の定理を高さの平方について解こう。",
@@ -52558,34 +51774,6 @@
           ],
           "hints": [],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-91-12-1-q1",
-          "label": "103",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\frac12br",
-            "\\frac12ar",
-            "\\frac12cr"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "それぞれ CA と AB を底辺にすると、高さは共通だよ。"
-          ]
-        },
-        {
-          "id": "gm-step-91-12-1-q2",
-          "label": "104",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\frac12cr",
-            "\\frac12br",
-            "\\frac12ar"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "それぞれ CA と AB を底辺にすると、高さは共通だよ。"
-          ]
         },
         {
           "id": "c13-incircle-1-t03",
@@ -53022,20 +52210,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-95-6-1-q1",
-          "label": "136",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "AB^2+AD^2",
-            "AB^2-AD^2",
-            "AD^2+AE^2"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "面 ABD で直角を挟む2辺を選ぼう。"
-          ]
-        },
-        {
           "id": "gm-step-95-6-1-q2",
           "label": "137",
           "prompt": "式の空欄に入る数や式を選びましょう。",
@@ -53064,20 +52238,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-95-8-1-q1",
-          "label": "139",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "AD^2+AE^2",
-            "AB^2+AE^2",
-            "AE^2-AD^2"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "三角形 ADE の斜辺に注目しよう。"
-          ]
-        },
-        {
           "id": "gm-step-95-8-1-q2",
           "label": "140",
           "prompt": "式の空欄に入る数や式を選びましょう。",
@@ -53104,20 +52264,6 @@
           ],
           "hints": [],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-95-10-1-q1",
-          "label": "142",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "AE^2+AB^2",
-            "AE^2+AD^2",
-            "AE^2-AB^2"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "三角形 ABE で三平方の定理を使おう。"
-          ]
         },
         {
           "id": "gm-step-95-10-1-q2",
@@ -53484,20 +52630,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-97-9-1-q1",
-          "label": "169",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\frac13 S_{ABD}\\cdot EA",
-            "\\frac12 S_{ABD}\\cdot EA",
-            "S_{ABD}\\cdot EA"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "三角錐の体積は底面積と高さの積の3分の1だよ。"
-          ]
-        },
-        {
           "id": "gm-step-97-9-1-q2",
           "label": "170",
           "prompt": "式の空欄に入る数や式を選びましょう。",
@@ -53842,20 +52974,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-100-10-1-q1",
-          "label": "195",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\angle ABC-\\angle ABH",
-            "\\angle ABC+\\angle ABH",
-            "\\angle ABH-\\angle ABC"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "B の角を分ける BH に注目しよう。"
-          ]
-        },
-        {
           "id": "c16-a-1-t03",
           "label": "半直線 BH は底角 ABC の内側にある。底角全体から、BA と BH の間の角を引こう。",
           "prompt": "半直線 BH は底角 ABC の内側にある。底角全体から、BA と BH の間の角を引こう。",
@@ -53980,20 +53098,6 @@
           ],
           "hints": [],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-100-25-1-q1",
-          "label": "205",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "AC-AH",
-            "AC+AH",
-            "AB-BH"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "A から C の間に H がある。"
-          ]
         },
         {
           "id": "c16-a-1-t10",
@@ -56470,10 +55574,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "S_{ABC}=\\square ",
-              "holeIds": [
-                "gm-step-109-7-1-q1"
-              ]
+              "latex": "S_{ABC}=\\frac12 AB\\cdot BC\\sin\\theta"
             }
           ]
         },
@@ -56483,10 +55584,7 @@
           "parts": [
             {
               "type": "math",
-              "latex": "S_{ADC}=\\square ",
-              "holeIds": [
-                "gm-step-109-7-2-q1"
-              ]
+              "latex": "S_{ADC}=\\frac12 CD\\cdot DA\\sin\\theta"
             }
           ]
         },
@@ -57248,19 +56346,6 @@
           ]
         },
         {
-          "id": "gm-step-112-5-1",
-          "type": "formula",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\cos60^\\circ=\\square ",
-              "holeIds": [
-                "gm-step-112-5-1-q1"
-              ]
-            }
-          ]
-        },
-        {
           "id": "c17-b-7-t09-blank",
           "type": "formula",
           "parts": [
@@ -57314,36 +56399,6 @@
             {
               "type": "text",
               "text": " の斜辺です。"
-            }
-          ]
-        },
-        {
-          "id": "gm-step-112-7-1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\triangle AOC"
-            },
-            {
-              "type": "text",
-              "text": " は直角二等辺三角形なので、"
-            },
-            {
-              "type": "math",
-              "latex": "AC:OC="
-            },
-            {
-              "type": "text",
-              "text": " "
-            },
-            {
-              "type": "choice",
-              "itemId": "gm-step-112-7-1-q1"
-            },
-            {
-              "type": "text",
-              "text": " です。"
             }
           ]
         },
@@ -58915,34 +57970,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-109-7-1-q1",
-          "label": "69",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\frac12 AB\\cdot BC\\sin\\theta",
-            "\\frac12 AB\\cdot AC\\sin\\theta",
-            "\\frac12 AB\\cdot BC\\cos\\theta"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "角 B を挟む2辺を選ぼう。"
-          ]
-        },
-        {
-          "id": "gm-step-109-7-2-q1",
-          "label": "70",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\frac12 CD\\cdot DA\\sin\\theta",
-            "\\frac12 CD\\cdot DA\\cos\\theta",
-            "\\frac12 AC\\cdot DA\\sin\\theta"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "角 D の正弦を、その補角の正弦に置き換えよう。"
-          ]
-        },
-        {
           "id": "gm-step-109-7-3-q1",
           "label": "71",
           "prompt": "式の空欄に入る数や式を選びましょう。",
@@ -59315,20 +58342,6 @@
           "retryOnWrong": true
         },
         {
-          "id": "gm-step-112-5-1-q1",
-          "label": "99",
-          "prompt": "式の空欄に入る数や式を選びましょう。",
-          "choices": [
-            "\\frac{OB}{AB}",
-            "\\frac{AB}{OB}",
-            "\\frac{OA}{AB}"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "三角形 ABO で角 B の隣辺を斜辺で割ろう。"
-          ]
-        },
-        {
           "id": "c17-b-7-t09-derive",
           "label": "式を立てる",
           "prompt": "cos 60°＝OB/AB を、斜辺 AB について解きましょう。",
@@ -59365,20 +58378,6 @@
           ],
           "hints": [],
           "retryOnWrong": true
-        },
-        {
-          "id": "gm-step-112-7-1-q1",
-          "label": "103",
-          "prompt": "\\triangle AOC は直角二等辺三角形なので、AC:OC= □ です。",
-          "choices": [
-            "\\sqrt2:1",
-            "1:\\sqrt2",
-            "2:1"
-          ],
-          "answerType": "formula",
-          "hints": [
-            "斜辺と直角を挟む辺の比を思い出そう。"
-          ]
         },
         {
           "id": "c17-b-7-t10-substitute",
