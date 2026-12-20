@@ -1,14 +1,6 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-geo-c10-r2-common": {
-      "validator": "exact",
-      "answer": "$OP$",
-      "wrongReasons": {
-        "$OA$": "OAは直角辺であり、斜辺ではない。",
-        "$AB$": "ABは比較している二つの三角形の共通辺ではない。"
-      }
-    },
     "math-geo-c11-r2-equal": {
       "validator": "exact",
       "answer": "$\\angle BAT=\\angle BCA$",
@@ -367,60 +359,6 @@
       "wrongReasons": {
         "$1/6=(\\sqrt3/2)AP$": "四面体の体積には底面積×高さの1/3が必要。",
         "$1/6=(1/3)(\\sqrt3/2)AG$": "高さは底面までのAPであり、立方体の対角線AG全体ではない。"
-      }
-    },
-    "properties-q17-q17-1": {
-      "validator": "exact",
-      "answer": "AP",
-      "wrongReasons": {
-        "BR": "BR は B から接点までの長さだ。",
-        "CQ": "CQ は C から接点までの長さだ。",
-        "BC": "BC は辺全体の長さだ。"
-      }
-    },
-    "properties-q17-q17-2": {
-      "validator": "exact",
-      "answer": "3",
-      "wrongReasons": {
-        "4": "4 は AQ の長さだ。",
-        "7": "AC 全体から AQ を引こう。",
-        "11": "AC を AQ と CQ に分けよう。"
-      }
-    },
-    "properties-q17-q17-3": {
-      "validator": "exact",
-      "answer": "10",
-      "wrongReasons": {
-        "6": "6 は BP の長さだ。",
-        "9": "9 は BC の長さだ。",
-        "13": "ここで使う BP は6だ。"
-      }
-    },
-    "properties-q18-q18-1": {
-      "validator": "exact",
-      "answer": "AS",
-      "wrongReasons": {
-        "DS": "DS は D からの接線の長さだ。",
-        "BP": "BP は B からの接線の長さだ。",
-        "CQ": "CQ は C からの接線の長さだ。"
-      }
-    },
-    "properties-q18-q18-2": {
-      "validator": "exact",
-      "answer": "AS＋BQ＋CQ＋DS",
-      "wrongReasons": {
-        "AS＋BQ＋BQ＋DS": "CR と等しいのは、C からの CQ だ。",
-        "AS＋CQ＋CQ＋DS": "BP と等しいのは、B からの BQ だ。",
-        "AS＋BQ＋CQ＋AS": "DR と等しいのは、D からの DS だ。"
-      }
-    },
-    "properties-q18-q18-3": {
-      "validator": "exact",
-      "answer": "BC",
-      "wrongReasons": {
-        "AB": "Q がどの辺にあるか見よう。",
-        "CD": "CD の接点は R だ。",
-        "DA": "DA の接点は S だ。"
       }
     },
     "properties-q19-right-q19-right-1": {
@@ -1006,22 +944,6 @@
         "3√5/4": "3t は PD の長さ。PE＝5t を使おう。",
         "√5/4": "√5/4 は t の値だ。EP はその 5 倍。",
         "5/4": "5/4 は PB。今は PE＝5t を使う。"
-      }
-    },
-    "pg-tangent-step-1": {
-      "validator": "exact",
-      "answer": "BC+DA",
-      "wrongReasons": {
-        "AB+BC": "同じ頂点から出る二つの接線長は等しい。四項それぞれを一度ずつ含む二辺を探そう。",
-        "BC+CD": "C の接線長が二度現れ、A の分が欠ける。"
-      }
-    },
-    "pg-tangent-step-2": {
-      "validator": "exact",
-      "answer": "8",
-      "wrongReasons": {
-        "6": "既知の三辺を 7+6=5+DA に置いて考える。",
-        "18": "等式の両辺から5を引く。"
       }
     },
     "pg-power-step-1": {
@@ -5163,6 +5085,446 @@
       "wrongReasons": {
         "対辺の長さの比較": "外角と向かいの内角が等しいことから円を描けるか考えよう。",
         "三角形の合同条件": "外角と向かいの内角が等しいことから円を描けるか考えよう。"
+      }
+    },
+    "gp23-r11-b1": {
+      "validator": "exact",
+      "answer": "$0$",
+      "wrongReasons": {
+        "$1$": "円周と直線が出会う場所を、左の図から順に数えよう。",
+        "$2$": "円周と直線が出会う場所を、左の図から順に数えよう。"
+      }
+    },
+    "gp23-r11-b2": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$0$": "円周と直線が出会う場所を、左の図から順に数えよう。",
+        "$2$": "円周と直線が出会う場所を、左の図から順に数えよう。"
+      }
+    },
+    "gp23-r11-b3": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$1$": "円周と直線が出会う場所を、左の図から順に数えよう。",
+        "$0$": "円周と直線が出会う場所を、左の図から順に数えよう。"
+      }
+    },
+    "gp23-r15-b1": {
+      "validator": "exact",
+      "answer": "$\\ell$",
+      "wrongReasons": {
+        "$OA$": "円周に1点だけ触れる直線を探し、その点の名前を読もう。",
+        "$OB$": "円周に1点だけ触れる直線を探し、その点の名前を読もう。"
+      }
+    },
+    "gp23-r15-b2": {
+      "validator": "exact",
+      "answer": "$A$",
+      "wrongReasons": {
+        "$O$": "円周に1点だけ触れる直線を探し、その点の名前を読もう。",
+        "$B$": "円周に1点だけ触れる直線を探し、その点の名前を読もう。"
+      }
+    },
+    "gp23-r22-b1": {
+      "validator": "exact",
+      "answer": "$>$",
+      "wrongReasons": {
+        "$<$": "OA は半径。O から B に向かうと、円周を通り過ぎてから B に着く。",
+        "$=$": "OA は半径。O から B に向かうと、円周を通り過ぎてから B に着く。"
+      }
+    },
+    "gp23-r23-b1": {
+      "validator": "exact",
+      "answer": "$A$",
+      "wrongReasons": {
+        "$B$": "接線上の点のうち、中心までの距離が半径と等しい点を探そう。",
+        "$O$": "接線上の点のうち、中心までの距離が半径と等しい点を探そう。"
+      }
+    },
+    "gp23-r25-b1": {
+      "validator": "exact",
+      "answer": "$\\perp$",
+      "wrongReasons": {
+        "$\\parallel$": "A は O から直線に下ろした垂線の足になる。",
+        "$=$": "A は O から直線に下ろした垂線の足になる。"
+      }
+    },
+    "gp23-r38-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "接点 A と B で半径と接線がつくる角を考えよう。",
+        "$180^\\circ$": "接点 A と B で半径と接線がつくる角を考えよう。"
+      }
+    },
+    "gp23-r38-b2": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "接点 A と B で半径と接線がつくる角を考えよう。",
+        "$180^\\circ$": "接点 A と B で半径と接線がつくる角を考えよう。"
+      }
+    },
+    "gp23-r39-b1": {
+      "validator": "exact",
+      "answer": "$OP$",
+      "wrongReasons": {
+        "$OA$": "それぞれの直角の向かいにある辺を探そう。",
+        "$PB$": "それぞれの直角の向かいにある辺を探そう。"
+      }
+    },
+    "gp23-r41-b1": {
+      "validator": "exact",
+      "answer": "$OB$",
+      "wrongReasons": {
+        "$OP$": "中心 O ともう1つの接点を結んだ線分を選ぼう。",
+        "$PA$": "中心 O ともう1つの接点を結んだ線分を選ぼう。"
+      }
+    },
+    "gp23-r43-b1": {
+      "validator": "exact",
+      "answer": "斜辺と他の1辺",
+      "wrongReasons": {
+        "斜辺と1つの鋭角": "共通の辺と、半径にあたる辺を使おう。",
+        "斜辺以外の2辺": "共通の辺と、半径にあたる辺を使おう。"
+      }
+    },
+    "gp23-r45-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle OBP$",
+      "wrongReasons": {
+        "$\\triangle OPB$": "O と P は共通で、直角の頂点 A に対応するのは B だよ。",
+        "$\\triangle BOP$": "O と P は共通で、直角の頂点 A に対応するのは B だよ。"
+      }
+    },
+    "gp23-r47-b1": {
+      "validator": "exact",
+      "answer": "$PB$",
+      "wrongReasons": {
+        "$OB$": "P から接点までの辺どうしを比べよう。",
+        "$OP$": "P から接点までの辺どうしを比べよう。"
+      }
+    },
+    "gp23-r53-b1": {
+      "validator": "exact",
+      "answer": "$PB$",
+      "wrongReasons": {
+        "$QC$": "出発点が同じ2本を組にしよう。P と Q からの長さが等しいとは限らない。",
+        "$QD$": "出発点が同じ2本を組にしよう。P と Q からの長さが等しいとは限らない。"
+      }
+    },
+    "gp23-r53-b2": {
+      "validator": "exact",
+      "answer": "$QD$",
+      "wrongReasons": {
+        "$PA$": "出発点が同じ2本を組にしよう。P と Q からの長さが等しいとは限らない。",
+        "$PB$": "出発点が同じ2本を組にしよう。P と Q からの長さが等しいとは限らない。"
+      }
+    },
+    "gp23-r58-b1": {
+      "validator": "exact",
+      "answer": "$OP^2-OA^2$",
+      "wrongReasons": {
+        "$OP^2+OA^2$": "斜辺の長さの2乗から、半径の2乗を引こう。",
+        "$OA^2-OP^2$": "斜辺の長さの2乗から、半径の2乗を引こう。"
+      }
+    },
+    "gp23-r60-b1": {
+      "validator": "exact",
+      "answer": "$13^2-5^2$",
+      "wrongReasons": {
+        "$13^2+5^2$": "OP は13、OA は5。2乗してから引こう。",
+        "$(13-5)^2$": "OP は13、OA は5。2乗してから引こう。"
+      }
+    },
+    "gp23-r61-b1": {
+      "validator": "exact",
+      "answer": "$169$",
+      "wrongReasons": {
+        "$156$": "13と5をそれぞれ2回掛けてから、差を求めよう。",
+        "$144$": "13と5をそれぞれ2回掛けてから、差を求めよう。"
+      }
+    },
+    "gp23-r61-b2": {
+      "validator": "exact",
+      "answer": "$25$",
+      "wrongReasons": {
+        "$10$": "13と5をそれぞれ2回掛けてから、差を求めよう。",
+        "$20$": "13と5をそれぞれ2回掛けてから、差を求めよう。"
+      }
+    },
+    "gp23-r61-b3": {
+      "validator": "exact",
+      "answer": "$144$",
+      "wrongReasons": {
+        "$134$": "13と5をそれぞれ2回掛けてから、差を求めよう。",
+        "$154$": "13と5をそれぞれ2回掛けてから、差を求めよう。"
+      }
+    },
+    "gp23-r63-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$-12$": "2乗して144になる正の数を選ぼう。",
+        "$72$": "2乗して144になる正の数を選ぼう。"
+      }
+    },
+    "gp23-r65-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$13$": "2つの接点までの長さを比べよう。",
+        "$5$": "2つの接点までの長さを比べよう。"
+      }
+    },
+    "gp23-r68-b1": {
+      "validator": "exact",
+      "answer": "内心",
+      "wrongReasons": {
+        "外心": "3辺までの距離が等しい点を思い出そう。",
+        "重心": "3辺までの距離が等しい点を思い出そう。"
+      }
+    },
+    "gp23-r72-b1": {
+      "validator": "exact",
+      "answer": "$AQ$",
+      "wrongReasons": {
+        "$BP$": "A から出発し、辺 AC 上の接点までたどろう。",
+        "$CQ$": "A から出発し、辺 AC 上の接点までたどろう。"
+      }
+    },
+    "gp23-r73-b1": {
+      "validator": "exact",
+      "answer": "$BR$",
+      "wrongReasons": {
+        "$CR$": "B から出発する2本を探そう。",
+        "$AP$": "B から出発する2本を探そう。"
+      }
+    },
+    "gp23-r74-b1": {
+      "validator": "exact",
+      "answer": "$CR$",
+      "wrongReasons": {
+        "$BR$": "C から隣の2つの接点までの長さを比べよう。",
+        "$AQ$": "C から隣の2つの接点までの長さを比べよう。"
+      }
+    },
+    "gp23-r81-b1": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$7$": "頂点 A から接点 P までの長さを図で確認しよう。",
+        "$9$": "頂点 A から接点 P までの長さを図で確認しよう。"
+      }
+    },
+    "gp23-r85-b1": {
+      "validator": "exact",
+      "answer": "$AC-AQ$",
+      "wrongReasons": {
+        "$AC+AQ$": "Q は A と C の間にある。AC を2つの部分に分けよう。",
+        "$BC-AQ$": "Q は A と C の間にある。AC を2つの部分に分けよう。"
+      }
+    },
+    "gp23-r86-b1": {
+      "validator": "exact",
+      "answer": "$7-4$",
+      "wrongReasons": {
+        "$9-4$": "辺 AC の長さから A 側の長さを引こう。",
+        "$7+4$": "辺 AC の長さから A 側の長さを引こう。"
+      }
+    },
+    "gp23-r86-b2": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$5$": "辺 AC の長さから A 側の長さを引こう。",
+        "$11$": "辺 AC の長さから A 側の長さを引こう。"
+      }
+    },
+    "gp23-r88-b1": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$4$": "C から接点 Q と R までの長さは等しい。",
+        "$6$": "C から接点 Q と R までの長さは等しい。"
+      }
+    },
+    "gp23-r92-b1": {
+      "validator": "exact",
+      "answer": "$BC-CR$",
+      "wrongReasons": {
+        "$BC+CR$": "R は B と C の間にある。全体から C 側を引こう。",
+        "$AC-CR$": "R は B と C の間にある。全体から C 側を引こう。"
+      }
+    },
+    "gp23-r93-b1": {
+      "validator": "exact",
+      "answer": "$9-3$",
+      "wrongReasons": {
+        "$9-4$": "BC の長さと、今求めた CR の長さを使おう。",
+        "$7-3$": "BC の長さと、今求めた CR の長さを使おう。"
+      }
+    },
+    "gp23-r93-b2": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$5$": "BC の長さと、今求めた CR の長さを使おう。",
+        "$4$": "BC の長さと、今求めた CR の長さを使おう。"
+      }
+    },
+    "gp23-r95-b1": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$3$": "B から2つの接点までの長さを比べよう。",
+        "$4$": "B から2つの接点までの長さを比べよう。"
+      }
+    },
+    "gp23-r99-b1": {
+      "validator": "exact",
+      "answer": "$AP+BP$",
+      "wrongReasons": {
+        "$BP-AP$": "辺 AB の上にある2つの線分を選ぼう。",
+        "$AP+CQ$": "辺 AB の上にある2つの線分を選ぼう。"
+      }
+    },
+    "gp23-r100-b1": {
+      "validator": "exact",
+      "answer": "$4+6$",
+      "wrongReasons": {
+        "$4+3$": "図の A 側と B 側の長さを足そう。",
+        "$6-4$": "図の A 側と B 側の長さを足そう。"
+      }
+    },
+    "gp23-r100-b2": {
+      "validator": "exact",
+      "answer": "$10$",
+      "wrongReasons": {
+        "$7$": "図の A 側と B 側の長さを足そう。",
+        "$2$": "図の A 側と B 側の長さを足そう。"
+      }
+    },
+    "gp23-r103-b1": {
+      "validator": "exact",
+      "answer": "内接する",
+      "wrongReasons": {
+        "外接する": "円周上にあるのは頂点か、辺の途中の点かを見よう。",
+        "接しない": "円周上にあるのは頂点か、辺の途中の点かを見よう。"
+      }
+    },
+    "gp23-r104-b1": {
+      "validator": "exact",
+      "answer": "外接する",
+      "wrongReasons": {
+        "内接する": "四角形を主語にして、円を囲んでいる方を考えよう。",
+        "交わらない": "四角形を主語にして、円を囲んでいる方を考えよう。"
+      }
+    },
+    "gp23-r114-b1": {
+      "validator": "exact",
+      "answer": "$AS$",
+      "wrongReasons": {
+        "$BQ$": "最初は A、次は B から出発する線分を探そう。",
+        "$DS$": "最初は A、次は B から出発する線分を探そう。"
+      }
+    },
+    "gp23-r114-b2": {
+      "validator": "exact",
+      "answer": "$BQ$",
+      "wrongReasons": {
+        "$AS$": "最初は A、次は B から出発する線分を探そう。",
+        "$CQ$": "最初は A、次は B から出発する線分を探そう。"
+      }
+    },
+    "gp23-r115-b1": {
+      "validator": "exact",
+      "answer": "$CQ$",
+      "wrongReasons": {
+        "$BQ$": "C と D から出る2本をそれぞれ組にしよう。",
+        "$DS$": "C と D から出る2本をそれぞれ組にしよう。"
+      }
+    },
+    "gp23-r115-b2": {
+      "validator": "exact",
+      "answer": "$DS$",
+      "wrongReasons": {
+        "$AS$": "C と D から出る2本をそれぞれ組にしよう。",
+        "$CQ$": "C と D から出る2本をそれぞれ組にしよう。"
+      }
+    },
+    "gp23-r117-b1": {
+      "validator": "exact",
+      "answer": "$AP+BP$",
+      "wrongReasons": {
+        "$AP+CQ$": "辺 AB 上の接点は P だよ。",
+        "$AP-BP$": "辺 AB 上の接点は P だよ。"
+      }
+    },
+    "gp23-r118-b1": {
+      "validator": "exact",
+      "answer": "$CR+DR$",
+      "wrongReasons": {
+        "$CQ+AS$": "辺 CD 上の接点は R だよ。",
+        "$CR-DR$": "辺 CD 上の接点は R だよ。"
+      }
+    },
+    "gp23-r124-b1": {
+      "validator": "exact",
+      "answer": "$AS+BQ+CQ+DS$",
+      "wrongReasons": {
+        "$AS+BQ+CQ+AS$": "同じ色の線分をたどり、出発点を A、B、C、D の順にそろえよう。",
+        "$DS+BQ+CQ+DS$": "同じ色の線分をたどり、出発点を A、B、C、D の順にそろえよう。"
+      }
+    },
+    "gp23-r128-b1": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$AB$": "Q は辺 BC 上にあり、S は辺 DA 上にある。",
+        "$CD$": "Q は辺 BC 上にあり、S は辺 DA 上にある。"
+      }
+    },
+    "gp23-r128-b2": {
+      "validator": "exact",
+      "answer": "$DA$",
+      "wrongReasons": {
+        "$AB$": "Q は辺 BC 上にあり、S は辺 DA 上にある。",
+        "$CD$": "Q は辺 BC 上にあり、S は辺 DA 上にある。"
+      }
+    },
+    "gp23-r136-b1": {
+      "validator": "exact",
+      "answer": "$7+6$",
+      "wrongReasons": {
+        "$7+5$": "左辺には向かい合う2辺 AB と CD を入れよう。",
+        "$6+5$": "左辺には向かい合う2辺 AB と CD を入れよう。"
+      }
+    },
+    "gp23-r137-b1": {
+      "validator": "exact",
+      "answer": "$13$",
+      "wrongReasons": {
+        "$12$": "左辺の和を計算しよう。",
+        "$11$": "左辺の和を計算しよう。"
+      }
+    },
+    "gp23-r139-b1": {
+      "validator": "exact",
+      "answer": "$13-5$",
+      "wrongReasons": {
+        "$13+5$": "右辺にある5を左辺の和から引こう。",
+        "$13-6$": "右辺にある5を左辺の和から引こう。"
+      }
+    },
+    "gp23-r139-b2": {
+      "validator": "exact",
+      "answer": "$8$",
+      "wrongReasons": {
+        "$18$": "右辺にある5を左辺の和から引こう。",
+        "$7$": "右辺にある5を左辺の和から引こう。"
       }
     }
   }
