@@ -8393,6 +8393,798 @@
         "$\\frac13$": "分母と分子に同じ平方根を掛けよう。",
         "$\\sqrt3$": "分母と分子に同じ平方根を掛けよう。"
       }
+    },
+    "gpr-gp-guide-4-0-3-1-q": {
+      "validator": "exact",
+      "answer": "どちらも上の面を延ばした平面にある",
+      "wrongReasons": {
+        "一方だけが上の面を延ばした平面にある": "上の面に紙を重ね、そのまま二辺を延ばそう。",
+        "上の面の外で交わる": "上の面に紙を重ね、そのまま二辺を延ばそう。"
+      }
+    },
+    "gpr-gp-guide-4-0-4-2-q": {
+      "validator": "exact",
+      "answer": "上の面を延ばした平面",
+      "wrongReasons": {
+        "手前の面を延ばした平面": "手前の上辺の両端と、奥の上の頂点が同時にのる面を探そう。",
+        "奥の面を延ばした平面": "手前の上辺の両端と、奥の上の頂点が同時にのる面を探そう。"
+      }
+    },
+    "gpr-geo-c16-r2-p3-2-q": {
+      "validator": "exact",
+      "answer": "下端の一点だけ",
+      "wrongReasons": {
+        "両端の二点": "縦の辺が底面に達するところを見よう。",
+        "縦の辺上のすべての点": "縦の辺が底面に達するところを見よう。"
+      }
+    },
+    "gpr-geo-c16-r2-p3-4-q": {
+      "validator": "exact",
+      "answer": "共有する辺を延ばした直線",
+      "wrongReasons": {
+        "共有する辺だけ": "面の境目で止めず、両方の面を広げよう。",
+        "一つの頂点だけ": "面の境目で止めず、両方の面を広げよう。"
+      }
+    },
+    "gpr-gp-guide-4-1-1-1-q": {
+      "validator": "exact",
+      "answer": "仮定を満たし、結論を満たさない例",
+      "wrongReasons": {
+        "仮定も結論も満たす例": "問題の条件を守ったまま、結論が成り立たない場合を探そう。",
+        "仮定も結論も満たさない例": "問題の条件を守ったまま、結論が成り立たない場合を探そう。"
+      }
+    },
+    "gpr-gp-guide-4-1-2-1-q": {
+      "validator": "exact",
+      "answer": "ない",
+      "wrongReasons": {
+        "ちょうど一つある": "もし共通点があれば、二つの平面にも共通点ができてしまう。",
+        "直線の向きによって変わる": "もし共通点があれば、二つの平面にも共通点ができてしまう。"
+      }
+    },
+    "gpr-gp-guide-4-2-2-1-q": {
+      "validator": "exact",
+      "answer": "その辺を共有する二面",
+      "wrongReasons": {
+        "その辺の両端に集まるすべての面": "辺の両側にある面を一枚ずつ開こう。",
+        "一方の面だけ": "辺の両側にある面を一枚ずつ開こう。"
+      }
+    },
+    "gpr-gp-guide-4-2-5-1-q": {
+      "validator": "exact",
+      "answer": "$k$ 個",
+      "wrongReasons": {
+        "$n$ 個": "一つの印がどの面に移るかを考えよう。",
+        "$f$ 個": "一つの印がどの面に移るかを考えよう。"
+      }
+    },
+    "gpr-gp-guide-4-2-10-1-q": {
+      "validator": "exact",
+      "answer": "一つの頂点に集まる面の数",
+      "wrongReasons": {
+        "一つの面にある辺の数": "頂点につけた印がいくつに分かれたかを思い出そう。",
+        "一つの辺を共有する面の数": "頂点につけた印がいくつに分かれたかを思い出そう。"
+      }
+    },
+    "gpr-gp-guide-4-3-1-1-q": {
+      "validator": "exact",
+      "answer": "正三角形",
+      "wrongReasons": {
+        "正方形": "一つの面を囲む辺をたどろう。",
+        "正五角形": "一つの面を囲む辺をたどろう。"
+      }
+    },
+    "gpr-gp-guide-4-3-3-1-q": {
+      "validator": "exact",
+      "answer": "側面3枚",
+      "wrongReasons": {
+        "底面と側面3枚": "底面はその頂点を通るだろうか。",
+        "側面2枚": "底面はその頂点を通るだろうか。"
+      }
+    },
+    "gpr-gp-guide-4-4-3-1-q": {
+      "validator": "exact",
+      "answer": "上面と二つの側面",
+      "wrongReasons": {
+        "上面と四つの側面": "一つの角に指を置き、その角に触れる面だけをたどろう。",
+        "上面と一つの側面": "一つの角に指を置き、その角に触れる面だけをたどろう。"
+      }
+    },
+    "gpr-gp-guide-4-5-1-1-q": {
+      "validator": "exact",
+      "answer": "内側に隠れる",
+      "wrongReasons": {
+        "外側に一枚残る": "立体の外側を覆う面だけを数えよう。",
+        "外側に二枚残る": "立体の外側を覆う面だけを数えよう。"
+      }
+    },
+    "gpr-gp-guide-4-5-4-1-q": {
+      "validator": "exact",
+      "answer": "一頂点に集まる面の数",
+      "wrongReasons": {
+        "一辺を共有する面の数": "上の四角錐の先に集まる三角形は何枚だろう。",
+        "面ごとに数えた頂点の合計": "上の四角錐の先に集まる三角形は何枚だろう。"
+      }
+    },
+    "gpr-gp-guide-4-6-1-1-q": {
+      "validator": "exact",
+      "answer": "$5\\times12$",
+      "wrongReasons": {
+        "$3\\times12$": "一面の辺の数に面数を掛けよう。",
+        "$2\\times12$": "一面の辺の数に面数を掛けよう。"
+      }
+    },
+    "gpr-gp-guide-4-7-3-1-q": {
+      "validator": "exact",
+      "answer": "少なくなる",
+      "wrongReasons": {
+        "同じになる": "同じ合計を、より大きい数で割るとどうなるだろう。",
+        "多くなる": "同じ合計を、より大きい数で割るとどうなるだろう。"
+      }
+    },
+    "gpr-gp-guide-4-8-1-1-q": {
+      "validator": "exact",
+      "answer": "すべて上下の五角形の頂点と重なる",
+      "wrongReasons": {
+        "半分だけ底面の頂点と重なる": "一本の側辺の両端を見よう。",
+        "すべて新しい頂点になる": "一本の側辺の両端を見よう。"
+      }
+    },
+    "gpr-gp-guide-4-8-3-1-q": {
+      "validator": "exact",
+      "answer": "上下の対応する頂点を結ぶ辺",
+      "wrongReasons": {
+        "底面の対角線": "二つの面の境目になる線分を探そう。",
+        "側面の対角線": "二つの面の境目になる線分を探そう。"
+      }
+    },
+    "gpr-gp-guide-4-9-1-1-q": {
+      "validator": "exact",
+      "answer": "一つの頂点に集まる",
+      "wrongReasons": {
+        "二つの頂点に分かれる": "四角柱と四角錐の形の違いを思い出そう。",
+        "別々の四つの頂点になる": "四角柱と四角錐の形の違いを思い出そう。"
+      }
+    },
+    "gpr-gp-guide-4-9-5-1-q": {
+      "validator": "exact",
+      "answer": "底面の辺の数",
+      "wrongReasons": {
+        "立体の頂点の総数": "底面を一周して、どの辺にどの三角形がつくか考えよう。",
+        "立体の辺の総数": "底面を一周して、どの辺にどの三角形がつくか考えよう。"
+      }
+    },
+    "gpr-gp-guide-4-10-5-1-q": {
+      "validator": "exact",
+      "answer": "3、4、5",
+      "wrongReasons": {
+        "3、4、5、6": "上限の等号を含むか確かめよう。",
+        "2、3、4、5": "上限の等号を含むか確かめよう。"
+      }
+    },
+    "gpr-gp-guide-4-10-8-1-q": {
+      "validator": "exact",
+      "answer": "3枚だけ",
+      "wrongReasons": {
+        "3枚と4枚": "3枚と4枚のときの合計をそれぞれ360度と比べよう。",
+        "4枚だけ": "3枚と4枚のときの合計をそれぞれ360度と比べよう。"
+      }
+    },
+    "gpr-geo-c19-r2-p1-1-q": {
+      "validator": "exact",
+      "answer": "平行",
+      "wrongReasons": {
+        "垂直": "同じ向きの直線を、別の場所に引こう。",
+        "ねじれの位置": "同じ向きの直線を、別の場所に引こう。"
+      }
+    },
+    "gpr-gp-guide-4-11-2-1-q": {
+      "validator": "exact",
+      "answer": "判定できない",
+      "wrongReasons": {
+        "必ず判定できる": "定規の向きを変えても縁との角は同じだった。",
+        "定規の長さが分かれば判定できる": "定規の向きを変えても縁との角は同じだった。"
+      }
+    },
+    "gpr-gp-guide-4-11-4-1-q": {
+      "validator": "exact",
+      "answer": "垂直な平面",
+      "wrongReasons": {
+        "平行な平面": "背を真横に切ったときの切り口を想像しよう。",
+        "斜めに交わる平面": "背を真横に切ったときの切り口を想像しよう。"
+      }
+    },
+    "gpr-geo-c19-r2-p3-1-q": {
+      "validator": "exact",
+      "answer": "左端から下に向かう辺",
+      "wrongReasons": {
+        "手前の上辺そのもの": "同じ点から出て、交線と直角になる辺を探そう。",
+        "左端から右下へ向かう対角線": "同じ点から出て、交線と直角になる辺を探そう。"
+      }
+    },
+    "gpr-geo-c23-r2-p3-1-q": {
+      "validator": "exact",
+      "answer": "$OP\\perp\\ell$",
+      "wrongReasons": {
+        "$OP\\parallel\\ell$": "平面に垂直な直線は、その平面内のどの方向とも直角をなす。",
+        "$OP\\parallel OH$": "平面に垂直な直線は、その平面内のどの方向とも直角をなす。"
+      }
+    },
+    "gpr-geo-c23-r2-p3-2-q": {
+      "validator": "exact",
+      "answer": "垂直",
+      "wrongReasons": {
+        "平行": "平面内の交わる二方向に垂直な直線の性質を使おう。",
+        "平面に含まれる": "平面内の交わる二方向に垂直な直線の性質を使おう。"
+      }
+    },
+    "gpr-geo-c23-r2-p5-3-q": {
+      "validator": "exact",
+      "answer": "$\\ell$ と $OH$",
+      "wrongReasons": {
+        "$\\ell$ と $PH$": "平面の外にある P を通る直線は、平面内の直線には使えない。",
+        "$OH$ と $PH$": "平面の外にある P を通る直線は、平面内の直線には使えない。"
+      }
+    },
+    "gpr-gp-guide-4-13-1-1-q": {
+      "validator": "exact",
+      "answer": "$EF$",
+      "wrongReasons": {
+        "$BF$": "正方形 ABFE で AB の向かいにある辺を探そう。",
+        "$GF$": "正方形 ABFE で AB の向かいにある辺を探そう。"
+      }
+    },
+    "gpr-gp-guide-4-13-2-1-q": {
+      "validator": "exact",
+      "answer": "$FB$ と $FG$",
+      "wrongReasons": {
+        "$FB$ と $CG$": "二本とも F を端点に持つ辺を選ぼう。",
+        "$FG$ と $BC$": "二本とも F を端点に持つ辺を選ぼう。"
+      }
+    },
+    "gpr-gp-guide-4-14-1-1-q": {
+      "validator": "exact",
+      "answer": "$CF$",
+      "wrongReasons": {
+        "$BF$": "共通の頂点 A の反対側にある二点を結ぼう。",
+        "$AB$": "共通の頂点 A の反対側にある二点を結ぼう。"
+      }
+    },
+    "gpr-gp-guide-4-14-4-1-q": {
+      "validator": "exact",
+      "answer": "$AC=AF=CF$",
+      "wrongReasons": {
+        "$AC=AF<CF$": "各正方形で一辺の長さは同じだ。",
+        "$AC<AF=CF$": "各正方形で一辺の長さは同じだ。"
+      }
+    },
+    "gpr-gp-guide-4-15-1-1-q": {
+      "validator": "exact",
+      "answer": "$HG$",
+      "wrongReasons": {
+        "$AH$": "二つの面の名前に共通する二点を探そう。",
+        "$DH$": "二つの面の名前に共通する二点を探そう。"
+      }
+    },
+    "gpr-gp-guide-4-15-1-2-q": {
+      "validator": "exact",
+      "answer": "$AH$",
+      "wrongReasons": {
+        "$HB$": "面 AHGB と面 ADHE の両方にある直線を探そう。",
+        "$AG$": "面 AHGB と面 ADHE の両方にある直線を探そう。"
+      }
+    },
+    "gpr-gp-guide-4-16-1-1-q": {
+      "validator": "exact",
+      "answer": "$DC$",
+      "wrongReasons": {
+        "$BC$": "面 BFGC の上にある辺を除外しよう。",
+        "$CG$": "面 BFGC の上にある辺を除外しよう。"
+      }
+    },
+    "gpr-geo-s4e01-4-r2-p3-1-q": {
+      "validator": "exact",
+      "answer": "$BC$ と $CG$",
+      "wrongReasons": {
+        "$BC$ と $FG$": "二辺が C で交わるかどうかを確かめよう。",
+        "$BF$ と $CG$": "二辺が C で交わるかどうかを確かめよう。"
+      }
+    },
+    "gpr-gp-guide-4-17-2-3-q": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$AD$": "両方の面にある頂点を二つ選ぼう。",
+        "$BC$": "両方の面にある頂点を二つ選ぼう。"
+      }
+    },
+    "gpr-geo-s4e02-1-r2-p3-1-q": {
+      "validator": "exact",
+      "answer": "$AC$ と $DO$",
+      "wrongReasons": {
+        "$AD$ と $OC$": "問題文で M がのっていると分かる直線と、先ほどの交線を組み合わせよう。",
+        "$OA$ と $DC$": "問題文で M がのっていると分かる直線と、先ほどの交線を組み合わせよう。"
+      }
+    },
+    "gpr-gp-guide-4-17-5-1-q": {
+      "validator": "exact",
+      "answer": "$DE$",
+      "wrongReasons": {
+        "$OD$": "D を通って底面に垂直な辺を探そう。",
+        "$OE$": "D を通って底面に垂直な辺を探そう。"
+      }
+    },
+    "gpr-gp-guide-4-17-5-2-q": {
+      "validator": "exact",
+      "answer": "$\\triangle ODE$",
+      "wrongReasons": {
+        "$\\triangle OED$": "O に O、直角の頂点 M に D を対応させよう。",
+        "$\\triangle DOE$": "O に O、直角の頂点 M に D を対応させよう。"
+      }
+    },
+    "gpr-gp-guide-4-18-2-2-q": {
+      "validator": "exact",
+      "answer": "$OA^2+OC^2$",
+      "wrongReasons": {
+        "$OA^2+OB^2$": "底面の直角をはさむ二辺を使おう。",
+        "$OC^2-OA^2$": "底面の直角をはさむ二辺を使おう。"
+      }
+    },
+    "gpr-gp-guide-4-18-7-2-q": {
+      "validator": "exact",
+      "answer": "$OB^2+OM^2$",
+      "wrongReasons": {
+        "$OB^2-OM^2$": "O で直交する二辺を探そう。",
+        "$OB^2+OD^2$": "O で直交する二辺を探そう。"
+      }
+    },
+    "gpr-gp-guide-4-18-13-1-q": {
+      "validator": "exact",
+      "answer": "$\\angle GMN$",
+      "wrongReasons": {
+        "$\\angle GNM$": "直線 BM が二本の平行線と交わる点は B と M だ。",
+        "$\\angle MGN$": "直線 BM が二本の平行線と交わる点は B と M だ。"
+      }
+    },
+    "gpr-gp-guide-4-18-13-2-q": {
+      "validator": "exact",
+      "answer": "$OB:NM$",
+      "wrongReasons": {
+        "$NM:OB$": "B と M、O と N が対応する。",
+        "$OB:OM$": "B と M、O と N が対応する。"
+      }
+    },
+    "gpr-gp-guide-4-18-14-1-q": {
+      "validator": "exact",
+      "answer": "$BG+GM$",
+      "wrongReasons": {
+        "$BG-GM$": "部分の比を全体に対する割合に直そう。",
+        "$GM-BG$": "部分の比を全体に対する割合に直そう。"
+      }
+    },
+    "gpr-gp-guide-4-19-5-2-q": {
+      "validator": "exact",
+      "answer": "$V_1+V_2+V_3+V_4$",
+      "wrongReasons": {
+        "$(V_1+V_2+V_3+V_4)/4$": "点 P が中心からずれていると、四つの体積は同じとは限らない。",
+        "$4V_1$": "点 P が中心からずれていると、四つの体積は同じとは限らない。"
+      }
+    },
+    "gpr-gp-guide-4-20-2-1-q": {
+      "validator": "exact",
+      "answer": "$Sh/3$",
+      "wrongReasons": {
+        "$Sh/2$": "面積 S の三角形を底面とし、高さを h とする錐を考えよう。",
+        "$Sh$": "面積 S の三角形を底面とし、高さを h とする錐を考えよう。"
+      }
+    },
+    "gpr-gp-guide-4-20-8-1-q": {
+      "validator": "exact",
+      "answer": "もとの体積と一面の面積は変わらないから",
+      "wrongReasons": {
+        "四つの小さな四面体の体積が常に等しいから": "右辺の V と S が表す量を確かめよう。",
+        "四つの距離がそれぞれ一定だから": "右辺の V と S が表す量を確かめよう。"
+      }
+    },
+    "gpr-gp-guide-4-21-2-3-q": {
+      "validator": "exact",
+      "answer": "$EP$ と $HD$",
+      "wrongReasons": {
+        "$PD$ と $EH$": "同じ側面の中で、二つの平行な辺を結ぶ辺を探そう。",
+        "$EP$ と $HG$": "同じ側面の中で、二つの平行な辺を結ぶ辺を探そう。"
+      }
+    },
+    "gpr-gp-guide-4-21-4-1-q": {
+      "validator": "exact",
+      "answer": "$\\triangle IHE$",
+      "wrongReasons": {
+        "$\\triangle IEH$": "I から D の先に H、P の先に E がある。",
+        "$\\triangle HIE$": "I から D の先に H、P の先に E がある。"
+      }
+    },
+    "gpr-gp-guide-4-21-6-1-q": {
+      "validator": "exact",
+      "answer": "$IH-ID$",
+      "wrongReasons": {
+        "$IH+ID$": "長い方の線分から ID を取り除こう。",
+        "$ID-IH$": "長い方の線分から ID を取り除こう。"
+      }
+    },
+    "gpr-gp-guide-4-21-13-1-q": {
+      "validator": "exact",
+      "answer": "$IH$ と $ID$",
+      "wrongReasons": {
+        "$ID$ と $IH$": "共通の頂点 I から、それぞれの底面へ垂直に下ろそう。",
+        "$IE$ と $IP$": "共通の頂点 I から、それぞれの底面へ垂直に下ろそう。"
+      }
+    },
+    "gpr-gp-guide-5-0-2-3-q": {
+      "validator": "exact",
+      "answer": "方べきの定理",
+      "wrongReasons": {
+        "円周角の定理": "一本の弦を二つに分けた長さの積を考えよう。",
+        "三平方の定理": "一本の弦を二つに分けた長さの積を考えよう。"
+      }
+    },
+    "gpr-gp-guide-5-0-5-1-q": {
+      "validator": "exact",
+      "answer": "$PC$",
+      "wrongReasons": {
+        "$AC$": "点 C から直線 PA に下ろした垂線を探そう。",
+        "$PB$": "点 C から直線 PA に下ろした垂線を探そう。"
+      }
+    },
+    "gpr-gp-guide-5-1-2-2-q": {
+      "validator": "exact",
+      "answer": "$CD$",
+      "wrongReasons": {
+        "$BE$": "二つの線分を P でつないだときの両端に注目しよう。",
+        "$AD$": "二つの線分を P でつないだときの両端に注目しよう。"
+      }
+    },
+    "gpr-gp-guide-5-1-2-3-q": {
+      "validator": "exact",
+      "answer": "$\\triangle ACD$",
+      "wrongReasons": {
+        "$\\triangle ABC$": "二辺の端点を合わせて三つの頂点を確かめよう。",
+        "$\\triangle BCD$": "二辺の端点を合わせて三つの頂点を確かめよう。"
+      }
+    },
+    "gpr-gp-guide-5-1-2-4-q": {
+      "validator": "exact",
+      "answer": "$B$",
+      "wrongReasons": {
+        "$Q$": "直線 EP を E から P の先までたどろう。",
+        "$C$": "直線 EP を E から P の先までたどろう。"
+      }
+    },
+    "gpr-gp-guide-5-1-3-1-q": {
+      "validator": "exact",
+      "answer": "メネラウスの定理",
+      "wrongReasons": {
+        "チェバの定理": "三本の直線が一点に集まる場合と、一本の直線が三辺やその延長を横切る場合を区別しよう。",
+        "中点連結定理": "三本の直線が一点に集まる場合と、一本の直線が三辺やその延長を横切る場合を区別しよう。"
+      }
+    },
+    "gpr-gp-guide-5-1-4-1-q": {
+      "validator": "exact",
+      "answer": "$\\frac{DB}{BA}$",
+      "wrongReasons": {
+        "$\\frac{BA}{DB}$": "三つ目の比でも、分子は出発点から交点までの長さにしよう。",
+        "$\\frac{DB}{DA}$": "三つ目の比でも、分子は出発点から交点までの長さにしよう。"
+      }
+    },
+    "gpr-gp-guide-5-2-2-2-q": {
+      "validator": "exact",
+      "answer": "$\\angle DBC$",
+      "wrongReasons": {
+        "$\\angle BCD$": "直線 AB が二本の平行線と交わる点 A と B で角を見よう。",
+        "$\\angle BDC$": "直線 AB が二本の平行線と交わる点 A と B で角を見よう。"
+      }
+    },
+    "gpr-gp-guide-5-2-2-4-q": {
+      "validator": "exact",
+      "answer": "$\\triangle DBC$",
+      "wrongReasons": {
+        "$\\triangle DCB$": "D は D に、A は B に対応する。",
+        "$\\triangle BDC$": "D は D に、A は B に対応する。"
+      }
+    },
+    "gpr-gp-guide-5-2-7-1-q": {
+      "validator": "exact",
+      "answer": "$C,P,D,Q$",
+      "wrongReasons": {
+        "$C,D,P,Q$": "P は線分 CD の内点だ。Q が CD のどちらの端の先にあるか確かめよう。",
+        "$C,P,Q,D$": "P は線分 CD の内点だ。Q が CD のどちらの端の先にあるか確かめよう。"
+      }
+    },
+    "gpr-geo-e02-reviewed-4-1-q": {
+      "validator": "exact",
+      "answer": "$\\angle CAD$",
+      "wrongReasons": {
+        "$\\angle ABD$": "二等分線 AD をはさんで、頂点 A にできる二つの角を見よう。",
+        "$\\angle ACD$": "二等分線 AD をはさんで、頂点 A にできる二つの角を見よう。"
+      }
+    },
+    "gpr-geo-e02-reviewed-11-block-1-q": {
+      "validator": "exact",
+      "answer": "$\\angle IBA$",
+      "wrongReasons": {
+        "$\\angle IAB$": "頂点 B から出る半直線 BI の両側の角を比べよう。",
+        "$\\angle BIA$": "頂点 B から出る半直線 BI の両側の角を比べよう。"
+      }
+    },
+    "gpr-geo-e02-reviewed-14-1-q": {
+      "validator": "exact",
+      "answer": "外角",
+      "wrongReasons": {
+        "内角": "辺 AI を延長して、辺 IB との間にできる角を見よう。",
+        "頂点 A の角の対頂角": "辺 AI を延長して、辺 IB との間にできる角を見よう。"
+      }
+    },
+    "gpr-geo-e03-reviewed-8-1-q": {
+      "validator": "exact",
+      "answer": "$\\angle BDT$",
+      "wrongReasons": {
+        "$\\angle DBT$": "弦 BT の両端を小さい円上の点 D と結ぼう。",
+        "$\\angle BTD$": "弦 BT の両端を小さい円上の点 D と結ぼう。"
+      }
+    },
+    "gpr-geo-e03-reviewed-11-2-q": {
+      "validator": "exact",
+      "answer": "$\\triangle TAC$",
+      "wrongReasons": {
+        "$\\triangle TCA$": "T は T に、D は C に対応する。",
+        "$\\triangle ATC$": "T は T に、D は C に対応する。"
+      }
+    },
+    "gpr-gp-guide-5-5-2-2-q": {
+      "validator": "exact",
+      "answer": "$ABC$",
+      "wrongReasons": {
+        "$ABD$": "P は AB 上、Q は BC 上にある。",
+        "$BCD$": "P は AB 上、Q は BC 上にある。"
+      }
+    },
+    "gpr-gp-guide-5-5-2-3-q": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$BD$": "両方の面に含まれる二つの頂点を結ぼう。",
+        "$AD$": "両方の面に含まれる二つの頂点を結ぼう。"
+      }
+    },
+    "gpr-gp-guide-5-5-3-1-q": {
+      "validator": "exact",
+      "answer": "平行",
+      "wrongReasons": {
+        "垂直": "二辺の中点を結ぶ線分と残りの一辺の向きを比べよう。",
+        "同一直線上にある": "二辺の中点を結ぶ線分と残りの一辺の向きを比べよう。"
+      }
+    },
+    "gpr-gp-guide-5-5-5-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac12 AC$",
+      "wrongReasons": {
+        "$\\frac12 DC$": "中点のない辺がどれかを確かめよう。",
+        "$\\frac12 DA$": "中点のない辺がどれかを確かめよう。"
+      }
+    },
+    "gpr-gp-guide-5-6-9-1-q": {
+      "validator": "exact",
+      "answer": "方べきの定理の逆",
+      "wrongReasons": {
+        "方べきの定理": "円があることを仮定したのか、積が等しいことを確かめたのかを区別しよう。",
+        "円周角の定理の逆": "円があることを仮定したのか、積が等しいことを確かめたのかを区別しよう。"
+      }
+    },
+    "gpr-geo-e05-r2-p4-2-q": {
+      "validator": "exact",
+      "answer": "$\\angle ECF$",
+      "wrongReasons": {
+        "$\\angle CEF$": "F は線分 CD 上にあり、半直線 CF と CD は重なる。",
+        "$\\angle CFE$": "F は線分 CD 上にあり、半直線 CF と CD は重なる。"
+      }
+    },
+    "gpr-geo-e05-r2-p4-3-q": {
+      "validator": "exact",
+      "answer": "対頂角",
+      "wrongReasons": {
+        "錯角": "二直線が F で交わってできる角の位置を見よう。",
+        "同位角": "二直線が F で交わってできる角の位置を見よう。"
+      }
+    },
+    "gpr-geo-e05-r2-p4-5-q": {
+      "validator": "exact",
+      "answer": "$\\triangle CEF$",
+      "wrongReasons": {
+        "$\\triangle CFE$": "B と C の角が等しく、F と F の角も等しい。",
+        "$\\triangle ECF$": "B と C の角が等しく、F と F の角も等しい。"
+      }
+    },
+    "gpr-gp-guide-5-6-12-1-q": {
+      "validator": "exact",
+      "answer": "$DF:EF$",
+      "wrongReasons": {
+        "$EF:DF$": "左辺と同じ順に、D と F に対応する点を確かめよう。",
+        "$DF:CF$": "左辺と同じ順に、D と F に対応する点を確かめよう。"
+      }
+    },
+    "gpr-geo-e06-reviewed-3-4-q": {
+      "validator": "exact",
+      "answer": "中心を通る弦",
+      "wrongReasons": {
+        "直線 OP に垂直な弦": "半径と OP を同じ直線上に並べてみよう。",
+        "直線 OP と45°の角をなす弦": "半径と OP を同じ直線上に並べてみよう。"
+      }
+    },
+    "gpr-gp-guide-5-7-1-1-q": {
+      "validator": "exact",
+      "answer": "$Q,P,O,R$",
+      "wrongReasons": {
+        "$Q,O,P,R$": "P は円内にあり、Q の方が P に近い。",
+        "$P,Q,O,R$": "P は円内にあり、Q の方が P に近い。"
+      }
+    },
+    "gpr-geo-e06-reviewed-7-1-q": {
+      "validator": "exact",
+      "answer": "方べきの定理",
+      "wrongReasons": {
+        "円周角の定理": "交わる二つの弦が分けられてできる四つの長さに注目しよう。",
+        "接弦定理": "交わる二つの弦が分けられてできる四つの長さに注目しよう。"
+      }
+    },
+    "gpr-gp-guide-5-7-5-1-q": {
+      "validator": "exact",
+      "answer": "$PC$",
+      "wrongReasons": {
+        "$PD$": "頂点 C から直線 AB に下ろした垂線を探そう。",
+        "$AC$": "頂点 C から直線 AB に下ろした垂線を探そう。"
+      }
+    },
+    "gpr-gp-guide-5-8-1-1-q": {
+      "validator": "exact",
+      "answer": "$C$",
+      "wrongReasons": {
+        "$B$": "辺 BC と辺 AC の共通の端を探そう。",
+        "$A$": "辺 BC と辺 AC の共通の端を探そう。"
+      }
+    },
+    "gpr-gp-guide-5-8-1-2-q": {
+      "validator": "exact",
+      "answer": "$B$",
+      "wrongReasons": {
+        "$E$": "E は辺 BC を B の先まで延ばしたところにある。",
+        "$A$": "E は辺 BC を B の先まで延ばしたところにある。"
+      }
+    },
+    "gpr-gp-guide-5-8-5-1-q": {
+      "validator": "exact",
+      "answer": "$CD\\cdot CA$",
+      "wrongReasons": {
+        "$CD\\cdot DA$": "二本目の割線でも、始点をそろえて近い点と遠い点までの距離を掛けよう。",
+        "$CA\\cdot DA$": "二本目の割線でも、始点をそろえて近い点と遠い点までの距離を掛けよう。"
+      }
+    },
+    "gpr-geo-e07-2-reviewed-4-block-1-q": {
+      "validator": "exact",
+      "answer": "$\\triangle DEC$",
+      "wrongReasons": {
+        "$\\triangle ABC$": "DE の両端に、もう一つどの頂点を加えれば辺 EC ができるだろう。",
+        "$\\triangle ABD$": "DE の両端に、もう一つどの頂点を加えれば辺 EC ができるだろう。"
+      }
+    },
+    "gpr-geo-e07-2-reviewed-4-block-2-q": {
+      "validator": "exact",
+      "answer": "$A$",
+      "wrongReasons": {
+        "$C$": "P は辺 AB 上にあり、D は辺 AC 上にある。",
+        "$E$": "P は辺 AB 上にあり、D は辺 AC 上にある。"
+      }
+    },
+    "gpr-geo-e07-2-reviewed-4-block-3-q": {
+      "validator": "exact",
+      "answer": "メネラウスの定理",
+      "wrongReasons": {
+        "チェバの定理": "三本の線が一点に集まる配置か、一本の直線が三辺やその延長を横切る配置かを見よう。",
+        "中点連結定理": "三本の線が一点に集まる配置か、一本の直線が三辺やその延長を横切る配置かを見よう。"
+      }
+    },
+    "gpr-geo-e07-3-reviewed-4-block-1-q": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$DE$": "両端が円周上にあり、途中で P を通る線分を探そう。",
+        "$BE$": "両端が円周上にあり、途中で P を通る線分を探そう。"
+      }
+    },
+    "gpr-geo-e07-3-reviewed-4-block-2-q": {
+      "validator": "exact",
+      "answer": "$DE$",
+      "wrongReasons": {
+        "$BE$": "P と D の両方を通る直線を追おう。",
+        "$AD$": "P と D の両方を通る直線を追おう。"
+      }
+    },
+    "gpr-geo-e07-3-reviewed-8-1-q": {
+      "validator": "exact",
+      "answer": "$PD\\cdot PE$",
+      "wrongReasons": {
+        "$PA\\cdot PE$": "同じ弦の両端までの距離を一組にしよう。",
+        "$PB\\cdot PD$": "同じ弦の両端までの距離を一組にしよう。"
+      }
+    },
+    "gpr-geo-e07-3-reviewed-8-2-q": {
+      "validator": "exact",
+      "answer": "$5t$",
+      "wrongReasons": {
+        "$2t$": "比の一単位を t として表そう。",
+        "$8t$": "比の一単位を t として表そう。"
+      }
+    },
+    "gpr-gp-guide-5-11-2-1-q": {
+      "validator": "exact",
+      "answer": "交わる二直線",
+      "wrongReasons": {
+        "平行な二直線": "平面の向きを決めるには、異なる二方向が必要だ。",
+        "一本の直線": "平面の向きを決めるには、異なる二方向が必要だ。"
+      }
+    },
+    "gpr-gp-guide-5-11-3-1-q": {
+      "validator": "exact",
+      "answer": "$CA$",
+      "wrongReasons": {
+        "$CB$": "B と D 以外の二頂点を結ぼう。",
+        "$AD$": "B と D 以外の二頂点を結ぼう。"
+      }
+    },
+    "gpr-gp-guide-5-11-5-1-q": {
+      "validator": "exact",
+      "answer": "$CGA$",
+      "wrongReasons": {
+        "$BDE$": "二本の直線上の三点を選ぼう。",
+        "$ABF$": "二本の直線上の三点を選ぼう。"
+      }
+    },
+    "gpr-gp-guide-5-11-7-1-q": {
+      "validator": "exact",
+      "answer": "$FG$",
+      "wrongReasons": {
+        "$FB$": "F を通り、正方形の面に垂直な辺を選ぼう。",
+        "$FE$": "F を通り、正方形の面に垂直な辺を選ぼう。"
+      }
+    },
+    "gpr-gp-guide-5-12-2-3-q": {
+      "validator": "exact",
+      "answer": "$A$",
+      "wrongReasons": {
+        "$G$": "高さを表す線分のうち、底面にない方の端を選ぼう。",
+        "$P$": "高さを表す線分のうち、底面にない方の端を選ぼう。"
+      }
+    },
+    "gpr-gp-guide-5-12-2-4-q": {
+      "validator": "exact",
+      "answer": "$AE$",
+      "wrongReasons": {
+        "$BE$": "頂点 E から面 ABCD に垂直な辺を探そう。",
+        "$DE$": "頂点 E から面 ABCD に垂直な辺を探そう。"
+      }
+    },
+    "gpr-gp-guide-5-12-6-1-q": {
+      "validator": "exact",
+      "answer": "正三角形",
+      "wrongReasons": {
+        "直角二等辺三角形": "三辺の長さを比べよう。",
+        "鈍角三角形": "三辺の長さを比べよう。"
+      }
+    },
+    "gpr-gp-guide-5-12-8-2-q": {
+      "validator": "exact",
+      "answer": "$BD$",
+      "wrongReasons": {
+        "$DM$": "直角の向かいにある辺を探そう。",
+        "$BM$": "直角の向かいにある辺を探そう。"
+      }
     }
   }
 }
