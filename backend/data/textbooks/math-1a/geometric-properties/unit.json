@@ -319,7 +319,7 @@
         {
           "id": "pg-ratio-topic",
           "type": "topic",
-          "text": "導入例　内分と外分を図で区別する",
+          "text": "導入例　内分・外分と角の二等分線",
           "role": "application"
         },
         {
@@ -328,7 +328,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "△ABC で AB=8、AC=4、BC=6。角 A の内角と外角をそれぞれ二等分し、直線 BC との交点を D、E とする。"
+              "text": "△ABC で AB=8、AC=4、BC=6。∠A の内角の二等分線と辺 BC の交点を D、外角の二等分線と BC の延長との交点を E とする。BD、CE、DE の長さを求めよう。"
             }
           ]
         },
@@ -338,60 +338,70 @@
           "figureId": "pg-ratio-fig"
         },
         {
+          "id": "gp11c1-hanako",
+          "type": "dialogue",
+          "speaker": "hanako",
+          "text": "D は辺の上だけど、E は辺を延ばした先にあるね。"
+        },
+        {
+          "id": "gp11c1-sum-p",
           "type": "paragraph",
-          "id": "pg-ratio-step-1-read",
           "parts": [
             {
               "type": "text",
-              "text": "D は辺 BC の上にある。BD と DC の比は？"
+              "text": "B、D、C の順に並ぶので、BC は二つの線分の和 "
             },
             {
               "type": "choice",
-              "itemId": "pg-ratio-step-1"
+              "itemId": "gp11c1-sum"
+            },
+            {
+              "type": "text",
+              "text": " で表せる。"
             }
           ]
         },
         {
+          "id": "gp11c1-inner-def",
           "type": "paragraph",
-          "id": "pg-ratio-step-2-read",
           "parts": [
             {
               "type": "text",
-              "text": "BD+DC=6 より BD=4、DC=2。E は C の外側にある。BE と CE の間に成り立つ関係は？"
+              "text": "D のように線分 BC の内部にある点で分けることを内分という。次に B、C、E の並びを見ると、BC は "
             },
             {
               "type": "choice",
-              "itemId": "pg-ratio-step-2"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-ratio-reason",
-          "parts": [
+              "itemId": "gp11c1-diff"
+            },
             {
               "type": "text",
-              "text": "内角でも外角でも、比を決めるのは角をはさむ二辺。違うのは、二つの部分を足して全体にするか、引いて元の辺に戻すかだ。"
+              "text": " と表せる。"
             }
           ]
         },
         {
-          "type": "formula",
-          "id": "pg-ratio-calculation",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "BD:DC=BE:EC=2:1"
-            }
-          ]
-        },
-        {
-          "id": "pg-ratio-close",
+          "id": "gp11c1-outer-def",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "BE:CE=2:1 で差が6だから CE=6。DE=DC+CE=8。"
+              "text": "E のように線分の延長上の点で分けることを外分という。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-taro",
+          "type": "dialogue",
+          "speaker": "taro",
+          "text": "和や差は分かったけれど、それだけではそれぞれの長さは決まらないね。"
+        },
+        {
+          "id": "gp11c1-transition",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "長さを求めるために、角の二等分線が辺をどの比に分けるか調べよう。"
             }
           ]
         },
@@ -404,64 +414,6 @@
           "id": "geo-c01-source",
           "type": "note",
           "text": "深進数学A 教科書ガイド 新規著述の導入・原ガイド参照（p.68 / PDF 70）"
-        },
-        {
-          "id": "geo-c01-r2-p1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "線分の内側の点で分けると全体は二部分の和になる。"
-            },
-            {
-              "type": "math",
-              "latex": "D"
-            },
-            {
-              "type": "text",
-              "text": " が "
-            },
-            {
-              "type": "math",
-              "latex": "BC"
-            },
-            {
-              "type": "text",
-              "text": " 上なら "
-            },
-            {
-              "type": "math",
-              "latex": "BD+DC=BC"
-            },
-            {
-              "type": "text",
-              "text": "。一方、延長上に "
-            },
-            {
-              "type": "math",
-              "latex": "B,C,E"
-            },
-            {
-              "type": "text",
-              "text": " の順で並ぶなら、元の線分 "
-            },
-            {
-              "type": "math",
-              "latex": "BC"
-            },
-            {
-              "type": "text",
-              "text": " は "
-            },
-            {
-              "type": "choice",
-              "itemId": "math-geo-c01-r2-difference"
-            },
-            {
-              "type": "text",
-              "text": " と表す。内分と外分では、この和と差の違いを保つ。"
-            }
-          ]
         },
         {
           "id": "geo-c01-r2-p2",
@@ -637,54 +589,72 @@
           ]
         },
         {
-          "id": "geo-c01-r2-p7",
+          "id": "gp11c1-inner-example",
           "type": "marker",
           "kind": "example",
-          "text": "比と全体の長さを合わせる"
+          "text": "導入例に戻る"
         },
         {
-          "id": "geo-c01-r2-p8",
+          "id": "gp11c1-inner-ratio-p",
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "AB:AC=3:2,BC=10"
-            },
-            {
               "type": "text",
-              "text": " なら "
-            },
-            {
-              "type": "math",
-              "latex": "BD:DC=3:2"
-            },
-            {
-              "type": "text",
-              "text": " であり、"
-            },
-            {
-              "type": "math",
-              "latex": "BD"
-            },
-            {
-              "type": "text",
-              "text": " は "
+              "text": "AD は内角の二等分線だから、BD:DC=AB:AC= "
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c01-r2-length"
+              "itemId": "gp11c1-inner-ratio"
             },
             {
               "type": "text",
-              "text": "。外角の二等分線では延長上の点について "
+              "text": " =2:1。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-bd-p",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "BC=6 を 2:1 に内分すると、BD= "
             },
             {
-              "type": "math",
-              "latex": "BE:EC=AB:AC"
+              "type": "choice",
+              "itemId": "gp11c1-bd"
             },
             {
               "type": "text",
-              "text": " となるが、全体は差で計算する。この外角の場合と逆の根拠を、次の問1で確認する。"
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-dc-p",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "したがって DC=6−BD= "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp11c1-dc"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-outer-transition",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "次に E の位置を決めるため、外角の二等分線についても辺の比を調べよう。"
             }
           ]
         },
@@ -951,6 +921,86 @@
             {
               "type": "text",
               "text": " は実際の外角二等分線に一致し、逆の向きも証明できた。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-return-topic",
+          "type": "topic",
+          "text": "導入例に戻って外分の長さを求める",
+          "role": "application"
+        },
+        {
+          "id": "gp11c1-outer-theorem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "外角の二等分線の定理：AB≠AC のとき、外角の二等分線は向かいの辺 BC を AB:AC に外分する。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-outer-ratio-p",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "導入例では BE:EC=AB:AC= "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp11c1-outer-ratio"
+            },
+            {
+              "type": "text",
+              "text": " =2:1。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-ce-p",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "BE−CE=6 なので、比の差 2−1 に当たる CE は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp11c1-ce"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-de-p",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "D、C、E はこの順に並ぶので、DE=DC+CE=2+6= "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp11c1-de"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp11c1-conclusion",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "求める長さは BD=4、CE=6、DE=8。"
             }
           ]
         },
@@ -9281,18 +9331,6 @@
       ],
       "items": [
         {
-          "id": "math-geo-c01-r2-difference",
-          "label": "1",
-          "prompt": "内分と外分の全体を区別する",
-          "answerType": "text",
-          "choices": [
-            "$BE-CE$",
-            "$BE+CE$",
-            "$CE-BE$"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "math-geo-c01-r2-bases",
           "label": "2",
           "prompt": "面積の共通の高さを使う",
@@ -9301,18 +9339,6 @@
             "$BD^2:DC^2$",
             "$BD:DC$",
             "$AB:AC$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "math-geo-c01-r2-length",
-          "label": "3",
-          "prompt": "定理と内分計算を結ぶ",
-          "answerType": "text",
-          "choices": [
-            "$6$",
-            "$4$",
-            "$15$"
           ],
           "retryOnWrong": true
         },
@@ -10187,30 +10213,6 @@
           ]
         },
         {
-          "id": "pg-ratio-step-1",
-          "label": "1",
-          "prompt": "D は辺 BC の上にある。BD と DC の比は？",
-          "answerType": "text",
-          "choices": [
-            "1:2",
-            "4:3",
-            "2:1"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-ratio-step-2",
-          "label": "2",
-          "prompt": "BD+DC=6 より BD=4、DC=2。E は C の外側にある。BE と CE の間に成り立つ関係は？",
-          "answerType": "text",
-          "choices": [
-            "CE−BE=6",
-            "BE−CE=6",
-            "BE+CE=6"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "pg-centroid-step-1",
           "label": "1",
           "prompt": "△GBM と △ABM で、直線 AM 上のどの底辺を比べれば高さが共通になるか。",
@@ -10305,6 +10307,102 @@
             "8"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "gp11c1-sum",
+          "label": "",
+          "prompt": "辺BCと二つの線分",
+          "answerType": "text",
+          "choices": [
+            "$BD+DE$",
+            "$BD+DC$",
+            "$BE+CE$"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp11c1-diff",
+          "label": "",
+          "prompt": "延長した線分の関係",
+          "answerType": "text",
+          "choices": [
+            "$CE-BE$",
+            "$BE-CE$",
+            "$BE+CE$"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp11c1-inner-ratio",
+          "label": "",
+          "prompt": "内角の二等分線を使う",
+          "answerType": "text",
+          "choices": [
+            "$4:8$",
+            "$8:4$",
+            "$6:4$"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp11c1-bd",
+          "label": "",
+          "prompt": "内分した長さ",
+          "answerType": "text",
+          "choices": [
+            "$2$",
+            "$4$",
+            "$3$"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp11c1-dc",
+          "label": "",
+          "prompt": "残りの長さ",
+          "answerType": "text",
+          "choices": [
+            "$4$",
+            "$2$",
+            "$6$"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp11c1-outer-ratio",
+          "label": "",
+          "prompt": "外角の二等分線を使う",
+          "answerType": "text",
+          "choices": [
+            "$4:8$",
+            "$8:4$",
+            "$8:6$"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp11c1-ce",
+          "label": "",
+          "prompt": "外分した長さ",
+          "answerType": "text",
+          "choices": [
+            "$3$",
+            "$6$",
+            "$12$"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp11c1-de",
+          "label": "",
+          "prompt": "二つの線分の和",
+          "answerType": "text",
+          "choices": [
+            "$6$",
+            "$8$",
+            "$10$"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -10315,6 +10413,7 @@
             "pg-ratio-topic",
             "geo-c01-topic",
             "geo-q01-topic",
+            "gp11c1-return-topic",
             "geo-q02-topic",
             "geo-q03-topic",
             "geo-s1e01-topic"
