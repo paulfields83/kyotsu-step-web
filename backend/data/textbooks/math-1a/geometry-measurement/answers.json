@@ -7078,30 +7078,6 @@
         "\\frac{2(\\sqrt3-1)}{2\\sqrt2(\\sqrt3-1)}": "角 A の余弦の分子には、先ほど求めた負の符号も入ります。"
       }
     },
-    "gm-step-1-37-1-q1": {
-      "validator": "exact",
-      "answer": "斜辺",
-      "wrongReasons": {
-        "対辺": "2つの定義を比べて共通の部分を探そう。",
-        "隣辺": "2つの定義を比べて共通の部分を探そう。"
-      }
-    },
-    "gm-step-2-5-1-q1": {
-      "validator": "exact",
-      "answer": "角 A に接しない辺",
-      "wrongReasons": {
-        "直角に向かい合う辺": "図の左右が変わっても、頂点 A を含むかどうかで判断できるよ。",
-        "角 A に接する直角辺": "図の左右が変わっても、頂点 A を含むかどうかで判断できるよ。"
-      }
-    },
-    "gm-step-3-12-1-q1": {
-      "validator": "exact",
-      "answer": "角 A の隣辺",
-      "wrongReasons": {
-        "斜辺": "正接は直角を挟む2辺の比だよ。",
-        "角 A の対辺": "正接は直角を挟む2辺の比だよ。"
-      }
-    },
     "gm-step-8-7-2-q1": {
       "validator": "exact",
       "answer": "AB\\cos A",
@@ -7230,14 +7206,6 @@
         "90^\\circ+75^\\circ": "2つの鋭角の和が直角になるようにしよう。"
       }
     },
-    "gm-step-15-9-1-q1": {
-      "validator": "exact",
-      "answer": "\\sin A",
-      "wrongReasons": {
-        "\\cos A": "角をもう一方の鋭角に替えると対辺と隣辺が入れ替わる。",
-        "-\\sin A": "角をもう一方の鋭角に替えると対辺と隣辺が入れ替わる。"
-      }
-    },
     "gm-step-16-11-1-q1": {
       "validator": "exact",
       "answer": "\\tan A",
@@ -7292,22 +7260,6 @@
       "wrongReasons": {
         "\\frac72": "両辺に x の係数の逆数を掛けよう。",
         "\\frac17": "両辺に x の係数の逆数を掛けよう。"
-      }
-    },
-    "gm-step-18-9-2-q1": {
-      "validator": "exact",
-      "answer": "\\sin A",
-      "wrongReasons": {
-        "\\cos A": "角 A の対辺を斜辺で割った比を使おう。",
-        "\\tan A": "角 A の対辺を斜辺で割った比を使おう。"
-      }
-    },
-    "gm-step-19-15-1-q1": {
-      "validator": "exact",
-      "answer": "90^\\circ",
-      "wrongReasons": {
-        "180^\\circ": "三角形 ABC の内角の和から直角を除こう。",
-        "45^\\circ": "三角形 ABC の内角の和から直角を除こう。"
       }
     },
     "gm-step-20-13-1-q1": {
@@ -7380,14 +7332,6 @@
       "wrongReasons": {
         "4+3": "分数どうしの積では分子どうしを掛けよう。",
         "4\\times5": "分数どうしの積では分子どうしを掛けよう。"
-      }
-    },
-    "gm-step-25-5-1-q1": {
-      "validator": "exact",
-      "answer": "対辺",
-      "wrongReasons": {
-        "斜辺": "同じ直角三角形で、基準にする鋭角を入れ替えよう。",
-        "隣辺": "同じ直角三角形で、基準にする鋭角を入れ替えよう。"
       }
     },
     "gm-step-26-14-1-q1": {
@@ -7510,28 +7454,12 @@
         "-\\cos\\theta": "分母の負号を分数全体の前に出そう。"
       }
     },
-    "gm-step-32-7-1-q1": {
-      "validator": "exact",
-      "answer": "横の座標",
-      "wrongReasons": {
-        "縦の座標": "余弦の定義に半径1を代入しよう。",
-        "原点からの距離": "余弦の定義に半径1を代入しよう。"
-      }
-    },
     "gm-step-33-16-1-q1": {
       "validator": "exact",
       "answer": "-\\frac yx",
       "wrongReasons": {
         "\\frac yx": "分母の符号を分数の前に移そう。",
         "-\\frac xy": "分母の符号を分数の前に移そう。"
-      }
-    },
-    "gm-step-34-5-1-q1": {
-      "validator": "exact",
-      "answer": "縦の座標",
-      "wrongReasons": {
-        "横の座標": "点を左右に反転したときに変わらないものを考えよう。",
-        "原点から見た方向": "点を左右に反転したときに変わらないものを考えよう。"
       }
     },
     "gm-step-35-18-1-q1": {
@@ -7590,14 +7518,6 @@
         "-9": "負の数をかっこごと2乗しよう。"
       }
     },
-    "gm-step-36-9-1-q1": {
-      "validator": "exact",
-      "answer": "鈍角",
-      "wrongReasons": {
-        "鋭角": "半円の上で y が正、x が負になる範囲を考えよう。",
-        "直角": "半円の上で y が正、x が負になる範囲を考えよう。"
-      }
-    },
     "gm-step-36-13-1-q1": {
       "validator": "exact",
       "answer": "-\\frac1{\\sqrt{10}}",
@@ -7636,22 +7556,6 @@
       "wrongReasons": {
         "90^\\circ-30^\\circ": "正弦が同じになるもう一方の点は y 軸について対称だよ。",
         "180^\\circ+30^\\circ": "正弦が同じになるもう一方の点は y 軸について対称だよ。"
-      }
-    },
-    "gm-step-41-6-1-q1": {
-      "validator": "exact",
-      "answer": "右側",
-      "wrongReasons": {
-        "左側": "余弦は単位円上の点の x 座標だよ。",
-        "軸上": "余弦は単位円上の点の x 座標だよ。"
-      }
-    },
-    "gm-step-42-18-1-q1": {
-      "validator": "exact",
-      "answer": "1:1",
-      "wrongReasons": {
-        "1:2": "座標の変化をそれぞれ読み取ろう。",
-        "2:1": "座標の変化をそれぞれ読み取ろう。"
       }
     },
     "gm-step-43-13-1-q1": {
@@ -7710,14 +7614,6 @@
         "\\sin(180^\\circ+C)": "A と B の和を、残りの内角 C で表そう。"
       }
     },
-    "gm-step-48-3-1-q1": {
-      "validator": "exact",
-      "answer": "反対になる",
-      "wrongReasons": {
-        "常に同じになる": "単位円上で y 軸をはさんだ2点の位置を比べよう。",
-        "ともに正になる": "単位円上で y 軸をはさんだ2点の位置を比べよう。"
-      }
-    },
     "gm-step-49-3-1-q1": {
       "validator": "exact",
       "answer": "\\frac49",
@@ -7748,14 +7644,6 @@
       "wrongReasons": {
         "0": "両辺に3を足そう。",
         "-3": "両辺に3を足そう。"
-      }
-    },
-    "gm-step-50-6-1-q1": {
-      "validator": "exact",
-      "answer": "180^\\circ-\\alpha",
-      "wrongReasons": {
-        "90^\\circ-\\alpha": "補角の余弦は符号だけが変わる。",
-        "180^\\circ+\\alpha": "補角の余弦は符号だけが変わる。"
       }
     },
     "gm-step-51-8-1-q1": {
@@ -7852,14 +7740,6 @@
       "wrongReasons": {
         "90^\\circ": "分子の x と負の x を消そう。",
         "360^\\circ": "分子の x と負の x を消そう。"
-      }
-    },
-    "gm-step-57-12-1-q1": {
-      "validator": "exact",
-      "answer": "\\frac c{\\sin C}",
-      "wrongReasons": {
-        "c\\sin C": "辺 c の向かいは角 C だよ。",
-        "\\frac c{\\cos C}": "辺 c の向かいは角 C だよ。"
       }
     },
     "gm-step-57-15-1-q1": {
@@ -8030,14 +7910,6 @@
         "2+3": "分母の平方根どうしを先に掛けよう。"
       }
     },
-    "gm-step-64-5-1-q1": {
-      "validator": "exact",
-      "answer": "2bc\\cos A",
-      "wrongReasons": {
-        "2ac\\cos B": "角 A を挟む2辺を選ぼう。",
-        "2ab\\cos C": "角 A を挟む2辺を選ぼう。"
-      }
-    },
     "gm-step-64-5-3-q1": {
       "validator": "exact",
       "answer": "\\frac{b^2+c^2-a^2}{2bc}",
@@ -8094,28 +7966,12 @@
         "-\\sqrt2": "分母は2になり、分子の負号は残る。"
       }
     },
-    "gm-step-64-16-1-q1": {
-      "validator": "exact",
-      "answer": "鈍角",
-      "wrongReasons": {
-        "鋭角": "余弦は単位円上の点の横座標に対応する。",
-        "直角": "余弦は単位円上の点の横座標に対応する。"
-      }
-    },
     "gm-step-64-16-3-q1": {
       "validator": "exact",
       "answer": "45^\\circ",
       "wrongReasons": {
         "30^\\circ": "直角二等辺三角形の辺の比を思い出そう。",
         "60^\\circ": "直角二等辺三角形の辺の比を思い出そう。"
-      }
-    },
-    "gm-step-64-16-4-q1": {
-      "validator": "exact",
-      "answer": "-\\cos\\theta",
-      "wrongReasons": {
-        "\\cos\\theta": "補角をとると横座標の符号が変わる。",
-        "-\\sin\\theta": "補角をとると横座標の符号が変わる。"
       }
     },
     "gm-step-64-16-5-q1": {
@@ -8132,22 +7988,6 @@
       "wrongReasons": {
         "6+4": "各辺の長さを2乗してから足そう。",
         "9+2": "各辺の長さを2乗してから足そう。"
-      }
-    },
-    "gm-step-67-16-1-q1": {
-      "validator": "exact",
-      "answer": ">",
-      "wrongReasons": {
-        "=": "分母が正なので、分子の 41−36 の符号を見よう。",
-        "<": "分母が正なので、分子の 41−36 の符号を見よう。"
-      }
-    },
-    "gm-step-68-24-1-q1": {
-      "validator": "exact",
-      "answer": "<",
-      "wrongReasons": {
-        ">": "分母の符号は正。分子の符号を調べよう。",
-        "=": "分母の符号は正。分子の符号を調べよう。"
       }
     },
     "gm-step-69-19-1-q1": {
@@ -8254,14 +8094,6 @@
         "\\frac{c^2}{2R}": "正弦を辺と直径の比に直し、分母も2乗しよう。"
       }
     },
-    "gm-step-73-7-1-q1": {
-      "validator": "exact",
-      "answer": "AH^2+CH^2",
-      "wrongReasons": {
-        "AH^2-CH^2": "直角を挟む2辺を選ぼう。",
-        "AB^2+CH^2": "直角を挟む2辺を選ぼう。"
-      }
-    },
     "gm-step-73-7-2-q1": {
       "validator": "exact",
       "answer": "3^2+6^2",
@@ -8292,22 +8124,6 @@
       "wrongReasons": {
         "\\frac3{3\\sqrt5}": "対辺と斜辺の長さを代入しよう。",
         "\\frac{3\\sqrt5}6": "対辺と斜辺の長さを代入しよう。"
-      }
-    },
-    "gm-step-74-5-1-q1": {
-      "validator": "exact",
-      "answer": "BC+CH",
-      "wrongReasons": {
-        "BC-CH": "B から C を通って H まで進もう。",
-        "BC+AH": "B から C を通って H まで進もう。"
-      }
-    },
-    "gm-step-74-7-1-q1": {
-      "validator": "exact",
-      "answer": "BH^2+AH^2",
-      "wrongReasons": {
-        "BH^2-AH^2": "直角三角形 ABH の斜辺を確認しよう。",
-        "BC^2+AH^2": "直角三角形 ABH の斜辺を確認しよう。"
       }
     },
     "gm-step-74-7-2-q1": {
@@ -8390,14 +8206,6 @@
         "\\frac{84}{48}": "分子と分母を入れ、12で約分しよう。"
       }
     },
-    "gm-step-77-11-1-q1": {
-      "validator": "exact",
-      "answer": "2AB\\cdot BM\\cos B",
-      "wrongReasons": {
-        "2AB\\cdot AM\\cos B": "角 B を挟む2辺に余弦定理を使おう。",
-        "2AB\\cdot BM\\sin B": "角 B を挟む2辺に余弦定理を使おう。"
-      }
-    },
     "gm-step-77-13-1-q1": {
       "validator": "exact",
       "answer": "6^2+4^2-42",
@@ -8436,14 +8244,6 @@
       "wrongReasons": {
         "10-2\\sqrt3": "平方を代入して整数部分をまとめよう。",
         "4-2\\sqrt3": "平方を代入して整数部分をまとめよう。"
-      }
-    },
-    "gm-step-78-20-1-q1": {
-      "validator": "exact",
-      "answer": "2ca",
-      "wrongReasons": {
-        "2ab": "角 B を挟む2辺を使おう。",
-        "2bc": "角 B を挟む2辺を使おう。"
       }
     },
     "gm-step-78-20-2-q1": {
@@ -8540,14 +8340,6 @@
       "wrongReasons": {
         "180^\\circ-45^\\circ": "辺を延長した直線上で補角をつくろう。",
         "180^\\circ+135^\\circ": "辺を延長した直線上で補角をつくろう。"
-      }
-    },
-    "gm-step-83-13-1-q1": {
-      "validator": "exact",
-      "answer": "BC\\sin\\angle HCB",
-      "wrongReasons": {
-        "BC\\cos C": "直角三角形 BCH で斜辺 BC と角 C の対辺を使おう。",
-        "AC\\sin C": "直角三角形 BCH で斜辺 BC と角 C の対辺を使おう。"
       }
     },
     "gm-step-83-17-1-q1": {
@@ -8678,14 +8470,6 @@
         "\\sqrt3": "分子と分母に同じ平方根を掛けよう。"
       }
     },
-    "gm-step-87-31-1-q1": {
-      "validator": "exact",
-      "answer": "OH^2+AH^2",
-      "wrongReasons": {
-        "OH^2-AH^2": "直角三角形 OHA の斜辺は OA だよ。",
-        "AH^2-OH^2": "直角三角形 OHA の斜辺は OA だよ。"
-      }
-    },
     "gm-step-87-34-1-q1": {
       "validator": "exact",
       "answer": "2^2\\cdot3",
@@ -8724,22 +8508,6 @@
       "wrongReasons": {
         "18\\times3": "根号の外に出せる平方数を見つけよう。",
         "36+3": "根号の外に出せる平方数を見つけよう。"
-      }
-    },
-    "gm-step-91-12-1-q1": {
-      "validator": "exact",
-      "answer": "\\frac12br",
-      "wrongReasons": {
-        "\\frac12ar": "それぞれ CA と AB を底辺にすると、高さは共通だよ。",
-        "\\frac12cr": "それぞれ CA と AB を底辺にすると、高さは共通だよ。"
-      }
-    },
-    "gm-step-91-12-1-q2": {
-      "validator": "exact",
-      "answer": "\\frac12cr",
-      "wrongReasons": {
-        "\\frac12br": "それぞれ CA と AB を底辺にすると、高さは共通だよ。",
-        "\\frac12ar": "それぞれ CA と AB を底辺にすると、高さは共通だよ。"
       }
     },
     "gm-step-91-16-1-q1": {
@@ -8798,14 +8566,6 @@
         "xyv": "後ろの2項も同じかっこができるようにしよう。"
       }
     },
-    "gm-step-95-6-1-q1": {
-      "validator": "exact",
-      "answer": "AB^2+AD^2",
-      "wrongReasons": {
-        "AB^2-AD^2": "面 ABD で直角を挟む2辺を選ぼう。",
-        "AD^2+AE^2": "面 ABD で直角を挟む2辺を選ぼう。"
-      }
-    },
     "gm-step-95-6-1-q2": {
       "validator": "exact",
       "answer": "2^2+1^2",
@@ -8814,28 +8574,12 @@
         "1^2+3^2": "面 ABD で直角を挟む2辺を選ぼう。"
       }
     },
-    "gm-step-95-8-1-q1": {
-      "validator": "exact",
-      "answer": "AD^2+AE^2",
-      "wrongReasons": {
-        "AB^2+AE^2": "三角形 ADE の斜辺に注目しよう。",
-        "AE^2-AD^2": "三角形 ADE の斜辺に注目しよう。"
-      }
-    },
     "gm-step-95-8-1-q2": {
       "validator": "exact",
       "answer": "1^2+3^2",
       "wrongReasons": {
         "2^2+3^2": "三角形 ADE の斜辺に注目しよう。",
         "3^2-1^2": "三角形 ADE の斜辺に注目しよう。"
-      }
-    },
-    "gm-step-95-10-1-q1": {
-      "validator": "exact",
-      "answer": "AE^2+AB^2",
-      "wrongReasons": {
-        "AE^2+AD^2": "三角形 ABE で三平方の定理を使おう。",
-        "AE^2-AB^2": "三角形 ABE で三平方の定理を使おう。"
       }
     },
     "gm-step-95-10-1-q2": {
@@ -8926,14 +8670,6 @@
         "\\frac12\\cdot2\\cdot3": "底辺 AB に垂直な AD を高さにしよう。"
       }
     },
-    "gm-step-97-9-1-q1": {
-      "validator": "exact",
-      "answer": "\\frac13 S_{ABD}\\cdot EA",
-      "wrongReasons": {
-        "\\frac12 S_{ABD}\\cdot EA": "三角錐の体積は底面積と高さの積の3分の1だよ。",
-        "S_{ABD}\\cdot EA": "三角錐の体積は底面積と高さの積の3分の1だよ。"
-      }
-    },
     "gm-step-97-9-1-q2": {
       "validator": "exact",
       "answer": "\\frac13\\cdot1\\cdot3",
@@ -8990,14 +8726,6 @@
         "90^\\circ-30^\\circ": "頂角を引いた残りを等しい2つの底角に分けよう。"
       }
     },
-    "gm-step-100-10-1-q1": {
-      "validator": "exact",
-      "answer": "\\angle ABC-\\angle ABH",
-      "wrongReasons": {
-        "\\angle ABC+\\angle ABH": "B の角を分ける BH に注目しよう。",
-        "\\angle ABH-\\angle ABC": "B の角を分ける BH に注目しよう。"
-      }
-    },
     "gm-step-100-18-1-q1": {
       "validator": "exact",
       "answer": "2\\cdot\\frac12",
@@ -9012,14 +8740,6 @@
       "wrongReasons": {
         "2\\cdot\\frac12": "隣辺を求めるには余弦を使おう。",
         "2\\div\\frac{\\sqrt3}2": "隣辺を求めるには余弦を使おう。"
-      }
-    },
-    "gm-step-100-25-1-q1": {
-      "validator": "exact",
-      "answer": "AC-AH",
-      "wrongReasons": {
-        "AC+AH": "A から C の間に H がある。",
-        "AB-BH": "A から C の間に H がある。"
       }
     },
     "gm-step-101-17-1-q1": {
@@ -9270,22 +8990,6 @@
         "\\frac52": "分母の分数を逆数にして掛けよう。"
       }
     },
-    "gm-step-109-7-1-q1": {
-      "validator": "exact",
-      "answer": "\\frac12 AB\\cdot BC\\sin\\theta",
-      "wrongReasons": {
-        "\\frac12 AB\\cdot AC\\sin\\theta": "角 B を挟む2辺を選ぼう。",
-        "\\frac12 AB\\cdot BC\\cos\\theta": "角 B を挟む2辺を選ぼう。"
-      }
-    },
-    "gm-step-109-7-2-q1": {
-      "validator": "exact",
-      "answer": "\\frac12 CD\\cdot DA\\sin\\theta",
-      "wrongReasons": {
-        "\\frac12 CD\\cdot DA\\cos\\theta": "角 D の正弦を、その補角の正弦に置き換えよう。",
-        "\\frac12 AC\\cdot DA\\sin\\theta": "角 D の正弦を、その補角の正弦に置き換えよう。"
-      }
-    },
     "gm-step-109-7-3-q1": {
       "validator": "exact",
       "answer": "10",
@@ -9348,22 +9052,6 @@
       "wrongReasons": {
         "2": "面積公式の2分の1と正弦の2分の1を掛けよう。",
         "8": "面積公式の2分の1と正弦の2分の1を掛けよう。"
-      }
-    },
-    "gm-step-112-5-1-q1": {
-      "validator": "exact",
-      "answer": "\\frac{OB}{AB}",
-      "wrongReasons": {
-        "\\frac{AB}{OB}": "三角形 ABO で角 B の隣辺を斜辺で割ろう。",
-        "\\frac{OA}{AB}": "三角形 ABO で角 B の隣辺を斜辺で割ろう。"
-      }
-    },
-    "gm-step-112-7-1-q1": {
-      "validator": "exact",
-      "answer": "\\sqrt2:1",
-      "wrongReasons": {
-        "1:\\sqrt2": "斜辺と直角を挟む辺の比を思い出そう。",
-        "2:1": "斜辺と直角を挟む辺の比を思い出そう。"
       }
     },
     "gm-step-112-14-1-q1": {
