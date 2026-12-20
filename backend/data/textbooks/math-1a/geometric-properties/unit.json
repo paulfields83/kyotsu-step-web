@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 10,
+  "revision": 11,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -16506,11 +16506,15 @@
         },
         {
           "id": "side-angle-order",
-          "title": "三角形の辺と角の大小",
+          "title": "三角形の辺と角の大小・三角形の成立条件",
           "topicIds": [
             "pg-order-topic",
             "geo-c07-topic",
-            "geo-q10-topic"
+            "geo-q10-topic",
+            "pg-inequality-topic",
+            "geo-q11-topic",
+            "geo-q12-topic",
+            "geo-s1e05-topic"
           ],
           "practiceQuestionIds": [
             "math-geo-practice-practice-175-1",
@@ -16522,19 +16526,7 @@
             "math-geo-practice-practice-177-main",
             "math-geo-practice-practice-178-main",
             "math-plane-proto-triangle-order-175",
-            "math-plane-proto-triangle-order-176"
-          ]
-        },
-        {
-          "id": "triangle-inequalities",
-          "title": "三角形の成立条件と不等式",
-          "topicIds": [
-            "pg-inequality-topic",
-            "geo-q11-topic",
-            "geo-q12-topic",
-            "geo-s1e05-topic"
-          ],
-          "practiceQuestionIds": [
+            "math-plane-proto-triangle-order-176",
             "math-geo-practice-practice-174-1",
             "math-geo-practice-practice-174-2",
             "math-geo-practice-practice-174-3",
