@@ -303,7 +303,7 @@ function renderPart(
     const emphasize = (latex: string) => part.emphasis === 'strong' ? `\\boldsymbol{${latex}}` : latex
     const holeIds = part.holeIds ?? []
     if (!holeIds.length) return <ReadableMath latex={emphasize(part.latex)} />
-    if (unitId === geometryMeasurementUnitId) {
+    if (unitId === geometryMeasurementUnitId || unitId === propertiesUnitId) {
       const layouts = section.items.filter((item) => item.choiceMathLines && holeIds.includes(item.id))
       const answerLines = layouts.length ? Object.fromEntries(layouts.flatMap((item) => {
         const value = progress?.answers[item.id]?.value
