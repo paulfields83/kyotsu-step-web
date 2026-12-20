@@ -1,22 +1,6 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-geo-c07-r2-range": {
-      "validator": "exact",
-      "answer": "$|b-c|<a<b+c$",
-      "wrongReasons": {
-        "$0<a<b+c$": "差より大きい条件も必要である。",
-        "$|b-c|\\le a\\le b+c$": "等号では三点が一直線になり三角形にならない。"
-      }
-    },
-    "math-geo-c07-r2-possible": {
-      "validator": "exact",
-      "answer": "三角形を作れない",
-      "wrongReasons": {
-        "鈍角三角形を作る": "3+4=7が8より小さく、角の種類以前に成立しない。",
-        "直角三角形を作る": "三平方を調べる前に三角形の成立条件が必要。"
-      }
-    },
     "math-geo-c08-r2-multiple": {
       "validator": "exact",
       "answer": "2倍",
@@ -415,70 +399,6 @@
       "wrongReasons": {
         "$65^\\circ$": "反対側の二つの円周角は一般に等しくなく、和が180度になる。",
         "$130^\\circ$": "中心角への倍化ではなく、向かい合う円周角の和を使う。"
-      }
-    },
-    "properties-guide-10-guide-10-acute-pair": {
-      "validator": "exact",
-      "answer": "$90^\\circ$",
-      "wrongReasons": {
-        "$180^\\circ$": "これは直角も含む三つの内角の和です。",
-        "$45^\\circ$": "二つの角の和を求めます。二角が等しいという条件もありません。"
-      }
-    },
-    "properties-guide-10-guide-10-hypotenuse": {
-      "validator": "exact",
-      "answer": "$AB$",
-      "wrongReasons": {
-        "$AC$": "$AC$ は頂点 $C$ に接しています。",
-        "$BC$": "$BC$ は直角をつくる一辺です。"
-      }
-    },
-    "properties-guide-11-guide-11-upper": {
-      "validator": "exact",
-      "answer": "$30$ より小さい",
-      "wrongReasons": {
-        "$30$ 以下": "$b=30$ のときは三辺が一直線に並びます。",
-        "$30$ より大きい": "$b$ が二辺の和を超えると、両端を結べません。"
-      }
-    },
-    "properties-guide-11-guide-11-apply": {
-      "validator": "exact",
-      "answer": "$6<b<30$",
-      "wrongReasons": {
-        "$6\\le b<30$": "$b=6$ では $12+6=18$ となり、三角形になりません。",
-        "$0<b<30$": "$12$ と $18$ の差も下限を決めます。"
-      }
-    },
-    "properties-guide-12-guide-12-double": {
-      "validator": "exact",
-      "answer": "$4<x+2<2x+4$",
-      "wrongReasons": {
-        "$4\\le x+2<2x+4$": "差との等号では三辺が一直線になります。",
-        "$2<x+2<2x+4$": "左端は $x$ と $x+4$ の差の絶対値です。"
-      }
-    },
-    "properties-guide-12-guide-12-combine": {
-      "validator": "exact",
-      "answer": "$x>2$",
-      "wrongReasons": {
-        "$x>-2$": "$4<x+2$ の条件も満たす必要があります。",
-        "$x\\ge2$": "$x=2$ では $2+4=6$ となり、三角形になりません。"
-      }
-    },
-    "properties-guide-end-5-guide-end-5-inequality": {
-      "validator": "exact",
-      "answer": "$2<3x<2x+6$",
-      "wrongReasons": {
-        "$2\\le3x<2x+6$": "下限で三辺は一直線に並ぶので等号は入りません。",
-        "$2<3x<x+6$": "右端は二つの辺の和で、$x$ が二つあります。"
-      }
-    },
-    "properties-guide-end-5-guide-end-5-interval": {
-      "validator": "exact",
-      "answer": "$\\frac23<x<6$",
-      "wrongReasons": {
-        "$\\frac23<x$": "右側の不等式 $3x<2x+6$ も必要です。",
-        "$\\frac23\\le x\\le6$": "どちらの端でも辺の和に等しくなります。"
       }
     },
     "properties-q13-1-circle-same-arc-angle": {
@@ -1336,22 +1256,6 @@
         "5/4": "5/4 は PB。今は PE＝5t を使う。"
       }
     },
-    "pg-inequality-step-1": {
-      "validator": "exact",
-      "answer": "3<x<11",
-      "wrongReasons": {
-        "3≤x≤11": "両端では三点が一直線に並び、三角形をつくれない。",
-        "0<x<11": "x が短すぎると、長さ7の辺に残り二辺の和が届かない。"
-      }
-    },
-    "pg-inequality-step-2": {
-      "validator": "exact",
-      "answer": "7",
-      "wrongReasons": {
-        "6": "4と10の両方を数える。単なる差に1を加える。",
-        "8": "11は範囲に入らない。最後の整数は10。"
-      }
-    },
     "pg-cyclic-step-1": {
       "validator": "exact",
       "answer": "∠ADC",
@@ -1446,22 +1350,6 @@
       "wrongReasons": {
         "15": "求めるのは3と12の和ではなく積。",
         "144": "各三角形の面積にはそれぞれ1/2が必要。"
-      }
-    },
-    "pg-order-step-1": {
-      "validator": "exact",
-      "answer": "40°",
-      "wrongReasons": {
-        "20°": "二つの角の差ではなく、和を180°から引こう。",
-        "140°": "残りの一角を求めよう。"
-      }
-    },
-    "pg-order-step-2": {
-      "validator": "exact",
-      "answer": "AB＜AC＜BC",
-      "wrongReasons": {
-        "BC＜AC＜AB": "∠A の向かいは BC。大きい角には長い辺が対応する。",
-        "AC＜AB＜BC": "頂点 C を含まない辺を探そう。"
       }
     },
     "pg-arc-step-1": {
@@ -3811,6 +3699,510 @@
       "wrongReasons": {
         "$1:4$": "面積の比を最も簡単な整数の比にしよう。",
         "$1:6$": "面積の比を最も簡単な整数の比にしよう。"
+      }
+    },
+    "gp14-r5-b1": {
+      "validator": "exact",
+      "answer": "$80^\\circ+60^\\circ$",
+      "wrongReasons": {
+        "$80^\\circ-60^\\circ$": "十の位どうしを足そう。",
+        "$180^\\circ-80^\\circ$": "十の位どうしを足そう。"
+      }
+    },
+    "gp14-r5-b2": {
+      "validator": "exact",
+      "answer": "$140^\\circ$",
+      "wrongReasons": {
+        "$120^\\circ$": "十の位どうしを足そう。",
+        "$150^\\circ$": "十の位どうしを足そう。"
+      }
+    },
+    "gp14-r7-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-140^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-80^\\circ$": "三角形の内角の和は180°。そこから2つ分をまとめて引こう。",
+        "$140^\\circ-60^\\circ$": "三角形の内角の和は180°。そこから2つ分をまとめて引こう。"
+      }
+    },
+    "gp14-r7-b2": {
+      "validator": "exact",
+      "answer": "$40^\\circ$",
+      "wrongReasons": {
+        "$50^\\circ$": "三角形の内角の和は180°。そこから2つ分をまとめて引こう。",
+        "$60^\\circ$": "三角形の内角の和は180°。そこから2つ分をまとめて引こう。"
+      }
+    },
+    "gp14-r14-b1": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$AB$": "両端に A がない辺を選ぼう。",
+        "$CA$": "両端に A がない辺を選ぼう。"
+      }
+    },
+    "gp14-r15-b1": {
+      "validator": "exact",
+      "answer": "$CA$",
+      "wrongReasons": {
+        "$BC$": "頂点 B から向かいの辺を見よう。",
+        "$AB$": "頂点 B から向かいの辺を見よう。"
+      }
+    },
+    "gp14-r16-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$AC$": "C を含まない2点を結ぼう。",
+        "$BC$": "C を含まない2点を結ぼう。"
+      }
+    },
+    "gp14-r21-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ADC$",
+      "wrongReasons": {
+        "$\\angle CAD$": "等しい辺 AD と AC の対角を見よう。",
+        "$\\angle BCD$": "等しい辺 AD と AC の対角を見よう。"
+      }
+    },
+    "gp14-r23-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BCD$",
+      "wrongReasons": {
+        "$\\angle BDC$": "外角は、その隣にない2つの内角の和になる。",
+        "$\\angle ACD$": "外角は、その隣にない2つの内角の和になる。"
+      }
+    },
+    "gp14-r25-b1": {
+      "validator": "exact",
+      "answer": "$>$",
+      "wrongReasons": {
+        "$<$": "角 DBC に正の角を加えると、どちらが大きくなるかな。",
+        "$=$": "角 DBC に正の角を加えると、どちらが大きくなるかな。"
+      }
+    },
+    "gp14-r28-b1": {
+      "validator": "exact",
+      "answer": "$AB>AC$",
+      "wrongReasons": {
+        "$AB<AC$": "等しい場合と逆の場合を除こう。",
+        "$AB=AC$": "等しい場合と逆の場合を除こう。"
+      }
+    },
+    "gp14-r34-b1": {
+      "validator": "exact",
+      "answer": "$\\angle C$",
+      "wrongReasons": {
+        "$\\angle A$": "計算で求めた角が最も小さい。次は60°の角だよ。",
+        "$\\angle B$": "計算で求めた角が最も小さい。次は60°の角だよ。"
+      }
+    },
+    "gp14-r34-b2": {
+      "validator": "exact",
+      "answer": "$\\angle B$",
+      "wrongReasons": {
+        "$\\angle A$": "計算で求めた角が最も小さい。次は60°の角だよ。",
+        "$\\angle C$": "計算で求めた角が最も小さい。次は60°の角だよ。"
+      }
+    },
+    "gp14-r34-b3": {
+      "validator": "exact",
+      "answer": "$\\angle A$",
+      "wrongReasons": {
+        "$\\angle C$": "計算で求めた角が最も小さい。次は60°の角だよ。",
+        "$\\angle B$": "計算で求めた角が最も小さい。次は60°の角だよ。"
+      }
+    },
+    "gp14-r36-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$BC$": "小さい角から順に、その頂点を含まない辺を選ぼう。",
+        "$CA$": "小さい角から順に、その頂点を含まない辺を選ぼう。"
+      }
+    },
+    "gp14-r36-b2": {
+      "validator": "exact",
+      "answer": "$CA$",
+      "wrongReasons": {
+        "$AB$": "小さい角から順に、その頂点を含まない辺を選ぼう。",
+        "$BC$": "小さい角から順に、その頂点を含まない辺を選ぼう。"
+      }
+    },
+    "gp14-r36-b3": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$CA$": "小さい角から順に、その頂点を含まない辺を選ぼう。",
+        "$AB$": "小さい角から順に、その頂点を含まない辺を選ぼう。"
+      }
+    },
+    "gp14-r41-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ+90^\\circ$": "内角の和から直角1つ分を引こう。",
+        "$90^\\circ-90^\\circ$": "内角の和から直角1つ分を引こう。"
+      }
+    },
+    "gp14-r41-b2": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ$": "内角の和から直角1つ分を引こう。",
+        "$45^\\circ$": "内角の和から直角1つ分を引こう。"
+      }
+    },
+    "gp14-r42-b1": {
+      "validator": "exact",
+      "answer": "$\\angle C$",
+      "wrongReasons": {
+        "$\\angle A$": "2つの角の和と直角が等しいことを使おう。",
+        "$\\angle B$": "2つの角の和と直角が等しいことを使おう。"
+      }
+    },
+    "gp14-r43-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$BC$": "直角の頂点を含まない辺を選ぼう。",
+        "$CA$": "直角の頂点を含まない辺を選ぼう。"
+      }
+    },
+    "gp14-r52-b1": {
+      "validator": "exact",
+      "answer": "$11$",
+      "wrongReasons": {
+        "$10$": "2本を一列に並べた長さを求めよう。",
+        "$12$": "2本を一列に並べた長さを求めよう。"
+      }
+    },
+    "gp14-r54-b1": {
+      "validator": "exact",
+      "answer": "$<$",
+      "wrongReasons": {
+        "$\\le$": "折り曲げると両端の距離は短くなる。等号を含めるか考えよう。",
+        "$>$": "折り曲げると両端の距離は短くなる。等号を含めるか考えよう。"
+      }
+    },
+    "gp14-r58-b1": {
+      "validator": "exact",
+      "answer": "$>$",
+      "wrongReasons": {
+        "$\\ge$": "残りの2本をまっすぐ伸ばしたとき、7を超える必要がある。",
+        "$<$": "残りの2本をまっすぐ伸ばしたとき、7を超える必要がある。"
+      }
+    },
+    "gp14-r59-b1": {
+      "validator": "exact",
+      "answer": "$7-4$",
+      "wrongReasons": {
+        "$7+4$": "両辺から4を引こう。",
+        "$7\\div4$": "両辺から4を引こう。"
+      }
+    },
+    "gp14-r59-b2": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$4$": "両辺から4を引こう。",
+        "$2$": "両辺から4を引こう。"
+      }
+    },
+    "gp14-r61-b1": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$4$": "一直線になる2つの境目を入れよう。",
+        "$0$": "一直線になる2つの境目を入れよう。"
+      }
+    },
+    "gp14-r61-b2": {
+      "validator": "exact",
+      "answer": "$11$",
+      "wrongReasons": {
+        "$10$": "一直線になる2つの境目を入れよう。",
+        "$7$": "一直線になる2つの境目を入れよう。"
+      }
+    },
+    "gp14-r65-b1": {
+      "validator": "exact",
+      "answer": "$b+c$",
+      "wrongReasons": {
+        "$b-c$": "辺 BC 以外の2辺を足そう。",
+        "$a+b$": "辺 BC 以外の2辺を足そう。"
+      }
+    },
+    "gp14-r66-b1": {
+      "validator": "exact",
+      "answer": "$a+c$",
+      "wrongReasons": {
+        "$a-c$": "辺 CA 以外の2辺を足そう。",
+        "$b+c$": "辺 CA 以外の2辺を足そう。"
+      }
+    },
+    "gp14-r67-b1": {
+      "validator": "exact",
+      "answer": "$a+b$",
+      "wrongReasons": {
+        "$a-b$": "辺 AB 以外の2辺を足そう。",
+        "$b+c$": "辺 AB 以外の2辺を足そう。"
+      }
+    },
+    "gp14-r70-b1": {
+      "validator": "exact",
+      "answer": "$b-c$",
+      "wrongReasons": {
+        "$b+c$": "両辺から c を引こう。",
+        "$c-b$": "両辺から c を引こう。"
+      }
+    },
+    "gp14-r71-b1": {
+      "validator": "exact",
+      "answer": "$c-b$",
+      "wrongReasons": {
+        "$c+b$": "両辺から b を引こう。",
+        "$b-c$": "両辺から b を引こう。"
+      }
+    },
+    "gp14-r72-b1": {
+      "validator": "exact",
+      "answer": "$|b-c|$",
+      "wrongReasons": {
+        "$b+c$": "符号が反対の2数のうち、大きい方は負にならない。",
+        "$-|b-c|$": "符号が反対の2数のうち、大きい方は負にならない。"
+      }
+    },
+    "gp14-r74-b1": {
+      "validator": "exact",
+      "answer": "$|b-c|$",
+      "wrongReasons": {
+        "$b+c$": "下限には差の絶対値、上限には和を使おう。",
+        "$0$": "下限には差の絶対値、上限には和を使おう。"
+      }
+    },
+    "gp14-r74-b2": {
+      "validator": "exact",
+      "answer": "$b+c$",
+      "wrongReasons": {
+        "$|b-c|$": "下限には差の絶対値、上限には和を使おう。",
+        "$b-c$": "下限には差の絶対値、上限には和を使おう。"
+      }
+    },
+    "gp14-r81-b1": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$3$": "両端の3と11は含まない。",
+        "$5$": "両端の3と11は含まない。"
+      }
+    },
+    "gp14-r81-b2": {
+      "validator": "exact",
+      "answer": "$10$",
+      "wrongReasons": {
+        "$11$": "両端の3と11は含まない。",
+        "$9$": "両端の3と11は含まない。"
+      }
+    },
+    "gp14-r83-b1": {
+      "validator": "exact",
+      "answer": "$10-4+1$",
+      "wrongReasons": {
+        "$10-4$": "4から10まで、最初の4も1つとして数えよう。",
+        "$11-3$": "4から10まで、最初の4も1つとして数えよう。"
+      }
+    },
+    "gp14-r83-b2": {
+      "validator": "exact",
+      "answer": "$7$",
+      "wrongReasons": {
+        "$6$": "4から10まで、最初の4も1つとして数えよう。",
+        "$8$": "4から10まで、最初の4も1つとして数えよう。"
+      }
+    },
+    "gp14-r87-b1": {
+      "validator": "exact",
+      "answer": "$|18-12|$",
+      "wrongReasons": {
+        "$18+12$": "下限は2辺の差の絶対値、上限は和になる。",
+        "$12-18$": "下限は2辺の差の絶対値、上限は和になる。"
+      }
+    },
+    "gp14-r87-b2": {
+      "validator": "exact",
+      "answer": "$18+12$",
+      "wrongReasons": {
+        "$18-12$": "下限は2辺の差の絶対値、上限は和になる。",
+        "$18\\times12$": "下限は2辺の差の絶対値、上限は和になる。"
+      }
+    },
+    "gp14-r88-b1": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$30$": "大きい方から小さい方を引こう。",
+        "$8$": "大きい方から小さい方を引こう。"
+      }
+    },
+    "gp14-r89-b1": {
+      "validator": "exact",
+      "answer": "$30$",
+      "wrongReasons": {
+        "$20$": "十の位と一の位を分けて足そう。",
+        "$32$": "十の位と一の位を分けて足そう。"
+      }
+    },
+    "gp14-r91-b1": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$0$": "差と和の間に b を置こう。",
+        "$12$": "差と和の間に b を置こう。"
+      }
+    },
+    "gp14-r91-b2": {
+      "validator": "exact",
+      "answer": "$30$",
+      "wrongReasons": {
+        "$18$": "差と和の間に b を置こう。",
+        "$24$": "差と和の間に b を置こう。"
+      }
+    },
+    "gp14-r95-b1": {
+      "validator": "exact",
+      "answer": "$a+b>c$",
+      "wrongReasons": {
+        "$a+b\\ge c$": "最も長い辺と残りの2辺の和を比べよう。",
+        "$a+b<c$": "最も長い辺と残りの2辺の和を比べよう。"
+      }
+    },
+    "gp14-r100-b1": {
+      "validator": "exact",
+      "answer": "$x+4$",
+      "wrongReasons": {
+        "$x+2$": "3つの式の x に加える数を比べよう。",
+        "$x$": "3つの式の x に加える数を比べよう。"
+      }
+    },
+    "gp14-r102-b1": {
+      "validator": "exact",
+      "answer": "$x+(x+2)$",
+      "wrongReasons": {
+        "$x+(x+4)$": "右辺にある最大辺を左辺に含めないようにしよう。",
+        "$(x+2)+(x+4)$": "右辺にある最大辺を左辺に含めないようにしよう。"
+      }
+    },
+    "gp14-r103-b1": {
+      "validator": "exact",
+      "answer": "$2x+2$",
+      "wrongReasons": {
+        "$2x+4$": "左辺の x はいくつあるかな。",
+        "$x+2$": "左辺の x はいくつあるかな。"
+      }
+    },
+    "gp14-r105-b1": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$2$": "右辺の x も消えるよ。",
+        "$4-x$": "右辺の x も消えるよ。"
+      }
+    },
+    "gp14-r106-b1": {
+      "validator": "exact",
+      "answer": "$4-2$",
+      "wrongReasons": {
+        "$4+2$": "両辺から同じ数を引いても不等号の向きは変わらない。",
+        "$4\\div4$": "両辺から同じ数を引いても不等号の向きは変わらない。"
+      }
+    },
+    "gp14-r106-b2": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$6$": "両辺から同じ数を引いても不等号の向きは変わらない。",
+        "$1$": "両辺から同じ数を引いても不等号の向きは変わらない。"
+      }
+    },
+    "gp14-r114-b1": {
+      "validator": "exact",
+      "answer": "$|4-2|$",
+      "wrongReasons": {
+        "$|4+2|$": "引き算では後ろのかっこ全体の符号が変わる。",
+        "$|2x+2|$": "引き算では後ろのかっこ全体の符号が変わる。"
+      }
+    },
+    "gp14-r114-b2": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$6$": "引き算では後ろのかっこ全体の符号が変わる。",
+        "$4$": "引き算では後ろのかっこ全体の符号が変わる。"
+      }
+    },
+    "gp14-r115-b1": {
+      "validator": "exact",
+      "answer": "$2x+6$",
+      "wrongReasons": {
+        "$2x+2$": "文字の項と定数の項を分けて足そう。",
+        "$x+6$": "文字の項と定数の項を分けて足そう。"
+      }
+    },
+    "gp14-r117-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$6$": "左に差の絶対値、右に和を入れよう。",
+        "$0$": "左に差の絶対値、右に和を入れよう。"
+      }
+    },
+    "gp14-r117-b2": {
+      "validator": "exact",
+      "answer": "$2x+6$",
+      "wrongReasons": {
+        "$2x+2$": "左に差の絶対値、右に和を入れよう。",
+        "$x+6$": "左に差の絶対値、右に和を入れよう。"
+      }
+    },
+    "gp14-r120-b1": {
+      "validator": "exact",
+      "answer": "$\\frac23$",
+      "wrongReasons": {
+        "$\\frac32$": "正の数で割るときは不等号の向きを保とう。",
+        "$6$": "正の数で割るときは不等号の向きを保とう。"
+      }
+    },
+    "gp14-r123-b1": {
+      "validator": "exact",
+      "answer": "$3x-2x$",
+      "wrongReasons": {
+        "$3x+2x$": "右辺の文字の項を消そう。",
+        "$3x-6$": "右辺の文字の項を消そう。"
+      }
+    },
+    "gp14-r124-b1": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$2$": "左辺を整理すると、右辺の数がそのまま上限になる。",
+        "$3$": "左辺を整理すると、右辺の数がそのまま上限になる。"
+      }
+    },
+    "gp14-r128-b1": {
+      "validator": "exact",
+      "answer": "$\\frac23$",
+      "wrongReasons": {
+        "$0$": "2つの矢印が重なる部分を読み、端点は含めない。",
+        "$\\frac32$": "2つの矢印が重なる部分を読み、端点は含めない。"
+      }
+    },
+    "gp14-r128-b2": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$3$": "2つの矢印が重なる部分を読み、端点は含めない。",
+        "$2$": "2つの矢印が重なる部分を読み、端点は含めない。"
       }
     }
   }
