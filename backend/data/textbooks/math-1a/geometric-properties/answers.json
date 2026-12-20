@@ -1,86 +1,6 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-geo-c01-r2-bases": {
-      "validator": "exact",
-      "answer": "$BD:DC$",
-      "wrongReasons": {
-        "$AB:AC$": "この段階では底辺をBDとDCに取っている。AB,ACの比は次の見方で得る。",
-        "$BD^2:DC^2$": "高さが共通の面積比は底辺比そのもの。"
-      }
-    },
-    "math-geo-q01-r2-equal": {
-      "validator": "exact",
-      "answer": "$AQ=AC$",
-      "wrongReasons": {
-        "$CQ=AC$": "等しい角ACQとAQCの対辺はAQとAC。",
-        "$AB=AC$": "二等辺と分かったのはACQで、AB全体は使っていない。"
-      }
-    },
-    "math-geo-q01-r2-point": {
-      "validator": "exact",
-      "answer": "$E=E\\prime$",
-      "wrongReasons": {
-        "$E=C$": "Cでは外分比を作る分母が0になる。",
-        "$E=B$": "EはB,Cの外側にある設定。"
-      }
-    },
-    "math-geo-c02-r2-ratio": {
-      "validator": "exact",
-      "answer": "$2:1$",
-      "wrongReasons": {
-        "$1:2$": "GAB側の対応辺ABはMNの2倍である。",
-        "$1:3$": "1:3はGM:AMであり、AG:GMではない。"
-      }
-    },
-    "math-geo-c02-r2-area": {
-      "validator": "exact",
-      "answer": "$8$",
-      "wrongReasons": {
-        "$12$": "重心の高さは半分でなく3分の1。",
-        "$16$": "16は高さをAG/AM=2/3と取り違えた値。"
-      }
-    },
-    "math-geo-c03-r2-equal": {
-      "validator": "exact",
-      "answer": "$OA=OB=OC$",
-      "wrongReasons": {
-        "$OA+OB=OC$": "二つの等式をつないで距離の等しさを得る。",
-        "$OA=BC$": "中心から頂点への距離と辺の長さは別の量。"
-      }
-    },
-    "math-geo-c03-r2-radius": {
-      "validator": "exact",
-      "answer": "$5$",
-      "wrongReasons": {
-        "$10$": "斜辺は円の直径に当たる。",
-        "$20$": "半径は直径の半分である。"
-      }
-    },
-    "math-geo-c04-r2-angle": {
-      "validator": "exact",
-      "answer": "$90^\\circ+A/2$",
-      "wrongReasons": {
-        "$90^\\circ-A/2$": "180−(180−A)/2を展開するとA/2は加わる。",
-        "$A/2$": "内心の角では三角形BICの内角和を使っている。"
-      }
-    },
-    "math-geo-c21-r2-bisectors": {
-      "validator": "exact",
-      "answer": "垂直二等分線",
-      "wrongReasons": {
-        "内角の二等分線": "確認した条件は辺の中点と垂直であり、角の二等分ではない。",
-        "中線": "中点を通るだけでなく垂直であることが決め手。"
-      }
-    },
-    "math-geo-c22-r2-right": {
-      "validator": "exact",
-      "answer": "$B/2+(180^\\circ-B)/2=90^\\circ$",
-      "wrongReasons": {
-        "$B/2$": "外角の半分も間の角に加わる。",
-        "$180^\\circ-B$": "二等分線の間の角なので両方の半角を使う。"
-      }
-    },
     "math-geo-c05-r2-product": {
       "validator": "exact",
       "answer": "$1$",
@@ -529,166 +449,6 @@
         "$130^\\circ$": "中心角への倍化ではなく、向かい合う円周角の和を使う。"
       }
     },
-    "properties-guide-2-guide-bc-sum": {
-      "validator": "exact",
-      "answer": "$BD+DC$",
-      "wrongReasons": {
-        "$BD+DE$": "$DE$ は点 $C$ を越えて $E$ まで続く線分です。",
-        "$BD+CE$": "$BD$ の終点と $CE$ の始点がつながっていません。"
-      }
-    },
-    "properties-guide-2-guide-be-sum": {
-      "validator": "exact",
-      "answer": "$BC+CE$",
-      "wrongReasons": {
-        "$BC-CE$": "$E$ は $C$ の先にあるので、$BE$ は $BC$ より長くなります。",
-        "$BD+CE$": "$D$ と $C$ の間の線分が抜けています。"
-      }
-    },
-    "properties-guide-2-guide-inner-ratio": {
-      "validator": "exact",
-      "answer": "$AB:AC$",
-      "wrongReasons": {
-        "$AC:AB$": "$BD$ は $B$ 側の線分です。頂点 $A$ から $B$ への辺が対応します。",
-        "$AB:BC$": "比べるのは、二等分される角をはさむ二辺です。"
-      }
-    },
-    "properties-guide-2-guide-bd-length": {
-      "validator": "exact",
-      "answer": "$3$",
-      "wrongReasons": {
-        "$2$": "$BD:DC$ の順に書いた比で、左側がどちらの線分に当たるか確かめましょう。",
-        "$6$": "$BD$ は辺 $BC$ の一部なので、$BC$ より短くなります。"
-      }
-    },
-    "properties-guide-2-guide-outer-ratio": {
-      "validator": "exact",
-      "answer": "$AB:AC$",
-      "wrongReasons": {
-        "$AC:AB$": "先に書いたのは $B$ から $E$ までの距離です。その端点に対応する辺を先に書きましょう。",
-        "$BC:AC$": "辺 $BC$ は二等分される角の向かい側にあります。頂点 $A$ から出る二辺の比を使います。"
-      }
-    },
-    "properties-guide-2-guide-ce-length": {
-      "validator": "exact",
-      "answer": "$10$",
-      "wrongReasons": {
-        "$5$": "この値を $x$ に入れると、左辺の比は $2:1$ になります。",
-        "$15$": "この値を $x$ に入れると、左辺の比は $4:3$ になります。"
-      }
-    },
-    "properties-guide-2-guide-de-sum": {
-      "validator": "exact",
-      "answer": "$DC+CE$",
-      "wrongReasons": {
-        "$CE-DC$": "$C$ は $D$ と $E$ の間にあります。どちらの区間も通ります。",
-        "$BD+CE$": "$DE$ の始点は $D$ です。$D$ から $C$ へ進む区間を使いましょう。"
-      }
-    },
-    "properties-guide-3-guide-3-ba-sum": {
-      "validator": "exact",
-      "answer": "$BP+PA$",
-      "wrongReasons": {
-        "$AP-BP$": "$AP$ と $BP$ は、辺 $BA$ の異なる部分です。",
-        "$BP$": "$BP$ の終点は $P$ です。そこから $A$ までの部分も使います。"
-      }
-    },
-    "properties-guide-3-guide-3-bd-ratio": {
-      "validator": "exact",
-      "answer": "$AB:AC$",
-      "wrongReasons": {
-        "$AC:AB$": "$BD$ は $B$ 側の線分です。頂点 $A$ から $B$ への辺を先に書きます。",
-        "$AB:BC$": "$BC$ は二等分線と交わる辺です。二等分される角をはさむ二辺を比べます。"
-      }
-    },
-    "properties-guide-3-guide-3-similar-ratio": {
-      "validator": "exact",
-      "answer": "$BP:BA$",
-      "wrongReasons": {
-        "$BA:BP$": "$BQ:BD$ は小さい方から大きい方の順です。右辺でもその順で比べます。",
-        "$BP:PA$": "$PA$ は三角形 $BAD$ の辺全体ではありません。大きい三角形の頂点 $B$ から始まる辺を使います。"
-      }
-    },
-    "properties-guide-3-guide-3-bq-length": {
-      "validator": "exact",
-      "answer": "$1$",
-      "wrongReasons": {
-        "$\\frac{5}{4}$": "この値では $BQ$ が $BD$ の半分になります。$BP$ と $BA$ の比を確かめましょう。",
-        "$\\frac{5}{2}$": "この値は $BD$ の長さです。小さい三角形の対応する辺に直しましょう。"
-      }
-    },
-    "properties-guide-4-guide-4-height-ratio-needed": {
-      "validator": "exact",
-      "answer": "底辺 $BC$ に対する高さの比",
-      "wrongReasons": {
-        "辺 $AB$ と辺 $GB$ の長さの比": "面積の式で使うのは、底辺に垂直な向きに測った長さです。",
-        "二つの三角形の底辺の長さの比": "底辺は共通です。面積の違いに関わる、もう一方の長さを考えましょう。"
-      }
-    },
-    "properties-guide-4-guide-4-median-ratio": {
-      "validator": "exact",
-      "answer": "$3:1$",
-      "wrongReasons": {
-        "$2:1$": "$2:1$ の左側は $AG$ です。今、左側に置くのは中線全体の $AM$ です。",
-        "$1:3$": "左に置く $AM$ は中線全体です。右に置く $GM$ はその一部です。"
-      }
-    },
-    "properties-guide-4-guide-4-area-expression": {
-      "validator": "exact",
-      "answer": "$24\\cdot\\frac{1}{3}$",
-      "wrongReasons": {
-        "$24\\cdot\\frac{1}{2}$": "$AG$ と $GM$ の比ではなく、求めた二つの高さの比を使います。",
-        "$24\\cdot 3$": "点 $G$ の高さは点 $A$ の高さより小さいので、求める面積も $24$ より小さくなります。"
-      }
-    },
-    "properties-guide-5-guide-5-around-center": {
-      "validator": "exact",
-      "answer": "$\\angle COA$",
-      "wrongReasons": {
-        "$\\angle ACO$": "$\\angle ACO$ の頂点は $C$ です。点 $O$ を頂点とする角を探しましょう。",
-        "$\\angle AOB$": "$\\angle AOB$ は最初の項に入っています。まだ数えていない二つの半直線の間を見ましょう。"
-      }
-    },
-    "properties-guide-5-guide-5-equal-base-angle": {
-      "validator": "exact",
-      "answer": "$\\angle OCA$",
-      "wrongReasons": {
-        "$\\angle COA$": "$\\angle COA$ は頂点 $O$ の角です。底辺 $AC$ のもう一方の端にある角を使います。",
-        "$\\angle AOB$": "$\\angle AOB$ は三角形 $OAC$ の内角ではありません。"
-      }
-    },
-    "properties-guide-5-guide-5-target-angle": {
-      "validator": "exact",
-      "answer": "$360^\\circ-(80^\\circ+140^\\circ)$",
-      "wrongReasons": {
-        "$360^\\circ-(80^\\circ+20^\\circ)$": "$20^\\circ$ は頂点 $C$ の角です。点 $O$ を頂点とする $\\angle COA$ の値を使いましょう。",
-        "$180^\\circ-80^\\circ$": "ここでは、三角形の内角の和ではなく、点 $O$ のまわり一周の角を使います。"
-      }
-    },
-    "properties-guide-6-guide-6-small-angle-sum": {
-      "validator": "exact",
-      "answer": "$180^\\circ-140^\\circ$",
-      "wrongReasons": {
-        "$360^\\circ-140^\\circ$": "ここで使うのは、三角形 $IBC$ の内角の和です。",
-        "$\\frac{180^\\circ-140^\\circ}{2}$": "求めているのは頂点 $B$ と $C$ の角の和です。"
-      }
-    },
-    "properties-guide-6-guide-6-full-angle-sum": {
-      "validator": "exact",
-      "answer": "$2(\\angle IBC+\\angle ICB)$",
-      "wrongReasons": {
-        "$\\angle IBC+\\angle ICB$": "この式は三角形 $IBC$ の二つの角の和です。三角形 $ABC$ では頂点 $B$ と $C$ の角全体を使います。",
-        "$2\\angle IBC+\\angle ICB$": "頂点 $C$ の内角も、$CI$ で二等分されています。"
-      }
-    },
-    "properties-guide-6-guide-6-find-a": {
-      "validator": "exact",
-      "answer": "$180^\\circ-80^\\circ$",
-      "wrongReasons": {
-        "$180^\\circ-40^\\circ$": "$40^\\circ$ は三角形 $IBC$ の二つの角の和です。",
-        "$140^\\circ-80^\\circ$": "$140^\\circ$ は $\\angle BIC$ の大きさです。ここでは三角形 $ABC$ の内角の和を基準にします。"
-      }
-    },
     "properties-guide-7-guide-7-read-concurrence": {
       "validator": "exact",
       "answer": "直線 $AP$、$BQ$、$CR$",
@@ -807,62 +567,6 @@
       "wrongReasons": {
         "$x>-2$": "$4<x+2$ の条件も満たす必要があります。",
         "$x\\ge2$": "$x=2$ では $2+4=6$ となり、三角形になりません。"
-      }
-    },
-    "properties-guide-end-1-guide-end-1-ratios": {
-      "validator": "exact",
-      "answer": "$AM:CM$",
-      "wrongReasons": {
-        "$CM:AM$": "$AE$ は $A$ 側なので、右辺も $A$ 側から書きます。",
-        "$AM:BC$": "ここで使う三角形は $AMC$ です。"
-      }
-    },
-    "properties-guide-end-1-guide-end-1-midpoint": {
-      "validator": "exact",
-      "answer": "$BM=CM$",
-      "wrongReasons": {
-        "$BM=AM$": "$AM$ は辺 $BC$ の一部ではありません。",
-        "$DM=EM$": "中点の条件から分かるのは辺 $BC$ 上の二つの長さです。"
-      }
-    },
-    "properties-guide-end-2-guide-end-2-inner-ratio": {
-      "validator": "exact",
-      "answer": "$AB:BD$",
-      "wrongReasons": {
-        "$AB:BC$": "ここで見る対辺は $AD$ で、頂点 $C$ はこの三角形にありません。",
-        "$BD:AB$": "$AI$ は $A$ 側の線分なので $AB$ が先です。"
-      }
-    },
-    "properties-guide-end-2-guide-end-2-first-area": {
-      "validator": "exact",
-      "answer": "$BC:BD$",
-      "wrongReasons": {
-        "$BD:BC$": "三角形 $ABC$ の底辺が先です。",
-        "$AB:AD$": "頂点 $A$ から同じ高さを取る底辺を比べます。"
-      }
-    },
-    "properties-guide-end-2-guide-end-2-telescope": {
-      "validator": "exact",
-      "answer": "$40:7$",
-      "wrongReasons": {
-        "$23:10$": "比をつなぐときは比の値を加えるのでなく掛けます。",
-        "$7:40$": "これは求める比と逆の順です。"
-      }
-    },
-    "properties-guide-end-3-guide-end-3-right": {
-      "validator": "exact",
-      "answer": "斜辺 $BC$ の中点",
-      "wrongReasons": {
-        "頂点 $A$": "頂点 $A$ から三頂点までの距離は等しくありません。",
-        "辺 $AB$ の中点": "対辺 $BC$ が直径です。"
-      }
-    },
-    "properties-guide-end-3-guide-end-3-positions": {
-      "validator": "exact",
-      "answer": "内部と外部",
-      "wrongReasons": {
-        "辺上と外部": "外心が辺上にあるのは、直径となる斜辺がある場合です。",
-        "外部と内部": "鈍角の対辺に対しては、外心と鈍角の頂点が反対側にあります。"
       }
     },
     "properties-guide-end-4-guide-end-4-transversal": {
@@ -1752,22 +1456,6 @@
         "5/4": "5/4 は PB。今は PE＝5t を使う。"
       }
     },
-    "pg-centroid-step-1": {
-      "validator": "exact",
-      "answer": "GM と AM",
-      "wrongReasons": {
-        "GB と AB": "GB と AB は同一直線上にない。共通の頂点 B を高さの出発点にしてみよう。",
-        "BM と AM": "BM と AM は同一直線上にない。"
-      }
-    },
-    "pg-centroid-step-2": {
-      "validator": "exact",
-      "answer": "1:3",
-      "wrongReasons": {
-        "1:2": "AM は AG と GM を合わせた全体。",
-        "2:3": "2 は頂点側 AG の長さに対応する。"
-      }
-    },
     "pg-ceva-step-1": {
       "validator": "exact",
       "answer": "チェバの定理",
@@ -2000,23 +1688,87 @@
         "$BE+CE$": "BE のうち、C から先の部分を取り除こう。"
       }
     },
-    "gp11c1-inner-ratio": {
+    "gpv9-geo-c01-2-b1": {
+      "validator": "exact",
+      "answer": "$BD:DC$",
+      "wrongReasons": {
+        "$DC:BD$": "高さが同じなら、面積は底辺の長さに比例する。",
+        "$BD^2:DC^2$": "高さが同じなら、面積は底辺の長さに比例する。"
+      }
+    },
+    "gpv9-geo-c01-5-b1": {
+      "validator": "exact",
+      "answer": "$\\angle KAD$",
+      "wrongReasons": {
+        "$\\angle AKD$": "頂点 A で AD をはさむ二つの角を比べよう。",
+        "$\\angle ADK$": "頂点 A で AD をはさむ二つの角を比べよう。"
+      }
+    },
+    "gpv9-geo-c01-6-b1": {
+      "validator": "exact",
+      "answer": "$DK$",
+      "wrongReasons": {
+        "$AK$": "D から二辺へ下ろした垂線が対応する。",
+        "$AD$": "D から二辺へ下ろした垂線が対応する。"
+      }
+    },
+    "gpv9-geo-c01-7-b1": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "今度の底辺を、二つの三角形の順に並べよう。",
+        "$AD:AC$": "今度の底辺を、二つの三角形の順に並べよう。"
+      }
+    },
+    "gpv9-geo-c01-8-b1": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "二つの面積比の右辺を結ぼう。",
+        "$AB:BC$": "二つの面積比の右辺を結ぼう。"
+      }
+    },
+    "gpv9-geo-c01-11-b1": {
       "validator": "exact",
       "answer": "$8:4$",
       "wrongReasons": {
-        "$4:8$": "AB、AC の順に長さを入れよう。",
-        "$6:4$": "AB、AC の順に長さを入れよう。"
+        "$4:8$": "AB、AC の順に代入し、両方を同じ数で割ろう。",
+        "$6:4$": "AB、AC の順に代入し、両方を同じ数で割ろう。"
       }
     },
-    "gp11c1-bd": {
+    "gpv9-geo-c01-11-b2": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "AB、AC の順に代入し、両方を同じ数で割ろう。",
+        "$3:2$": "AB、AC の順に代入し、両方を同じ数で割ろう。"
+      }
+    },
+    "gpv9-geo-c01-12-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{2}{2+1}$",
+      "wrongReasons": {
+        "$\\frac{1}{2+1}$": "全体は比の和、BD はそのうちの 2 つ分。",
+        "$\\frac{2}{2-1}$": "全体は比の和、BD はそのうちの 2 つ分。"
+      }
+    },
+    "gpv9-geo-c01-12-b2": {
       "validator": "exact",
       "answer": "$4$",
       "wrongReasons": {
-        "$2$": "全体を 3 等分したうちの 2 つ分を求めよう。",
-        "$3$": "全体を 3 等分したうちの 2 つ分を求めよう。"
+        "$2$": "全体は比の和、BD はそのうちの 2 つ分。",
+        "$3$": "全体は比の和、BD はそのうちの 2 つ分。"
       }
     },
-    "gp11c1-dc": {
+    "gpv9-geo-c01-13-b1": {
+      "validator": "exact",
+      "answer": "$6-4$",
+      "wrongReasons": {
+        "$6+4$": "BC から BD を引こう。",
+        "$6-2$": "BC から BD を引こう。"
+      }
+    },
+    "gpv9-geo-c01-13-b2": {
       "validator": "exact",
       "answer": "$2$",
       "wrongReasons": {
@@ -2024,28 +1776,1377 @@
         "$6$": "BC から BD を引こう。"
       }
     },
-    "gp11c1-outer-ratio": {
+    "gpv9-geo-q01-16-b1": {
+      "validator": "exact",
+      "answer": "$\\angle CAE$",
+      "wrongReasons": {
+        "$\\angle EAB$": "平行な CQ と AE を横切る直線を一つずつ見よう。",
+        "$\\angle CAB$": "平行な CQ と AE を横切る直線を一つずつ見よう。"
+      }
+    },
+    "gpv9-geo-q01-16-b2": {
+      "validator": "exact",
+      "answer": "$\\angle FAE$",
+      "wrongReasons": {
+        "$\\angle BAC$": "平行な CQ と AE を横切る直線を一つずつ見よう。",
+        "$\\angle AEB$": "平行な CQ と AE を横切る直線を一つずつ見よう。"
+      }
+    },
+    "gpv9-geo-q01-17-b1": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$CQ$": "等しい角の向かいの辺を比べよう。",
+        "$AB$": "等しい角の向かいの辺を比べよう。"
+      }
+    },
+    "gpv9-geo-q01-19-b1": {
+      "validator": "exact",
+      "answer": "$AQ$",
+      "wrongReasons": {
+        "$BQ$": "BE から BC を引いた部分に、BA から BQ を引いた部分が対応する。",
+        "$QC$": "BE から BC を引いた部分に、BA から BQ を引いた部分が対応する。"
+      }
+    },
+    "gpv9-geo-q01-19-b2": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "BE から BC を引いた部分に、BA から BQ を引いた部分が対応する。",
+        "$AB:BC$": "BE から BC を引いた部分に、BA から BQ を引いた部分が対応する。"
+      }
+    },
+    "gpv9-geo-q01-20-b1": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$BC$": "BA と AB は同じ長さである。",
+        "$CQ$": "BA と AB は同じ長さである。"
+      }
+    },
+    "gpv9-gp11c1-return-22-b1": {
       "validator": "exact",
       "answer": "$8:4$",
       "wrongReasons": {
-        "$4:8$": "BE に対応するのは AB、EC に対応するのは AC だ。",
-        "$8:6$": "BE に対応するのは AB、EC に対応するのは AC だ。"
+        "$4:8$": "AB と AC の順に長さを入れて約分しよう。",
+        "$6:4$": "AB と AC の順に長さを入れて約分しよう。"
       }
     },
-    "gp11c1-ce": {
+    "gpv9-gp11c1-return-22-b2": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "AB と AC の順に長さを入れて約分しよう。",
+        "$3:2$": "AB と AC の順に長さを入れて約分しよう。"
+      }
+    },
+    "gpv9-gp11c1-return-23-b1": {
+      "validator": "exact",
+      "answer": "$2CE$",
+      "wrongReasons": {
+        "$3CE$": "延長した分を引くと BC に戻る。",
+        "$\\frac{CE}{2}$": "延長した分を引くと BC に戻る。"
+      }
+    },
+    "gpv9-gp11c1-return-23-b2": {
+      "validator": "exact",
+      "answer": "$2CE-CE=6$",
+      "wrongReasons": {
+        "$2CE+CE=6$": "延長した分を引くと BC に戻る。",
+        "$CE-2CE=6$": "延長した分を引くと BC に戻る。"
+      }
+    },
+    "gpv9-gp11c1-return-24-b1": {
       "validator": "exact",
       "answer": "$6$",
       "wrongReasons": {
-        "$3$": "BE と CE の差が BC に等しい。",
-        "$12$": "BE と CE の差が BC に等しい。"
+        "$3$": "左辺で CE が何個残るか考えよう。",
+        "$12$": "左辺で CE が何個残るか考えよう。"
       }
     },
-    "gp11c1-de": {
+    "gpv9-gp11c1-return-25-b1": {
+      "validator": "exact",
+      "answer": "$DC+CE$",
+      "wrongReasons": {
+        "$CE-DC$": "D から C を通って E まで進もう。",
+        "$BD+CE$": "D から C を通って E まで進もう。"
+      }
+    },
+    "gpv9-gp11c1-return-25-b2": {
+      "validator": "exact",
+      "answer": "$2+6$",
+      "wrongReasons": {
+        "$4+6$": "D から C を通って E まで進もう。",
+        "$6-2$": "D から C を通って E まで進もう。"
+      }
+    },
+    "gpv9-gp11c1-return-25-b3": {
       "validator": "exact",
       "answer": "$8$",
       "wrongReasons": {
-        "$6$": "DC と CE を足そう。",
-        "$10$": "DC と CE を足そう。"
+        "$10$": "D から C を通って E まで進もう。",
+        "$4$": "D から C を通って E まで進もう。"
+      }
+    },
+    "gpv9-geo-q02-27-b1": {
+      "validator": "exact",
+      "answer": "$BD+DC$",
+      "wrongReasons": {
+        "$BD+DE$": "B、D、C、E の順に線分をたどろう。",
+        "$BD+CE$": "B、D、C、E の順に線分をたどろう。"
+      }
+    },
+    "gpv9-geo-q02-27-b2": {
+      "validator": "exact",
+      "answer": "$BC+CE$",
+      "wrongReasons": {
+        "$BC-CE$": "B、D、C、E の順に線分をたどろう。",
+        "$BD+CE$": "B、D、C、E の順に線分をたどろう。"
+      }
+    },
+    "gpv9-geo-q02-28-b1": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "BD に対応するのは B を端点とする辺。",
+        "$AB:BC$": "BD に対応するのは B を端点とする辺。"
+      }
+    },
+    "gpv9-geo-q02-29-b1": {
+      "validator": "exact",
+      "answer": "$6:4$",
+      "wrongReasons": {
+        "$4:6$": "二辺の長さを代入し、比を簡単にしよう。",
+        "$5:4$": "二辺の長さを代入し、比を簡単にしよう。"
+      }
+    },
+    "gpv9-geo-q02-29-b2": {
+      "validator": "exact",
+      "answer": "$3:2$",
+      "wrongReasons": {
+        "$2:3$": "二辺の長さを代入し、比を簡単にしよう。",
+        "$5:4$": "二辺の長さを代入し、比を簡単にしよう。"
+      }
+    },
+    "gpv9-geo-q02-30-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{3}{3+2}$",
+      "wrongReasons": {
+        "$\\frac{2}{3+2}$": "全体を 5 等分したうちの 3 つ分を求めよう。",
+        "$\\frac{3}{3-2}$": "全体を 5 等分したうちの 3 つ分を求めよう。"
+      }
+    },
+    "gpv9-geo-q02-30-b2": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$2$": "全体を 5 等分したうちの 3 つ分を求めよう。",
+        "$5$": "全体を 5 等分したうちの 3 つ分を求めよう。"
+      }
+    },
+    "gpv9-geo-q02-31-b1": {
+      "validator": "exact",
+      "answer": "$5-3$",
+      "wrongReasons": {
+        "$5+3$": "BC から BD を引こう。",
+        "$6-3$": "BC から BD を引こう。"
+      }
+    },
+    "gpv9-geo-q02-31-b2": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$3$": "BC から BD を引こう。",
+        "$8$": "BC から BD を引こう。"
+      }
+    },
+    "gpv9-geo-q02-32-b1": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "外分でも B と C に対応する辺の順をそろえよう。",
+        "$BC:AC$": "外分でも B と C に対応する辺の順をそろえよう。"
+      }
+    },
+    "gpv9-geo-q02-33-b1": {
+      "validator": "exact",
+      "answer": "$6:4$",
+      "wrongReasons": {
+        "$4:6$": "AB、AC の順で比を簡単にしよう。",
+        "$5:4$": "AB、AC の順で比を簡単にしよう。"
+      }
+    },
+    "gpv9-geo-q02-33-b2": {
+      "validator": "exact",
+      "answer": "$3:2$",
+      "wrongReasons": {
+        "$2:3$": "AB、AC の順で比を簡単にしよう。",
+        "$5:4$": "AB、AC の順で比を簡単にしよう。"
+      }
+    },
+    "gpv9-geo-q02-34-b1": {
+      "validator": "exact",
+      "answer": "$5+x$",
+      "wrongReasons": {
+        "$5-x$": "BE は BC と CE を合わせた長さ。",
+        "$3+x$": "BE は BC と CE を合わせた長さ。"
+      }
+    },
+    "gpv9-geo-q02-34-b2": {
+      "validator": "exact",
+      "answer": "$(5+x):x=3:2$",
+      "wrongReasons": {
+        "$(5-x):x=3:2$": "BE は BC と CE を合わせた長さ。",
+        "$(5+x):x=2:3$": "BE は BC と CE を合わせた長さ。"
+      }
+    },
+    "gpv9-geo-q02-35-b1": {
+      "validator": "exact",
+      "answer": "$2(5+x)=3x$",
+      "wrongReasons": {
+        "$3(5+x)=2x$": "比の外側どうし、内側どうしを掛けよう。",
+        "$2(5-x)=3x$": "比の外側どうし、内側どうしを掛けよう。"
+      }
+    },
+    "gpv9-geo-q02-36-b1": {
+      "validator": "exact",
+      "answer": "$10$",
+      "wrongReasons": {
+        "$5$": "左辺を展開し、両辺から 2x を引こう。",
+        "$15$": "左辺を展開し、両辺から 2x を引こう。"
+      }
+    },
+    "gpv9-geo-q02-37-b1": {
+      "validator": "exact",
+      "answer": "$DC+CE$",
+      "wrongReasons": {
+        "$BD+CE$": "D と E の間に C がある。",
+        "$CE-DC$": "D と E の間に C がある。"
+      }
+    },
+    "gpv9-geo-q02-37-b2": {
+      "validator": "exact",
+      "answer": "$2+10$",
+      "wrongReasons": {
+        "$3+10$": "D と E の間に C がある。",
+        "$10-2$": "D と E の間に C がある。"
+      }
+    },
+    "gpv9-geo-q02-37-b3": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$13$": "D と E の間に C がある。",
+        "$8$": "D と E の間に C がある。"
+      }
+    },
+    "gpv9-geo-q03-40-b1": {
+      "validator": "exact",
+      "answer": "$BP+PA$",
+      "wrongReasons": {
+        "$BP+AC$": "B から P を通って A まで進もう。",
+        "$PA-BP$": "B から P を通って A まで進もう。"
+      }
+    },
+    "gpv9-geo-q03-40-b2": {
+      "validator": "exact",
+      "answer": "$2+3$",
+      "wrongReasons": {
+        "$2+4$": "B から P を通って A まで進もう。",
+        "$3-2$": "B から P を通って A まで進もう。"
+      }
+    },
+    "gpv9-geo-q03-40-b3": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$6$": "B から P を通って A まで進もう。",
+        "$1$": "B から P を通って A まで進もう。"
+      }
+    },
+    "gpv9-geo-q03-42-b1": {
+      "validator": "exact",
+      "answer": "$AB:AC$",
+      "wrongReasons": {
+        "$AC:AB$": "B 側から順に対応する辺をとろう。",
+        "$BA:BC$": "B 側から順に対応する辺をとろう。"
+      }
+    },
+    "gpv9-geo-q03-43-b1": {
+      "validator": "exact",
+      "answer": "$5:4$",
+      "wrongReasons": {
+        "$4:5$": "AB と AC の長さを代入しよう。",
+        "$3:4$": "AB と AC の長さを代入しよう。"
+      }
+    },
+    "gpv9-geo-q03-44-b1": {
+      "validator": "exact",
+      "answer": "$2\\cdot\\frac54$",
+      "wrongReasons": {
+        "$2\\cdot\\frac45$": "DC に、BD と DC の比を掛けよう。",
+        "$2\\cdot\\frac34$": "DC に、BD と DC の比を掛けよう。"
+      }
+    },
+    "gpv9-geo-q03-44-b2": {
+      "validator": "exact",
+      "answer": "$\\frac52$",
+      "wrongReasons": {
+        "$\\frac85$": "DC に、BD と DC の比を掛けよう。",
+        "$\\frac32$": "DC に、BD と DC の比を掛けよう。"
+      }
+    },
+    "gpv9-geo-q03-45-b1": {
+      "validator": "exact",
+      "answer": "$\\angle BAD$",
+      "wrongReasons": {
+        "$\\angle BDA$": "BP の延長と AD が交わる頂点を見よう。",
+        "$\\angle ABD$": "BP の延長と AD が交わる頂点を見よう。"
+      }
+    },
+    "gpv9-geo-q03-46-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle BAD$",
+      "wrongReasons": {
+        "$\\triangle BDA$": "B、P、Q に対応する順に並べよう。",
+        "$\\triangle ABD$": "B、P、Q に対応する順に並べよう。"
+      }
+    },
+    "gpv9-geo-q03-47-b1": {
+      "validator": "exact",
+      "answer": "$BP:BA$",
+      "wrongReasons": {
+        "$BA:BP$": "小さい三角形から大きい三角形の順で比べよう。",
+        "$BP:PA$": "小さい三角形から大きい三角形の順で比べよう。"
+      }
+    },
+    "gpv9-geo-q03-48-b1": {
+      "validator": "exact",
+      "answer": "$\\frac52$",
+      "wrongReasons": {
+        "$\\frac25$": "求めた BD と、BP、BA の長さを順に入れよう。",
+        "$5$": "求めた BD と、BP、BA の長さを順に入れよう。"
+      }
+    },
+    "gpv9-geo-q03-48-b2": {
+      "validator": "exact",
+      "answer": "$2:5$",
+      "wrongReasons": {
+        "$5:2$": "求めた BD と、BP、BA の長さを順に入れよう。",
+        "$2:3$": "求めた BD と、BP、BA の長さを順に入れよう。"
+      }
+    },
+    "gpv9-geo-q03-49-b1": {
+      "validator": "exact",
+      "answer": "$\\frac52\\cdot\\frac25$",
+      "wrongReasons": {
+        "$\\frac52\\cdot\\frac52$": "BD の長さに相似比を掛けよう。",
+        "$\\frac52\\cdot\\frac23$": "BD の長さに相似比を掛けよう。"
+      }
+    },
+    "gpv9-geo-q03-49-b2": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$\\frac{25}4$": "BD の長さに相似比を掛けよう。",
+        "$\\frac53$": "BD の長さに相似比を掛けよう。"
+      }
+    },
+    "gpv9-geo-s1e01-52-b1": {
+      "validator": "exact",
+      "answer": "$AM:BM$",
+      "wrongReasons": {
+        "$BM:AM$": "二つの三角形で、頂点 M をはさむ辺を比べよう。",
+        "$AM:AB$": "二つの三角形で、頂点 M をはさむ辺を比べよう。"
+      }
+    },
+    "gpv9-geo-s1e01-52-b2": {
+      "validator": "exact",
+      "answer": "$AM:CM$",
+      "wrongReasons": {
+        "$CM:AM$": "二つの三角形で、頂点 M をはさむ辺を比べよう。",
+        "$AM:AC$": "二つの三角形で、頂点 M をはさむ辺を比べよう。"
+      }
+    },
+    "gpv9-geo-s1e01-53-b1": {
+      "validator": "exact",
+      "answer": "$BM=CM$",
+      "wrongReasons": {
+        "$AM=BM$": "二つの比の後ろの長さを比べよう。",
+        "$AB=AC$": "二つの比の後ろの長さを比べよう。"
+      }
+    },
+    "gpv9-geo-s1e01-53-b2": {
+      "validator": "exact",
+      "answer": "$AE:EC$",
+      "wrongReasons": {
+        "$AC:EC$": "二つの比の後ろの長さを比べよう。",
+        "$AE:AC$": "二つの比の後ろの長さを比べよう。"
+      }
+    },
+    "gpv9-geo-s1e01-54-b1": {
+      "validator": "exact",
+      "answer": "$DE\\parallel BC$",
+      "wrongReasons": {
+        "$DE\\perp BC$": "AB と AC が同じ比に分けられている。",
+        "$DE\\parallel AM$": "AB と AC が同じ比に分けられている。"
+      }
+    },
+    "gpv9-pg-centroid-59-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$\\frac13$": "BM は BC の何倍だろう。",
+        "$\\frac23$": "BM は BC の何倍だろう。"
+      }
+    },
+    "gpv9-pg-centroid-59-b2": {
+      "validator": "exact",
+      "answer": "$18$",
+      "wrongReasons": {
+        "$12$": "BM は BC の何倍だろう。",
+        "$24$": "BM は BC の何倍だろう。"
+      }
+    },
+    "gpv9-pg-centroid-62-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{GM}{AM}$",
+      "wrongReasons": {
+        "$\\frac{AG}{AM}$": "頂点 B の向かいの辺を、分子と分母の順に比べよう。",
+        "$\\frac{AM}{GM}$": "頂点 B の向かいの辺を、分子と分母の順に比べよう。"
+      }
+    },
+    "gpv9-geo-c02-70-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$AC$": "中点を結ぶ線分は残りの一辺に平行で、長さはその半分。",
+        "$BC$": "中点を結ぶ線分は残りの一辺に平行で、長さはその半分。"
+      }
+    },
+    "gpv9-geo-c02-70-b2": {
+      "validator": "exact",
+      "answer": "$\\frac12 AB$",
+      "wrongReasons": {
+        "$2AB$": "中点を結ぶ線分は残りの一辺に平行で、長さはその半分。",
+        "$\\frac12 AC$": "中点を結ぶ線分は残りの一辺に平行で、長さはその半分。"
+      }
+    },
+    "gpv9-geo-c02-71-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle GMN$",
+      "wrongReasons": {
+        "$\\triangle GNM$": "直線 AM 上で A に対応する点を考えよう。",
+        "$\\triangle MGN$": "直線 AM 上で A に対応する点を考えよう。"
+      }
+    },
+    "gpv9-geo-c02-72-b1": {
+      "validator": "exact",
+      "answer": "$AB:MN$",
+      "wrongReasons": {
+        "$MN:AB$": "大きい三角形と小さい三角形の順で比べよう。",
+        "$AB:BN$": "大きい三角形と小さい三角形の順で比べよう。"
+      }
+    },
+    "gpv9-geo-c02-72-b2": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "大きい三角形と小さい三角形の順で比べよう。",
+        "$3:1$": "大きい三角形と小さい三角形の順で比べよう。"
+      }
+    },
+    "gpv9-geo-c02-73-b1": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "同じ二つの三角形では対応する辺の比は変わらない。",
+        "$3:2$": "同じ二つの三角形では対応する辺の比は変わらない。"
+      }
+    },
+    "gpv9-geo-c02-75-b1": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "最初の相似で B を C に置き換えてみよう。",
+        "$3:1$": "最初の相似で B を C に置き換えてみよう。"
+      }
+    },
+    "gpv9-geo-c02-76-b1": {
+      "validator": "exact",
+      "answer": "$G=G'$",
+      "wrongReasons": {
+        "$G=M$": "二つの交点は AM 上の同じ位置にある。",
+        "$G=L$": "二つの交点は AM 上の同じ位置にある。"
+      }
+    },
+    "gpv9-geo-c02-83-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{1}{2+1}$",
+      "wrongReasons": {
+        "$\\frac{2}{2+1}$": "AM は AG と GM を合わせた長さ。",
+        "$\\frac12$": "AM は AG と GM を合わせた長さ。"
+      }
+    },
+    "gpv9-geo-c02-83-b2": {
+      "validator": "exact",
+      "answer": "$\\frac13$",
+      "wrongReasons": {
+        "$\\frac23$": "AM は AG と GM を合わせた長さ。",
+        "$\\frac32$": "AM は AG と GM を合わせた長さ。"
+      }
+    },
+    "gpv9-geo-c02-85-b1": {
+      "validator": "exact",
+      "answer": "$18\\times\\frac13$",
+      "wrongReasons": {
+        "$36\\times\\frac13$": "最初に求めた ABM の面積を使おう。",
+        "$18\\times\\frac23$": "最初に求めた ABM の面積を使おう。"
+      }
+    },
+    "gpv9-geo-c02-85-b2": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$12$": "最初に求めた ABM の面積を使おう。",
+        "$9$": "最初に求めた ABM の面積を使おう。"
+      }
+    },
+    "gpv9-geo-q04-87-b1": {
+      "validator": "exact",
+      "answer": "高さの比",
+      "wrongReasons": {
+        "周の長さの比": "三角形の面積の公式で、共通な部分を除こう。",
+        "底辺の比": "三角形の面積の公式で、共通な部分を除こう。"
+      }
+    },
+    "gpv9-geo-q04-90-b1": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "頂点に近い方が長い。",
+        "$3:1$": "頂点に近い方が長い。"
+      }
+    },
+    "gpv9-geo-q04-92-b1": {
+      "validator": "exact",
+      "answer": "$\\frac13$",
+      "wrongReasons": {
+        "$\\frac23$": "中線全体のうち GM が占める割合を求めよう。",
+        "$\\frac12$": "中線全体のうち GM が占める割合を求めよう。"
+      }
+    },
+    "gpv9-geo-q04-93-b1": {
+      "validator": "exact",
+      "answer": "$24\\times\\frac13$",
+      "wrongReasons": {
+        "$24\\times\\frac23$": "元の面積に高さの比を掛けよう。",
+        "$24\\times\\frac12$": "元の面積に高さの比を掛けよう。"
+      }
+    },
+    "gpv9-geo-q04-93-b2": {
+      "validator": "exact",
+      "answer": "$8$",
+      "wrongReasons": {
+        "$16$": "元の面積に高さの比を掛けよう。",
+        "$12$": "元の面積に高さの比を掛けよう。"
+      }
+    },
+    "gpv9-geo-c03-97-b1": {
+      "validator": "exact",
+      "answer": "$OB$",
+      "wrongReasons": {
+        "$AB$": "中心と円周上の点を結ぶ線分は半径。",
+        "$BC$": "中心と円周上の点を結ぶ線分は半径。"
+      }
+    },
+    "gpv9-geo-c03-97-b2": {
+      "validator": "exact",
+      "answer": "$OC$",
+      "wrongReasons": {
+        "$AC$": "中心と円周上の点を結ぶ線分は半径。",
+        "$BC$": "中心と円周上の点を結ぶ線分は半径。"
+      }
+    },
+    "gpv9-geo-c03-101-b1": {
+      "validator": "exact",
+      "answer": "$BM$",
+      "wrongReasons": {
+        "$OM$": "中点と垂直の条件を一つずつ使おう。",
+        "$AB$": "中点と垂直の条件を一つずつ使おう。"
+      }
+    },
+    "gpv9-geo-c03-101-b2": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$60^\\circ$": "中点と垂直の条件を一つずつ使おう。",
+        "$180^\\circ$": "中点と垂直の条件を一つずつ使おう。"
+      }
+    },
+    "gpv9-geo-c03-102-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle OMB$",
+      "wrongReasons": {
+        "$\\triangle OBM$": "M と O はそれぞれ自分自身に対応する。",
+        "$\\triangle MOB$": "M と O はそれぞれ自分自身に対応する。"
+      }
+    },
+    "gpv9-geo-c03-103-b1": {
+      "validator": "exact",
+      "answer": "$OB$",
+      "wrongReasons": {
+        "$OM$": "対応する辺を比べよう。",
+        "$AB$": "対応する辺を比べよう。"
+      }
+    },
+    "gpv9-geo-c03-104-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$45^\\circ$": "一直線の角を二等分しよう。",
+        "$60^\\circ$": "一直線の角を二等分しよう。"
+      }
+    },
+    "gpv9-geo-c03-108-b1": {
+      "validator": "exact",
+      "answer": "$OB$",
+      "wrongReasons": {
+        "$AB$": "それぞれの辺の両端までの距離を比べよう。",
+        "$BC$": "それぞれの辺の両端までの距離を比べよう。"
+      }
+    },
+    "gpv9-geo-c03-108-b2": {
+      "validator": "exact",
+      "answer": "$OC$",
+      "wrongReasons": {
+        "$AC$": "それぞれの辺の両端までの距離を比べよう。",
+        "$BC$": "それぞれの辺の両端までの距離を比べよう。"
+      }
+    },
+    "gpv9-geo-c03-109-b1": {
+      "validator": "exact",
+      "answer": "垂直二等分線",
+      "wrongReasons": {
+        "延長線": "先ほど確かめた逆を使おう。",
+        "中点と頂点 B を結ぶ中線": "先ほど確かめた逆を使おう。"
+      }
+    },
+    "gpv9-geo-c03-114-b1": {
+      "validator": "exact",
+      "answer": "$O$",
+      "wrongReasons": {
+        "$A$": "三つの距離が等しくなる点から、頂点までの長さを使おう。",
+        "$B$": "三つの距離が等しくなる点から、頂点までの長さを使おう。"
+      }
+    },
+    "gpv9-geo-c03-114-b2": {
+      "validator": "exact",
+      "answer": "$OA$",
+      "wrongReasons": {
+        "$AB$": "三つの距離が等しくなる点から、頂点までの長さを使おう。",
+        "$BC$": "三つの距離が等しくなる点から、頂点までの長さを使おう。"
+      }
+    },
+    "gpv9-geo-q05-117-b1": {
+      "validator": "exact",
+      "answer": "$OC$",
+      "wrongReasons": {
+        "$AC$": "三角形 OAC の底角を比べよう。",
+        "$AB$": "三角形 OAC の底角を比べよう。"
+      }
+    },
+    "gpv9-geo-q05-117-b2": {
+      "validator": "exact",
+      "answer": "$20^\\circ$",
+      "wrongReasons": {
+        "$40^\\circ$": "三角形 OAC の底角を比べよう。",
+        "$80^\\circ$": "三角形 OAC の底角を比べよう。"
+      }
+    },
+    "gpv9-geo-q05-118-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-2\\times20^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-20^\\circ$": "三角形の内角の和から二つの底角を引こう。",
+        "$2\\times20^\\circ$": "三角形の内角の和から二つの底角を引こう。"
+      }
+    },
+    "gpv9-geo-q05-118-b2": {
+      "validator": "exact",
+      "answer": "$140^\\circ$",
+      "wrongReasons": {
+        "$160^\\circ$": "三角形の内角の和から二つの底角を引こう。",
+        "$40^\\circ$": "三角形の内角の和から二つの底角を引こう。"
+      }
+    },
+    "gpv9-geo-q05-120-b1": {
+      "validator": "exact",
+      "answer": "$360^\\circ-80^\\circ-140^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-80^\\circ$": "一周から、分かっている二つの角を引こう。",
+        "$140^\\circ-80^\\circ$": "一周から、分かっている二つの角を引こう。"
+      }
+    },
+    "gpv9-geo-q05-120-b2": {
+      "validator": "exact",
+      "answer": "$140^\\circ$",
+      "wrongReasons": {
+        "$100^\\circ$": "一周から、分かっている二つの角を引こう。",
+        "$60^\\circ$": "一周から、分かっている二つの角を引こう。"
+      }
+    },
+    "gpv9-geo-s1e03-1-122-b1": {
+      "validator": "exact",
+      "answer": "$2\\angle A$",
+      "wrongReasons": {
+        "$\\angle A$": "同じ弧に対する円周角と中心角を比べよう。",
+        "$\\frac12\\angle A$": "同じ弧に対する円周角と中心角を比べよう。"
+      }
+    },
+    "gpv9-geo-s1e03-1-123-b1": {
+      "validator": "exact",
+      "answer": "斜辺の中点",
+      "wrongReasons": {
+        "直角の頂点": "直径の中点に注目しよう。",
+        "三角形の内部": "直径の中点に注目しよう。"
+      }
+    },
+    "gpv9-geo-s1e03-1-125-b1": {
+      "validator": "exact",
+      "answer": "内部",
+      "wrongReasons": {
+        "辺上": "三辺で囲まれた領域と中心の位置を比べよう。",
+        "外部": "三辺で囲まれた領域と中心の位置を比べよう。"
+      }
+    },
+    "gpv9-geo-s1e03-1-125-b2": {
+      "validator": "exact",
+      "answer": "外部",
+      "wrongReasons": {
+        "内部": "三辺で囲まれた領域と中心の位置を比べよう。",
+        "辺上": "三辺で囲まれた領域と中心の位置を比べよう。"
+      }
+    },
+    "gpv9-geo-c21-130-b1": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$CA$": "頂点の向かいにある辺を選ぼう。",
+        "$AB$": "頂点の向かいにある辺を選ぼう。"
+      }
+    },
+    "gpv9-geo-c21-130-b2": {
+      "validator": "exact",
+      "answer": "$CA$",
+      "wrongReasons": {
+        "$AB$": "頂点の向かいにある辺を選ぼう。",
+        "$BC$": "頂点の向かいにある辺を選ぼう。"
+      }
+    },
+    "gpv9-geo-c21-130-b3": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$BC$": "頂点の向かいにある辺を選ぼう。",
+        "$CA$": "頂点の向かいにある辺を選ぼう。"
+      }
+    },
+    "gpv9-geo-c21-134-b1": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$AC$": "外側の辺が元の三角形のどの頂点を通るか見よう。",
+        "$AB$": "外側の辺が元の三角形のどの頂点を通るか見よう。"
+      }
+    },
+    "gpv9-geo-c21-134-b2": {
+      "validator": "exact",
+      "answer": "$CA$",
+      "wrongReasons": {
+        "$AB$": "外側の辺が元の三角形のどの頂点を通るか見よう。",
+        "$BC$": "外側の辺が元の三角形のどの頂点を通るか見よう。"
+      }
+    },
+    "gpv9-geo-c21-134-b3": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$CA$": "外側の辺が元の三角形のどの頂点を通るか見よう。",
+        "$BC$": "外側の辺が元の三角形のどの頂点を通るか見よう。"
+      }
+    },
+    "gpv9-geo-c21-137-b1": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$AB$": "二つの平行四辺形で BC の向かいの辺を探そう。",
+        "$CA$": "二つの平行四辺形で BC の向かいの辺を探そう。"
+      }
+    },
+    "gpv9-geo-c21-137-b2": {
+      "validator": "exact",
+      "answer": "$BC$",
+      "wrongReasons": {
+        "$AB$": "二つの平行四辺形で BC の向かいの辺を探そう。",
+        "$CA$": "二つの平行四辺形で BC の向かいの辺を探そう。"
+      }
+    },
+    "gpv9-geo-c21-137-b3": {
+      "validator": "exact",
+      "answer": "中点",
+      "wrongReasons": {
+        "端点": "二つの平行四辺形で BC の向かいの辺を探そう。",
+        "外分点": "二つの平行四辺形で BC の向かいの辺を探そう。"
+      }
+    },
+    "gpv9-geo-c21-138-b1": {
+      "validator": "exact",
+      "answer": "$QR$",
+      "wrongReasons": {
+        "$RP$": "平行な一方の直線に垂直な直線は、もう一方にも垂直。",
+        "$PQ$": "平行な一方の直線に垂直な直線は、もう一方にも垂直。"
+      }
+    },
+    "gpv9-geo-c21-139-b1": {
+      "validator": "exact",
+      "answer": "垂直二等分線",
+      "wrongReasons": {
+        "延長線": "通る点と交わる角度を組み合わせよう。",
+        "平行線": "通る点と交わる角度を組み合わせよう。"
+      }
+    },
+    "gpv9-geo-c21-141-b1": {
+      "validator": "exact",
+      "answer": "外心",
+      "wrongReasons": {
+        "重心": "直前に学んだ三つの垂直二等分線の交点を思い出そう。",
+        "頂点": "直前に学んだ三つの垂直二等分線の交点を思い出そう。"
+      }
+    },
+    "gpv9-geo-c21-145-b1": {
+      "validator": "exact",
+      "answer": "$CH\\perp AB$",
+      "wrongReasons": {
+        "$CH\\parallel AB$": "C から引いた高さがどの辺と直角に交わるか確かめよう。",
+        "$CH\\perp BC$": "C から引いた高さがどの辺と直角に交わるか確かめよう。"
+      }
+    },
+    "gpv9-geo-c21-147-b1": {
+      "validator": "exact",
+      "answer": "内部",
+      "wrongReasons": {
+        "辺上": "垂線の足と、垂線どうしの交点を区別しよう。",
+        "外部": "垂線の足と、垂線どうしの交点を区別しよう。"
+      }
+    },
+    "gpv9-geo-c21-147-b2": {
+      "validator": "exact",
+      "answer": "直角の頂点",
+      "wrongReasons": {
+        "斜辺の中点": "垂線の足と、垂線どうしの交点を区別しよう。",
+        "内部": "垂線の足と、垂線どうしの交点を区別しよう。"
+      }
+    },
+    "gpv9-geo-c21-147-b3": {
+      "validator": "exact",
+      "answer": "外部",
+      "wrongReasons": {
+        "内部": "垂線の足と、垂線どうしの交点を区別しよう。",
+        "辺上": "垂線の足と、垂線どうしの交点を区別しよう。"
+      }
+    },
+    "gpv9-geo-c04-154-b1": {
+      "validator": "exact",
+      "answer": "$AB$",
+      "wrongReasons": {
+        "$AC$": "D と E がそれぞれどの辺にあるか見よう。",
+        "$BC$": "D と E がそれぞれどの辺にあるか見よう。"
+      }
+    },
+    "gpv9-geo-c04-154-b2": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$AB$": "D と E がそれぞれどの辺にあるか見よう。",
+        "$BC$": "D と E がそれぞれどの辺にあるか見よう。"
+      }
+    },
+    "gpv9-geo-c04-155-b1": {
+      "validator": "exact",
+      "answer": "$IE$",
+      "wrongReasons": {
+        "$AI$": "同じ円ではどの半径も長さが等しい。",
+        "$AB$": "同じ円ではどの半径も長さが等しい。"
+      }
+    },
+    "gpv9-geo-c04-159-b1": {
+      "validator": "exact",
+      "answer": "$IE$",
+      "wrongReasons": {
+        "$AI$": "二つの垂線に注目しよう。",
+        "$AE$": "二つの垂線に注目しよう。"
+      }
+    },
+    "gpv9-geo-c04-159-b2": {
+      "validator": "exact",
+      "answer": "$90^\\circ$",
+      "wrongReasons": {
+        "$60^\\circ$": "二つの垂線に注目しよう。",
+        "$45^\\circ$": "二つの垂線に注目しよう。"
+      }
+    },
+    "gpv9-geo-c04-160-b1": {
+      "validator": "exact",
+      "answer": "$\\triangle AIE$",
+      "wrongReasons": {
+        "$\\triangle AEI$": "直角の頂点 D に対応するのは E。",
+        "$\\triangle IAE$": "直角の頂点 D に対応するのは E。"
+      }
+    },
+    "gpv9-geo-c04-161-b1": {
+      "validator": "exact",
+      "answer": "$\\angle IAE$",
+      "wrongReasons": {
+        "$\\angle AEI$": "合同な三角形で、頂点 A の角どうしを比べよう。",
+        "$\\angle AIE$": "合同な三角形で、頂点 A の角どうしを比べよう。"
+      }
+    },
+    "gpv9-geo-c04-165-b1": {
+      "validator": "exact",
+      "answer": "$IE$",
+      "wrongReasons": {
+        "$IA$": "それぞれの角をはさむ2辺までの距離を比べよう。",
+        "$IC$": "それぞれの角をはさむ2辺までの距離を比べよう。"
+      }
+    },
+    "gpv9-geo-c04-165-b2": {
+      "validator": "exact",
+      "answer": "$IF$",
+      "wrongReasons": {
+        "$IB$": "それぞれの角をはさむ2辺までの距離を比べよう。",
+        "$IC$": "それぞれの角をはさむ2辺までの距離を比べよう。"
+      }
+    },
+    "gpv9-geo-c04-166-b1": {
+      "validator": "exact",
+      "answer": "$\\angle ICB$",
+      "wrongReasons": {
+        "$\\angle IBC$": "CA と CB から等距離にある点の性質を使おう。",
+        "$\\angle IAC$": "CA と CB から等距離にある点の性質を使おう。"
+      }
+    },
+    "gpv9-geo-c04-170-b1": {
+      "validator": "exact",
+      "answer": "$I$",
+      "wrongReasons": {
+        "$A$": "中心から辺に下ろした垂線の長さが半径になる。",
+        "$D$": "中心から辺に下ろした垂線の長さが半径になる。"
+      }
+    },
+    "gpv9-geo-c04-170-b2": {
+      "validator": "exact",
+      "answer": "$ID$",
+      "wrongReasons": {
+        "$IA$": "中心から辺に下ろした垂線の長さが半径になる。",
+        "$AB$": "中心から辺に下ろした垂線の長さが半径になる。"
+      }
+    },
+    "gpv9-geo-q06-174-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-140^\\circ$",
+      "wrongReasons": {
+        "$360^\\circ-140^\\circ$": "三角形の内角の和から I の角を引こう。",
+        "$140^\\circ/2$": "三角形の内角の和から I の角を引こう。"
+      }
+    },
+    "gpv9-geo-q06-174-b2": {
+      "validator": "exact",
+      "answer": "$40^\\circ$",
+      "wrongReasons": {
+        "$70^\\circ$": "三角形の内角の和から I の角を引こう。",
+        "$220^\\circ$": "三角形の内角の和から I の角を引こう。"
+      }
+    },
+    "gpv9-geo-q06-176-b1": {
+      "validator": "exact",
+      "answer": "$2\\times40^\\circ$",
+      "wrongReasons": {
+        "$40^\\circ/2$": "二つの半角の和を元の角の和に戻そう。",
+        "$180^\\circ-40^\\circ$": "二つの半角の和を元の角の和に戻そう。"
+      }
+    },
+    "gpv9-geo-q06-176-b2": {
+      "validator": "exact",
+      "answer": "$80^\\circ$",
+      "wrongReasons": {
+        "$20^\\circ$": "二つの半角の和を元の角の和に戻そう。",
+        "$140^\\circ$": "二つの半角の和を元の角の和に戻そう。"
+      }
+    },
+    "gpv9-geo-q06-177-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-80^\\circ$",
+      "wrongReasons": {
+        "$180^\\circ-40^\\circ$": "今度は ABC の内角の和を使おう。",
+        "$2\\times80^\\circ$": "今度は ABC の内角の和を使おう。"
+      }
+    },
+    "gpv9-geo-q06-177-b2": {
+      "validator": "exact",
+      "answer": "$100^\\circ$",
+      "wrongReasons": {
+        "$140^\\circ$": "今度は ABC の内角の和を使おう。",
+        "$160^\\circ$": "今度は ABC の内角の和を使おう。"
+      }
+    },
+    "gpv9-geo-q06-179-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{\\angle B+\\angle C}{2}$",
+      "wrongReasons": {
+        "$(\\angle B+\\angle C)$": "三角形 IBC の B、C の角はそれぞれ元の角の半分。",
+        "$\\frac{\\angle A}{2}$": "三角形 IBC の B、C の角はそれぞれ元の角の半分。"
+      }
+    },
+    "gpv9-geo-q06-180-b1": {
+      "validator": "exact",
+      "answer": "$180^\\circ-\\angle A$",
+      "wrongReasons": {
+        "$180^\\circ+\\angle A$": "三角形 ABC の内角の和を使おう。",
+        "$90^\\circ-\\angle A$": "三角形 ABC の内角の和を使おう。"
+      }
+    },
+    "gpv9-geo-q06-181-b1": {
+      "validator": "exact",
+      "answer": "$90^\\circ+\\frac{\\angle A}2$",
+      "wrongReasons": {
+        "$90^\\circ-\\frac{\\angle A}2$": "括弧の前の負号に注意しよう。",
+        "$180^\\circ-\\frac{\\angle A}2$": "括弧の前の負号に注意しよう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-184-b1": {
+      "validator": "exact",
+      "answer": "$7:8$",
+      "wrongReasons": {
+        "$8:7$": "AB と AC の長さを順に使おう。",
+        "$7:9$": "AB と AC の長さを順に使おう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-185-b1": {
+      "validator": "exact",
+      "answer": "$9\\cdot\\frac7{15}$",
+      "wrongReasons": {
+        "$9\\cdot\\frac8{15}$": "BC を比の和で分けよう。",
+        "$9\\cdot\\frac78$": "BC を比の和で分けよう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-185-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{21}5$",
+      "wrongReasons": {
+        "$\\frac{24}5$": "BC を比の和で分けよう。",
+        "$\\frac{63}8$": "BC を比の和で分けよう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-187-b1": {
+      "validator": "exact",
+      "answer": "$AB:BD$",
+      "wrongReasons": {
+        "$AB:BC$": "三角形 ABD で、B をはさむ二辺の比を使おう。",
+        "$BD:AB$": "三角形 ABD で、B をはさむ二辺の比を使おう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-187-b2": {
+      "validator": "exact",
+      "answer": "$7:\\frac{21}5$",
+      "wrongReasons": {
+        "$7:9$": "三角形 ABD で、B をはさむ二辺の比を使おう。",
+        "$\\frac{21}5:7$": "三角形 ABD で、B をはさむ二辺の比を使おう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-187-b3": {
+      "validator": "exact",
+      "answer": "$5:3$",
+      "wrongReasons": {
+        "$3:5$": "三角形 ABD で、B をはさむ二辺の比を使おう。",
+        "$7:9$": "三角形 ABD で、B をはさむ二辺の比を使おう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-190-b1": {
+      "validator": "exact",
+      "answer": "$BC:BD$",
+      "wrongReasons": {
+        "$BD:BC$": "直線 BC 上の底辺を比べよう。",
+        "$AB:AD$": "直線 BC 上の底辺を比べよう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-190-b2": {
+      "validator": "exact",
+      "answer": "$9:\\frac{21}5$",
+      "wrongReasons": {
+        "$9:7$": "直線 BC 上の底辺を比べよう。",
+        "$9:8$": "直線 BC 上の底辺を比べよう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-190-b3": {
+      "validator": "exact",
+      "answer": "$15:7$",
+      "wrongReasons": {
+        "$7:15$": "直線 BC 上の底辺を比べよう。",
+        "$9:7$": "直線 BC 上の底辺を比べよう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-192-b1": {
+      "validator": "exact",
+      "answer": "$AD:ID$",
+      "wrongReasons": {
+        "$AI:ID$": "AD は AI と ID の和。",
+        "$ID:AD$": "AD は AI と ID の和。"
+      }
+    },
+    "gpv9-geo-s1e02-1-192-b2": {
+      "validator": "exact",
+      "answer": "$(5+3):3$",
+      "wrongReasons": {
+        "$5:3$": "AD は AI と ID の和。",
+        "$3:(5+3)$": "AD は AI と ID の和。"
+      }
+    },
+    "gpv9-geo-s1e02-1-192-b3": {
+      "validator": "exact",
+      "answer": "$8:3$",
+      "wrongReasons": {
+        "$5:3$": "AD は AI と ID の和。",
+        "$3:8$": "AD は AI と ID の和。"
+      }
+    },
+    "gpv9-geo-s1e02-1-193-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{15}7\\cdot\\frac83$",
+      "wrongReasons": {
+        "$\\frac7{15}\\cdot\\frac83$": "分母と分子で ABD の面積が消えるように掛けよう。",
+        "$\\frac{15}7\\cdot\\frac38$": "分母と分子で ABD の面積が消えるように掛けよう。"
+      }
+    },
+    "gpv9-geo-s1e02-1-193-b2": {
+      "validator": "exact",
+      "answer": "$\\frac{40}7$",
+      "wrongReasons": {
+        "$\\frac{45}{56}$": "分母と分子で ABD の面積が消えるように掛けよう。",
+        "$\\frac{56}{45}$": "分母と分子で ABD の面積が消えるように掛けよう。"
+      }
+    },
+    "gpv9-geo-c22-200-b1": {
+      "validator": "exact",
+      "answer": "$KE$",
+      "wrongReasons": {
+        "$KA$": "中心から三つの接点までの距離を比べよう。",
+        "$KC$": "中心から三つの接点までの距離を比べよう。"
+      }
+    },
+    "gpv9-geo-c22-200-b2": {
+      "validator": "exact",
+      "answer": "$KF$",
+      "wrongReasons": {
+        "$KB$": "中心から三つの接点までの距離を比べよう。",
+        "$BC$": "中心から三つの接点までの距離を比べよう。"
+      }
+    },
+    "gpv9-geo-c22-201-b1": {
+      "validator": "exact",
+      "answer": "内角の二等分線",
+      "wrongReasons": {
+        "外角の二等分線": "A から B、C を通る半直線の間に K がある。",
+        "中線": "A から B、C を通る半直線の間に K がある。"
+      }
+    },
+    "gpv9-geo-c22-203-b1": {
+      "validator": "exact",
+      "answer": "外角の二等分線",
+      "wrongReasons": {
+        "内角の二等分線": "BD は BA と反対向きの半直線。",
+        "高さ": "BD は BA と反対向きの半直線。"
+      }
+    },
+    "gpv9-geo-c22-207-b1": {
+      "validator": "exact",
+      "answer": "$KE$",
+      "wrongReasons": {
+        "$KA$": "二つの角に共通する直線は AB。",
+        "$KB$": "二つの角に共通する直線は AB。"
+      }
+    },
+    "gpv9-geo-c22-207-b2": {
+      "validator": "exact",
+      "answer": "$KF$",
+      "wrongReasons": {
+        "$KB$": "二つの角に共通する直線は AB。",
+        "$KC$": "二つの角に共通する直線は AB。"
+      }
+    },
+    "gpv9-geo-c22-208-b1": {
+      "validator": "exact",
+      "answer": "$KF$",
+      "wrongReasons": {
+        "$KC$": "直線 CA と CB から等距離で、どちらの角の内側にあるか確かめよう。",
+        "$KA$": "直線 CA と CB から等距離で、どちらの角の内側にあるか確かめよう。"
+      }
+    },
+    "gpv9-geo-c22-208-b2": {
+      "validator": "exact",
+      "answer": "外角の二等分線",
+      "wrongReasons": {
+        "内角の二等分線": "直線 CA と CB から等距離で、どちらの角の内側にあるか確かめよう。",
+        "中線": "直線 CA と CB から等距離で、どちらの角の内側にあるか確かめよう。"
+      }
+    },
+    "gpv9-geo-c22-212-b1": {
+      "validator": "exact",
+      "answer": "$K$",
+      "wrongReasons": {
+        "$B$": "中心から BC までの垂直距離を使おう。",
+        "$F$": "中心から BC までの垂直距離を使おう。"
+      }
+    },
+    "gpv9-geo-c22-212-b2": {
+      "validator": "exact",
+      "answer": "$KF$",
+      "wrongReasons": {
+        "$KB$": "中心から BC までの垂直距離を使おう。",
+        "$BC$": "中心から BC までの垂直距離を使おう。"
+      }
+    },
+    "gpv9-geo-c22-216-b1": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$1$": "各頂点の向かいに一つずつ円をかこう。",
+        "$2$": "各頂点の向かいに一つずつ円をかこう。"
+      }
+    },
+    "gpv9-geo-five-218-b1": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "頂点に近い側が長い。",
+        "$1:1$": "頂点に近い側が長い。"
+      }
+    },
+    "gpv9-geo-five-219-b1": {
+      "validator": "exact",
+      "answer": "垂直二等分線",
+      "wrongReasons": {
+        "中線": "二つの頂点から等距離にある点を考えよう。",
+        "内角の二等分線": "二つの頂点から等距離にある点を考えよう。"
+      }
+    },
+    "gpv9-geo-five-220-b1": {
+      "validator": "exact",
+      "answer": "3本の高さを含む直線",
+      "wrongReasons": {
+        "3本の中線": "頂点から対辺に垂線を下ろそう。",
+        "3辺の垂直二等分線": "頂点から対辺に垂線を下ろそう。"
+      }
+    },
+    "gpv9-geo-five-221-b1": {
+      "validator": "exact",
+      "answer": "3つの内角の二等分線",
+      "wrongReasons": {
+        "3本の中線": "角の内部で両辺から等距離になる点を考えよう。",
+        "3辺の垂直二等分線": "角の内部で両辺から等距離になる点を考えよう。"
+      }
+    },
+    "gpv9-geo-five-222-b1": {
+      "validator": "exact",
+      "answer": "二つの外角",
+      "wrongReasons": {
+        "二つの内角": "内角を二等分する頂点を選ぼう。",
+        "一つの外角と一つの内角": "内角を二等分する頂点を選ぼう。"
+      }
+    },
+    "gpv9-geo-five-222-b2": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$2$": "内角を二等分する頂点を選ぼう。",
+        "$1$": "内角を二等分する頂点を選ぼう。"
+      }
+    },
+    "gpv9-geo-five-223-b1": {
+      "validator": "exact",
+      "answer": "内部",
+      "wrongReasons": {
+        "外部": "三角形を囲む三辺と交点の位置を見比べよう。",
+        "辺上": "三角形を囲む三辺と交点の位置を見比べよう。"
+      }
+    },
+    "gpv9-geo-five-223-b2": {
+      "validator": "exact",
+      "answer": "外部",
+      "wrongReasons": {
+        "内部": "三角形を囲む三辺と交点の位置を見比べよう。",
+        "辺上": "三角形を囲む三辺と交点の位置を見比べよう。"
+      }
+    },
+    "gpv9-geo-five-224-b1": {
+      "validator": "exact",
+      "answer": "斜辺の中点",
+      "wrongReasons": {
+        "直角の頂点": "斜辺を直径とする円と、直角をつくる2辺を考えよう。",
+        "内部": "斜辺を直径とする円と、直角をつくる2辺を考えよう。"
+      }
+    },
+    "gpv9-geo-five-224-b2": {
+      "validator": "exact",
+      "answer": "直角の頂点",
+      "wrongReasons": {
+        "斜辺の中点": "斜辺を直径とする円と、直角をつくる2辺を考えよう。",
+        "外部": "斜辺を直径とする円と、直角をつくる2辺を考えよう。"
+      }
+    },
+    "gpv9-geo-five-230-b1": {
+      "validator": "exact",
+      "answer": "外心",
+      "wrongReasons": {
+        "内心": "等しい長さを示す印の端点に注目しよう。",
+        "重心": "等しい長さを示す印の端点に注目しよう。",
+        "垂心": "等しい長さを示す印の端点に注目しよう。"
+      }
+    },
+    "gpv9-geo-five-232-b1": {
+      "validator": "exact",
+      "answer": "垂心",
+      "wrongReasons": {
+        "重心": "直角の印と、それぞれの直線が通る頂点を確かめよう。",
+        "外心": "直角の印と、それぞれの直線が通る頂点を確かめよう。",
+        "傍心": "直角の印と、それぞれの直線が通る頂点を確かめよう。"
+      }
+    },
+    "gpv9-geo-five-234-b1": {
+      "validator": "exact",
+      "answer": "重心",
+      "wrongReasons": {
+        "垂心": "辺のどこに線が引かれているか確かめよう。",
+        "内心": "辺のどこに線が引かれているか確かめよう。",
+        "外心": "辺のどこに線が引かれているか確かめよう。"
+      }
+    },
+    "gpv9-geo-five-236-b1": {
+      "validator": "exact",
+      "answer": "内心",
+      "wrongReasons": {
+        "傍心": "どの角に同じ印がついているか調べよう。",
+        "重心": "どの角に同じ印がついているか調べよう。",
+        "外心": "どの角に同じ印がついているか調べよう。"
+      }
+    },
+    "gpv9-geo-five-238-b1": {
+      "validator": "exact",
+      "answer": "傍心",
+      "wrongReasons": {
+        "内心": "辺の延長と、二等分された角を見よう。",
+        "外心": "辺の延長と、二等分された角を見よう。",
+        "垂心": "辺の延長と、二等分された角を見よう。"
       }
     }
   }
