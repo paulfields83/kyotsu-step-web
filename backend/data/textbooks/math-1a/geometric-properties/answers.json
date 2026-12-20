@@ -1,102 +1,6 @@
 {
   "unitId": "math-1a-geometric-properties",
   "answers": {
-    "math-geo-c14-r2-count": {
-      "validator": "exact",
-      "answer": "$5$ 個",
-      "wrongReasons": {
-        "$3$ 個": "内分の全体は3個分と2個分を合わせる。",
-        "$1$ 個": "差を使うのは外分の場合。"
-      }
-    },
-    "math-geo-c14-r2-difference": {
-      "validator": "exact",
-      "answer": "$1$ 個分",
-      "wrongReasons": {
-        "$5$ 個分": "外分の全体は和でなく3−2の差。",
-        "$2$ 個分": "2個分は外側の部分CBに対応する。"
-      }
-    },
-    "math-geo-q26-1-r2-ratio": {
-      "validator": "exact",
-      "answer": "$AC:CB=3:2$",
-      "wrongReasons": {
-        "$AC:CB=3:5$": "5個分はAB全体であり、CBは残りの2個分。",
-        "$AC:CB=2:3$": "CはA側から3個分に対応する点。"
-      }
-    },
-    "math-geo-q26-2-r2-count": {
-      "validator": "exact",
-      "answer": "$2$ 個分",
-      "wrongReasons": {
-        "$4$ 個分": "外分では和3+1でなく差3−1を全体へ対応させる。",
-        "$3$ 個分": "3個分はACに対応する。"
-      }
-    },
-    "math-geo-q27-r2-segment": {
-      "validator": "exact",
-      "answer": "$BC=2/3$",
-      "wrongReasons": {
-        "$AC=2/3$": "ACはAB+BCであり、1より長い。",
-        "$BC=3/2$": "AB:BC=3:2なのでBCはABの2/3。"
-      }
-    },
-    "math-geo-c15-r2-bisector": {
-      "validator": "exact",
-      "answer": "PQの垂直二等分線",
-      "wrongReasons": {
-        "PQそのもの": "交点R,SはP,Qから等距離だが、普通はPQ上にはない。",
-        "Pを通るPQへの垂線": "中点を通ることが必要で、端点Pを通る垂線ではない。"
-      }
-    },
-    "math-geo-s3e01-1-r2-equal": {
-      "validator": "exact",
-      "answer": "$\\angle PAR=\\angle QAR$",
-      "wrongReasons": {
-        "$\\angle APR=\\angle QAR$": "合同でPに対応するのはQで、Aではない。",
-        "$\\angle PRA=\\angle QAR$": "RとAは対応していない。"
-      }
-    },
-    "math-geo-s3e01-2-r2-parallel": {
-      "validator": "exact",
-      "answer": "$AR\\parallel PQ$",
-      "wrongReasons": {
-        "$AR\\parallel AP$": "ARとAPは隣り合う辺で、共通の頂点Aを持つ。",
-        "$AR\\perp PQ$": "ひし形の対辺は平行であり、垂直は対角線の関係。"
-      }
-    },
-    "math-geo-s3e02-o-r2-equal": {
-      "validator": "exact",
-      "answer": "$OA=OB=OC$",
-      "wrongReasons": {
-        "$OA+OB=OC$": "二つの等距離条件を等式としてつなぐ。",
-        "$OA=AB$": "頂点までの距離と辺の長さが等しいとは与えられていない。"
-      }
-    },
-    "math-geo-s3e02-i-r2-distance": {
-      "validator": "exact",
-      "answer": "三辺までの垂直距離",
-      "wrongReasons": {
-        "三頂点までの距離": "三頂点まで等距離なのは外心の条件。",
-        "三辺そのものの長さ": "元の三角形の辺を等しくする作図ではない。"
-      }
-    },
-    "math-geo-s3e03-r2-radius": {
-      "validator": "exact",
-      "answer": "$OT$",
-      "wrongReasons": {
-        "$OP$": "OPを半径にした円はℓと二点P,Qで交わり、接しない。",
-        "$OR$": "接点はℓ上のTであり、Rまでの距離ではない。"
-      }
-    },
-    "math-geo-s3e04-r2-angle": {
-      "validator": "exact",
-      "answer": "$60^\\circ$",
-      "wrongReasons": {
-        "$120^\\circ$": "120度は弧に対応する中心角であり、円周角は半分。",
-        "$30^\\circ$": "目的の頂点間は60度の中心角を二つ合わせた120度。"
-      }
-    },
     "math-geo-c16-r2-plane": {
       "validator": "exact",
       "answer": "同じ平面上にあるという条件が足りない",
@@ -509,22 +413,6 @@
         "5/4": "5/4 は PB。今は PE＝5t を使う。"
       }
     },
-    "pg-divide-step-1": {
-      "validator": "exact",
-      "answer": "VB",
-      "wrongReasons": {
-        "AB": "AB と平行なままでは AB 上に交点 D ができない。",
-        "AV": "U はすでに AV 上にある。頂点 B に向かう方向を写そう。"
-      }
-    },
-    "pg-divide-step-2": {
-      "validator": "exact",
-      "answer": "AD:AB=2:5",
-      "wrongReasons": {
-        "AD:DB=2:5": "相似な三角形の対応辺は小さい全辺 AD と大きい全辺 AB。",
-        "AD:AB=2:3": "五つの区間が全体に当たる。"
-      }
-    },
     "pg-transfer-step-1": {
       "validator": "exact",
       "answer": "PA×PB=PC×PD",
@@ -539,38 +427,6 @@
       "wrongReasons": {
         "15": "求めるのは3と12の和ではなく積。",
         "144": "各三角形の面積にはそれぞれ1/2が必要。"
-      }
-    },
-    "pg-bisect-step-1": {
-      "validator": "exact",
-      "answer": "BP＝CP",
-      "wrongReasons": {
-        "AP＝BP": "円弧の中心を確認しよう。",
-        "AB＝BP": "最初と次のコンパスの開きは異なってよい。"
-      }
-    },
-    "pg-bisect-step-2": {
-      "validator": "exact",
-      "answer": "AP",
-      "wrongReasons": {
-        "BC": "二つの三角形 ABP、ACP の辺を書き出そう。",
-        "AC": "AC は △ABP の辺ではない。"
-      }
-    },
-    "pg-contact-step-1": {
-      "validator": "exact",
-      "answer": "90°",
-      "wrongReasons": {
-        "45°": "直径が見込む弧は半円。",
-        "180°": "中心角と円周角を区別しよう。"
-      }
-    },
-    "pg-contact-step-2": {
-      "validator": "exact",
-      "answer": "半径 OT と PT が垂直",
-      "wrongReasons": {
-        "OM＝MP": "中点の条件だけでは接点は決まらない。",
-        "OT＝PT": "二辺の長さが等しい必要はない。"
       }
     },
     "pg-e05-corrected-length": {
@@ -7736,6 +7592,806 @@
       "wrongReasons": {
         "$51$": "1 を2乗した値を引こう。",
         "$101$": "1 を2乗した値を引こう。"
+      }
+    },
+    "gp-guide-4-2-7-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{nf}{k}$",
+      "wrongReasons": {
+        "$\\frac{nf}{2}$": "同じ頂点を数えた回数で割ろう。",
+        "$knf$": "同じ頂点を数えた回数で割ろう。"
+      }
+    },
+    "gp-guide-4-2-9-b1": {
+      "validator": "exact",
+      "answer": "$24$",
+      "wrongReasons": {
+        "$16$": "各面の辺を三つずつ数えよう。",
+        "$12$": "各面の辺を三つずつ数えよう。"
+      }
+    },
+    "gp-guide-4-2-10-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$8$": "一辺を共有する面は2枚だ。",
+        "$6$": "一辺を共有する面は2枚だ。"
+      }
+    },
+    "gp-guide-4-2-12-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$4$": "先に頂点数と面数を足してもよい。",
+        "$14$": "先に頂点数と面数を足してもよい。"
+      }
+    },
+    "gp-guide-4-3-2-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$9$": "一面の辺の数に面の枚数を掛けよう。",
+        "$15$": "一面の辺の数に面の枚数を掛けよう。"
+      }
+    },
+    "gp-guide-4-3-4-b1": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$4$": "辺の合計を半分にしよう。",
+        "$12$": "辺の合計を半分にしよう。"
+      }
+    },
+    "gp-guide-4-3-7-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$8$": "頂点数と面数の和から辺数を引こう。",
+        "$14$": "頂点数と面数の和から辺数を引こう。"
+      }
+    },
+    "gp-guide-4-4-2-b1": {
+      "validator": "exact",
+      "answer": "$24$",
+      "wrongReasons": {
+        "$20$": "一面の辺の数に面の枚数を掛けよう。",
+        "$28$": "一面の辺の数に面の枚数を掛けよう。"
+      }
+    },
+    "gp-guide-4-4-4-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$8$": "辺の合計を半分にしよう。",
+        "$24$": "辺の合計を半分にしよう。"
+      }
+    },
+    "gp-guide-4-4-5-b1": {
+      "validator": "exact",
+      "answer": "$8$",
+      "wrongReasons": {
+        "$12$": "頂点を共有する面の枚数で割ろう。",
+        "$24$": "頂点を共有する面の枚数で割ろう。"
+      }
+    },
+    "gp-guide-4-5-2-b1": {
+      "validator": "exact",
+      "answer": "$24$",
+      "wrongReasons": {
+        "$21$": "一面の辺の数に面の枚数を掛けよう。",
+        "$27$": "一面の辺の数に面の枚数を掛けよう。"
+      }
+    },
+    "gp-guide-4-5-4-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$6$": "辺の合計を半分にしよう。",
+        "$24$": "辺の合計を半分にしよう。"
+      }
+    },
+    "gp-guide-4-5-7-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$14$": "頂点数と面数の和から辺数を引こう。",
+        "$26$": "頂点数と面数の和から辺数を引こう。"
+      }
+    },
+    "gp-guide-4-6-2-b1": {
+      "validator": "exact",
+      "answer": "$60$",
+      "wrongReasons": {
+        "$55$": "一面の辺の数に面の枚数を掛けよう。",
+        "$65$": "一面の辺の数に面の枚数を掛けよう。"
+      }
+    },
+    "gp-guide-4-6-5-b1": {
+      "validator": "exact",
+      "answer": "$20$",
+      "wrongReasons": {
+        "$30$": "頂点を共有する面の枚数で割ろう。",
+        "$60$": "頂点を共有する面の枚数で割ろう。"
+      }
+    },
+    "gp-guide-4-6-7-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$32$": "頂点数と面数の和から辺数を引こう。",
+        "$62$": "頂点数と面数の和から辺数を引こう。"
+      }
+    },
+    "gp-guide-4-7-2-b1": {
+      "validator": "exact",
+      "answer": "$60$",
+      "wrongReasons": {
+        "$57$": "一面の辺の数に面の枚数を掛けよう。",
+        "$63$": "一面の辺の数に面の枚数を掛けよう。"
+      }
+    },
+    "gp-guide-4-7-4-b1": {
+      "validator": "exact",
+      "answer": "$30$",
+      "wrongReasons": {
+        "$12$": "辺の合計を半分にしよう。",
+        "$60$": "辺の合計を半分にしよう。"
+      }
+    },
+    "gp-guide-4-7-7-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$32$": "頂点数と面数の和から辺数を引こう。",
+        "$62$": "頂点数と面数の和から辺数を引こう。"
+      }
+    },
+    "gp-guide-4-8-2-b1": {
+      "validator": "exact",
+      "answer": "$10$",
+      "wrongReasons": {
+        "$5$": "上下に同じ数の頂点がある。",
+        "$15$": "上下に同じ数の頂点がある。"
+      }
+    },
+    "gp-guide-4-8-4-b1": {
+      "validator": "exact",
+      "answer": "$15$",
+      "wrongReasons": {
+        "$10$": "上の底面の各頂点から側辺が一本ずつ出る。",
+        "$20$": "上の底面の各頂点から側辺が一本ずつ出る。"
+      }
+    },
+    "gp-guide-4-8-7-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$12$": "頂点数と面数を足してから辺数を引こう。",
+        "$32$": "頂点数と面数を足してから辺数を引こう。"
+      }
+    },
+    "gp-guide-4-9-2-b1": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$8$": "底面の四隅に頂点を一つ加えよう。",
+        "$4$": "底面の四隅に頂点を一つ加えよう。"
+      }
+    },
+    "gp-guide-4-9-4-b1": {
+      "validator": "exact",
+      "answer": "$8$",
+      "wrongReasons": {
+        "$5$": "底面の辺と側辺を分けて数えよう。",
+        "$12$": "底面の辺と側辺を分けて数えよう。"
+      }
+    },
+    "gp-guide-4-9-6-b1": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$4$": "底面も一枚と数えよう。",
+        "$6$": "底面も一枚と数えよう。"
+      }
+    },
+    "gp-guide-4-10-3-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{360^\\circ}{n}$",
+      "wrongReasons": {
+        "$\\frac{180^\\circ}{n}$": "分子を展開し、二つの項をそれぞれ n で割ろう。",
+        "$\\frac{2^\\circ}{n}$": "分子を展開し、二つの項をそれぞれ n で割ろう。"
+      }
+    },
+    "gp-guide-4-10-5-b1": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$5$": "両辺を60度で割ろう。等号は含まない。",
+        "$7$": "両辺を60度で割ろう。等号は含まない。"
+      }
+    },
+    "gp-guide-4-10-7-b1": {
+      "validator": "exact",
+      "answer": "$324$",
+      "wrongReasons": {
+        "$304$": "100と8に分けて3倍しよう。",
+        "$348$": "100と8に分けて3倍しよう。"
+      }
+    },
+    "gp-guide-4-10-8-b1": {
+      "validator": "exact",
+      "answer": "$432$",
+      "wrongReasons": {
+        "$408$": "3枚の合計にもう一枚分を足そう。",
+        "$424$": "3枚の合計にもう一枚分を足そう。"
+      }
+    },
+    "gp-guide-4-10-15-b1": {
+      "validator": "exact",
+      "answer": "$\\frac nk-\\frac n2+1$",
+      "wrongReasons": {
+        "$\\frac nk-\\frac n2$": "最後の f を f×1 と見てくくろう。",
+        "$\\frac nk+\\frac n2+1$": "最後の f を f×1 と見てくくろう。"
+      }
+    },
+    "gp-guide-4-10-17-b1": {
+      "validator": "exact",
+      "answer": "$\\frac14$",
+      "wrongReasons": {
+        "$\\frac34$": "分母を4にそろえ、分子の符号に注意しよう。",
+        "$\\frac54$": "分母を4にそろえ、分子の符号に注意しよう。"
+      }
+    },
+    "gp-guide-4-14-2-b1": {
+      "validator": "exact",
+      "answer": "$2a^2$",
+      "wrongReasons": {
+        "$4a^2$": "直角をはさむ二辺の平方を足そう。",
+        "$2a$": "直角をはさむ二辺の平方を足そう。"
+      }
+    },
+    "gp-guide-4-14-3-b1": {
+      "validator": "exact",
+      "answer": "$\\sqrt2a$",
+      "wrongReasons": {
+        "$2a$": "長さなので正の平方根をとろう。",
+        "$\\frac{a}{\\sqrt2}$": "長さなので正の平方根をとろう。"
+      }
+    },
+    "gp-guide-4-15-3-b1": {
+      "validator": "exact",
+      "answer": "$45$",
+      "wrongReasons": {
+        "$30$": "直角の半分を求めよう。",
+        "$60$": "直角の半分を求めよう。"
+      }
+    },
+    "gp-guide-4-17-6-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$2$": "小さい三角形の辺を分子にしよう。",
+        "$\\frac13$": "小さい三角形の辺を分子にしよう。"
+      }
+    },
+    "gp-guide-4-17-8-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$8$": "両辺に DE の長さを掛けよう。",
+        "$1$": "両辺に DE の長さを掛けよう。"
+      }
+    },
+    "gp-guide-4-17-9-b1": {
+      "validator": "exact",
+      "answer": "$2:1$",
+      "wrongReasons": {
+        "$1:2$": "比の順に注意して両方を2で割ろう。",
+        "$4:1$": "比の順に注意して両方を2で割ろう。"
+      }
+    },
+    "gp-guide-4-18-3-b1": {
+      "validator": "exact",
+      "answer": "$9+25$",
+      "wrongReasons": {
+        "$9+10$": "それぞれの長さを先に二乗しよう。",
+        "$6+25$": "それぞれの長さを先に二乗しよう。"
+      }
+    },
+    "gp-guide-4-18-4-b1": {
+      "validator": "exact",
+      "answer": "$34$",
+      "wrongReasons": {
+        "$32$": "二つの平方の和を根号の中に入れよう。",
+        "$36$": "二つの平方の和を根号の中に入れよう。"
+      }
+    },
+    "gp-guide-4-18-6-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{\\sqrt{34}}2$",
+      "wrongReasons": {
+        "$\\sqrt{17}$": "対角線の長さ全体を2で割ろう。",
+        "$2\\sqrt{34}$": "対角線の長さ全体を2で割ろう。"
+      }
+    },
+    "gp-guide-4-18-9-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{34}{4}$",
+      "wrongReasons": {
+        "$\\frac{34}{2}$": "分母の2も二乗しよう。",
+        "$\\frac{17}{4}$": "分母の2も二乗しよう。"
+      }
+    },
+    "gp-guide-4-18-10-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{49}2$",
+      "wrongReasons": {
+        "$\\frac{33}2$": "分母を2にそろえて分子を足そう。",
+        "$\\frac{49}4$": "分母を2にそろえて分子を足そう。"
+      }
+    },
+    "gp-guide-4-18-11-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{7\\sqrt2}2$",
+      "wrongReasons": {
+        "$7\\sqrt2$": "分母と分子に同じ平方根を掛けよう。",
+        "$\\frac72$": "分母と分子に同じ平方根を掛けよう。"
+      }
+    },
+    "gp-guide-4-18-17-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{7\\sqrt2}3$",
+      "wrongReasons": {
+        "$\\frac{7\\sqrt2}6$": "分子と分母の2を約分しよう。",
+        "$\\frac{14}3$": "分子と分母の2を約分しよう。"
+      }
+    },
+    "gp-guide-4-19-4-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{S_1h_1}3$",
+      "wrongReasons": {
+        "$\\frac{S_1h_1}2$": "錐の体積は同じ底面と高さの柱の体積の3分の1だ。",
+        "$S_1h_1$": "錐の体積は同じ底面と高さの柱の体積の3分の1だ。"
+      }
+    },
+    "gp-guide-4-19-8-b1": {
+      "validator": "exact",
+      "answer": "$S(h_1+h_2+h_3+h_4)$",
+      "wrongReasons": {
+        "$4S(h_1+h_2+h_3+h_4)$": "各項から S を一つずつ取り出そう。",
+        "$S h_1h_2h_3h_4$": "各項から S を一つずつ取り出そう。"
+      }
+    },
+    "gp-guide-4-20-5-b1": {
+      "validator": "exact",
+      "answer": "$S(h+i+j+k)$",
+      "wrongReasons": {
+        "$3S(h+i+j+k)$": "各項の分母の3が消える。",
+        "$S(h+i+j+k)/3$": "各項の分母の3が消える。"
+      }
+    },
+    "gp-guide-4-21-3-b1": {
+      "validator": "exact",
+      "answer": "$a$",
+      "wrongReasons": {
+        "$2a$": "辺 AD の半分をとろう。",
+        "$\\frac a2$": "辺 AD の半分をとろう。"
+      }
+    },
+    "gp-guide-4-21-5-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$2$": "分子と分母を a で割ろう。",
+        "$\\frac14$": "分子と分母を a で割ろう。"
+      }
+    },
+    "gp-guide-4-21-9-b1": {
+      "validator": "exact",
+      "answer": "$2a$",
+      "wrongReasons": {
+        "$a$": "左辺の x の係数をまとめよう。",
+        "$4a$": "左辺の x の係数をまとめよう。"
+      }
+    },
+    "gp-guide-4-21-10-b1": {
+      "validator": "exact",
+      "answer": "$4a$",
+      "wrongReasons": {
+        "$3a$": "小さい方の高さを2倍しよう。",
+        "$2a$": "小さい方の高さを2倍しよう。"
+      }
+    },
+    "gp-guide-4-21-14-b1": {
+      "validator": "exact",
+      "answer": "$2a^2$",
+      "wrongReasons": {
+        "$4a^2$": "二辺の積を半分にしよう。",
+        "$a^2$": "二辺の積を半分にしよう。"
+      }
+    },
+    "gp-guide-4-21-15-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{8a^3}3$",
+      "wrongReasons": {
+        "$\\frac{4a^3}3$": "大きい底面には高さ IH を使おう。",
+        "$8a^3$": "大きい底面には高さ IH を使おう。"
+      }
+    },
+    "gp-guide-4-21-17-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{a^2}2$",
+      "wrongReasons": {
+        "$a^2$": "直角をはさむ二辺を使おう。",
+        "$\\frac{a^2}4$": "直角をはさむ二辺を使おう。"
+      }
+    },
+    "gp-guide-4-21-18-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{a^3}3$",
+      "wrongReasons": {
+        "$\\frac{a^3}6$": "高さ ID を掛けて2を約分しよう。",
+        "$\\frac{2a^3}3$": "高さ ID を掛けて2を約分しよう。"
+      }
+    },
+    "gp-guide-4-21-20-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{7a^3}3$",
+      "wrongReasons": {
+        "$3a^3$": "分母はそのままで分子を引こう。",
+        "$\\frac{7a^3}6$": "分母はそのままで分子を引こう。"
+      }
+    },
+    "gp-guide-5-0-4-b1": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$6$": "両辺を PC の長さで割ろう。",
+        "$9$": "両辺を PC の長さで割ろう。"
+      }
+    },
+    "gp-guide-5-0-6-b1": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$6$": "PA と PC の積を半分にしよう。",
+        "$2$": "PA と PC の積を半分にしよう。"
+      }
+    },
+    "gp-guide-5-0-7-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$24$": "PB と PD の積を半分にしよう。",
+        "$8$": "PB と PD の積を半分にしよう。"
+      }
+    },
+    "gp-guide-5-1-6-b1": {
+      "validator": "exact",
+      "answer": "$\\frac23$",
+      "wrongReasons": {
+        "$\\frac21$": "DB を2としたときの BA 全体を分母にしよう。",
+        "$\\frac13$": "DB を2としたときの BA 全体を分母にしよう。"
+      }
+    },
+    "gp-guide-5-1-9-b0": {
+      "validator": "exact",
+      "answer": "$\\frac49$",
+      "wrongReasons": {
+        "$\\frac46$": "分子どうし、分母どうしを掛けよう。",
+        "$\\frac94$": "分子どうし、分母どうしを掛けよう。"
+      }
+    },
+    "gp-guide-5-2-3-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$2$": "対応する辺を小さい三角形から順に並べよう。",
+        "$\\frac13$": "対応する辺を小さい三角形から順に並べよう。"
+      }
+    },
+    "gp-guide-5-2-5-b1": {
+      "validator": "exact",
+      "answer": "$\\frac9{13}$",
+      "wrongReasons": {
+        "$\\frac94$": "分母は CD 全体、分子は CP の分だ。",
+        "$\\frac4{13}$": "分母は CD 全体、分子は CP の分だ。"
+      }
+    },
+    "gp-guide-5-2-6-b1": {
+      "validator": "exact",
+      "answer": "$\\frac4{13}$",
+      "wrongReasons": {
+        "$\\frac49$": "今度は PD の分を分子に置こう。",
+        "$\\frac9{13}$": "今度は PD の分を分子に置こう。"
+      }
+    },
+    "gp-guide-5-2-9-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{21}{26}$",
+      "wrongReasons": {
+        "$\\frac5{15}$": "分母を26にそろえて分子を足そう。",
+        "$\\frac{17}{26}$": "分母を26にそろえて分子を足そう。"
+      }
+    },
+    "gp-guide-5-2-10-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{18}{26}$",
+      "wrongReasons": {
+        "$\\frac9{26}$": "分子と分母を2倍しよう。",
+        "$\\frac{21}{26}$": "分子と分母を2倍しよう。"
+      }
+    },
+    "gp-guide-5-2-11-b1": {
+      "validator": "exact",
+      "answer": "$6:7$",
+      "wrongReasons": {
+        "$7:6$": "両方を最大公約数で割ろう。",
+        "$9:7$": "両方を最大公約数で割ろう。"
+      }
+    },
+    "gp-guide-5-4-3-b1": {
+      "validator": "exact",
+      "answer": "$11$",
+      "wrongReasons": {
+        "$1$": "二つの区間を合わせよう。",
+        "$30$": "二つの区間を合わせよう。"
+      }
+    },
+    "gp-guide-5-4-7-b1": {
+      "validator": "exact",
+      "answer": "$11\\cdot7$",
+      "wrongReasons": {
+        "$6\\cdot7$": "比例式の中央の二項を掛けよう。",
+        "$11+7$": "比例式の中央の二項を掛けよう。"
+      }
+    },
+    "gp-guide-5-5-4-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12 AC$",
+      "wrongReasons": {
+        "$2AC$": "中点を結ぶ線分と元の辺の長さの比を使おう。",
+        "$\\frac13 AC$": "中点を結ぶ線分と元の辺の長さの比を使おう。"
+      }
+    },
+    "gp-guide-5-6-4-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$6$": "D は A と B の間にある。",
+        "$9$": "D は A と B の間にある。"
+      }
+    },
+    "gp-guide-5-6-5-b1": {
+      "validator": "exact",
+      "answer": "$9$",
+      "wrongReasons": {
+        "$1$": "E は A と C の間にある。",
+        "$5$": "E は A と C の間にある。"
+      }
+    },
+    "gp-guide-5-6-7-b1": {
+      "validator": "exact",
+      "answer": "$36$",
+      "wrongReasons": {
+        "$27$": "同じ始点 A から測った長さを使おう。",
+        "$15$": "同じ始点 A から測った長さを使おう。"
+      }
+    },
+    "gp-guide-5-6-8-b1": {
+      "validator": "exact",
+      "answer": "$36$",
+      "wrongReasons": {
+        "$20$": "二本目でも A から測ろう。",
+        "$13$": "二本目でも A から測ろう。"
+      }
+    },
+    "gp-guide-5-6-14-b1": {
+      "validator": "exact",
+      "answer": "$15$",
+      "wrongReasons": {
+        "$27$": "比例式の内側の二項を掛けよう。",
+        "$45$": "比例式の内側の二項を掛けよう。"
+      }
+    },
+    "gp-guide-5-7-3-b1": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$8$": "先ほど求めた二つの長さを掛けよう。",
+        "$24$": "先ほど求めた二つの長さを掛けよう。"
+      }
+    },
+    "gp-guide-5-7-7-b1": {
+      "validator": "exact",
+      "answer": "$144$",
+      "wrongReasons": {
+        "$24$": "二組の積はどちらも直径上で求めた積に等しい。",
+        "$124$": "二組の積はどちらも直径上で求めた積に等しい。"
+      }
+    },
+    "gp-guide-5-8-2-b1": {
+      "validator": "exact",
+      "answer": "$2$",
+      "wrongReasons": {
+        "$8$": "CA から AD を引こう。",
+        "$3$": "CA から AD を引こう。"
+      }
+    },
+    "gp-guide-5-8-4-b1": {
+      "validator": "exact",
+      "answer": "$\\sqrt5+x$",
+      "wrongReasons": {
+        "$\\sqrt5-x$": "B は C と E の間にある。",
+        "$5+x$": "B は C と E の間にある。"
+      }
+    },
+    "gp-guide-5-8-7-b0": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$10$": "根号の数どうしを掛けた最初の項を求めよう。",
+        "$\\sqrt5$": "根号の数どうしを掛けた最初の項を求めよう。"
+      }
+    },
+    "gp-guide-5-8-8-b1": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$15$": "両辺から定数項を引こう。",
+        "$2$": "両辺から定数項を引こう。"
+      }
+    },
+    "gp-guide-5-9-2-b1": {
+      "validator": "exact",
+      "answer": "$1$",
+      "wrongReasons": {
+        "$\\sqrt5$": "分子と分母が同じ長さだ。",
+        "$5$": "分子と分母が同じ長さだ。"
+      }
+    },
+    "gp-guide-5-9-3-b1": {
+      "validator": "exact",
+      "answer": "$\\frac53$",
+      "wrongReasons": {
+        "$\\frac35$": "CA は全体、AD はその一部だ。",
+        "$\\frac23$": "CA は全体、AD はその一部だ。"
+      }
+    },
+    "gp-guide-5-9-7-b1": {
+      "validator": "exact",
+      "answer": "$3$",
+      "wrongReasons": {
+        "$5$": "右辺の1にも3を掛けよう。",
+        "$15$": "右辺の1にも3を掛けよう。"
+      }
+    },
+    "gp-guide-5-10-2-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$2$": "上下の共通因数を約分しよう。",
+        "$1$": "上下の共通因数を約分しよう。"
+      }
+    },
+    "gp-guide-5-10-3-b1": {
+      "validator": "exact",
+      "answer": "$\\frac23$",
+      "wrongReasons": {
+        "$\\frac32$": "CA 全体から DA を引いて CD を求めよう。",
+        "$\\frac53$": "CA 全体から DA を引いて CD を求めよう。"
+      }
+    },
+    "gp-guide-5-10-5-b1": {
+      "validator": "exact",
+      "answer": "$\\frac13$",
+      "wrongReasons": {
+        "$\\frac16$": "二つの分数を掛けて2を約分しよう。",
+        "$\\frac23$": "二つの分数を掛けて2を約分しよう。"
+      }
+    },
+    "gp-guide-5-10-6-b1": {
+      "validator": "exact",
+      "answer": "$3:1$",
+      "wrongReasons": {
+        "$1:3$": "両辺を3倍して比に戻そう。",
+        "$2:3$": "両辺を3倍して比に戻そう。"
+      }
+    },
+    "gp-guide-5-10-9-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{75}{16}$",
+      "wrongReasons": {
+        "$\\frac{75}8$": "分母の4どうしも掛けよう。",
+        "$\\frac{20}{16}$": "分母の4どうしも掛けよう。"
+      }
+    },
+    "gp-guide-5-10-11-b1": {
+      "validator": "exact",
+      "answer": "$\\frac5{16}$",
+      "wrongReasons": {
+        "$\\frac54$": "両辺を15で割り、分子と分母を約分しよう。",
+        "$\\frac{15}{16}$": "両辺を15で割り、分子と分母を約分しよう。"
+      }
+    },
+    "gp-guide-5-10-13-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{\\sqrt5}4$",
+      "wrongReasons": {
+        "$\\frac{\\sqrt5}{16}$": "分母の16も平方根をとろう。",
+        "$\\frac54$": "分母の16も平方根をとろう。"
+      }
+    },
+    "gp-guide-5-12-3-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$1$": "直角をはさむ二辺は AB と AD だ。",
+        "$\\frac14$": "直角をはさむ二辺は AB と AD だ。"
+      }
+    },
+    "gp-guide-5-12-4-b1": {
+      "validator": "exact",
+      "answer": "$\\frac16$",
+      "wrongReasons": {
+        "$\\frac13$": "底面積に高さを掛けて3で割ろう。",
+        "$\\frac12$": "底面積に高さを掛けて3で割ろう。"
+      }
+    },
+    "gp-guide-5-12-7-b1": {
+      "validator": "exact",
+      "answer": "$\\sqrt2$",
+      "wrongReasons": {
+        "$2$": "直角三角形の斜辺の長さを求めよう。",
+        "$1$": "直角三角形の斜辺の長さを求めよう。"
+      }
+    },
+    "gp-guide-5-12-10-b1": {
+      "validator": "exact",
+      "answer": "$\\frac12$",
+      "wrongReasons": {
+        "$\\frac14$": "分母と分子をそれぞれ二乗しよう。",
+        "$1$": "分母と分子をそれぞれ二乗しよう。"
+      }
+    },
+    "gp-guide-5-12-11-b1": {
+      "validator": "exact",
+      "answer": "$\\frac32$",
+      "wrongReasons": {
+        "$\\frac52$": "2 を分母が2の分数に直そう。",
+        "$\\frac34$": "2 を分母が2の分数に直そう。"
+      }
+    },
+    "gp-guide-5-12-12-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{\\sqrt6}2$",
+      "wrongReasons": {
+        "$\\frac{\\sqrt3}2$": "根号の中の分母と分子を2倍しよう。",
+        "$\\frac{\\sqrt6}4$": "根号の中の分母と分子を2倍しよう。"
+      }
+    },
+    "gp-guide-5-12-14-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{\\sqrt3}2$",
+      "wrongReasons": {
+        "$\\frac{\\sqrt3}4$": "12 を4と3の積に分けて根号を簡単にしよう。",
+        "$\\sqrt3$": "12 を4と3の積に分けて根号を簡単にしよう。"
+      }
+    },
+    "gp-guide-5-12-19-b1": {
+      "validator": "exact",
+      "answer": "$\\sqrt3$",
+      "wrongReasons": {
+        "$2\\sqrt3$": "右辺の分母は3と2の積だ。",
+        "$\\frac{\\sqrt3}2$": "右辺の分母は3と2の積だ。"
+      }
+    },
+    "gp-guide-5-12-20-b1": {
+      "validator": "exact",
+      "answer": "$\\frac{\\sqrt3}3$",
+      "wrongReasons": {
+        "$\\frac13$": "分母と分子に同じ平方根を掛けよう。",
+        "$\\sqrt3$": "分母と分子に同じ平方根を掛けよう。"
       }
     }
   }
