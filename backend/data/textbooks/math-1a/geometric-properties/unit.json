@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 17,
+  "revision": 18,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -19358,6 +19358,101 @@
           "id": "gp25-reveal",
           "src": "assets/gp25-reveal.svg",
           "alt": "線分 AB と CD が P で交わり、PA が2、PB が6、PC が3、PD が4"
+        },
+        {
+          "id": "gp26-apart",
+          "src": "assets/gp26-apart.svg",
+          "alt": "半径5と2の離れた2円"
+        },
+        {
+          "id": "gp26-first",
+          "src": "assets/gp26-first.svg",
+          "alt": "O、T、O′ の順に並ぶ外接の図"
+        },
+        {
+          "id": "gp26-meet",
+          "src": "assets/gp26-meet.svg",
+          "alt": "円周が2点で交わる図"
+        },
+        {
+          "id": "gp26-last",
+          "src": "assets/gp26-last.svg",
+          "alt": "O、O′、T の順に並ぶ内接の図"
+        },
+        {
+          "id": "gp26-within",
+          "src": "assets/gp26-within.svg",
+          "alt": "小さい円が大きい円の内部にある図"
+        },
+        {
+          "id": "gp26-tri",
+          "src": "assets/gp26-tri.svg",
+          "alt": "中心 O、O′ と交点 P を結んだ三角形"
+        },
+        {
+          "id": "gp26-summary",
+          "src": "assets/gp26-summary.svg",
+          "alt": "半径 R と r の2円の位置を中心間の距離 d で分類する"
+        },
+        {
+          "id": "gp26-qout",
+          "src": "assets/gp26-qout.svg",
+          "alt": "外接する半径 R と r の円"
+        },
+        {
+          "id": "gp26-qin",
+          "src": "assets/gp26-qin.svg",
+          "alt": "内接する半径 R と r の円"
+        },
+        {
+          "id": "gp26-four",
+          "src": "assets/gp26-four.svg",
+          "alt": "外側で離れた2円と共通接線の関係"
+        },
+        {
+          "id": "gp26-three",
+          "src": "assets/gp26-three.svg",
+          "alt": "外接する2円と共通接線の関係"
+        },
+        {
+          "id": "gp26-two",
+          "src": "assets/gp26-two.svg",
+          "alt": "2点で交わる2円と共通接線の関係"
+        },
+        {
+          "id": "gp26-one",
+          "src": "assets/gp26-one.svg",
+          "alt": "内接する2円と共通接線の関係"
+        },
+        {
+          "id": "gp26-none",
+          "src": "assets/gp26-none.svg",
+          "alt": "一方が他方の内部にある2円と共通接線の関係"
+        },
+        {
+          "id": "gp26-same",
+          "src": "assets/gp26-same.svg",
+          "alt": "中心が接線の同じ側にある2円"
+        },
+        {
+          "id": "gp26-sameh",
+          "src": "assets/gp26-sameh.svg",
+          "alt": "中心が接線の同じ側にある2円。O から直線 O′B に垂線 OH を引く"
+        },
+        {
+          "id": "gp26-opph",
+          "src": "assets/gp26-opph.svg",
+          "alt": "中心が接線の反対側にある2円。O から直線 O′B に垂線 OH を引く"
+        },
+        {
+          "id": "gp26-grow",
+          "src": "assets/gp26-grow.svg",
+          "alt": "中心間の距離12、円 O′ の半径4。直線上に O、P、O′、Q が並ぶ"
+        },
+        {
+          "id": "gp26-bounds",
+          "src": "assets/gp26-bounds.svg",
+          "alt": "中心間の距離12、円 O′ の半径4。直線上に O、P、O′、Q が並ぶ。P と Q で接する円 O の一部を重ねて示す"
         }
       ],
       "readingFlow": [
@@ -32991,99 +33086,1125 @@
         {
           "id": "pg-twocircles-topic",
           "type": "topic",
-          "text": "導入例　共通接線の同じ側と反対側を比べる",
+          "text": "2つの円を近づけてみよう",
           "role": "application"
         },
         {
-          "id": "pg-twocircles-stem",
+          "id": "gp26-r2-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "半径5と3の二円の中心間距離は10。各接点に引いた半径は共通接線と垂直になる。"
+              "text": "半径が "
+            },
+            {
+              "type": "math",
+              "latex": "5"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "2"
+            },
+            {
+              "type": "text",
+              "text": " の円がある。大きい円の中心 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " を固定し、小さい円の中心 "
+            },
+            {
+              "type": "math",
+              "latex": "O'"
+            },
+            {
+              "type": "text",
+              "text": " をまっすぐ "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " に近づける。初めて2つの円が触れるのはいつだろう。"
             }
           ]
         },
         {
           "type": "figure",
-          "id": "pg-twocircles-display",
-          "figureId": "pg-twocircles-fig"
+          "id": "gp26-r3",
+          "figureId": "gp26-apart"
         },
         {
+          "id": "gp26-r4",
           "type": "paragraph",
-          "id": "pg-twocircles-step-1-read",
           "parts": [
             {
               "type": "text",
-              "text": "中心が接線の同じ側にある場合、直角三角形の高さは？"
+              "text": "2つの中心の間の距離 "
+            },
+            {
+              "type": "math",
+              "latex": "OO'"
+            },
+            {
+              "type": "text",
+              "text": " を中心間の距離といい、"
+            },
+            {
+              "type": "math",
+              "latex": "d"
+            },
+            {
+              "type": "text",
+              "text": " で表す。今、2つの円の共有点は "
             },
             {
               "type": "choice",
-              "itemId": "pg-twocircles-step-1"
+              "itemId": "gp26-r4-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
         {
           "type": "figure",
-          "id": "pg-twocircles-after-display",
-          "figureId": "pg-twocircles-after-fig"
+          "id": "gp26-r5",
+          "figureId": "gp26-first"
         },
         {
+          "id": "gp26-r6",
           "type": "paragraph",
-          "id": "pg-twocircles-step-2-read",
           "parts": [
             {
               "type": "text",
-              "text": "二中心が反対側にあるときの接点間距離は？"
+              "text": "接点を "
+            },
+            {
+              "type": "math",
+              "latex": "T"
+            },
+            {
+              "type": "text",
+              "text": " とすると、3点の並び方は "
             },
             {
               "type": "choice",
-              "itemId": "pg-twocircles-step-2"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-twocircles-reason",
-          "parts": [
+              "itemId": "gp26-r6-b1"
+            },
             {
               "type": "text",
-              "text": "二つの中心が接線の反対側にある場合、接線に垂直な方向の距離は半径の和になる。"
+              "text": " である。"
             }
           ]
         },
         {
+          "id": "gp26-r7",
           "type": "formula",
-          "id": "pg-twocircles-calculation",
           "parts": [
             {
               "type": "math",
-              "latex": "\\sqrt{10^2-(5+3)^2}=6"
+              "latex": "d=OT+TO'="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r7-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r7-b2"
             }
           ]
         },
         {
-          "id": "pg-twocircles-close",
+          "id": "gp26-r8",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "共通外接線では √(10²−2²)=4√6、共通内接線では √(10²−8²)=6。二中心が接線のどちら側にあるかで、半径の差と和を使い分ける。"
+              "text": "このように2つの円が外側で1点だけを共有するとき、2つの円は外接するという。"
             }
           ]
+        },
+        {
+          "id": "gp26-r9",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "もっと近づけると、もう一度、共有点が1個になることはあるかな。"
+            }
+          ],
+          "speaker": "taro",
+          "text": "もっと近づけると、もう一度、共有点が1個になることはあるかな。"
         },
         {
           "id": "geo-c13-topic",
           "type": "topic",
-          "text": "2.24 二つの円の中心距離と共有点"
+          "text": "外接と内接を比べる"
         },
         {
-          "id": "geo-c13-source",
-          "type": "note",
-          "text": "深進数学A 教科書ガイド 新規著述の導入・原ガイド参照（p.89 / PDF 91）"
+          "type": "figure",
+          "id": "gp26-r11",
+          "figureId": "gp26-meet"
         },
         {
-          "id": "geo-c13-r2-p1",
+          "id": "gp26-r12",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円周どうしが交わり、共有点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r12-b1"
+            },
+            {
+              "type": "text",
+              "text": " になった。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r13",
+          "figureId": "gp26-last"
+        },
+        {
+          "id": "gp26-r14",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "小さい円が大きい円の内側で1点だけを共有するとき、2つの円は内接するという。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r15",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "今度は、接点までの長さの中に小さい円の半径も入っているね。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "今度は、接点までの長さの中に小さい円の半径も入っているね。"
+        },
+        {
+          "id": "gp26-r16",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "O,O',T"
+            },
+            {
+              "type": "text",
+              "text": " の順に並ぶので、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r17",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "d="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r17-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r17-b2"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r17-b3"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r18",
+          "figureId": "gp26-within"
+        },
+        {
+          "id": "gp26-r19",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "さらに近づけると小さい円は大きい円の内部に入り、共有点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r19-b1"
+            },
+            {
+              "type": "text",
+              "text": " になる。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-triangle-topic",
+          "type": "topic",
+          "text": "2点で交わる条件"
+        },
+        {
+          "id": "gp26-r21",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "半径を "
+            },
+            {
+              "type": "math",
+              "latex": "R,r"
+            },
+            {
+              "type": "text",
+              "text": " とし、"
+            },
+            {
+              "type": "math",
+              "latex": "R>r>0"
+            },
+            {
+              "type": "text",
+              "text": " とする。2つの円が2点で交わるとき、交点の一方を "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r22",
+          "figureId": "gp26-tri"
+        },
+        {
+          "id": "gp26-r23",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "交点と2つの中心を結ぼう。三角形の3辺について、どんな関係を習ったかな。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "交点と2つの中心を結ぼう。三角形の3辺について、どんな関係を習ったかな。"
+        },
+        {
+          "id": "gp26-r24",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle OO'P"
+            },
+            {
+              "type": "text",
+              "text": " の辺 "
+            },
+            {
+              "type": "math",
+              "latex": "OP"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r24-b1"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "O'P"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r24-b2"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r25",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形の1辺は、ほかの2辺の和より短いから、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r26",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "d<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r26-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r27",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じことを辺 "
+            },
+            {
+              "type": "math",
+              "latex": "R"
+            },
+            {
+              "type": "text",
+              "text": " に使うと、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r28",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "R<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r28-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r29",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺から "
+            },
+            {
+              "type": "math",
+              "latex": "r"
+            },
+            {
+              "type": "text",
+              "text": " を引くと、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r30",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp26-r30-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<d"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r31",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この2つの不等式を合わせると、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r32",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp26-r32-b1"
+            },
+            {
+              "type": "math",
+              "latex": "<d<"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r32-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r33",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "逆に、この範囲では3辺が "
+            },
+            {
+              "type": "math",
+              "latex": "R,r,d"
+            },
+            {
+              "type": "text",
+              "text": " の三角形を直線 "
+            },
+            {
+              "type": "math",
+              "latex": "OO'"
+            },
+            {
+              "type": "text",
+              "text": " の両側につくれる。2つの頂点が円の交点になる。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r34",
+          "type": "marker",
+          "kind": "definition",
+          "text": "2つの円の位置関係"
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r35",
+          "figureId": "gp26-summary"
+        },
+        {
+          "id": "gp26-example-topic",
+          "type": "topic",
+          "text": "例題　中心間の距離から位置を判定する",
+          "role": "application"
+        },
+        {
+          "id": "gp26-r37-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "半径が "
+            },
+            {
+              "type": "math",
+              "latex": "5"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "2"
+            },
+            {
+              "type": "text",
+              "text": " の2つの円について、中心間の距離 "
+            },
+            {
+              "type": "math",
+              "latex": "d"
+            },
+            {
+              "type": "text",
+              "text": " が "
+            },
+            {
+              "type": "math",
+              "latex": "8,6,3"
+            },
+            {
+              "type": "text",
+              "text": " のときの位置関係を答えよ。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r38",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "半径の差は "
+            },
+            {
+              "type": "math",
+              "latex": "3"
+            },
+            {
+              "type": "text",
+              "text": "、和は "
+            },
+            {
+              "type": "math",
+              "latex": "7"
+            },
+            {
+              "type": "text",
+              "text": " だった。まず "
+            },
+            {
+              "type": "math",
+              "latex": "d"
+            },
+            {
+              "type": "text",
+              "text": " がどの範囲に入るかを調べよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r39",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "d=8"
+            },
+            {
+              "type": "text",
+              "text": " のとき、"
+            },
+            {
+              "type": "math",
+              "latex": "8>7"
+            },
+            {
+              "type": "text",
+              "text": " だから "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r39-b1"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r40",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "d=6"
+            },
+            {
+              "type": "text",
+              "text": " のとき、"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r40-b1"
+            },
+            {
+              "type": "text",
+              "text": " だから "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r40-b2"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r41",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "d=3"
+            },
+            {
+              "type": "text",
+              "text": " のとき、半径の "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r41-b1"
+            },
+            {
+              "type": "text",
+              "text": " に等しいので "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r41-b2"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "geo-q24-topic",
+          "type": "topic",
+          "text": "問24 外接と内接から半径を求める",
+          "role": "application"
+        },
+        {
+          "id": "gp26-r43-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "2つの円 "
+            },
+            {
+              "type": "math",
+              "latex": "O,O'"
+            },
+            {
+              "type": "text",
+              "text": " は、中心間の距離が "
+            },
+            {
+              "type": "math",
+              "latex": "10"
+            },
+            {
+              "type": "text",
+              "text": " のとき外接し、"
+            },
+            {
+              "type": "math",
+              "latex": "6"
+            },
+            {
+              "type": "text",
+              "text": " のとき内接する。2つの円の半径を求めよ。ただし、円 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " の半径は円 "
+            },
+            {
+              "type": "math",
+              "latex": "O'"
+            },
+            {
+              "type": "text",
+              "text": " の半径より大きい。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r44",
+          "type": "marker",
+          "kind": "proof",
+          "text": "2つの式を立てる"
+        },
+        {
+          "id": "gp26-r45",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "円 "
+            },
+            {
+              "type": "math",
+              "latex": "O,O'"
+            },
+            {
+              "type": "text",
+              "text": " の半径をそれぞれ "
+            },
+            {
+              "type": "math",
+              "latex": "R,r"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r46",
+          "figureId": "gp26-qout"
+        },
+        {
+          "id": "gp26-r47",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "外接するとき、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r48",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp26-r48-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=10"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r49",
+          "figureId": "gp26-qin"
+        },
+        {
+          "id": "gp26-r50",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "内接するとき、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r51",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp26-r51-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=6"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r52",
+          "type": "marker",
+          "kind": "proof",
+          "text": "一方の文字を消す"
+        },
+        {
+          "id": "gp26-r53",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "r"
+            },
+            {
+              "type": "text",
+              "text": " を消すには、2つの式を "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r53-b1"
+            },
+            {
+              "type": "text",
+              "text": " とよい。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r54",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp26-r54-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r54-b2"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r54-b3"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r55",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "R="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r55-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r55-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r56",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "R+r=10"
+            },
+            {
+              "type": "text",
+              "text": " に代入すると、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r57",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "r="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r57-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r57-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-tangents-topic",
+          "type": "topic",
+          "text": "共通接線は何本あるか"
+        },
+        {
+          "id": "gp26-r59",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "2つの円の両方に接する直線を共通接線という。2つの中心が直線の同じ側にあるものを共通外接線、反対側にあるものを共通内接線という。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r60",
+          "figureId": "gp26-four"
+        },
+        {
+          "id": "gp26-r61",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "外側で離れているとき、青い共通外接線は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r61-b1"
+            },
+            {
+              "type": "text",
+              "text": "、赤い共通内接線は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r61-b2"
+            },
+            {
+              "type": "text",
+              "text": " ある。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r62",
+          "figureId": "gp26-three"
+        },
+        {
+          "id": "gp26-r63",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "外接すると、円の間を通っていた2本が重なる。共通接線は全部で "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r63-b1"
+            },
+            {
+              "type": "text",
+              "text": " になる。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r64",
+          "figureId": "gp26-two"
+        },
+        {
+          "id": "gp26-r65",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "2点で交わると、共通内接線が引けなくなる。残るのは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r65-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r66",
+          "figureId": "gp26-one"
+        },
+        {
+          "id": "gp26-r67",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "内接すると、共通外接線が重なって "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r67-b1"
+            },
+            {
+              "type": "text",
+              "text": " になる。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r68",
+          "figureId": "gp26-none"
+        },
+        {
+          "id": "gp26-r69",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "小さい円が大きい円の内部にあり、共有点がないとき、共通接線は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r69-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-compare-topic",
+          "type": "topic",
+          "text": "接点間の長さを求める準備"
+        },
+        {
+          "id": "gp26-r71-stem",
           "type": "paragraph",
           "parts": [
             {
@@ -33092,222 +34213,392 @@
             },
             {
               "type": "math",
-              "latex": "R>r>0"
+              "latex": "3"
             },
             {
               "type": "text",
-              "text": " の二つの円の位置は、中心どうしの距離 "
+              "text": " と "
             },
             {
               "type": "math",
-              "latex": "d"
+              "latex": "5"
             },
             {
               "type": "text",
-              "text": " と半径の和・差を比べると整理できる。離れている状態から近づけると、最初に触れるのは "
+              "text": " の円の中心間の距離は "
             },
             {
               "type": "math",
-              "latex": "d=R+r"
+              "latex": "10"
             },
             {
               "type": "text",
-              "text": " のときで、外接と呼ぶ。"
+              "text": " である。共通接線の2つの接点を "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": " とする。中心が同じ側にある場合と反対側にある場合で、"
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " を比べよう。"
             }
           ]
         },
         {
-          "id": "geo-c13-r2-p2",
+          "type": "figure",
+          "id": "gp26-r72",
+          "figureId": "gp26-same"
+        },
+        {
+          "id": "gp26-r73",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "二点で交わる場合、二つの中心と一つの交点が、辺 "
+              "text": "接点に引いた半径 "
             },
             {
               "type": "math",
-              "latex": "R,r,d"
+              "latex": "OA,O'B"
             },
             {
               "type": "text",
-              "text": " の三角形を作る。その成立条件から "
+              "text": " は、ともに直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " に "
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c13-r2-range"
+              "itemId": "gp26-r73-b1"
             },
             {
               "type": "text",
-              "text": "。近づけすぎて小円が大円の内側で一点だけ触れると "
-            },
-            {
-              "type": "math",
-              "latex": "d=R-r"
-            },
-            {
-              "type": "text",
-              "text": " となり、内接と呼ぶ。"
+              "text": " である。"
             }
           ]
         },
         {
-          "id": "geo-c13-r2-p3",
+          "id": "gp26-r74",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "中心間の距離を斜辺にしたい。点 O を通り、AB と平行な直線を引いてみよう。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "中心間の距離を斜辺にしたい。点 O を通り、AB と平行な直線を引いてみよう。"
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r75",
+          "figureId": "gp26-sameh"
+        },
+        {
+          "id": "gp26-r76",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "したがって "
+              "text": "直線 "
             },
             {
               "type": "math",
-              "latex": "d>R+r"
+              "latex": "O'B"
             },
             {
               "type": "text",
-              "text": " では共有点0、等号なら1点、和と差の間なら2点、"
+              "text": " との交点を "
             },
             {
               "type": "math",
-              "latex": "d=R-r"
+              "latex": "H"
             },
             {
               "type": "text",
-              "text": " なら1点、"
+              "text": " とすると、四角形 "
             },
             {
               "type": "math",
-              "latex": "0\\le d<R-r"
+              "latex": "AOHB"
             },
             {
               "type": "text",
-              "text": " では小円が大円の内部にあって共有点0である。共通接線の本数も、この順に4,3,2,1,0本となる。接する境目で二本の接線が一本に重なるためである。"
+              "text": " は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r76-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
             }
           ]
         },
         {
-          "id": "geo-c13-r2-p4",
+          "id": "gp26-r77",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "向かい合う辺は等しいので、"
+            },
+            {
+              "type": "math",
+              "latex": "AB="
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r77-b1"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "BH="
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r77-b2"
+            },
+            {
+              "type": "text",
+              "text": " となる。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r78",
           "type": "marker",
-          "kind": "example",
-          "text": "半径の差と和を数値で使う"
+          "kind": "proof",
+          "text": "2つの中心が同じ側にあるとき"
         },
         {
-          "id": "geo-c13-r2-p5",
-          "type": "paragraph",
+          "id": "gp26-r79",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "半径5と2の二円なら差は3、和は7。中心距離が6なら二点で交わり、3なら内接、8なら離れている。中心距離6を半径5だけと比べても位置は判定できない。共通接線の長さを求めるときには、接点への半径が接線に垂直であることから直角三角形を作る。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q24-topic",
-          "type": "topic",
-          "text": "2.25 問24 外接・内接する半径",
-          "role": "application"
-        },
-        {
-          "id": "geo-q24-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "2つの円 O、O′ は、中心間の距離が 10 のとき外接し、6 のとき内接する。2つの円の半径を求めよ。ただし、円 O の半径は円 O′ の半径より大きい。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q24-reviewed-2",
-          "type": "heading",
-          "text": "2つの円の5つの位置関係"
-        },
-        {
-          "id": "geo-q24-reviewed-3",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "半径を r、r′（r＞r′）、中心間の距離を d とする。\nd＞r＋r′：外側で離れている（共有点0個）。\nd＝r＋r′：外接する（共有点1個）。\nr−r′＜d＜r＋r′：2点で交わる（共有点2個）。\nd＝r−r′：内接する（共有点1個）。\nd＜r−r′：小さい円が大きい円の内部にある（共有点0個）。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q24-reviewed-4",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "中心間の距離が 10 で外接するから、"
+              "type": "math",
+              "latex": "O'H="
             },
             {
               "type": "choice",
-              "itemId": "properties-q24-q24-1"
+              "itemId": "gp26-r79-b1"
             },
             {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q24-reviewed-5",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "中心間の距離が 6 で内接するから、"
+              "type": "math",
+              "latex": "="
             },
             {
               "type": "choice",
-              "itemId": "properties-q24-q24-2"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "itemId": "gp26-r79-b2"
             }
           ]
         },
         {
-          "id": "geo-q24-reviewed-6",
-          "type": "paragraph",
+          "id": "gp26-r80",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "2つの式を加えると 2r＝16。円 O、円 O′ の半径は、それぞれ"
+              "type": "math",
+              "latex": "AB^2=OH^2="
             },
             {
               "type": "choice",
-              "itemId": "properties-q24-q24-3"
+              "itemId": "gp26-r80-b1"
             },
             {
-              "type": "text",
-              "text": "。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r80-b2"
             }
           ]
         },
         {
-          "id": "geo-q24-reviewed-7",
-          "type": "paragraph",
+          "id": "gp26-r81",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB=\\sqrt{96}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r81-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r82",
+          "type": "marker",
+          "kind": "proof",
+          "text": "2つの中心が反対側にあるとき"
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r83",
+          "figureId": "gp26-opph"
+        },
+        {
+          "id": "gp26-r84",
+          "type": "dialogue",
           "parts": [
             {
               "type": "text",
-              "text": "外接より r＋r′＝10、内接より r−r′＝6。2式を加えると 2r＝16 なので、円 O の半径は 8、円 O′ の半径は 2。"
+              "text": "今度は、点 B が H ともう一方の中心の間にあるね。"
+            }
+          ],
+          "speaker": "taro",
+          "text": "今度は、点 B が H ともう一方の中心の間にあるね。"
+        },
+        {
+          "id": "gp26-r85",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "O'H="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r85-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r85-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r86",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r86-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r86-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r87",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r87-b1"
             }
           ]
         },
         {
           "id": "geo-q25-topic",
           "type": "topic",
-          "text": "2.26 問25 共通接線の二接点間の長さ",
+          "text": "問25 共通接線の2つの接点間の長さ",
           "role": "application"
         },
         {
-          "id": "geo-q25-reviewed-1-stem",
+          "id": "gp26-r89-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "半径 2 の円 O と半径 5 の円 O′ が外接している。図のように、直線が 2 点 A、B で 2 つの円と接しているとき、線分 AB の長さを求めよ。"
+              "text": "半径 "
+            },
+            {
+              "type": "math",
+              "latex": "2"
+            },
+            {
+              "type": "text",
+              "text": " の円 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " と半径 "
+            },
+            {
+              "type": "math",
+              "latex": "5"
+            },
+            {
+              "type": "text",
+              "text": " の円 "
+            },
+            {
+              "type": "math",
+              "latex": "O'"
+            },
+            {
+              "type": "text",
+              "text": " が外接している。図のように、直線が2点 "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": " で2つの円と接しているとき、線分 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " の長さを求めよ。"
             }
           ]
         },
@@ -33317,32 +34608,118 @@
           "figureId": "geo-q25-reviewed-2"
         },
         {
-          "id": "geo-q25-reviewed-3",
-          "type": "heading",
-          "text": "共通接線"
+          "id": "gp26-r91",
+          "type": "marker",
+          "kind": "proof",
+          "text": "2つの中心と接線の位置を見る"
         },
         {
-          "id": "geo-q25-reviewed-4",
+          "id": "gp26-r92",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "2つの円の両方に接する直線を共通接線という。大きさの異なる2円では、外側で離れていると 4 本、外接すると 3 本、2点で交わると 2 本、内接すると 1 本、内部にあって離れていると 0 本。"
+              "text": "2つの円は外接しているので、"
             }
           ]
         },
         {
-          "id": "geo-q25-reviewed-5",
-          "type": "heading",
-          "text": "長方形をつくる"
+          "id": "gp26-r93",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OO'="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r93-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r93-b2"
+            }
+          ]
         },
         {
-          "id": "geo-q25-reviewed-6",
+          "id": "gp26-r94",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "O から半径 BO′ に垂線を下ろし、垂足を H とする。半径 OA、BO′ はいずれも接線に垂直なので、四角形 AOHB は長方形になる。"
+              "text": "一方、直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " に対して2つの中心は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r94-b1"
+            },
+            {
+              "type": "text",
+              "text": " にある。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r95",
+          "type": "marker",
+          "kind": "proof",
+          "text": "長方形をつくる"
+        },
+        {
+          "id": "gp26-r96",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " を通り、"
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " に "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r96-b1"
+            },
+            {
+              "type": "text",
+              "text": " な直線を引き、"
+            },
+            {
+              "type": "math",
+              "latex": "BO'"
+            },
+            {
+              "type": "text",
+              "text": " との交点を "
+            },
+            {
+              "type": "math",
+              "latex": "H"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
             }
           ]
         },
@@ -33352,53 +34729,90 @@
           "figureId": "geo-q25-reviewed-7"
         },
         {
-          "id": "geo-q25-reviewed-8",
+          "id": "gp26-r98",
           "type": "paragraph",
           "parts": [
             {
-              "type": "text",
-              "text": "長方形 AOHB の向かい合う辺に注目すると、求める AB と長さが等しい線分は"
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-q25-q25-1"
+              "type": "math",
+              "latex": "OA"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "O'B"
+            },
+            {
+              "type": "text",
+              "text": " はともに "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " に垂直なので、四角形 "
+            },
+            {
+              "type": "math",
+              "latex": "AOHB"
+            },
+            {
+              "type": "text",
+              "text": " は長方形になる。"
             }
           ]
         },
         {
-          "id": "geo-q25-reviewed-9",
-          "type": "paragraph",
+          "id": "gp26-r99",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "△OO′H の斜辺は OO′。その長さと O′H の長さを、順に選ぶと"
+              "type": "math",
+              "latex": "AB="
             },
             {
               "type": "choice",
-              "itemId": "properties-q25-q25-2"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "itemId": "gp26-r99-b1"
             }
           ]
         },
         {
-          "id": "geo-q25-reviewed-10",
-          "type": "heading",
-          "text": "直角三角形を使う"
-        },
-        {
-          "id": "geo-q25-reviewed-11",
-          "type": "paragraph",
+          "id": "gp26-r100",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "この長方形では BH＝AO＝2。BO′＝5 だから、O′H＝5−2＝3。2つの円が外接するので、OO′＝2＋5＝7。"
+              "type": "math",
+              "latex": "BH=OA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r100-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r101",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "O'H="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r101-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r101-b2"
             }
           ]
         },
@@ -33408,75 +34822,304 @@
           "figureId": "geo-q25-reviewed-12"
         },
         {
-          "id": "geo-q25-reviewed-13",
+          "id": "gp26-r103",
+          "type": "marker",
+          "kind": "proof",
+          "text": "直角三角形の辺を求める"
+        },
+        {
+          "id": "gp26-r104",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "\\triangle OO'H"
+            },
+            {
               "type": "text",
-              "text": "AB＝OH であり、三平方の定理より AB＝√(7²−3²)＝"
+              "text": " の斜辺は "
             },
             {
               "type": "choice",
-              "itemId": "properties-q25-q25-3"
+              "itemId": "gp26-r104-b1"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " である。"
             }
           ]
         },
         {
-          "id": "geo-q25-reviewed-14",
-          "type": "paragraph",
+          "id": "gp26-r105",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "長方形 AOHB より AB＝OH、BH＝AO＝2。外接より OO′＝7、また O′H＝5−2＝3。直角三角形 OO′H で三平方の定理を使うと、AB＝√(7²−3²)＝2√10。"
+              "type": "math",
+              "latex": "AB^2=OH^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r105-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r106",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp26-r106-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r106-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r107",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AB=\\sqrt{40}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r107-b1"
             }
           ]
         },
         {
           "id": "geo-s2e04-1-topic",
           "type": "topic",
-          "text": "2.31 第2節末問題4 (1) 二円が接する",
+          "text": "第2節末問題4（1）半径を変えたときの位置関係",
           "role": "application"
         },
         {
-          "id": "geo-s2e04-1-reviewed-1-stem",
+          "id": "gp26-r109-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "半径 r の円 O と半径 4 の円 O′ の中心間の距離は 12 である。接するときの r、2点で交わる r の範囲、共通接線がない r の範囲を求めよ。"
+              "text": "半径 "
+            },
+            {
+              "type": "math",
+              "latex": "r"
+            },
+            {
+              "type": "text",
+              "text": " の円 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " と半径 "
+            },
+            {
+              "type": "math",
+              "latex": "4"
+            },
+            {
+              "type": "text",
+              "text": " の円 "
+            },
+            {
+              "type": "math",
+              "latex": "O'"
+            },
+            {
+              "type": "text",
+              "text": " の中心間の距離は "
+            },
+            {
+              "type": "math",
+              "latex": "12"
+            },
+            {
+              "type": "text",
+              "text": " である。接するときの "
+            },
+            {
+              "type": "math",
+              "latex": "r"
+            },
+            {
+              "type": "text",
+              "text": "、2点で交わる "
+            },
+            {
+              "type": "math",
+              "latex": "r"
+            },
+            {
+              "type": "text",
+              "text": " の範囲、共通接線がない "
+            },
+            {
+              "type": "math",
+              "latex": "r"
+            },
+            {
+              "type": "text",
+              "text": " の範囲を求めよ。"
             }
           ]
         },
         {
-          "id": "geo-s2e04-1-reviewed-2",
-          "type": "heading",
-          "text": "境界を求める"
+          "id": "gp26-r110",
+          "type": "marker",
+          "kind": "proof",
+          "text": "中心を動かさずに半径を大きくする"
         },
         {
-          "id": "geo-s2e04-1-reviewed-3",
+          "type": "figure",
+          "id": "gp26-r111",
+          "figureId": "gp26-grow"
+        },
+        {
+          "id": "gp26-r112",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "中心 O から見て、円 O' の一番近い点と一番遠い点はどこだろう。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "中心 O から見て、円 O' の一番近い点と一番遠い点はどこだろう。"
+        },
+        {
+          "id": "gp26-r113",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "外接は r＋4＝12。内接は |r−4|＝12。半径は正である。"
+              "text": "直線 "
+            },
+            {
+              "type": "math",
+              "latex": "OO'"
+            },
+            {
+              "type": "text",
+              "text": " と円 "
+            },
+            {
+              "type": "math",
+              "latex": "O'"
+            },
+            {
+              "type": "text",
+              "text": " との交点を "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " に近い順に "
+            },
+            {
+              "type": "math",
+              "latex": "P,Q"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
             }
           ]
         },
         {
-          "id": "geo-s2e04-1-reviewed-4",
-          "type": "paragraph",
+          "id": "gp26-r114",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "(外接の r, 内接の r)＝"
+              "type": "math",
+              "latex": "OP="
             },
             {
               "type": "choice",
-              "itemId": "properties-review-4-review-4-1"
+              "itemId": "gp26-r114-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r114-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r115",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "OQ="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r115-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r115-b2"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp26-r116",
+          "figureId": "gp26-bounds"
+        },
+        {
+          "id": "gp26-r117",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "r=OP"
+            },
+            {
+              "type": "text",
+              "text": " のときは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r117-b1"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            },
+            {
+              "type": "math",
+              "latex": "r=OQ"
+            },
+            {
+              "type": "text",
+              "text": " のときは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r117-b2"
             },
             {
               "type": "text",
@@ -33485,31 +35128,22 @@
           ]
         },
         {
-          "id": "geo-s2e04-1-reviewed-5",
-          "type": "heading",
-          "text": "2点で交わる条件"
+          "id": "gp26-r118",
+          "type": "marker",
+          "kind": "proof",
+          "text": "2点で交わる範囲"
         },
         {
-          "id": "geo-s2e04-1-reviewed-6",
+          "id": "gp26-r119",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "半径の差より中心間距離が大きく、半径の和より小さい。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s2e04-1-reviewed-7",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "2点で交わる半径の範囲は"
+              "text": "外接するときより半径を大きくし、内接するまでの間は、円周どうしが2点で交わる。両端の値は "
             },
             {
               "type": "choice",
-              "itemId": "properties-review-4-review-4-2"
+              "itemId": "gp26-r119-b1"
             },
             {
               "type": "text",
@@ -33518,61 +35152,140 @@
           ]
         },
         {
-          "id": "geo-s2e04-1-reviewed-8",
-          "type": "heading",
-          "text": "共通接線がない条件"
-        },
-        {
-          "id": "geo-s2e04-1-reviewed-9",
-          "type": "paragraph",
+          "id": "gp26-r120",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "一方の円が他方の内部にあり、共有点がないときに共通接線はない。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s2e04-1-reviewed-10",
-          "type": "paragraph",
-          "parts": [
+              "type": "choice",
+              "itemId": "gp26-r120-b1"
+            },
             {
-              "type": "text",
-              "text": "共通接線がない半径の範囲は"
+              "type": "math",
+              "latex": "<r<"
             },
             {
               "type": "choice",
-              "itemId": "properties-review-4-review-4-3"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "itemId": "gp26-r120-b2"
             }
           ]
         },
         {
-          "id": "geo-s2e04-1-reviewed-11",
+          "id": "gp26-r121",
+          "type": "marker",
+          "kind": "proof",
+          "text": "共通接線がない範囲"
+        },
+        {
+          "id": "gp26-r122",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "0<r<8"
+            },
+            {
+              "type": "text",
+              "text": " では2つの円は外側で離れており、共通接線は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r122-b1"
+            },
+            {
+              "type": "text",
+              "text": " ある。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r123",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "接するのは r＝8、16。2点で交わるのは 8<r<16。共通接線がないのは r>16。"
+              "text": "円 "
+            },
+            {
+              "type": "math",
+              "latex": "O'"
+            },
+            {
+              "type": "text",
+              "text": " が円 "
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " の内部に入り、接しなくなる条件は、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r124",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "r"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r124-b1"
+            },
+            {
+              "type": "math",
+              "latex": "16"
             }
           ]
         },
         {
           "id": "geo-s2e05-topic",
           "type": "topic",
-          "text": "2.34 第2節末問題5 二種類の共通接線",
+          "text": "第2節末問題5 2種類の共通接線",
           "role": "application"
         },
         {
-          "id": "geo-s2e05-reviewed-1-stem",
+          "id": "gp26-r126-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "直線 AB と直線 CD が円 O、O′ の共通接線である。図の線分 AB と CD の長さを求めよ。"
+              "text": "直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " と直線 "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": " が円 "
+            },
+            {
+              "type": "math",
+              "latex": "O,O'"
+            },
+            {
+              "type": "text",
+              "text": " の共通接線である。図の線分 "
+            },
+            {
+              "type": "math",
+              "latex": "AB,CD"
+            },
+            {
+              "type": "text",
+              "text": " の長さを求めよ。"
             }
           ]
         },
@@ -33582,17 +35295,130 @@
           "figureId": "geo-s2e05-reviewed-2"
         },
         {
-          "id": "geo-s2e05-reviewed-3",
-          "type": "heading",
-          "text": "二種類の直角三角形"
+          "id": "gp26-r128",
+          "type": "marker",
+          "kind": "proof",
+          "text": "中心の位置を見分ける"
         },
         {
-          "id": "geo-s2e05-reviewed-4",
+          "id": "gp26-r129",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "O から BO′ を含む直線へ下ろした垂線を OH、DO′ へ下ろした垂線を OK とする。接点への半径は接線に垂直だから、AB＝OH、CD＝OK。"
+              "text": "2つの中心は、直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " に対して "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r129-b1"
+            },
+            {
+              "type": "text",
+              "text": "、直線 "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": " に対して "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r129-b2"
+            },
+            {
+              "type": "text",
+              "text": " にある。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r130",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " を通って "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " と平行な直線を引き、直線 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r130-b1"
+            },
+            {
+              "type": "text",
+              "text": " との交点を "
+            },
+            {
+              "type": "math",
+              "latex": "H"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r131",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同様に、"
+            },
+            {
+              "type": "math",
+              "latex": "O"
+            },
+            {
+              "type": "text",
+              "text": " を通って "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r131-b1"
+            },
+            {
+              "type": "text",
+              "text": " と平行な直線を引き、直線 "
+            },
+            {
+              "type": "math",
+              "latex": "O'D"
+            },
+            {
+              "type": "text",
+              "text": " との交点を "
+            },
+            {
+              "type": "math",
+              "latex": "K"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
             }
           ]
         },
@@ -33602,35 +35428,166 @@
           "figureId": "geo-s2e05-reviewed-5"
         },
         {
-          "id": "geo-s2e05-reviewed-6",
+          "id": "gp26-r133",
+          "type": "marker",
+          "kind": "proof",
+          "text": "半径を足すか、引くか"
+        },
+        {
+          "id": "gp26-r134",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "直角三角形の辺 O′H と O′K は順に"
+              "text": "長方形の向かい合う辺から、"
             },
             {
-              "type": "choice",
-              "itemId": "properties-review-5-review-5-1"
+              "type": "math",
+              "latex": "AB="
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r134-b1"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "CD="
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r134-b2"
+            },
+            {
+              "type": "text",
+              "text": " となる。"
             }
           ]
         },
         {
-          "id": "geo-s2e05-reviewed-7",
-          "type": "heading",
-          "text": "三平方の定理"
+          "id": "gp26-r135",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BH=DK=3"
+            },
+            {
+              "type": "text",
+              "text": " である。上の図では "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " が "
+            },
+            {
+              "type": "math",
+              "latex": "O'"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "H"
+            },
+            {
+              "type": "text",
+              "text": " の間にあるから、"
+            }
+          ]
         },
         {
-          "id": "geo-s2e05-reviewed-8",
+          "id": "gp26-r136",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "O'H="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r136-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r136-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r137",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "二つの直角三角形の斜辺は OO′＝10 だ。残りの一辺を、半径の和または差から求める。"
+              "text": "下の図では "
+            },
+            {
+              "type": "math",
+              "latex": "K"
+            },
+            {
+              "type": "text",
+              "text": " が "
+            },
+            {
+              "type": "math",
+              "latex": "O'"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " の間にあるから、"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r138",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "O'K="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r138-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r138-b2"
             }
           ]
         },
@@ -33640,245 +35597,103 @@
           "figureId": "geo-s2e05-reviewed-9"
         },
         {
-          "id": "geo-s2e05-reviewed-10",
+          "id": "gp26-r140",
+          "type": "marker",
+          "kind": "proof",
+          "text": "三平方の定理を使う"
+        },
+        {
+          "id": "gp26-r141",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "AB＝√(10²−7²)＝"
+              "text": "どちらの直角三角形でも斜辺は "
             },
             {
-              "type": "choice",
-              "itemId": "properties-review-5-review-5-2"
+              "type": "math",
+              "latex": "OO'=10"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " である。"
             }
           ]
         },
         {
-          "id": "geo-s2e05-reviewed-11",
-          "type": "paragraph",
+          "id": "gp26-r142",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "CD＝√(10²−1²)＝"
+              "type": "math",
+              "latex": "AB^2="
             },
             {
               "type": "choice",
-              "itemId": "properties-review-5-review-5-3"
+              "itemId": "gp26-r142-b1"
             },
             {
-              "type": "text",
-              "text": "。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r142-b2"
             }
           ]
         },
         {
-          "id": "geo-s2e05-reviewed-12",
-          "type": "paragraph",
+          "id": "gp26-r143",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "答えは AB＝√51、CD＝3√11。"
+              "type": "math",
+              "latex": "AB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r143-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r144",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CD^2="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r144-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r144-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp26-r145",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CD=\\sqrt{99}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp26-r145-b1"
             }
           ]
         }
       ],
       "items": [
-        {
-          "id": "math-geo-c13-r2-range",
-          "label": "1",
-          "prompt": "交点を含む三角形の成立条件へ対応させる",
-          "answerType": "text",
-          "choices": [
-            "$R-r\\le d\\le R+r$",
-            "$R-r<d<R+r$",
-            "$0<d<R+r$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q24-q24-1",
-          "label": "1",
-          "prompt": "中心間の距離が 10 で外接するから、空欄。",
-          "answerType": "text",
-          "choices": [
-            "r−r′＝10",
-            "r＋r′＝6",
-            "r＋r′＝10",
-            "2r＋2r′＝10"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q24-q24-2",
-          "label": "2",
-          "prompt": "中心間の距離が 6 で内接するから、空欄。",
-          "answerType": "text",
-          "choices": [
-            "r−r′＝6",
-            "r＋r′＝6",
-            "r′−r＝6",
-            "r−r′＝10"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q24-q24-3",
-          "label": "3",
-          "prompt": "2つの式を加えると 2r＝16。円 O、円 O′ の半径は、それぞれ空欄。",
-          "answerType": "text",
-          "choices": [
-            "2、8",
-            "6、4",
-            "7、3",
-            "8、2"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q25-q25-1",
-          "label": "1",
-          "prompt": "長方形 AOHB の向かい合う辺に注目すると、求める AB と長さが等しい線分は空欄。",
-          "answerType": "text",
-          "choices": [
-            "BH",
-            "OO′",
-            "O′H",
-            "OH"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q25-q25-2",
-          "label": "2",
-          "prompt": "△OO′H の斜辺は OO′。その長さと O′H の長さを、順に選ぶと空欄。",
-          "answerType": "text",
-          "choices": [
-            "3 と 7",
-            "7 と 3",
-            "5 と 2",
-            "7 と 5"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-q25-q25-3",
-          "label": "3",
-          "prompt": "AB＝OH であり、三平方の定理より AB＝√(7²−3²)＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "4",
-            "√58",
-            "2√10",
-            "√10"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-4-review-4-1",
-          "label": "1",
-          "prompt": "(外接の r, 内接の r)＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "(8, 16)",
-            "(16, 8)",
-            "(8, 12)",
-            "(4, 16)"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-4-review-4-2",
-          "label": "2",
-          "prompt": "2点で交わる半径の範囲は空欄。",
-          "answerType": "text",
-          "choices": [
-            "8≤r≤16",
-            "0<r<8",
-            "8<r<16",
-            "r>16"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-4-review-4-3",
-          "label": "3",
-          "prompt": "共通接線がない半径の範囲は空欄。",
-          "answerType": "text",
-          "choices": [
-            "0<r<8",
-            "r>16",
-            "r≥16",
-            "8<r<16"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-5-review-5-1",
-          "label": "1",
-          "prompt": "直角三角形の辺 O′H と O′K は順に空欄。",
-          "answerType": "text",
-          "choices": [
-            "(1, 7)",
-            "(7, 1)",
-            "(7, 3)",
-            "(4, 1)"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-5-review-5-2",
-          "label": "2",
-          "prompt": "AB＝√(10²−7²)＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "√51",
-            "√149",
-            "3√11",
-            "3"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "properties-review-5-review-5-3",
-          "label": "3",
-          "prompt": "CD＝√(10²−1²)＝空欄。",
-          "answerType": "text",
-          "choices": [
-            "√51",
-            "9",
-            "√101",
-            "3√11"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-twocircles-step-1",
-          "label": "1",
-          "prompt": "中心が接線の同じ側にある場合、直角三角形の高さは？",
-          "answerType": "text",
-          "choices": [
-            "5−3",
-            "5+3",
-            "10−5"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-twocircles-step-2",
-          "label": "2",
-          "prompt": "二中心が反対側にあるときの接点間距離は？",
-          "answerType": "text",
-          "choices": [
-            "4√6",
-            "8",
-            "6"
-          ],
-          "retryOnWrong": true
-        },
         {
           "id": "gp21-r11-b1",
           "label": "1",
@@ -39518,6 +41333,1371 @@
             "同じ点 P を通る直径を使って、積を求めよう。"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r4-b1",
+          "label": "1",
+          "prompt": "2つの中心の間の距離 $OO'$ を中心間の距離といい、$d$ で表す。今、2つの円の共有点は □ である。",
+          "choices": [
+            "1個",
+            "0個",
+            "2個"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両方の円周にある点を数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r6-b1",
+          "label": "2",
+          "prompt": "接点を $T$ とすると、3点の並び方は □ である。",
+          "choices": [
+            "$O,O',T$",
+            "$O,T,O'$",
+            "$T,O,O'$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "中心を結んだ線分を左からたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r7-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5+2$",
+            "$5-2$",
+            "$5\\times2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点の両側にある半径を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r7-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3$",
+            "$7$",
+            "$10$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点の両側にある半径を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r12-b1",
+          "label": "1",
+          "prompt": "円周どうしが交わり、共有点は □ になった。",
+          "choices": [
+            "2個",
+            "1個",
+            "0個"
+          ],
+          "answerType": "text",
+          "hints": [
+            "中心を結ぶ直線の上側と下側をそれぞれ見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r17-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$OT+O'T$",
+            "$O'T-OT$",
+            "$OT-O'T$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "OT から小さい円の半径を取り除こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r17-b2",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5-2$",
+            "$5+2$",
+            "$2-5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "OT から小さい円の半径を取り除こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r17-b3",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7$",
+            "$3$",
+            "$-3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "OT から小さい円の半径を取り除こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r19-b1",
+          "label": "5",
+          "prompt": "さらに近づけると小さい円は大きい円の内部に入り、共有点は □ になる。",
+          "choices": [
+            "1個",
+            "0個",
+            "2個"
+          ],
+          "answerType": "text",
+          "hints": [
+            "円の内部と円周を区別しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r24-b1",
+          "label": "1",
+          "prompt": "$\\triangle OO'P$ の辺 $OP$ は □、$O'P$ は □ である。",
+          "choices": [
+            "$R$",
+            "$r$",
+            "$d$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P はどちらの円周上にもある。それぞれの中心からの距離を考えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r24-b2",
+          "label": "2",
+          "prompt": "$\\triangle OO'P$ の辺 $OP$ は □、$O'P$ は □ である。",
+          "choices": [
+            "$R$",
+            "$r$",
+            "$d$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P はどちらの円周上にもある。それぞれの中心からの距離を考えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r26-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$R-r$",
+            "$R+r$",
+            "$R$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 d 以外の2辺を足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r28-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$d-r$",
+            "$d+r$",
+            "$d$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "R 以外の辺は d と r だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r30-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$R+r$",
+            "$r-R$",
+            "$R-r$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺からも r を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r32-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$R-r$",
+            "$R$",
+            "$r$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "中心間の距離は半径の差より大きく、和より小さい。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r32-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2R$",
+            "$R$",
+            "$R+r$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "中心間の距離は半径の差より大きく、和より小さい。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r39-b1",
+          "label": "1",
+          "prompt": "$d=8$ のとき、$8>7$ だから □。",
+          "choices": [
+            "外接する",
+            "2点で交わる",
+            "外側で離れている"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径の和よりも離れている。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r40-b1",
+          "label": "2",
+          "prompt": "$d=6$ のとき、□ だから □。",
+          "choices": [
+            "$3<6<7$",
+            "$6>7$",
+            "$6<3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "差と和の両方と比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r40-b2",
+          "label": "3",
+          "prompt": "$d=6$ のとき、□ だから □。",
+          "choices": [
+            "2点で交わる",
+            "外接する",
+            "内接する"
+          ],
+          "answerType": "text",
+          "hints": [
+            "差と和の両方と比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r41-b1",
+          "label": "4",
+          "prompt": "$d=3$ のとき、半径の □ に等しいので □。",
+          "choices": [
+            "和",
+            "差",
+            "積"
+          ],
+          "answerType": "text",
+          "hints": [
+            "大きい円の内側で接するときの図を思い出そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r41-b2",
+          "label": "5",
+          "prompt": "$d=3$ のとき、半径の □ に等しいので □。",
+          "choices": [
+            "外接する",
+            "2点で交わる",
+            "内接する"
+          ],
+          "answerType": "text",
+          "hints": [
+            "大きい円の内側で接するときの図を思い出そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r48-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$R-r$",
+            "$R+r$",
+            "$2R$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点を挟んで2つの半径が並ぶ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r51-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$R-r$",
+            "$R+r$",
+            "$r-R$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "大きい半径から小さい半径を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r53-b1",
+          "label": "3",
+          "prompt": "$r$ を消すには、2つの式を □ とよい。",
+          "choices": [
+            "辺々加える",
+            "辺々引く",
+            "辺々掛ける"
+          ],
+          "answerType": "text",
+          "hints": [
+            "プラスの r とマイナスの r に注目しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r54-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2R$",
+            "$2r$",
+            "$R+r$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺どうし、右辺どうしをそれぞれ足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r54-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10-6$",
+            "$10+6$",
+            "$10\\times6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺どうし、右辺どうしをそれぞれ足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r54-b3",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4$",
+            "$60$",
+            "$16$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左辺どうし、右辺どうしをそれぞれ足そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r55-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$16-2$",
+            "$16\\times2$",
+            "$16\\div2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺を2で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r55-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$8$",
+            "$14$",
+            "$32$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺を2で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r57-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10+8$",
+            "$10-8$",
+            "$16-10$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径の和から大きい円の半径を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r57-b2",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2$",
+            "$18$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径の和から大きい円の半径を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r61-b1",
+          "label": "1",
+          "prompt": "外側で離れているとき、青い共通外接線は □、赤い共通内接線は □ ある。",
+          "choices": [
+            "1本",
+            "0本",
+            "2本"
+          ],
+          "answerType": "text",
+          "hints": [
+            "上下の青い直線と、円の間を通る赤い直線を別々に数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r61-b2",
+          "label": "2",
+          "prompt": "外側で離れているとき、青い共通外接線は □、赤い共通内接線は □ ある。",
+          "choices": [
+            "1本",
+            "0本",
+            "2本"
+          ],
+          "answerType": "text",
+          "hints": [
+            "上下の青い直線と、円の間を通る赤い直線を別々に数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r63-b1",
+          "label": "3",
+          "prompt": "外接すると、円の間を通っていた2本が重なる。共通接線は全部で □ になる。",
+          "choices": [
+            "4本",
+            "2本",
+            "3本"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点を通る直線を1本として数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r65-b1",
+          "label": "4",
+          "prompt": "2点で交わると、共通内接線が引けなくなる。残るのは □ である。",
+          "choices": [
+            "3本",
+            "1本",
+            "2本"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの中心を同じ側に置く直線を数えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r67-b1",
+          "label": "5",
+          "prompt": "内接すると、共通外接線が重なって □ になる。",
+          "choices": [
+            "2本",
+            "1本",
+            "0本"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接点における接線は1本だけだよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r69-b1",
+          "label": "6",
+          "prompt": "小さい円が大きい円の内部にあり、共有点がないとき、共通接線は □ である。",
+          "choices": [
+            "0本",
+            "1本",
+            "2本"
+          ],
+          "answerType": "text",
+          "hints": [
+            "小さい円の接線は大きい円の内部を通るので、大きい円とは2点で交わる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r73-b1",
+          "label": "1",
+          "prompt": "接点に引いた半径 $OA,O'B$ は、ともに直線 $AB$ に □ である。",
+          "choices": [
+            "平行",
+            "垂直",
+            "斜め"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接線と接点を通る半径の関係を思い出そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r76-b1",
+          "label": "2",
+          "prompt": "直線 $O'B$ との交点を $H$ とすると、四角形 $AOHB$ は □ である。",
+          "choices": [
+            "ひし形",
+            "長方形",
+            "正方形"
+          ],
+          "answerType": "text",
+          "hints": [
+            "4つの角がすべて直角で、縦と横の長さは異なる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r77-b1",
+          "label": "3",
+          "prompt": "向かい合う辺は等しいので、$AB=$ □、$BH=$ □ となる。",
+          "choices": [
+            "$BH$",
+            "$OH$",
+            "$OO'$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "長方形の向かい合う辺を指でたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r77-b2",
+          "label": "4",
+          "prompt": "向かい合う辺は等しいので、$AB=$ □、$BH=$ □ となる。",
+          "choices": [
+            "$OA$",
+            "$OH$",
+            "$OB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "長方形の向かい合う辺を指でたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r79-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5+3$",
+            "$10-5$",
+            "$5-3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径5の中に長さ3の BH が含まれる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r79-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$8$",
+            "$2$",
+            "$5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径5の中に長さ3の BH が含まれる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r80-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10^2+2^2$",
+            "$10^2-8^2$",
+            "$10^2-2^2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角三角形の斜辺は OO' だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r80-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$104$",
+            "$36$",
+            "$96$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角三角形の斜辺は OO' だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r81-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2\\sqrt6$",
+            "$8\\sqrt3$",
+            "$4\\sqrt6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "96 を 16 と 6 の積に分けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r85-b1",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5-3$",
+            "$10-3$",
+            "$5+3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B を挟んで半径5と長さ3の BH が並ぶ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r85-b2",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2$",
+            "$8$",
+            "$7$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B を挟んで半径5と長さ3の BH が並ぶ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r86-b1",
+          "label": "12",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10^2-8^2$",
+            "$10^2-2^2$",
+            "$10^2+8^2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "斜辺は同じでも、もう一辺の長さが変わる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r86-b2",
+          "label": "13",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$36$",
+            "$96$",
+            "$164$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "斜辺は同じでも、もう一辺の長さが変わる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r87-b1",
+          "label": "14",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$18$",
+            "$36$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2乗して36になる正の数を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r93-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5-2$",
+            "$2+5$",
+            "$2\\times5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの円の接点を通って中心を結ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r93-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7$",
+            "$3$",
+            "$10$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの円の接点を通って中心を結ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r94-b1",
+          "label": "3",
+          "prompt": "一方、直線 $AB$ に対して2つの中心は □ にある。",
+          "choices": [
+            "反対側",
+            "直線上",
+            "同じ側"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの円が接する点と、直線 AB の接点 A、B を区別しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r96-b1",
+          "label": "4",
+          "prompt": "$O$ を通り、$AB$ に □ な直線を引き、$BO'$ との交点を $H$ とする。",
+          "choices": [
+            "垂直",
+            "斜め",
+            "平行"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AB と同じ長さの辺を向かい側につくろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r99-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BH$",
+            "$OO'$",
+            "$OH$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AB の向かい側にある辺を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r100-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5$",
+            "$7$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "小さい円の半径と等しい長さだよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r101-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$5+2$",
+            "$7-2$",
+            "$5-2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径 O'B から BH を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r101-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3$",
+            "$7$",
+            "$5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径 O'B から BH を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r104-b1",
+          "label": "9",
+          "prompt": "$\\triangle OO'H$ の斜辺は □ である。",
+          "choices": [
+            "$OH$",
+            "$O'H$",
+            "$OO'$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直角の向かい側の辺を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r105-b1",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7^2+3^2$",
+            "$5^2-2^2$",
+            "$7^2-3^2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "斜辺の2乗から O'H の2乗を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r106-b1",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$49+9$",
+            "$14-6$",
+            "$49-9$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "それぞれを2乗してから引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r106-b2",
+          "label": "12",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$58$",
+            "$40$",
+            "$8$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "それぞれを2乗してから引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r107-b1",
+          "label": "13",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2\\sqrt{10}$",
+            "$4\\sqrt{10}$",
+            "$2\\sqrt5$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "40 は 4 と 10 の積だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r114-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$12+4$",
+            "$12\\div4$",
+            "$12-4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "近い点 P は O と O' の間にある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r114-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$8$",
+            "$16$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "近い点 P は O と O' の間にある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r115-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$12+4$",
+            "$12-4$",
+            "$12\\times4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "遠い点 Q へは O' を通って進む。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r115-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$8$",
+            "$16$",
+            "$48$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "遠い点 Q へは O' を通って進む。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r117-b1",
+          "label": "5",
+          "prompt": "$r=OP$ のときは □。$r=OQ$ のときは □。",
+          "choices": [
+            "外接する",
+            "内接する",
+            "2点で交わる"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P で触れるときと Q で触れるとき、小さい円がどちら側にあるか見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r117-b2",
+          "label": "6",
+          "prompt": "$r=OP$ のときは □。$r=OQ$ のときは □。",
+          "choices": [
+            "外接する",
+            "2点で交わる",
+            "内接する"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P で触れるときと Q で触れるとき、小さい円がどちら側にあるか見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r119-b1",
+          "label": "7",
+          "prompt": "外接するときより半径を大きくし、内接するまでの間は、円周どうしが2点で交わる。両端の値は □。",
+          "choices": [
+            "両方含める",
+            "含めない",
+            "小さい方だけ含める"
+          ],
+          "answerType": "text",
+          "hints": [
+            "端では共有点は1個だけだよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r120-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$8$",
+            "$12$",
+            "$4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左には OP の長さ、右には OQ の長さを入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r120-b2",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$12$",
+            "$16$",
+            "$8$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左には OP の長さ、右には OQ の長さを入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r122-b1",
+          "label": "10",
+          "prompt": "$0<r<8$ では2つの円は外側で離れており、共通接線は □ ある。",
+          "choices": [
+            "0本",
+            "4本",
+            "2本"
+          ],
+          "answerType": "text",
+          "hints": [
+            "共有点が0個でも、外側で離れている場合は接線を引ける。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r124-b1",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\geqq$",
+            "$<$",
+            "$>$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径が OQ と等しいときは、まだ接線が1本ある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r129-b1",
+          "label": "1",
+          "prompt": "2つの中心は、直線 $AB$ に対して □、直線 $CD$ に対して □ にある。",
+          "choices": [
+            "反対側",
+            "同じ側",
+            "直線上"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接線を1本ずつ見て、2つの中心を結ぶ線分が接線を横切るかを確かめよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r129-b2",
+          "label": "2",
+          "prompt": "2つの中心は、直線 $AB$ に対して □、直線 $CD$ に対して □ にある。",
+          "choices": [
+            "同じ側",
+            "反対側",
+            "直線上"
+          ],
+          "answerType": "text",
+          "hints": [
+            "接線を1本ずつ見て、2つの中心を結ぶ線分が接線を横切るかを確かめよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r130-b1",
+          "label": "3",
+          "prompt": "$O$ を通って $AB$ と平行な直線を引き、直線 □ との交点を $H$ とする。",
+          "choices": [
+            "$O'B$",
+            "$OO'$",
+            "$OA$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B を通り AB に垂直な直線を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r131-b1",
+          "label": "4",
+          "prompt": "同様に、$O$ を通って □ と平行な直線を引き、直線 $O'D$ との交点を $K$ とする。",
+          "choices": [
+            "$O'D$",
+            "$OO'$",
+            "$CD$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "CD と同じ長さの辺をつくろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r134-b1",
+          "label": "5",
+          "prompt": "長方形の向かい合う辺から、$AB=$ □、$CD=$ □ となる。",
+          "choices": [
+            "$BH$",
+            "$OH$",
+            "$O'H$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "それぞれの接線に平行な辺を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r134-b2",
+          "label": "6",
+          "prompt": "長方形の向かい合う辺から、$AB=$ □、$CD=$ □ となる。",
+          "choices": [
+            "$DK$",
+            "$O'K$",
+            "$OK$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "それぞれの接線に平行な辺を選ぼう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r136-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4+3$",
+            "$4-3$",
+            "$10-4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "O' から B を通って H まで進もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r136-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$1$",
+            "$7$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "O' から B を通って H まで進もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r138-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4+3$",
+            "$4-3$",
+            "$10-4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径 O'D から DK を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r138-b2",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7$",
+            "$6$",
+            "$1$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "半径 O'D から DK を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r142-b1",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10^2-1^2$",
+            "$10^2-7^2$",
+            "$10^2+7^2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "上の図の O'H は7。100 から 49 を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r142-b2",
+          "label": "12",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$99$",
+            "$51$",
+            "$149$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "上の図の O'H は7。100 から 49 を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r143-b1",
+          "label": "13",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$51$",
+            "$7$",
+            "$\\sqrt{51}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "正の平方根をとろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r144-b1",
+          "label": "14",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10^2-1^2$",
+            "$10^2-7^2$",
+            "$10^2+1^2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "下の図の O'K は1。100 から 1 を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r144-b2",
+          "label": "15",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$51$",
+            "$101$",
+            "$99$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "下の図の O'K は1。100 から 1 を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp26-r145-b1",
+          "label": "16",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$9\\sqrt{11}$",
+            "$3\\sqrt{11}$",
+            "$3\\sqrt{33}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "99 を 9 と 11 の積に分けよう。"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -39736,7 +42916,11 @@
           "topicIds": [
             "pg-twocircles-topic",
             "geo-c13-topic",
+            "gp26-triangle-topic",
+            "gp26-example-topic",
             "geo-q24-topic",
+            "gp26-tangents-topic",
+            "gp26-compare-topic",
             "geo-q25-topic",
             "geo-s2e04-1-topic",
             "geo-s2e05-topic"
