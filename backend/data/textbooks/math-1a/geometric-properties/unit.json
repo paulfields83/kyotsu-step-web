@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "unitId": "math-1a-geometric-properties",
-  "revision": 9,
+  "revision": 10,
   "status": "published",
   "subject": "math-1a",
   "title": "图形的性质（改3）",
@@ -444,6 +444,126 @@
           "id": "quiz-k",
           "src": "assets/quiz-k.svg",
           "alt": "辺の延長と角の印がある図"
+        },
+        {
+          "id": "gp13-intro",
+          "src": "assets/gp13-intro.svg",
+          "alt": "BP と PC の比は2対3、CQ と QA の比は3対4"
+        },
+        {
+          "id": "gp13-height",
+          "src": "assets/gp13-height.svg",
+          "alt": "共通の高さ AH と底辺 BP、PC"
+        },
+        {
+          "id": "gp13-base",
+          "src": "assets/gp13-base.svg",
+          "alt": "底辺 BC を共有する高さ6と4の三角形"
+        },
+        {
+          "id": "gp13-split",
+          "src": "assets/gp13-split.svg",
+          "alt": "線分 AP 上の点 X と三角形 XAB、XAC"
+        },
+        {
+          "id": "gp13-left",
+          "src": "assets/gp13-left.svg",
+          "alt": "頂点 B から直線 AP に下ろした共通の高さ"
+        },
+        {
+          "id": "gp13-right",
+          "src": "assets/gp13-right.svg",
+          "alt": "頂点 C から直線 AP に下ろした共通の高さ"
+        },
+        {
+          "id": "gp13-pair",
+          "src": "assets/gp13-pair.svg",
+          "alt": "線分 AP 上の点 X と三角形 XAB、XAC"
+        },
+        {
+          "id": "gp13-all",
+          "src": "assets/gp13-all.svg",
+          "alt": "面積 a、b、c と共通の頂点 X"
+        },
+        {
+          "id": "gp13-ap",
+          "src": "assets/gp13-ap.svg",
+          "alt": "面積 a、b、c と辺 BC"
+        },
+        {
+          "id": "gp13-bq",
+          "src": "assets/gp13-bq.svg",
+          "alt": "面積 a、b、c と辺 CA"
+        },
+        {
+          "id": "gp13-cr",
+          "src": "assets/gp13-cr.svg",
+          "alt": "面積 a、b、c と辺 AB"
+        },
+        {
+          "id": "gp13-cycle",
+          "src": "assets/gp13-cycle.svg",
+          "alt": "B から C、A、B と一周する向き"
+        },
+        {
+          "id": "gp13-reverse",
+          "src": "assets/gp13-reverse.svg",
+          "alt": "直線 CX の交点 R′ と仮定の点 R"
+        },
+        {
+          "id": "gp13-trans",
+          "src": "assets/gp13-trans.svg",
+          "alt": "直線 ℓ と3辺の交点。P は BC の延長上"
+        },
+        {
+          "id": "gp13-feet",
+          "src": "assets/gp13-feet.svg",
+          "alt": "直線 ℓ への3本の垂線 AD、BE、CF"
+        },
+        {
+          "id": "gp13-similar",
+          "src": "assets/gp13-similar.svg",
+          "alt": "相似な直角三角形 PBE と PCF"
+        },
+        {
+          "id": "gp13-mid",
+          "src": "assets/gp13-mid.svg",
+          "alt": "3辺の中点を結ぶ三角形"
+        },
+        {
+          "id": "gp13-outside",
+          "src": "assets/gp13-outside.svg",
+          "alt": "3辺の延長と交わる直線 ℓ"
+        },
+        {
+          "id": "gp13-plain",
+          "src": "assets/gp13-plain.svg",
+          "alt": "三角形 ABC と分点 P、Q、R"
+        },
+        {
+          "id": "gp13-q9",
+          "src": "assets/gp13-q9.svg",
+          "alt": "三角形 BCR と横切る直線 AP"
+        },
+        {
+          "id": "gp13-q9full",
+          "src": "assets/gp13-q9full.svg",
+          "alt": "点 X で交わる3本の線分"
+        },
+        {
+          "id": "gp13-end",
+          "src": "assets/gp13-end.svg",
+          "alt": "三角形 ABP と直線 CR"
+        },
+        {
+          "id": "gp13-endfull",
+          "src": "assets/gp13-endfull.svg",
+          "alt": "三角形 ABC と交点 X"
+        },
+        {
+          "id": "gp13-endarea",
+          "src": "assets/gp13-endarea.svg",
+          "alt": "共通の底辺 BX と頂点 A、C からの高さ"
         }
       ],
       "readingFlow": [
@@ -6767,107 +6887,24 @@
         {
           "id": "pg-ceva-topic",
           "type": "topic",
-          "text": "導入例　共点条件から最後の比を選ぶ",
+          "text": "導入例　残りの辺の比を求めよう",
           "role": "application"
         },
         {
-          "id": "pg-ceva-stem",
+          "id": "gp13-r2-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "△ABC の辺 BC、CA、AB 上に、それぞれ D、E、F がある。BD:DC=2:3、CE:EA=3:4。AD、BE、CF が一点で交わるとする。"
-            }
-          ]
-        },
-        {
-          "type": "figure",
-          "id": "pg-ceva-display",
-          "figureId": "pg-ceva-fig"
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-ceva-step-1-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三本が一点で交わる条件を、辺の比で表す定理は？"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-ceva-step-1"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-ceva-step-2-read",
-          "parts": [
-            {
-              "type": "text",
-              "text": "BD/DC と CE/EA の積は 1/2。一周の積を1にする AF:FB は？"
-            },
-            {
-              "type": "choice",
-              "itemId": "pg-ceva-step-2"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "id": "pg-ceva-reason",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三つの比を B から C、C から A、A から B の向きにそろえる。途中で一つだけ逆にしないようにしよう。"
-            }
-          ]
-        },
-        {
-          "type": "formula",
-          "id": "pg-ceva-calculation",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\frac23\\cdot\\frac34\\cdot\\frac{AF}{FB}=1"
-            }
-          ]
-        },
-        {
-          "id": "pg-ceva-close",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "(2/3)×(3/4)×2=1。逆向きに使うときは D、E、F の位置も確かめる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c05-topic",
-          "type": "topic",
-          "text": "1.13 一点に集まる三本の線とチェバの定理"
-        },
-        {
-          "id": "geo-c05-source",
-          "type": "note",
-          "text": "深進数学A 教科書ガイド 新規著述の導入・原ガイド参照（p.74 / PDF 76）"
-        },
-        {
-          "id": "geo-c05-r2-p1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形の各頂点から引いた三本の線が、一点に集まる条件を辺の比で表したい。"
+              "text": "三角形 "
             },
             {
               "type": "math",
-              "latex": "P,Q,R"
+              "latex": "ABC"
             },
             {
               "type": "text",
-              "text": " をそれぞれ辺 "
+              "text": " の辺 "
             },
             {
               "type": "math",
@@ -6875,7 +6912,15 @@
             },
             {
               "type": "text",
-              "text": " の内部に取り、"
+              "text": " の内部に、それぞれ点 "
+            },
+            {
+              "type": "math",
+              "latex": "P,Q,R"
+            },
+            {
+              "type": "text",
+              "text": " をとる。線分 "
             },
             {
               "type": "math",
@@ -6883,7 +6928,7 @@
             },
             {
               "type": "text",
-              "text": " が内部の一点 "
+              "text": " は点 "
             },
             {
               "type": "math",
@@ -6891,32 +6936,139 @@
             },
             {
               "type": "text",
-              "text": " を通るとする。"
+              "text": " で交わっている。"
             }
           ]
         },
         {
-          "id": "geo-c05-figure-0-0-1-block",
-          "type": "figure",
-          "figureId": "geo-c05-figure-0-0-1"
-        },
-        {
-          "id": "geo-c05-r2-p3",
-          "type": "marker",
-          "kind": "proof",
-          "text": "面積の比を一周させる"
-        },
-        {
-          "id": "geo-c05-r2-p4",
+          "id": "gp13-r3-stem",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "\\triangle ABP,\\triangle ACP"
+              "latex": "BP:PC=2:3"
             },
             {
               "type": "text",
-              "text": " は "
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "CQ:QA=3:4"
+            },
+            {
+              "type": "text",
+              "text": " のとき、"
+            },
+            {
+              "type": "math",
+              "latex": "AR:RB"
+            },
+            {
+              "type": "text",
+              "text": " を求めよ。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r4",
+          "figureId": "gp13-intro"
+        },
+        {
+          "id": "gp13-r5",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "辺の長さも角の大きさも分からないのに、残りの比が求められるの？"
+            }
+          ],
+          "speaker": "taro",
+          "text": "辺の長さも角の大きさも分からないのに、残りの比が求められるの？"
+        },
+        {
+          "id": "gp13-r6",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3本が同じ点を通ることを使えないかな。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "3本が同じ点を通ることを使えないかな。"
+        },
+        {
+          "id": "gp13-r7",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "まず、辺の比を三角形の面積の比で表してみよう。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "まず、辺の比を三角形の面積の比で表してみよう。"
+        },
+        {
+          "id": "gp13-area-topic",
+          "type": "topic",
+          "text": "三角形の面積比"
+        },
+        {
+          "id": "gp13-r9",
+          "type": "marker",
+          "kind": "proof",
+          "text": "高さが等しいとき"
+        },
+        {
+          "id": "gp13-r10",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABC"
+            },
+            {
+              "type": "text",
+              "text": " の辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " 上に点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " をとる。"
+            },
+            {
+              "type": "math",
+              "latex": "BP=2"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "PC=3"
+            },
+            {
+              "type": "text",
+              "text": " とし、"
             },
             {
               "type": "math",
@@ -6932,23 +7084,286 @@
             },
             {
               "type": "text",
-              "text": " への高さが共通なので面積比が "
+              "text": " に下ろした垂線の長さを "
             },
             {
               "type": "math",
-              "latex": "BP:PC"
+              "latex": "h"
             },
             {
               "type": "text",
-              "text": "。さらに "
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r11",
+          "figureId": "gp13-height"
+        },
+        {
+          "id": "gp13-r12",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形 "
             },
             {
               "type": "math",
-              "latex": "AX"
+              "latex": "ABC"
             },
             {
               "type": "text",
-              "text": " と "
+              "text": " の面積を "
+            },
+            {
+              "type": "math",
+              "latex": "S_{ABC}"
+            },
+            {
+              "type": "text",
+              "text": " と書こう。左と右の三角形の面積をそれぞれ求める。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r13",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{ABP}=\\frac12\\times2\\times h="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r13-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r14",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{ACP}=\\frac12\\times3\\times h="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r14-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r15",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両方の面積を "
+            },
+            {
+              "type": "math",
+              "latex": "h/2"
+            },
+            {
+              "type": "text",
+              "text": " で割って、最も簡単な整数の比にしよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r16",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{ABP}:S_{ACP}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r16-b1"
+            },
+            {
+              "type": "math",
+              "latex": ":"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r16-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r17",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "高さが分からなくても、面積の比は求められるんだね。"
+            }
+          ],
+          "speaker": "taro",
+          "text": "高さが分からなくても、面積の比は求められるんだね。"
+        },
+        {
+          "id": "gp13-r18",
+          "type": "marker",
+          "kind": "definition",
+          "text": "高さが等しい三角形の面積比"
+        },
+        {
+          "id": "gp13-r19",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "高さが等しければ、面積の比は底辺の長さの比に等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r20",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{S_{ABP}}{S_{ACP}}=\\frac{BP}{PC}"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r21",
+          "type": "marker",
+          "kind": "proof",
+          "text": "底辺が等しいとき"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r22",
+          "figureId": "gp13-base"
+        },
+        {
+          "id": "gp13-r23",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "今度は "
+            },
+            {
+              "type": "math",
+              "latex": "BC=a"
+            },
+            {
+              "type": "text",
+              "text": " を共通の底辺とする。"
+            },
+            {
+              "type": "math",
+              "latex": "A,X"
+            },
+            {
+              "type": "text",
+              "text": " から直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " までの距離はそれぞれ "
+            },
+            {
+              "type": "math",
+              "latex": "6,4"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r24",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{ABC}=\\frac12\\times a\\times6="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r24-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r25",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{XBC}=\\frac12\\times a\\times4="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r25-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r26",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{ABC}:S_{XBC}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r26-b1"
+            },
+            {
+              "type": "math",
+              "latex": ":"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r26-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r27",
+          "type": "marker",
+          "kind": "definition",
+          "text": "底辺が等しい三角形の面積比"
+        },
+        {
+          "id": "gp13-r28",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "底辺の長さが等しければ、面積の比は高さの比に等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-scale-topic",
+          "type": "topic",
+          "text": "辺の比を面積の比に置き換える"
+        },
+        {
+          "id": "gp13-r30",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "線分 "
             },
             {
               "type": "math",
@@ -6956,45 +7371,571 @@
             },
             {
               "type": "text",
-              "text": " は同一直線上にあり、各三角形を "
+              "text": " の途中に点 "
             },
             {
               "type": "math",
-              "latex": "AX"
+              "latex": "X"
             },
             {
               "type": "text",
-              "text": " を底辺とする小三角形へ替えた面積は同じ倍率 "
+              "text": " をとり、"
             },
             {
               "type": "math",
-              "latex": "AX/AP"
+              "latex": "B,C"
             },
             {
               "type": "text",
-              "text": " になる。したがって "
-            },
-            {
-              "type": "math",
-              "latex": "BP/PC=[XAB]/[XAC]"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "text": " と結ぶ。"
             }
           ]
         },
         {
-          "id": "geo-c05-r2-p5",
+          "type": "figure",
+          "id": "gp13-r31",
+          "figureId": "gp13-split"
+        },
+        {
+          "id": "gp13-r32",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "頂点を "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " から "
+            },
+            {
+              "type": "math",
+              "latex": "X"
+            },
+            {
+              "type": "text",
+              "text": " に移しても、同じ比が見つかるかな。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "頂点を $A$ から $X$ に移しても、同じ比が見つかるかな。"
+        },
+        {
+          "id": "gp13-r33",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "同様に "
+              "text": "まず、"
             },
             {
               "type": "math",
-              "latex": "CQ/QA=[XBC]/[XAB]"
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " から辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " までの高さが等しいことを使う。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r34",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{S_{ABP}}{S_{ACP}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r34-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r35",
+          "type": "marker",
+          "kind": "proof",
+          "text": "底辺を直線 AP 上にとり直す"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r36",
+          "figureId": "gp13-left"
+        },
+        {
+          "id": "gp13-r37",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "XAB,PAB"
+            },
+            {
+              "type": "text",
+              "text": " は、頂点 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r37-b1"
+            },
+            {
+              "type": "text",
+              "text": " から直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AP"
+            },
+            {
+              "type": "text",
+              "text": " までの高さが等しい。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r38",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{S_{XAB}}{S_{ABP}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r38-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r39",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{XAB}=\\frac{AX}{AP}S_{ABP}"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r40",
+          "figureId": "gp13-right"
+        },
+        {
+          "id": "gp13-r41",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じように、頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " から直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AP"
+            },
+            {
+              "type": "text",
+              "text": " までの高さに着目する。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r42",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{XAC}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r42-b1"
+            },
+            {
+              "type": "math",
+              "latex": "S_{ACP}"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r43",
+          "type": "marker",
+          "kind": "proof",
+          "text": "共通の倍率を消す"
+        },
+        {
+          "id": "gp13-r44",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{S_{XAB}}{S_{XAC}}=\\frac{(AX/AP)S_{ABP}}{(AX/AP)S_{ACP}}"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r45",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{S_{XAB}}{S_{XAC}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r45-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r45-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r46",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両方の面積が同じ割合で小さくなるから、比は変わらないんだ！"
+            }
+          ],
+          "speaker": "taro",
+          "text": "両方の面積が同じ割合で小さくなるから、比は変わらないんだ！"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r47",
+          "figureId": "gp13-pair"
+        },
+        {
+          "id": "gp13-r48",
+          "type": "marker",
+          "kind": "definition",
+          "text": "辺の比と面積の比"
+        },
+        {
+          "id": "gp13-r49",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}=\\frac{S_{XAB}}{S_{XAC}}"
+            }
+          ]
+        },
+        {
+          "id": "geo-c05-topic",
+          "type": "topic",
+          "text": "3本の線分が1点で交わるとき"
+        },
+        {
+          "id": "gp13-r51",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BC,CA,AB"
+            },
+            {
+              "type": "text",
+              "text": " の内部にそれぞれ "
+            },
+            {
+              "type": "math",
+              "latex": "P,Q,R"
+            },
+            {
+              "type": "text",
+              "text": " があり、"
+            },
+            {
+              "type": "math",
+              "latex": "AP,BQ,CR"
+            },
+            {
+              "type": "text",
+              "text": " は点 "
+            },
+            {
+              "type": "math",
+              "latex": "X"
+            },
+            {
+              "type": "text",
+              "text": " で交わっている。3つの三角形の面積に名前をつけよう。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r52",
+          "figureId": "gp13-all"
+        },
+        {
+          "id": "gp13-r53",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{XBC}=a,\\quad S_{XCA}=b,\\quad S_{XAB}=c"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r54",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺 BC の比を読む"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r55",
+          "figureId": "gp13-ap"
+        },
+        {
+          "id": "gp13-r56",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}=\\frac{S_{XAB}}{S_{XAC}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r56-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r57",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺 CA の比を読む"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r58",
+          "figureId": "gp13-bq"
+        },
+        {
+          "id": "gp13-r59",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{CQ}{QA}=\\frac{S_{XBC}}{S_{XBA}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r59-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r60",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺 AB の比を読む"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r61",
+          "figureId": "gp13-cr"
+        },
+        {
+          "id": "gp13-r62",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{AR}{RB}=\\frac{S_{XCA}}{S_{XCB}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r62-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r63",
+          "type": "marker",
+          "kind": "proof",
+          "text": "3つの比を掛け合わせる"
+        },
+        {
+          "id": "gp13-r64",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "分子だけ、分母だけを集めるとどうなるかな。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "分子だけ、分母だけを集めるとどうなるかな。"
+        },
+        {
+          "id": "gp13-r65",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac cb\\cdot\\frac ac\\cdot\\frac ba="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r65-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r65-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r66",
+          "type": "marker",
+          "kind": "definition",
+          "text": "チェバの定理"
+        },
+        {
+          "id": "gp13-r67",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形の各頂点と向かいの辺の内分点を結ぶ3本の線分が1点で交わるとき、次の式が成り立つ。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r68",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot\\frac{CQ}{QA}\\cdot\\frac{AR}{RB}=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r69",
+          "type": "marker",
+          "kind": "proof",
+          "text": "比の向きをそろえる"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r70",
+          "figureId": "gp13-cycle"
+        },
+        {
+          "id": "gp13-r71",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " から出発して "
+            },
+            {
+              "type": "math",
+              "latex": "B\\to P\\to C\\to Q\\to A\\to R\\to B"
+            },
+            {
+              "type": "text",
+              "text": " と一周する。各辺で、先に通る部分を分子にしよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r72",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r72-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r72-b2"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-return-topic",
+          "type": "topic",
+          "text": "導入例に戻ろう",
+          "role": "application"
+        },
+        {
+          "id": "gp13-r74-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AP,BQ,CR"
+            },
+            {
+              "type": "text",
+              "text": " は1点で交わり、"
+            },
+            {
+              "type": "math",
+              "latex": "BP:PC=2:3"
             },
             {
               "type": "text",
@@ -7002,38 +7943,159 @@
             },
             {
               "type": "math",
-              "latex": "AR/RB=[XAC]/[XBC]"
+              "latex": "CQ:QA=3:4"
             },
             {
               "type": "text",
-              "text": "。この三式を掛けると、面積が分子と分母に一度ずつ現れるので積は "
-            },
-            {
-              "type": "choice",
-              "itemId": "math-geo-c05-r2-product"
-            },
-            {
-              "type": "text",
-              "text": "。こうして "
+              "text": " である。"
             },
             {
               "type": "math",
-              "latex": "\\frac{BP}{PC}\\frac{CQ}{QA}\\frac{AR}{RB}=1"
+              "latex": "AR:RB"
             },
             {
               "type": "text",
-              "text": " を得る。これをチェバの定理という。"
+              "text": " を求めよ。"
             }
           ]
         },
         {
-          "id": "geo-c05-r2-p6",
+          "type": "figure",
+          "id": "gp13-r75",
+          "figureId": "gp13-intro"
+        },
+        {
+          "id": "gp13-r76",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x=AR/RB"
+            },
+            {
+              "type": "text",
+              "text": " とおき、チェバの定理に代入する。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r77",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r77-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r77-b2"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r78",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r78-b1"
+            },
+            {
+              "type": "math",
+              "latex": "x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r79",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r79-b1"
+            },
+            {
+              "type": "math",
+              "latex": "x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r80",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r80-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r81",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AR:RB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r81-b1"
+            },
+            {
+              "type": "math",
+              "latex": ":"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r81-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-converse-topic",
+          "type": "topic",
+          "text": "チェバの定理の逆"
+        },
+        {
+          "id": "gp13-r83",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "逆に三つの辺上の点がこの積を満たすとする。"
+              "text": "辺の内部にある3点について比の積が "
             },
+            {
+              "type": "math",
+              "latex": "1"
+            },
+            {
+              "type": "text",
+              "text": " なら、3本は本当に1点で交わるだろうか。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r84",
+          "figureId": "gp13-reverse"
+        },
+        {
+          "id": "gp13-r85",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "math",
               "latex": "AP,BQ"
@@ -7048,7 +8110,7 @@
             },
             {
               "type": "text",
-              "text": " とし、"
+              "text": " とし、直線 "
             },
             {
               "type": "math",
@@ -7056,7 +8118,7 @@
             },
             {
               "type": "text",
-              "text": " と "
+              "text": " と辺 "
             },
             {
               "type": "math",
@@ -7068,51 +8130,229 @@
             },
             {
               "type": "math",
-              "latex": "R\\prime"
+              "latex": "R'"
             },
             {
               "type": "text",
-              "text": " とすれば、今示した定理から "
+              "text": " とする。まず "
             },
             {
               "type": "math",
-              "latex": "AR\\prime/R\\prime B=AR/RB"
+              "latex": "R"
             },
             {
               "type": "text",
-              "text": "。同じ内分比の点は一つなので "
+              "text": " と "
             },
             {
               "type": "math",
-              "latex": "R\\prime=R"
+              "latex": "R'"
             },
             {
               "type": "text",
-              "text": "。よって三本は一点に集まる。"
+              "text": " を別の点として考える。"
             }
           ]
         },
         {
-          "id": "geo-c05-r2-p7",
-          "type": "marker",
-          "kind": "example",
-          "text": "二つの比から残りを決める"
-        },
-        {
-          "id": "geo-c05-r2-p8",
+          "id": "gp13-r86",
           "type": "paragraph",
           "parts": [
             {
+              "type": "text",
+              "text": "3本が "
+            },
+            {
               "type": "math",
-              "latex": "BP:PC=2:1,CQ:QA=3:2"
+              "latex": "X"
             },
             {
               "type": "text",
-              "text": " なら、積が1になる "
+              "text": " を通るので、チェバの定理から"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r87",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot\\frac{CQ}{QA}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r87-b1"
             },
             {
               "type": "math",
-              "latex": "AR/RB"
+              "latex": "=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r88",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "仮定の式と比べ、共通の2つの因数で両辺を割ると、"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r89",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{AR'}{R'B}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r89-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r90",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " を同じ比に内分する点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r90-b1"
+            },
+            {
+              "type": "text",
+              "text": " 個だから、"
+            },
+            {
+              "type": "math",
+              "latex": "R'=R"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r91",
+          "type": "marker",
+          "kind": "definition",
+          "text": "チェバの定理の逆"
+        },
+        {
+          "id": "gp13-r92",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3点がそれぞれ辺の内部にあり、3つの比の積が "
+            },
+            {
+              "type": "math",
+              "latex": "1"
+            },
+            {
+              "type": "text",
+              "text": " なら、"
+            },
+            {
+              "type": "math",
+              "latex": "AP,BQ,CR"
+            },
+            {
+              "type": "text",
+              "text": " は1点で交わる。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r93",
+          "type": "marker",
+          "kind": "proof",
+          "text": "比から3本の交わり方を調べる"
+        },
+        {
+          "id": "gp13-r94",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3点は各辺の内部にあり、"
+            },
+            {
+              "type": "math",
+              "latex": "BP:PC=2:1"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "CQ:QA=3:2"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "AR:RB=1:3"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r95",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac21\\cdot\\frac32\\cdot\\frac13="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r95-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot\\frac13="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r95-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r96",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "したがって、"
+            },
+            {
+              "type": "math",
+              "latex": "AP,BQ,CR"
             },
             {
               "type": "text",
@@ -7120,18 +8360,18 @@
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c05-r2-third"
+              "itemId": "gp13-r96-b1"
             },
             {
               "type": "text",
-              "text": "。図の見た目ではなく、三角形の周を同じ向きで一周する比をそろえて掛けることが大切である。"
+              "text": "。"
             }
           ]
         },
         {
           "id": "geo-q07-topic",
           "type": "topic",
-          "text": "1.14 問7 チェバの定理の比",
+          "text": "問7　チェバの定理で辺の比を求める",
           "role": "application"
         },
         {
@@ -7260,17 +8500,12 @@
           "figureId": "geo-q07-reviewed-3"
         },
         {
-          "id": "geo-q07-reviewed-4",
-          "type": "heading",
-          "text": "図の三本の直線に着目する"
-        },
-        {
-          "id": "geo-q07-reviewed-5",
+          "id": "gp13-r99",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "図で、三角形の内部の点 "
+              "text": "図で点 "
             },
             {
               "type": "math",
@@ -7278,11 +8513,11 @@
             },
             {
               "type": "text",
-              "text": " を通る三本は "
+              "text": " を通る3本は "
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-7-guide-7-read-concurrence"
+              "itemId": "gp13-r99-b1"
             },
             {
               "type": "text",
@@ -7291,62 +8526,115 @@
           ]
         },
         {
-          "id": "geo-q07-reviewed-6",
+          "id": "gp13-r100",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "x=CQ/QA"
+            },
+            {
               "type": "text",
-              "text": "図から、辺 "
+              "text": " とおく。"
             },
             {
               "type": "math",
-              "latex": "BC"
+              "latex": "B"
             },
             {
               "type": "text",
-              "text": " では "
-            },
-            {
-              "type": "math",
-              "latex": "BP:PC=5:3"
-            },
-            {
-              "type": "text",
-              "text": "、辺 "
-            },
-            {
-              "type": "math",
-              "latex": "AB"
-            },
-            {
-              "type": "text",
-              "text": " では "
-            },
-            {
-              "type": "math",
-              "latex": "AR:RB=2:1"
-            },
-            {
-              "type": "text",
-              "text": " である。三本の直線が一点で交わるとき、この二つの比と、まだ分からない "
-            },
-            {
-              "type": "math",
-              "latex": "CQ:QA"
-            },
-            {
-              "type": "text",
-              "text": " はどのように結び付くのだろうか。"
+              "text": " から一周して式を立てよう。"
             }
           ]
         },
         {
-          "id": "geo-q07-reviewed-7",
-          "type": "heading",
-          "text": "チェバの定理"
+          "id": "gp13-r101",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r101-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot x\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r101-b2"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
         },
         {
-          "id": "geo-q07-reviewed-8",
+          "id": "gp13-r102",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r102-b1"
+            },
+            {
+              "type": "math",
+              "latex": "x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r103",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r103-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r104",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "CQ:QA="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r104-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-c06-topic",
+          "type": "topic",
+          "text": "一直線に並ぶ3点"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r106",
+          "figureId": "gp13-trans"
+        },
+        {
+          "id": "gp13-r107",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "今度は1本の直線が三角形を横切っているね。辺の外にある点も使えるの？"
+            }
+          ],
+          "speaker": "taro",
+          "text": "今度は1本の直線が三角形を横切っているね。辺の外にある点も使えるの？"
+        },
+        {
+          "id": "gp13-r108",
           "type": "paragraph",
           "parts": [
             {
@@ -7359,257 +8647,35 @@
             },
             {
               "type": "text",
-              "text": " の辺 "
+              "text": " の頂点を通らない直線 "
             },
             {
               "type": "math",
-              "latex": "BC"
+              "latex": "\\ell"
             },
             {
               "type": "text",
-              "text": "、"
+              "text": " が、直線 "
             },
             {
               "type": "math",
-              "latex": "CA"
+              "latex": "BC,CA,AB"
             },
             {
               "type": "text",
-              "text": "、"
+              "text": " とそれぞれ "
             },
             {
               "type": "math",
-              "latex": "AB"
+              "latex": "P,Q,R"
             },
             {
               "type": "text",
-              "text": " の途中に、それぞれ点 "
-            },
-            {
-              "type": "math",
-              "latex": "P"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "Q"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "R"
-            },
-            {
-              "type": "text",
-              "text": " をとる。三直線 "
-            },
-            {
-              "type": "math",
-              "latex": "AP"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "BQ"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "CR"
-            },
-            {
-              "type": "text",
-              "text": " が三角形の内部の一点で交わるならば、"
-            },
-            {
-              "type": "math",
-              "latex": "\\frac{BP}{PC}\\cdot\\frac{CQ}{QA}\\cdot\\frac{AR}{RB}=1"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q07-reviewed-9-block",
-          "type": "figure",
-          "figureId": "geo-q07-reviewed-9"
-        },
-        {
-          "id": "geo-q07-reviewed-10",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "比の向きは、"
-            },
-            {
-              "type": "math",
-              "latex": "B\\to P\\to C\\to Q\\to A\\to R\\to B"
-            },
-            {
-              "type": "text",
-              "text": " と周を一周する順にそろえる。例えば最初の辺では、"
-            },
-            {
-              "type": "math",
-              "latex": "B"
-            },
-            {
-              "type": "text",
-              "text": " から分点 "
-            },
-            {
-              "type": "math",
-              "latex": "P"
-            },
-            {
-              "type": "text",
-              "text": " までの "
-            },
-            {
-              "type": "math",
-              "latex": "BP"
-            },
-            {
-              "type": "text",
-              "text": " を先に、"
-            },
-            {
-              "type": "math",
-              "latex": "P"
-            },
-            {
-              "type": "text",
-              "text": " から次の頂点 "
-            },
-            {
-              "type": "math",
-              "latex": "C"
-            },
-            {
-              "type": "text",
-              "text": " までの "
-            },
-            {
-              "type": "math",
-              "latex": "PC"
-            },
-            {
-              "type": "text",
-              "text": " を後にする。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q07-reviewed-11",
-          "type": "heading",
-          "text": "もとの図に戻って比を求める"
-        },
-        {
-          "id": "geo-q07-reviewed-12",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三直線は点 "
-            },
-            {
-              "type": "math",
-              "latex": "X"
-            },
-            {
-              "type": "text",
-              "text": " で交わる。"
-            },
-            {
-              "type": "math",
-              "latex": "x=\\frac{CQ}{QA}"
-            },
-            {
-              "type": "text",
-              "text": " とおいて、図の値をチェバの定理の式に入れると、"
+              "text": " で交わる。図で辺の延長上にある点は "
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-7-guide-7-ceva-equation"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q07-reviewed-13",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "この式を "
-            },
-            {
-              "type": "math",
-              "latex": "x"
-            },
-            {
-              "type": "text",
-              "text": " について解き、求める比で表すと、"
-            },
-            {
-              "type": "math",
-              "latex": "CQ:QA={}"
-            },
-            {
-              "type": "text",
-              "text": " "
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-guide-7-guide-7-cq-qa-ratio"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q07-reviewed-14",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\frac{10}{3}x=1"
-            },
-            {
-              "type": "text",
-              "text": " より "
-            },
-            {
-              "type": "math",
-              "latex": "x=\\frac{3}{10}"
-            },
-            {
-              "type": "text",
-              "text": " だから、"
-            },
-            {
-              "type": "math",
-              "latex": "CQ:QA=3:10"
+              "itemId": "gp13-r108-b1"
             },
             {
               "type": "text",
@@ -7618,81 +8684,43 @@
           ]
         },
         {
-          "id": "geo-q07-reviewed-15",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "CQ:QA=3:10"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c06-topic",
-          "type": "topic",
-          "text": "1.15 一直線に並ぶ三点とメネラウスの定理"
-        },
-        {
-          "id": "geo-c06-source",
-          "type": "note",
-          "text": "深進数学A 教科書ガイド 新規著述の導入・原ガイド参照（p.74 / PDF 76）"
-        },
-        {
-          "id": "geo-c06-r2-p1",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "今度は三本が一点に集まる配置でなく、三点が一直線上に並ぶ配置を調べる。三角形 "
-            },
-            {
-              "type": "math",
-              "latex": "ABC"
-            },
-            {
-              "type": "text",
-              "text": " の頂点を通らない直線が、辺 "
-            },
-            {
-              "type": "math",
-              "latex": "BC,CA,AB"
-            },
-            {
-              "type": "text",
-              "text": " またはその延長と、それぞれ "
-            },
-            {
-              "type": "math",
-              "latex": "P,Q,R"
-            },
-            {
-              "type": "text",
-              "text": " で交わるとする。"
-            }
-          ]
-        },
-        {
-          "id": "geo-c06-figure-0-0-1-block",
-          "type": "figure",
-          "figureId": "geo-c06-figure-0-0-1"
-        },
-        {
-          "id": "geo-c06-r2-p3",
+          "id": "gp13-r109",
           "type": "marker",
           "kind": "proof",
-          "text": "直線までの高さを対応させる"
+          "text": "直線までの距離を使う"
         },
         {
-          "id": "geo-c06-r2-p4",
+          "type": "figure",
+          "id": "gp13-r110",
+          "figureId": "gp13-feet"
+        },
+        {
+          "id": "gp13-r111",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "A,B,C"
+            },
+            {
               "type": "text",
-              "text": "三頂点から横切る直線への垂直距離を "
+              "text": " から "
+            },
+            {
+              "type": "math",
+              "latex": "\\ell"
+            },
+            {
+              "type": "text",
+              "text": " に下ろした垂線の足を "
+            },
+            {
+              "type": "math",
+              "latex": "D,E,F"
+            },
+            {
+              "type": "text",
+              "text": " とし、その長さを順に "
             },
             {
               "type": "math",
@@ -7701,6 +8729,41 @@
             {
               "type": "text",
               "text": " とする。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r112",
+          "figureId": "gp13-similar"
+        },
+        {
+          "id": "gp13-r113",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle PBE"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle PCF"
+            },
+            {
+              "type": "text",
+              "text": " は、"
+            },
+            {
+              "type": "math",
+              "latex": "E,F"
+            },
+            {
+              "type": "text",
+              "text": " の角が直角で、"
             },
             {
               "type": "math",
@@ -7708,35 +8771,418 @@
             },
             {
               "type": "text",
-              "text": " を頂点とする二つの直角三角形の相似から "
-            },
-            {
-              "type": "math",
-              "latex": "BP/PC=h_B/h_C"
-            },
-            {
-              "type": "text",
-              "text": "。同じように "
-            },
-            {
-              "type": "math",
-              "latex": "CQ/QA=h_C/h_A"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "AR/RB=h_A/h_B"
-            },
-            {
-              "type": "text",
-              "text": "。これらを掛けると "
+              "text": " の角も等しいので "
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c06-r2-product"
+              "itemId": "gp13-r113-b1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r114",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "斜辺の比を、それに対応する高さの比に置き換えよう。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r115",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}=\\frac{BE}{CF}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r115-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r116",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "Q"
+            },
+            {
+              "type": "text",
+              "text": " では対頂角が等しいので、"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle QCF\\sim\\triangle QAD"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
+            {
+              "type": "math",
+              "latex": "R"
+            },
+            {
+              "type": "text",
+              "text": " でも同様に考える。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r117",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{CQ}{QA}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r117-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r118",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{AR}{RB}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r118-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r119",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3つを掛けると、どの高さも分子と分母に1回ずつ現れる。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r120",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{h_B}{h_C}\\cdot\\frac{h_C}{h_A}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r120-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r121",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{h_B}{h_A}\\cdot\\frac{h_A}{h_B}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r121-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r122",
+          "type": "marker",
+          "kind": "definition",
+          "text": "メネラウスの定理"
+        },
+        {
+          "id": "gp13-r123",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "三角形の頂点を通らない1本の直線が、3辺またはその延長とそれぞれ "
+            },
+            {
+              "type": "math",
+              "latex": "P,Q,R"
+            },
+            {
+              "type": "text",
+              "text": " で交わるとき、"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r124",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot\\frac{CQ}{QA}\\cdot\\frac{AR}{RB}=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-menrev-topic",
+          "type": "topic",
+          "text": "メネラウスの定理の逆"
+        },
+        {
+          "id": "gp13-r126",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "積が "
+            },
+            {
+              "type": "math",
+              "latex": "1"
+            },
+            {
+              "type": "text",
+              "text": " なら、3点はいつでも一直線上にあるのかな。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "積が $1$ なら、3点はいつでも一直線上にあるのかな。"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r127",
+          "figureId": "gp13-mid"
+        },
+        {
+          "id": "gp13-r128",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3辺の中点を "
+            },
+            {
+              "type": "math",
+              "latex": "P,Q,R"
+            },
+            {
+              "type": "text",
+              "text": " とすると、比の積は "
+            },
+            {
+              "type": "math",
+              "latex": "1\\times1\\times1=1"
+            },
+            {
+              "type": "text",
+              "text": " だが、3点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r128-b1"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r129",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺の延長上にある点の数"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r130",
+          "figureId": "gp13-trans"
+        },
+        {
+          "id": "gp13-r131",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直線が三角形の内部を通るとき、辺の内部で交わるのは2か所。延長上の交点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r131-b1"
+            },
+            {
+              "type": "text",
+              "text": " 個になる。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r132",
+          "figureId": "gp13-outside"
+        },
+        {
+          "id": "gp13-r133",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直線が三角形の外を通り、どの辺にも平行でなければ、延長上の交点は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r133-b1"
+            },
+            {
+              "type": "text",
+              "text": " 個になる。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r134",
+          "type": "marker",
+          "kind": "definition",
+          "text": "メネラウスの定理の逆"
+        },
+        {
+          "id": "gp13-r135",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P,Q,R"
+            },
+            {
+              "type": "text",
+              "text": " がそれぞれ直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BC,CA,AB"
+            },
+            {
+              "type": "text",
+              "text": " 上にあり、頂点とは異なるとする。延長上の点が1個または3個で、次の等式が成り立てば、3点は一直線上にある。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r136",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot\\frac{CQ}{QA}\\cdot\\frac{AR}{RB}=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r137",
+          "type": "marker",
+          "kind": "proof",
+          "text": "なぜ位置の条件が必要なのか"
+        },
+        {
+          "id": "gp13-r138",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "延長上の点が1個なら、残りの2点を結ぶ。図のように "
+            },
+            {
+              "type": "math",
+              "latex": "Q,R"
+            },
+            {
+              "type": "text",
+              "text": " が辺の内部にある場合を考えよう。"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r139",
+          "figureId": "gp13-trans"
+        },
+        {
+          "id": "gp13-r140",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "直線 "
+            },
+            {
+              "type": "math",
+              "latex": "QR"
+            },
+            {
+              "type": "text",
+              "text": " と直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の交点を "
+            },
+            {
+              "type": "math",
+              "latex": "P'"
+            },
+            {
+              "type": "text",
+              "text": " とする。メネラウスの定理の式と仮定の式から、共通の2つの比を消すと、"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r141",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP'}{P'C}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r141-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r142",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P'"
+            },
+            {
+              "type": "text",
+              "text": " も延長上にある。同じ比に外分する点は1つなので、"
+            },
+            {
+              "type": "math",
+              "latex": "P'=P"
             },
             {
               "type": "text",
@@ -7745,77 +9191,169 @@
           ]
         },
         {
-          "id": "geo-c06-r2-p5",
+          "id": "gp13-r143",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "したがって "
+              "text": "もし "
             },
             {
               "type": "math",
-              "latex": "\\frac{BP}{PC}\\frac{CQ}{QA}\\frac{AR}{RB}=1"
+              "latex": "QR\\parallel BC"
             },
             {
               "type": "text",
-              "text": "。これがメネラウスの定理である。式の形だけはチェバと同じだが、こちらは辺や延長上の三点の一直線性を表している。"
+              "text": " なら相似から "
+            },
+            {
+              "type": "math",
+              "latex": "AQ/AC=AR/AB"
+            },
+            {
+              "type": "text",
+              "text": " となり、"
+            },
+            {
+              "type": "math",
+              "latex": "(CQ/QA)(AR/RB)=1"
+            },
+            {
+              "type": "text",
+              "text": " となる。このとき "
+            },
+            {
+              "type": "math",
+              "latex": "BP=PC"
+            },
+            {
+              "type": "text",
+              "text": " が必要だが、延長上にそのような点はない。"
             }
           ]
         },
         {
-          "id": "geo-c06-r2-p6",
+          "id": "gp13-r144",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "逆を使うときは、延長上の点が1個または3個という位置条件も確認する。二点を通る直線と第三の辺の交点を "
+              "text": "3点とも延長上の場合も、"
             },
             {
               "type": "math",
-              "latex": "R\\prime"
+              "latex": "QR"
             },
             {
               "type": "text",
-              "text": " とすると、定理から同じ比が得られる。同じ側の内分点または外分点の一意性により "
+              "text": " は三角形の内部を通らない。平行な場合を同様に除けば、同じ外分比から "
             },
             {
               "type": "math",
-              "latex": "R\\prime=R"
+              "latex": "P'=P"
             },
             {
               "type": "text",
-              "text": " と分かる。二点を通る線が第三辺と平行だと残る外分比が1になって有限の外分点を取れないため、その例外は条件を満たさない。"
+              "text": " と分かる。"
             }
           ]
         },
         {
-          "id": "geo-c06-r2-p7",
+          "id": "gp13-r145",
           "type": "marker",
-          "kind": "example",
-          "text": "一直線性を判定する"
+          "kind": "proof",
+          "text": "3点は一直線上にあるか"
         },
         {
-          "id": "geo-c06-r2-p8",
+          "id": "gp13-r146",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "P"
+            },
+            {
               "type": "text",
-              "text": "三点の比の積が1であっても、全点が辺の内部にある場合には、メネラウスの逆の "
+              "text": " だけが辺の延長上にあり、"
+            },
+            {
+              "type": "math",
+              "latex": "BP:PC=1:3"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "CQ:QA=2:1"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "AR:RB=3:2"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r147",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac13\\cdot\\frac21\\cdot\\frac32="
             },
             {
               "type": "choice",
-              "itemId": "math-geo-c06-r2-position"
+              "itemId": "gp13-r147-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot\\frac32="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r147-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r148",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "よって、"
+            },
+            {
+              "type": "math",
+              "latex": "P,Q,R"
             },
             {
               "type": "text",
-              "text": " を満たさない。数値の積だけでチェバの配置と取り違えないようにする。"
+              "text": " は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r148-b1"
+            },
+            {
+              "type": "text",
+              "text": "。"
             }
           ]
         },
         {
           "id": "geo-q08-topic",
           "type": "topic",
-          "text": "1.16 問8 延長を含むメネラウスの比",
+          "text": "問8　延長上の点を含む比",
           "role": "application"
         },
         {
@@ -7914,41 +9452,22 @@
           "figureId": "geo-q08-reviewed-2"
         },
         {
-          "id": "geo-q08-reviewed-3",
-          "type": "heading",
-          "text": "辺の延長にある点に着目する"
+          "id": "gp13-r151",
+          "type": "marker",
+          "kind": "proof",
+          "text": "辺の外までの長さを求める"
         },
         {
-          "id": "geo-q08-reviewed-4",
+          "id": "gp13-r152",
           "type": "paragraph",
           "parts": [
             {
-              "type": "text",
-              "text": "図で、"
-            },
-            {
               "type": "math",
-              "latex": "P"
+              "latex": "P,B,C"
             },
             {
               "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "B"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "C"
-            },
-            {
-              "type": "text",
-              "text": " はこの順に並ぶ。"
+              "text": " の順に並ぶ。"
             },
             {
               "type": "math",
@@ -7965,44 +9484,38 @@
             {
               "type": "text",
               "text": " までの長さは、"
-            },
-            {
-              "type": "math",
-              "latex": "PC={}"
-            },
-            {
-              "type": "text",
-              "text": " "
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-guide-8-guide-8-pc-length"
-            },
-            {
-              "type": "text",
-              "text": " と表せる。"
             }
           ]
         },
         {
-          "id": "geo-q08-reviewed-5",
-          "type": "paragraph",
+          "id": "gp13-r153",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "PC=1+5=6"
+              "latex": "PC="
             },
             {
-              "type": "text",
-              "text": " なので、"
+              "type": "choice",
+              "itemId": "gp13-r153-b1"
             },
             {
               "type": "math",
-              "latex": "BP:PC=1:6"
+              "latex": "="
             },
             {
+              "type": "choice",
+              "itemId": "gp13-r153-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r154",
+          "type": "paragraph",
+          "parts": [
+            {
               "type": "text",
-              "text": " である。辺 "
+              "text": "この図では "
             },
             {
               "type": "math",
@@ -8010,90 +9523,11 @@
             },
             {
               "type": "text",
-              "text": " 上で "
-            },
-            {
-              "type": "math",
-              "latex": "CR"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "RA"
-            },
-            {
-              "type": "text",
-              "text": " の長さも分かっている。点 "
-            },
-            {
-              "type": "math",
-              "latex": "P"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "Q"
-            },
-            {
-              "type": "text",
-              "text": "、"
+              "text": " 上が "
             },
             {
               "type": "math",
               "latex": "R"
-            },
-            {
-              "type": "text",
-              "text": " が同じ直線 "
-            },
-            {
-              "type": "math",
-              "latex": "\\ell"
-            },
-            {
-              "type": "text",
-              "text": " 上にあることから、残りの辺の比を求められないだろうか。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q08-reviewed-6",
-          "type": "heading",
-          "text": "メネラウスの定理"
-        },
-        {
-          "id": "geo-q08-reviewed-7",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形 "
-            },
-            {
-              "type": "math",
-              "latex": "ABC"
-            },
-            {
-              "type": "text",
-              "text": " の三辺 "
-            },
-            {
-              "type": "math",
-              "latex": "BC"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "CA"
             },
             {
               "type": "text",
@@ -8105,23 +9539,7 @@
             },
             {
               "type": "text",
-              "text": " またはそれぞれの延長が、三角形の頂点を通らない直線 "
-            },
-            {
-              "type": "math",
-              "latex": "\\ell"
-            },
-            {
-              "type": "text",
-              "text": " と、順に点 "
-            },
-            {
-              "type": "math",
-              "latex": "P"
-            },
-            {
-              "type": "text",
-              "text": "、"
+              "text": " 上が "
             },
             {
               "type": "math",
@@ -8129,261 +9547,159 @@
             },
             {
               "type": "text",
-              "text": "、"
+              "text": " である。"
             },
             {
               "type": "math",
-              "latex": "R"
+              "latex": "B\\to C\\to A\\to B"
             },
             {
               "type": "text",
-              "text": " で交わるとする。このとき "
-            },
-            {
-              "type": "math",
-              "latex": "\\frac{BP}{PC}\\cdot\\frac{CQ}{QA}\\cdot\\frac{AR}{RB}=1"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
+              "text": " の順に式を作ろう。"
             }
           ]
         },
         {
-          "id": "geo-q08-reviewed-8-block",
+          "id": "gp13-r155",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r155-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r155-b2"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r156",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x=AQ/QB"
+            },
+            {
+              "type": "text",
+              "text": " とおく。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r157",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r157-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r157-b2"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r158",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r158-b1"
+            },
+            {
+              "type": "math",
+              "latex": "x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r159",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r159-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r160",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AQ:QB="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r160-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-compare-topic",
+          "type": "topic",
+          "text": "2つの定理の使い分け"
+        },
+        {
+          "id": "gp13-r162",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式は同じでも、図のどこを見ればよいかが違うよ。"
+            }
+          ],
+          "speaker": "teacher",
+          "text": "式は同じでも、図のどこを見ればよいかが違うよ。"
+        },
+        {
           "type": "figure",
-          "figureId": "geo-q08-reviewed-8"
+          "id": "gp13-r163",
+          "figureId": "gp13-plain"
         },
         {
-          "id": "geo-q08-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "式では各辺について、頂点から交点までの長さを分子に、交点から次の頂点までの長さを分母にする。例えば辺 "
-            },
-            {
-              "type": "math",
-              "latex": "BC"
-            },
-            {
-              "type": "text",
-              "text": " の因子は "
-            },
-            {
-              "type": "math",
-              "latex": "\\frac{BP}{PC}"
-            },
-            {
-              "type": "text",
-              "text": " である。図上では "
-            },
-            {
-              "type": "math",
-              "latex": "P"
-            },
-            {
-              "type": "text",
-              "text": " が辺の外にあっても、式には "
-            },
-            {
-              "type": "math",
-              "latex": "BP"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "PC"
-            },
-            {
-              "type": "text",
-              "text": " の長さを使う。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q08-reviewed-10",
-          "type": "heading",
-          "text": "もとの図に戻って比を求める"
-        },
-        {
-          "id": "geo-q08-reviewed-11",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形 "
-            },
-            {
-              "type": "math",
-              "latex": "ABC"
-            },
-            {
-              "type": "text",
-              "text": " と直線 "
-            },
-            {
-              "type": "math",
-              "latex": "\\ell"
-            },
-            {
-              "type": "text",
-              "text": " に定理を使う。題図では辺 "
-            },
-            {
-              "type": "math",
-              "latex": "CA"
-            },
-            {
-              "type": "text",
-              "text": " の交点は "
-            },
-            {
-              "type": "math",
-              "latex": "R"
-            },
-            {
-              "type": "text",
-              "text": "、辺 "
-            },
-            {
-              "type": "math",
-              "latex": "AB"
-            },
-            {
-              "type": "text",
-              "text": " の交点は "
-            },
-            {
-              "type": "math",
-              "latex": "Q"
-            },
-            {
-              "type": "text",
-              "text": " である。式に書く順は "
-            },
-            {
-              "type": "math",
-              "latex": "B,P,C"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "C,R,A"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "A,Q,B"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q08-reviewed-12",
+          "id": "gp13-r164",
           "type": "paragraph",
           "parts": [
             {
               "type": "math",
-              "latex": "x=\\frac{AQ}{QB}"
+              "latex": "AP,BQ,CR"
             },
             {
               "type": "text",
-              "text": " とおく。題図の長さを使って式を立てると、"
+              "text": " が1点を通る。この条件から辺の比を結ぶのは "
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-8-guide-8-menelaus-equation"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q08-reviewed-13",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "この式を "
-            },
-            {
-              "type": "math",
-              "latex": "x"
-            },
-            {
-              "type": "text",
-              "text": " について解いて比に直すと、"
-            },
-            {
-              "type": "math",
-              "latex": "AQ:QB={}"
-            },
-            {
-              "type": "text",
-              "text": " "
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-guide-8-guide-8-aq-qb-ratio"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q08-reviewed-14",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "\\frac{1}{4}x=1"
-            },
-            {
-              "type": "text",
-              "text": " なので "
-            },
-            {
-              "type": "math",
-              "latex": "x=4"
-            },
-            {
-              "type": "text",
-              "text": " である。したがって "
-            },
-            {
-              "type": "math",
-              "latex": "AQ:QB=4:1"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q08-reviewed-15",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "AQ:QB=4:1"
+              "itemId": "gp13-r164-b1"
             },
             {
               "type": "text",
@@ -8392,9 +9708,48 @@
           ]
         },
         {
+          "type": "figure",
+          "id": "gp13-r165",
+          "figureId": "gp13-trans"
+        },
+        {
+          "id": "gp13-r166",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P,Q,R"
+            },
+            {
+              "type": "text",
+              "text": " が1本の直線上にある。この条件を使うのは "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r166-b1"
+            },
+            {
+              "type": "text",
+              "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r167",
+          "type": "dialogue",
+          "parts": [
+            {
+              "type": "text",
+              "text": "同じ図でも、選ぶ三角形を変えたら、両方の定理が使えるかもしれないね。"
+            }
+          ],
+          "speaker": "hanako",
+          "text": "同じ図でも、選ぶ三角形を変えたら、両方の定理が使えるかもしれないね。"
+        },
+        {
           "id": "geo-q09-1-topic",
           "type": "topic",
-          "text": "1.17 問9 (1) ARとRBの比",
+          "text": "問9　2つの定理を組み合わせる",
           "role": "application"
         },
         {
@@ -8531,46 +9886,22 @@
           "figureId": "geo-q09-1-reviewed-3"
         },
         {
-          "id": "geo-q09-1-reviewed-4",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "（1）"
-            },
-            {
-              "type": "math",
-              "latex": "AR:RB"
-            },
-            {
-              "type": "text",
-              "text": " を求める"
-            }
-          ]
+          "id": "gp13-r170",
+          "type": "marker",
+          "kind": "proof",
+          "text": "（1）AR と RB の比"
         },
         {
-          "id": "geo-q09-1-reviewed-5",
+          "id": "gp13-r171",
           "type": "paragraph",
           "parts": [
             {
-              "type": "text",
-              "text": "図の "
-            },
-            {
               "type": "math",
-              "latex": "4"
+              "latex": "BP,PC"
             },
             {
               "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "3"
-            },
-            {
-              "type": "text",
-              "text": " は辺 "
+              "text": " は直線 "
             },
             {
               "type": "math",
@@ -8582,19 +9913,11 @@
             },
             {
               "type": "math",
-              "latex": "2"
+              "latex": "RX,XC"
             },
             {
               "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "5"
-            },
-            {
-              "type": "text",
-              "text": " は線分 "
+              "text": " は直線 "
             },
             {
               "type": "math",
@@ -8602,45 +9925,11 @@
             },
             {
               "type": "text",
-              "text": " 上にある。この二辺がある三角形を見つけよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-q09-1-reviewed-6",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "辺 "
-            },
-            {
-              "type": "math",
-              "latex": "BC"
-            },
-            {
-              "type": "text",
-              "text": " と辺 "
-            },
-            {
-              "type": "math",
-              "latex": "CR"
-            },
-            {
-              "type": "text",
-              "text": " があり、直線 "
-            },
-            {
-              "type": "math",
-              "latex": "AP"
-            },
-            {
-              "type": "text",
-              "text": " がその二辺と交わる三角形は "
+              "text": " 上にある。この2辺をもつ三角形は "
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-9-guide-9-triangle"
+              "itemId": "gp13-r171-b1"
             },
             {
               "type": "text",
@@ -8649,28 +9938,159 @@
           ]
         },
         {
-          "id": "geo-q09-1-reviewed-7",
+          "type": "figure",
+          "id": "gp13-r172",
+          "figureId": "gp13-q9"
+        },
+        {
+          "id": "gp13-r173",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "この三角形の辺 "
+              "text": "その三角形の辺や延長を横切る直線は "
             },
             {
-              "type": "math",
-              "latex": "BC"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "CR"
+              "type": "choice",
+              "itemId": "gp13-r173-b1"
             },
             {
               "type": "text",
-              "text": "、辺 "
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r174",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P,X,A"
+            },
+            {
+              "type": "text",
+              "text": " は一直線上にある。"
+            },
+            {
+              "type": "math",
+              "latex": "B\\to C\\to R\\to B"
+            },
+            {
+              "type": "text",
+              "text": " とたどり、メネラウスの定理を使う。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r175",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BP}{PC}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r175-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r175-b2"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r176",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x=RA/AB"
+            },
+            {
+              "type": "text",
+              "text": " とおく。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r177",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r177-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r177-b2"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r178",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r178-b1"
+            },
+            {
+              "type": "math",
+              "latex": "x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r179",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r179-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r180",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AR:AB=3:10"
+            },
+            {
+              "type": "text",
+              "text": " なので、"
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " を10とみたときの "
             },
             {
               "type": "math",
@@ -8678,143 +10098,64 @@
             },
             {
               "type": "text",
-              "text": " の延長は、直線 "
-            },
-            {
-              "type": "math",
-              "latex": "AP"
-            },
-            {
-              "type": "text",
-              "text": " とそれぞれ "
-            },
-            {
-              "type": "math",
-              "latex": "P"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "X"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " で交わる。三点が同一直線上なのでメネラウスの定理を使う。"
+              "text": " を求める。"
             }
           ]
         },
         {
-          "id": "geo-q09-1-reviewed-8",
-          "type": "paragraph",
+          "id": "gp13-r181",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "\\frac{BP}{PC}\\cdot\\frac{CX}{XR}\\cdot\\frac{RA}{AB}=1"
-            },
-            {
-              "type": "text",
-              "text": " より、"
-            },
-            {
-              "type": "math",
-              "latex": "RA:AB={}"
-            },
-            {
-              "type": "text",
-              "text": " "
+              "latex": "RB="
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-9-guide-9-extension-ratio"
+              "itemId": "gp13-r181-b1"
             },
             {
-              "type": "text",
-              "text": " となる。"
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r181-b2"
             }
           ]
         },
         {
-          "id": "geo-q09-1-reviewed-9",
-          "type": "paragraph",
+          "id": "gp13-r182",
+          "type": "formula",
           "parts": [
             {
               "type": "math",
-              "latex": "R"
+              "latex": "AR:RB="
             },
             {
-              "type": "text",
-              "text": " は "
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "B"
-            },
-            {
-              "type": "text",
-              "text": " の間にあるので、"
-            },
-            {
-              "type": "math",
-              "latex": "RB=AB-AR"
-            },
-            {
-              "type": "text",
-              "text": "。よって "
-            },
-            {
-              "type": "math",
-              "latex": "AR:RB=3:(10-3)=3:7"
-            },
-            {
-              "type": "text",
-              "text": " である。"
+              "type": "choice",
+              "itemId": "gp13-r182-b1"
             }
           ]
         },
         {
-          "id": "geo-q09-1-reviewed-10",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "（2）"
-            },
-            {
-              "type": "math",
-              "latex": "AQ:QC"
-            },
-            {
-              "type": "text",
-              "text": " を求める"
-            }
-          ]
+          "id": "gp13-r183",
+          "type": "marker",
+          "kind": "proof",
+          "text": "（2）AQ と QC の比"
         },
         {
-          "id": "geo-q09-1-reviewed-11",
+          "type": "figure",
+          "id": "gp13-r184",
+          "figureId": "gp13-q9full"
+        },
+        {
+          "id": "gp13-r185",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "今度は三角形 "
+              "text": "三角形 "
             },
             {
               "type": "math",
@@ -8822,7 +10163,139 @@
             },
             {
               "type": "text",
+              "text": " に戻る。"
+            },
+            {
+              "type": "math",
+              "latex": "AP,BQ,CR"
+            },
+            {
+              "type": "text",
+              "text": " が "
+            },
+            {
+              "type": "math",
+              "latex": "X"
+            },
+            {
+              "type": "text",
+              "text": " で交わるので、"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r185-b1"
+            },
+            {
+              "type": "text",
               "text": " を使う。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r186",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "y=CQ/QA"
+            },
+            {
+              "type": "text",
+              "text": " とおく。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r187",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac43\\cdot y\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r187-b1"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r188",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r188-b1"
+            },
+            {
+              "type": "math",
+              "latex": "y=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r189",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "y="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r189-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r190",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "求める比は "
+            },
+            {
+              "type": "math",
+              "latex": "AQ:QC"
+            },
+            {
+              "type": "text",
+              "text": " なので、順序を入れ替える。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r191",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AQ:QC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r191-b1"
+            }
+          ]
+        },
+        {
+          "id": "geo-s1e04-1-topic",
+          "type": "topic",
+          "text": "第1節末問題4　辺の比と面積比",
+          "role": "application"
+        },
+        {
+          "id": "geo-s1e04-1-reviewed-1-stem",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "図のように、線分 "
             },
             {
               "type": "math",
@@ -8846,7 +10319,7 @@
             },
             {
               "type": "text",
-              "text": " が "
+              "text": " が一点 "
             },
             {
               "type": "math",
@@ -8854,75 +10327,511 @@
             },
             {
               "type": "text",
-              "text": " で交わるので、チェバの定理により "
+              "text": " で交わる。"
             },
             {
               "type": "math",
-              "latex": "\\frac43\\cdot\\frac{CQ}{QA}\\cdot\\frac37=1"
+              "latex": "AR:RB=3:2"
             },
             {
               "type": "text",
-              "text": " となる。"
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "AX:XP=7:4"
+            },
+            {
+              "type": "text",
+              "text": " のとき、（1）"
+            },
+            {
+              "type": "math",
+              "latex": "BP:PC"
+            },
+            {
+              "type": "text",
+              "text": "、（2）"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle XBC:\\triangle XAB"
+            },
+            {
+              "type": "text",
+              "text": " を求めよ。"
             }
           ]
         },
         {
-          "id": "geo-q09-1-reviewed-12",
+          "id": "geo-s1e04-1-reviewed-2-block",
+          "type": "figure",
+          "figureId": "geo-s1e04-1-reviewed-2"
+        },
+        {
+          "id": "gp13-r194",
+          "type": "marker",
+          "kind": "proof",
+          "text": "（1）BP と PC の比"
+        },
+        {
+          "id": "gp13-r195",
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "AR:RB"
+            },
+            {
               "type": "text",
-              "text": "この式から "
+              "text": " と "
             },
             {
               "type": "math",
-              "latex": "\\frac{CQ}{QA}=\\frac74"
+              "latex": "AX:XP"
             },
             {
               "type": "text",
-              "text": " を得る。問題の順に直すと、"
+              "text": " が分かっている。"
             },
             {
               "type": "math",
-              "latex": "AQ:QC={}"
+              "latex": "AB,AP"
             },
             {
               "type": "text",
-              "text": " "
+              "text": " を辺にもつ三角形は "
             },
             {
               "type": "choice",
-              "itemId": "properties-guide-9-guide-9-flip-last-ratio"
+              "itemId": "gp13-r195-b1"
             },
             {
               "type": "text",
-              "text": " となる。"
+              "text": " である。"
             }
           ]
         },
         {
-          "id": "geo-q09-1-reviewed-13",
+          "type": "figure",
+          "id": "gp13-r196",
+          "figureId": "gp13-end"
+        },
+        {
+          "id": "gp13-r197",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "R,X,C"
+            },
+            {
+              "type": "text",
+              "text": " を通る直線は "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r197-b1"
+            },
+            {
+              "type": "text",
+              "text": "。三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABP"
+            },
+            {
+              "type": "text",
+              "text": " にメネラウスの定理を使う。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r198",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BC}{CP}\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r198-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r198-b2"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r199",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x=BC/CP"
+            },
+            {
+              "type": "text",
+              "text": " とおく。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r200",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r200-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r200-b2"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r201",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r201-b1"
+            },
+            {
+              "type": "math",
+              "latex": "x=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r202",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "x="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r202-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r203",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " を7、"
+            },
+            {
+              "type": "math",
+              "latex": "CP"
+            },
+            {
+              "type": "text",
+              "text": " を6とみる。"
+            },
+            {
+              "type": "math",
+              "latex": "B,P,C"
+            },
+            {
+              "type": "text",
+              "text": " の順に並ぶので、"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r204",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BP="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r204-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r204-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r205",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BP:PC="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r205-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r206",
+          "type": "marker",
+          "kind": "proof",
+          "text": "（2）三角形 XBC と XAB の面積比"
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r207",
+          "figureId": "gp13-endfull"
+        },
+        {
+          "id": "gp13-r208",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AP,BQ,CR"
+            },
+            {
+              "type": "text",
+              "text": " は点 "
+            },
+            {
+              "type": "math",
+              "latex": "X"
+            },
+            {
+              "type": "text",
+              "text": " で交わる。"
+            },
+            {
+              "type": "math",
+              "latex": "y=CQ/QA"
+            },
+            {
+              "type": "text",
+              "text": " とおき、三角形 "
+            },
+            {
+              "type": "math",
+              "latex": "ABC"
+            },
+            {
+              "type": "text",
+              "text": " にチェバの定理を使う。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r209",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r209-b1"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot y\\cdot"
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r209-b2"
+            },
+            {
+              "type": "math",
+              "latex": "=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r210",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "choice",
+              "itemId": "gp13-r210-b1"
+            },
+            {
+              "type": "math",
+              "latex": "y=1"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r211",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "y="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r211-b1"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gp13-r212",
+          "figureId": "gp13-endarea"
+        },
+        {
+          "id": "gp13-r213",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "（1）"
+              "text": "2つの三角形の共通の底辺は "
             },
             {
-              "type": "math",
-              "latex": "AR:RB=3:7"
-            },
-            {
-              "type": "text",
-              "text": "。（2）"
-            },
-            {
-              "type": "math",
-              "latex": "AQ:QC=4:7"
+              "type": "choice",
+              "itemId": "gp13-r213-b1"
             },
             {
               "type": "text",
               "text": "。"
+            },
+            {
+              "type": "math",
+              "latex": "A,C"
+            },
+            {
+              "type": "text",
+              "text": " から直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BX"
+            },
+            {
+              "type": "text",
+              "text": " までの高さを比べたい。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r214",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "Q"
+            },
+            {
+              "type": "text",
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BX"
+            },
+            {
+              "type": "text",
+              "text": " と辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AC"
+            },
+            {
+              "type": "text",
+              "text": " の交点である。"
+            },
+            {
+              "type": "math",
+              "latex": "A,C"
+            },
+            {
+              "type": "text",
+              "text": " から直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BX"
+            },
+            {
+              "type": "text",
+              "text": " に垂線を下ろすと、"
+            },
+            {
+              "type": "math",
+              "latex": "Q"
+            },
+            {
+              "type": "text",
+              "text": " の対頂角が等しいので2つの直角三角形は相似になる。"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r215",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{S_{XBC}}{S_{XAB}}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r215-b1"
+            },
+            {
+              "type": "math",
+              "latex": "="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r215-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r216",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_{XBC}:S_{XAB}="
+            },
+            {
+              "type": "choice",
+              "itemId": "gp13-r216-b1"
             }
           ]
         },
@@ -9864,433 +11773,6 @@
           ]
         },
         {
-          "id": "geo-s1e04-1-topic",
-          "type": "topic",
-          "text": "1.29 第1節末問題4 (1) BPとPC",
-          "role": "application"
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-1-stem",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "図のように、線分 "
-            },
-            {
-              "type": "math",
-              "latex": "AP"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "BQ"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "CR"
-            },
-            {
-              "type": "text",
-              "text": " が一点 "
-            },
-            {
-              "type": "math",
-              "latex": "X"
-            },
-            {
-              "type": "text",
-              "text": " で交わる。"
-            },
-            {
-              "type": "math",
-              "latex": "AR:RB=3:2"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "AX:XP=7:4"
-            },
-            {
-              "type": "text",
-              "text": " のとき、（1）"
-            },
-            {
-              "type": "math",
-              "latex": "BP:PC"
-            },
-            {
-              "type": "text",
-              "text": "、（2）"
-            },
-            {
-              "type": "math",
-              "latex": "\\triangle XBC:\\triangle XAB"
-            },
-            {
-              "type": "text",
-              "text": " を求めよ。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-2-block",
-          "type": "figure",
-          "figureId": "geo-s1e04-1-reviewed-2"
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-3",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "（1）"
-            },
-            {
-              "type": "math",
-              "latex": "BP:PC"
-            },
-            {
-              "type": "text",
-              "text": " を求める"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-4",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "既知の比は線分 "
-            },
-            {
-              "type": "math",
-              "latex": "AB"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "AP"
-            },
-            {
-              "type": "text",
-              "text": " 上にある。二つを辺に持つ三角形と、比をつなぐ一直線を見つけよう。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-5",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形 "
-            },
-            {
-              "type": "math",
-              "latex": "ABP"
-            },
-            {
-              "type": "text",
-              "text": " で、辺またはその延長上の "
-            },
-            {
-              "type": "math",
-              "latex": "R"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "X"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "C"
-            },
-            {
-              "type": "text",
-              "text": " を通る直線は "
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-guide-end-4-guide-end-4-transversal"
-            },
-            {
-              "type": "text",
-              "text": " である。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-6",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "メネラウスの定理より "
-            },
-            {
-              "type": "math",
-              "latex": "\\frac{BC}{CP}\\cdot\\frac47\\cdot\\frac32=1"
-            },
-            {
-              "type": "text",
-              "text": "。したがって "
-            },
-            {
-              "type": "math",
-              "latex": "BC:CP=7:6"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            },
-            {
-              "type": "math",
-              "latex": "B,P,C"
-            },
-            {
-              "type": "text",
-              "text": " の順なので、"
-            },
-            {
-              "type": "math",
-              "latex": "BP:PC=(7-6):6=1:6"
-            },
-            {
-              "type": "text",
-              "text": " となる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-7",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "（2）"
-            },
-            {
-              "type": "math",
-              "latex": "\\triangle XBC:\\triangle XAB"
-            },
-            {
-              "type": "text",
-              "text": " を求める"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-8",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形 "
-            },
-            {
-              "type": "math",
-              "latex": "ABC"
-            },
-            {
-              "type": "text",
-              "text": " に戻る。"
-            },
-            {
-              "type": "math",
-              "latex": "AP"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "BQ"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "CR"
-            },
-            {
-              "type": "text",
-              "text": " は共点なので、チェバの定理より "
-            },
-            {
-              "type": "math",
-              "latex": "\\frac16\\cdot\\frac{CQ}{QA}\\cdot\\frac32=1"
-            },
-            {
-              "type": "text",
-              "text": "。したがって "
-            },
-            {
-              "type": "math",
-              "latex": "CQ:QA=4:1"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-9",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "三角形 "
-            },
-            {
-              "type": "math",
-              "latex": "XBC"
-            },
-            {
-              "type": "text",
-              "text": " と "
-            },
-            {
-              "type": "math",
-              "latex": "XAB"
-            },
-            {
-              "type": "text",
-              "text": " の面積を、共通の底辺 "
-            },
-            {
-              "type": "choice",
-              "itemId": "properties-guide-end-4-guide-end-4-common-base"
-            },
-            {
-              "type": "text",
-              "text": " への高さで比べる。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-10",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "math",
-              "latex": "A,Q,C"
-            },
-            {
-              "type": "text",
-              "text": " は一直線上にあり、"
-            },
-            {
-              "type": "math",
-              "latex": "Q"
-            },
-            {
-              "type": "text",
-              "text": " は直線 "
-            },
-            {
-              "type": "math",
-              "latex": "BX"
-            },
-            {
-              "type": "text",
-              "text": " 上にある。"
-            },
-            {
-              "type": "math",
-              "latex": "A"
-            },
-            {
-              "type": "text",
-              "text": "、"
-            },
-            {
-              "type": "math",
-              "latex": "C"
-            },
-            {
-              "type": "text",
-              "text": " から直線 "
-            },
-            {
-              "type": "math",
-              "latex": "BX"
-            },
-            {
-              "type": "text",
-              "text": " へ下ろした高さの比は、相似から "
-            },
-            {
-              "type": "math",
-              "latex": "QA:QC"
-            },
-            {
-              "type": "text",
-              "text": " になる。したがって "
-            },
-            {
-              "type": "math",
-              "latex": "\\triangle XBC:\\triangle XAB=CQ:QA=4:1"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
-          "id": "geo-s1e04-1-reviewed-11",
-          "type": "paragraph",
-          "parts": [
-            {
-              "type": "text",
-              "text": "（1）"
-            },
-            {
-              "type": "math",
-              "latex": "BP:PC=1:6"
-            },
-            {
-              "type": "text",
-              "text": "。（2）"
-            },
-            {
-              "type": "math",
-              "latex": "\\triangle XBC:\\triangle XAB=4:1"
-            },
-            {
-              "type": "text",
-              "text": "。"
-            }
-          ]
-        },
-        {
           "id": "geo-s1e05-topic",
           "type": "topic",
           "text": "1.31 第1節末問題5 三辺3x,x+4,x+2",
@@ -10429,54 +11911,6 @@
       ],
       "items": [
         {
-          "id": "math-geo-c05-r2-product",
-          "label": "1",
-          "prompt": "循環する面積比の積を約分する",
-          "answerType": "text",
-          "choices": [
-            "$0$",
-            "$3$",
-            "$1$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "math-geo-c05-r2-third",
-          "label": "2",
-          "prompt": "共点条件を具体的な比へ適用する",
-          "answerType": "text",
-          "choices": [
-            "$2/3$",
-            "$1/3$",
-            "$3$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "math-geo-c06-r2-product",
-          "label": "1",
-          "prompt": "相似から得た高さ比を約分する",
-          "answerType": "text",
-          "choices": [
-            "$0$",
-            "$1$",
-            "$h_A+h_B+h_C$"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "math-geo-c06-r2-position",
-          "label": "2",
-          "prompt": "同じ式を持つ二定理の仮定を区別する",
-          "answerType": "text",
-          "choices": [
-            "延長上の点の個数の条件",
-            "三角形の内角和",
-            "辺の長さが等しい条件"
-          ],
-          "retryOnWrong": true
-        },
-        {
           "id": "math-geo-c07-r2-range",
           "label": "1",
           "prompt": "三つの不等式を一つの範囲へまとめる",
@@ -10499,141 +11933,6 @@
             "三角形を作れない"
           ],
           "retryOnWrong": true
-        },
-        {
-          "id": "properties-guide-7-guide-7-read-concurrence",
-          "label": "1",
-          "prompt": "図で、三角形の内部の点 $X$ を通る三本は 空欄 である。",
-          "answerType": "text",
-          "choices": [
-            "直線 $AP$、$BQ$、$CR$",
-            "直線 $AP$、$BQ$、$CQ$",
-            "直線 $BP$、$BQ$、$CR$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "それぞれの頂点から $X$ を通って、向かいの辺でどの点に着くかをたどろう。"
-          ]
-        },
-        {
-          "id": "properties-guide-7-guide-7-ceva-equation",
-          "label": "2",
-          "prompt": "三直線は点 $X$ で交わる。$x=\\frac{CQ}{QA}$ とおいて、図の値をチェバの定理の式に入れると、空欄 となる。",
-          "answerType": "text",
-          "choices": [
-            "$\\frac{5}{3}\\cdot x\\cdot\\frac{1}{2}=1$",
-            "$\\frac{3}{5}\\cdot x\\cdot\\frac{2}{1}=1$",
-            "$\\frac{5}{3}\\cdot x\\cdot\\frac{2}{1}=1$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "$B\\to P\\to C\\to Q\\to A\\to R\\to B$ の順に、対応する分子と分母を確かめよう。"
-          ]
-        },
-        {
-          "id": "properties-guide-7-guide-7-cq-qa-ratio",
-          "label": "3",
-          "prompt": "この式を $x$ について解き、求める比で表すと、$CQ:QA={}$ 空欄 となる。",
-          "answerType": "text",
-          "choices": [
-            "$10:3$",
-            "$3:10$",
-            "$3:5$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "$x$ 以外の二つの因数を掛け合わせてから、等式の両辺をその積で割ろう。"
-          ]
-        },
-        {
-          "id": "properties-guide-8-guide-8-pc-length",
-          "label": "1",
-          "prompt": "図で、$P$、$B$、$C$ はこの順に並ぶ。$P$ から $C$ までの長さは、$PC={}$ 空欄 と表せる。",
-          "answerType": "text",
-          "choices": [
-            "$PB+BC$",
-            "$BC-PB$",
-            "$BC$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "点 $P$ から点 $C$ へ進むとき、途中でどの点を通るか見よう。"
-          ]
-        },
-        {
-          "id": "properties-guide-8-guide-8-menelaus-equation",
-          "label": "2",
-          "prompt": "$x=\\frac{AQ}{QB}$ とおく。題図の長さを使って式を立てると、空欄 となる。",
-          "answerType": "text",
-          "choices": [
-            "$\\frac{1}{5}\\cdot\\frac{3}{2}\\cdot x=1$",
-            "$\\frac{1}{6}\\cdot\\frac{2}{3}\\cdot x=1$",
-            "$\\frac{1}{6}\\cdot\\frac{3}{2}\\cdot x=1$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "$BC$ では $B$、$P$、$C$、$CA$ では $C$、$R$、$A$ の順で分子と分母を確かめよう。"
-          ]
-        },
-        {
-          "id": "properties-guide-8-guide-8-aq-qb-ratio",
-          "label": "3",
-          "prompt": "この式を $x$ について解いて比に直すと、$AQ:QB={}$ 空欄 となる。",
-          "answerType": "text",
-          "choices": [
-            "$1:4$",
-            "$4:1$",
-            "$2:1$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "$x$ に掛かっている二つの分数をまとめてから、等式の両辺をその積で割ろう。"
-          ]
-        },
-        {
-          "id": "properties-guide-9-guide-9-triangle",
-          "label": "1",
-          "prompt": "辺 $BC$ と辺 $CR$ があり、直線 $AP$ がその二辺と交わる三角形は 空欄 である。",
-          "answerType": "text",
-          "choices": [
-            "$\\triangle ABC$",
-            "$\\triangle BCR$",
-            "$\\triangle ABP$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "二つの辺の両端にある点をすべて挙げよう。"
-          ]
-        },
-        {
-          "id": "properties-guide-9-guide-9-extension-ratio",
-          "label": "2",
-          "prompt": "$\\frac{BP}{PC}\\cdot\\frac{CX}{XR}\\cdot\\frac{RA}{AB}=1$ より、$RA:AB={}$ 空欄 となる。",
-          "answerType": "text",
-          "choices": [
-            "$3:7$",
-            "$10:3$",
-            "$3:10$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "$\\frac43\\cdot\\frac52$ を計算してから、その逆数を求めよう。"
-          ]
-        },
-        {
-          "id": "properties-guide-9-guide-9-flip-last-ratio",
-          "label": "3",
-          "prompt": "この式から $\\frac{CQ}{QA}=\\frac74$ を得る。問題の順に直すと、$AQ:QC={}$ 空欄 となる。",
-          "answerType": "text",
-          "choices": [
-            "$4:7$",
-            "$7:4$",
-            "$3:7$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "式で分子になっている線分と、答えで先にくる線分を見比べよう。"
-          ]
         },
         {
           "id": "properties-guide-10-guide-10-acute-pair",
@@ -10726,36 +12025,6 @@
           ]
         },
         {
-          "id": "properties-guide-end-4-guide-end-4-transversal",
-          "label": "1",
-          "prompt": "三角形 $ABP$ で、辺またはその延長上の $R$、$X$、$C$ を通る直線は 空欄 である。",
-          "answerType": "text",
-          "choices": [
-            "$BQ$",
-            "$RC$",
-            "$AC$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "元の図の三本の直線のうち、点 $R$ を通る線をたどろう。"
-          ]
-        },
-        {
-          "id": "properties-guide-end-4-guide-end-4-common-base",
-          "label": "2",
-          "prompt": "三角形 $XBC$ と $XAB$ の面積を、共通の底辺 空欄 への高さで比べる。",
-          "answerType": "text",
-          "choices": [
-            "$BC$",
-            "$XA$",
-            "$BX$"
-          ],
-          "retryOnWrong": true,
-          "hints": [
-            "二つの三角形に共通して現れる二点を探そう。"
-          ]
-        },
-        {
           "id": "properties-guide-end-5-guide-end-5-inequality",
           "label": "1",
           "prompt": "ほかの二辺の差の絶対値と和を用いると、成立条件は 空欄 である。",
@@ -10784,30 +12053,6 @@
           "hints": [
             "$2<3x$ と $3x<2x+6$ をそれぞれ解こう。"
           ]
-        },
-        {
-          "id": "pg-ceva-step-1",
-          "label": "1",
-          "prompt": "三本が一点で交わる条件を、辺の比で表す定理は？",
-          "answerType": "text",
-          "choices": [
-            "方べきの定理",
-            "チェバの定理",
-            "メネラウスの定理"
-          ],
-          "retryOnWrong": true
-        },
-        {
-          "id": "pg-ceva-step-2",
-          "label": "2",
-          "prompt": "BD/DC と CE/EA の積は 1/2。一周の積を1にする AF:FB は？",
-          "answerType": "text",
-          "choices": [
-            "2:1",
-            "1:2",
-            "3:2"
-          ],
-          "retryOnWrong": true
         },
         {
           "id": "pg-order-step-1",
@@ -13621,6 +14866,1506 @@
             "辺の延長と、二等分された角を見よう。"
           ],
           "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r13-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2h$",
+            "$h$",
+            "$h/2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "底辺と高さの積を2で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r14-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3h$",
+            "$\\frac32h$",
+            "$\\frac23h$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "底辺は右側の3。高さは左と同じだよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r16-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2$",
+            "$1$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左の面積と右の面積を同じ数で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r16-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2$",
+            "$3$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左の面積と右の面積を同じ数で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r24-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3a$",
+            "$6a$",
+            "$2a$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "高さ6の半分を底辺に掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r25-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4a$",
+            "$3a$",
+            "$2a$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "頂点が X の三角形の高さを使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r26-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3$",
+            "$2$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "共通の因数 a を消し、最も簡単な整数の比にしよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r26-b2",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3$",
+            "$2$",
+            "$4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "共通の因数 a を消し、最も簡単な整数の比にしよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r34-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{PC}{BP}$",
+            "$\\frac{BP}{PC}$",
+            "$\\frac{AB}{AC}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "底辺を直線 BC 上にとろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r37-b1",
+          "label": "2",
+          "prompt": "三角形 $XAB,PAB$ は、頂点 □ から直線 $AP$ までの高さが等しい。",
+          "choices": [
+            "$B$",
+            "$A$",
+            "$P$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "底辺に含まれない共通の頂点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r38-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{AP}{AX}$",
+            "$\\frac{AX}{AP}$",
+            "$\\frac{XP}{AP}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "小さい三角形の底辺を分子に置こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r42-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{XP}{AP}$",
+            "$\\frac{AX}{AP}$",
+            "$\\frac{AP}{AX}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "右側でも底辺は AP から AX に変わる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r45-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{S_{ACP}}{S_{ABP}}$",
+            "$\\frac{S_{ABP}}{S_{ACP}}$",
+            "$\\frac{S_{XBP}}{S_{ACP}}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母と分子を同じ倍率で割り、最初の面積比に戻そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r45-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{PC}{BP}$",
+            "$\\frac{AB}{AC}$",
+            "$\\frac{BP}{PC}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分母と分子を同じ倍率で割り、最初の面積比に戻そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r56-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac cb$",
+            "$\\frac bc$",
+            "$\\frac ca$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AP の両側で、B を含む面積を先に読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r59-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac ca$",
+            "$\\frac ab$",
+            "$\\frac ac$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "BQ の両側で、C を含む面積を先に読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r62-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac ab$",
+            "$\\frac bc$",
+            "$\\frac ba$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "CR の両側で、A を含む面積を先に読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r65-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{abc}{abc}$",
+            "$\\frac{abc}{b^2c}$",
+            "$\\frac{ac^2}{abc}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子どうし、分母どうしを掛け、同じ因数を消そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r65-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$1$",
+            "$0$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子どうし、分母どうしを掛け、同じ因数を消そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r72-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{QA}{CQ}$",
+            "$\\frac{CQ}{QA}$",
+            "$\\frac{CA}{AQ}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直前の辺で到着した頂点が、次の辺の出発点になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r72-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{RB}{AR}$",
+            "$\\frac{AB}{RB}$",
+            "$\\frac{AR}{RB}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直前の辺で到着した頂点が、次の辺の出発点になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r77-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac32$",
+            "$\\frac23$",
+            "$\\frac25$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "BC、CA の順に、分割された2つの部分の比を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r77-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac34$",
+            "$\\frac43$",
+            "$\\frac37$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "BC、CA の順に、分割された2つの部分の比を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r78-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac6{12}$",
+            "$\\frac68$",
+            "$\\frac9{12}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子どうしと分母どうしをそれぞれ掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r79-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac12$",
+            "$\\frac23$",
+            "$\\frac14$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子と分母の最大公約数で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r80-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac12$",
+            "$2$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺に係数の逆数を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r81-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$1$",
+            "$3$",
+            "$2$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "比の値を最も簡単な整数の比に直そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r81-b2",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$2$",
+            "$3$",
+            "$1$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "比の値を最も簡単な整数の比に直そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r87-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{AR'}{R'B}$",
+            "$\\frac{R'B}{AR'}$",
+            "$\\frac{AX}{XP}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直線 CX が AB と交わる点を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r89-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{RB}{AR}$",
+            "$\\frac{AR}{RB}$",
+            "$\\frac{AB}{RB}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最初の2つの比と積がそれぞれ等しい。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r90-b1",
+          "label": "3",
+          "prompt": "辺 $AB$ を同じ比に内分する点は □ 個だから、$R'=R$ である。",
+          "choices": [
+            "$1$",
+            "$2$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "内分比が決まると A からの距離も決まる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r95-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$6$",
+            "$2$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最初の2つを掛けて約分し、残りの比を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r95-b2",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3$",
+            "$9$",
+            "$1$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最初の2つを掛けて約分し、残りの比を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r96-b1",
+          "label": "6",
+          "prompt": "したがって、$AP,BQ,CR$ は □。",
+          "choices": [
+            "1点では交わらない",
+            "すべて平行になる",
+            "1点で交わる"
+          ],
+          "answerType": "text",
+          "hints": [
+            "3点の位置と比の積を確認しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r99-b1",
+          "label": "1",
+          "prompt": "図で点 $X$ を通る3本は □ である。",
+          "choices": [
+            "$AB,BC,CA$",
+            "$PQ,QR,RP$",
+            "$AP,BQ,CR$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "各頂点から向かいの辺まで線をたどろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r101-b1",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac35$",
+            "$\\frac53$",
+            "$\\frac58$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 BC と辺 AB の分割比を順に入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r101-b2",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac21$",
+            "$\\frac12$",
+            "$\\frac23$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 BC と辺 AB の分割比を順に入れよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r102-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac56$",
+            "$\\frac{10}3$",
+            "$\\frac65$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "既知の2つの分数を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r103-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{10}3$",
+            "$\\frac3{10}$",
+            "$\\frac35$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺を x の係数で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r104-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10:3$",
+            "$3:10$",
+            "$3:7$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "求める順は CQ が先だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r108-b1",
+          "label": "1",
+          "prompt": "三角形 $ABC$ の頂点を通らない直線 $\\ell$ が、直線 $BC,CA,AB$ とそれぞれ $P,Q,R$ で交わる。図で辺の延長上にある点は □ である。",
+          "choices": [
+            "$P$",
+            "$Q$",
+            "$R$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺の両端の間にない交点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r113-b1",
+          "label": "2",
+          "prompt": "$\\triangle PBE$ と $\\triangle PCF$ は、$E,F$ の角が直角で、$P$ の角も等しいので □ である。",
+          "choices": [
+            "合同",
+            "正三角形",
+            "相似"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2組の角がそれぞれ等しいときの条件だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r115-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{h_C}{h_B}$",
+            "$\\frac{h_B}{h_C}$",
+            "$\\frac{h_A}{h_C}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子の B と分母の C に対応する垂線を読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r117-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{h_A}{h_C}$",
+            "$\\frac{h_B}{h_A}$",
+            "$\\frac{h_C}{h_A}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直線 CA 上の2つの部分を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r118-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{h_B}{h_A}$",
+            "$\\frac{h_C}{h_B}$",
+            "$\\frac{h_A}{h_B}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "直線 AB 上の2つの部分を比べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r120-b1",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{h_A}{h_B}$",
+            "$\\frac{h_C}{h_A}$",
+            "$\\frac{h_B}{h_A}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最初の2つに共通する高さを約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r121-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$0$",
+            "$2$",
+            "$1$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "互いに逆数の2つの比を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r128-b1",
+          "label": "1",
+          "prompt": "3辺の中点を $P,Q,R$ とすると、比の積は $1\\times1\\times1=1$ だが、3点は □。",
+          "choices": [
+            "一直線上にある",
+            "一直線上にない",
+            "同じ点になる"
+          ],
+          "answerType": "text",
+          "hints": [
+            "3つの中点を線分で結んだ形を見よう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r131-b1",
+          "label": "2",
+          "prompt": "直線が三角形の内部を通るとき、辺の内部で交わるのは2か所。延長上の交点は □ 個になる。",
+          "choices": [
+            "$1$",
+            "$2$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "交点は合わせて3個ある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r133-b1",
+          "label": "3",
+          "prompt": "直線が三角形の外を通り、どの辺にも平行でなければ、延長上の交点は □ 個になる。",
+          "choices": [
+            "$3$",
+            "$2$",
+            "$1$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺の内部に交点があるかを調べよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r141-b1",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{PC}{BP}$",
+            "$\\frac{BC}{PC}$",
+            "$\\frac{BP}{PC}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "どちらの式にも Q と R に関する同じ因数がある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r147-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac16$",
+            "$\\frac23$",
+            "$\\frac32$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左から順に掛けて約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r147-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$1$",
+            "$2$",
+            "$3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "左から順に掛けて約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r148-b1",
+          "label": "7",
+          "prompt": "よって、$P,Q,R$ は □。",
+          "choices": [
+            "一直線上にない",
+            "すべて辺の中点である",
+            "一直線上にある"
+          ],
+          "answerType": "text",
+          "hints": [
+            "積と延長上の点の数を両方確かめよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r153-b1",
+          "label": "1",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$BC-PB$",
+            "$PB\\cdot BC$",
+            "$PB+BC$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P から B を通って C まで進もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r153-b2",
+          "label": "2",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4$",
+            "$5$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P から B を通って C まで進もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r155-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{RA}{CR}$",
+            "$\\frac{AC}{RA}$",
+            "$\\frac{CR}{RA}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "点の文字よりも、各辺の出発点と到着点を確認しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r155-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{QB}{AQ}$",
+            "$\\frac{AB}{QB}$",
+            "$\\frac{AQ}{QB}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "点の文字よりも、各辺の出発点と到着点を確認しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r157-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac16$",
+            "$\\frac15$",
+            "$\\frac14$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "PC は計算した全体の長さ。次は C から R までが分子だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r157-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac23$",
+            "$\\frac35$",
+            "$\\frac32$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "PC は計算した全体の長さ。次は C から R までが分子だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r158-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac19$",
+            "$\\frac13$",
+            "$\\frac14$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子と分母を掛けて約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r159-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac14$",
+            "$3$",
+            "$4$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "係数の逆数を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r160-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$1:4$",
+            "$4:1$",
+            "$3:1$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AQ を先にして整数の比で答えよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r164-b1",
+          "label": "1",
+          "prompt": "$AP,BQ,CR$ が1点を通る。この条件から辺の比を結ぶのは □。",
+          "choices": [
+            "チェバの定理",
+            "メネラウスの定理",
+            "三平方の定理"
+          ],
+          "answerType": "text",
+          "hints": [
+            "各頂点から引いた3本の線に注目しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r166-b1",
+          "label": "2",
+          "prompt": "$P,Q,R$ が1本の直線上にある。この条件を使うのは □。",
+          "choices": [
+            "チェバの定理",
+            "余弦定理",
+            "メネラウスの定理"
+          ],
+          "answerType": "text",
+          "hints": [
+            "三角形を横切る直線を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r171-b1",
+          "label": "1",
+          "prompt": "$BP,PC$ は直線 $BC$ 上、$RX,XC$ は直線 $CR$ 上にある。この2辺をもつ三角形は □ である。",
+          "choices": [
+            "$\\triangle BCR$",
+            "$\\triangle ABP$",
+            "$\\triangle ACQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2辺の共通の頂点は C だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r173-b1",
+          "label": "2",
+          "prompt": "その三角形の辺や延長を横切る直線は □ である。",
+          "choices": [
+            "$AP$",
+            "$BQ$",
+            "$CR$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "P と X を通り、辺 RB の延長に届く直線を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r175-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{RX}{XC}$",
+            "$\\frac{CX}{XR}$",
+            "$\\frac{CR}{XR}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最後は R から交点 A までと、A から B までの比だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r175-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{RA}{AB}$",
+            "$\\frac{AR}{RB}$",
+            "$\\frac{AB}{RA}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "最後は R から交点 A までと、A から B までの比だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r177-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac34$",
+            "$\\frac47$",
+            "$\\frac43$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "CR 上では C から X までが分子になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r177-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac25$",
+            "$\\frac52$",
+            "$\\frac57$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "CR 上では C から X までが分子になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r178-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{10}3$",
+            "$\\frac8{15}$",
+            "$\\frac{20}3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの分数を掛け、約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r179-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{10}3$",
+            "$\\frac3{10}$",
+            "$\\frac37$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺を係数で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r181-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$10+3$",
+            "$10-3$",
+            "$10\\div3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "R は A と B の間にある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r181-b2",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$13$",
+            "$3$",
+            "$7$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "R は A と B の間にある。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r182-b1",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$3:7$",
+            "$3:10$",
+            "$7:3$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "比べる相手が AB から RB に変わったよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r185-b1",
+          "label": "12",
+          "prompt": "三角形 $ABC$ に戻る。$AP,BQ,CR$ が $X$ で交わるので、□ を使う。",
+          "choices": [
+            "チェバの定理",
+            "メネラウスの定理",
+            "正弦定理"
+          ],
+          "answerType": "text",
+          "hints": [
+            "今度は3本が集まる点に着目しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r187-b1",
+          "label": "13",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac37$",
+            "$\\frac3{10}$",
+            "$\\frac73$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "（1）で求めた AR と RB の比を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r188-b1",
+          "label": "14",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac74$",
+            "$\\frac25$",
+            "$\\frac47$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "3を約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r189-b1",
+          "label": "15",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac47$",
+            "$\\frac74$",
+            "$\\frac72$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺を係数で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r191-b1",
+          "label": "16",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7:4$",
+            "$4:3$",
+            "$4:7$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "y の分母にあった線分が先になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r195-b1",
+          "label": "1",
+          "prompt": "$AR:RB$ と $AX:XP$ が分かっている。$AB,AP$ を辺にもつ三角形は □ である。",
+          "choices": [
+            "$\\triangle ABP$",
+            "$\\triangle ABC$",
+            "$\\triangle BCQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの比が書き込まれた線分を辺にとろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r197-b1",
+          "label": "2",
+          "prompt": "$R,X,C$ を通る直線は □。三角形 $ABP$ にメネラウスの定理を使う。",
+          "choices": [
+            "$AP$",
+            "$CR$",
+            "$BQ$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "辺 BP を P の先まで延ばそう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r198-b1",
+          "label": "3",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{AX}{XP}$",
+            "$\\frac{PX}{XA}$",
+            "$\\frac{AP}{XA}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B から P、P から A、A から B の順で読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r198-b2",
+          "label": "4",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{RB}{AR}$",
+            "$\\frac{AB}{RB}$",
+            "$\\frac{AR}{RB}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "B から P、P から A、A から B の順で読もう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r200-b1",
+          "label": "5",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac74$",
+            "$\\frac47$",
+            "$\\frac4{11}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AX と XP は与えられた順と逆になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r200-b2",
+          "label": "6",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac23$",
+            "$\\frac32$",
+            "$\\frac35$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "AX と XP は与えられた順と逆になる。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r201-b1",
+          "label": "7",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac76$",
+            "$\\frac8{21}$",
+            "$\\frac67$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "既知の2つの分数を掛けて約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r202-b1",
+          "label": "8",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac76$",
+            "$\\frac67$",
+            "$\\frac16$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺を x の係数で割ろう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r204-b1",
+          "label": "9",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7+6$",
+            "$7\\div6$",
+            "$7-6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "全体から PC を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r204-b2",
+          "label": "10",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$13$",
+            "$1$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "全体から PC を引こう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r205-b1",
+          "label": "11",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$7:6$",
+            "$6:1$",
+            "$1:6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "求めるのは辺の2つの部分の比だよ。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r209-b1",
+          "label": "12",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac76$",
+            "$\\frac16$",
+            "$\\frac61$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "（1）の比と、問題文の AR と RB の比を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r209-b2",
+          "label": "13",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac23$",
+            "$\\frac32$",
+            "$\\frac35$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "（1）の比と、問題文の AR と RB の比を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r210-b1",
+          "label": "14",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac19$",
+            "$\\frac14$",
+            "$\\frac74$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子と分母を掛けて約分しよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r211-b1",
+          "label": "15",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac14$",
+            "$4$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "両辺に係数の逆数を掛けよう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r213-b1",
+          "label": "16",
+          "prompt": "2つの三角形の共通の底辺は □。$A,C$ から直線 $BX$ までの高さを比べたい。",
+          "choices": [
+            "$BC$",
+            "$BX$",
+            "$AB$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "2つの三角形に共通する頂点を探そう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r215-b1",
+          "label": "17",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac{QA}{CQ}$",
+            "$\\frac{CQ}{QA}$",
+            "$\\frac{BP}{PC}$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子の頂点は C。相似な三角形の斜辺の比を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r215-b2",
+          "label": "18",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$\\frac14$",
+            "$4$",
+            "$6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "分子の頂点は C。相似な三角形の斜辺の比を使おう。"
+          ],
+          "retryOnWrong": true
+        },
+        {
+          "id": "gp13-r216-b1",
+          "label": "19",
+          "prompt": "式の空欄に入る数や式を選ぼう。",
+          "choices": [
+            "$4:1$",
+            "$1:4$",
+            "$1:6$"
+          ],
+          "answerType": "text",
+          "hints": [
+            "面積の比を最も簡単な整数の比にしよう。"
+          ],
+          "retryOnWrong": true
         }
       ],
       "knowledgeGroups": [
@@ -13717,10 +16462,16 @@
           "title": "面積比とチェバ・メネラウスの定理",
           "topicIds": [
             "pg-ceva-topic",
+            "gp13-area-topic",
+            "gp13-scale-topic",
             "geo-c05-topic",
+            "gp13-return-topic",
+            "gp13-converse-topic",
             "geo-q07-topic",
             "geo-c06-topic",
+            "gp13-menrev-topic",
             "geo-q08-topic",
+            "gp13-compare-topic",
             "geo-q09-1-topic",
             "geo-s1e04-1-topic"
           ],
