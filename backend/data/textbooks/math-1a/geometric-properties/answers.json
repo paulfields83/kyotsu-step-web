@@ -9185,6 +9185,502 @@
         "$DM$": "直角の向かいにある辺を探そう。",
         "$BM$": "直角の向かいにある辺を探そう。"
       }
+    },
+    "gp22-gp-guide-5-0-3-1-q": {
+      "validator": "exact",
+      "answer": "$3\\cdot PD$",
+      "wrongReasons": {
+        "$6\\cdot PD$": "右辺はもう一方の弦の両端までの距離の積だ。",
+        "$2\\cdot PD$": "右辺はもう一方の弦の両端までの距離の積だ。"
+      }
+    },
+    "gp22-gp-guide-5-0-3-2-q": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$8$": "左辺の積を求め、等式の左右を入れ替えよう。",
+        "$18$": "左辺の積を求め、等式の左右を入れ替えよう。"
+      }
+    },
+    "gp22-gp-guide-5-0-4-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{12}3$",
+      "wrongReasons": {
+        "$\\frac{12}2$": "PD の係数で両辺を割ろう。",
+        "$12\\cdot3$": "PD の係数で両辺を割ろう。"
+      }
+    },
+    "gp22-gpr-gp-guide-5-0-5-2-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{PB\\cdot PD}2$",
+      "wrongReasons": {
+        "$\\frac{PB\\cdot PC}2$": "頂点 D から直線 PB に下ろした垂線を高さに使おう。",
+        "$PB\\cdot PD$": "頂点 D から直線 PB に下ろした垂線を高さに使おう。"
+      }
+    },
+    "gp22-gp-guide-5-1-5-2-q": {
+      "validator": "exact",
+      "answer": "$2+1$",
+      "wrongReasons": {
+        "$2-1$": "A から B へ進むと途中に D がある。",
+        "$2\\cdot1$": "A から B へ進むと途中に D がある。"
+      }
+    },
+    "gp22-gp-guide-5-1-8-1-q": {
+      "validator": "exact",
+      "answer": "$\\left(\\frac23\\cdot\\frac23\\right)$",
+      "wrongReasons": {
+        "$\\left(\\frac23+\\frac23\\right)$": "AE/EC と DB/BA を、分子と分母の順を変えずに代入しよう。",
+        "$\\left(\\frac23\\cdot\\frac32\\right)$": "AE/EC と DB/BA を、分子と分母の順を変えずに代入しよう。"
+      }
+    },
+    "gp22-gp-guide-5-1-10-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac94$",
+      "wrongReasons": {
+        "$\\frac49$": "掛けて1になる数は係数の逆数だ。",
+        "$\\frac54$": "掛けて1になる数は係数の逆数だ。"
+      }
+    },
+    "gp22-gp-guide-5-2-3-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{AD}{DB}$",
+      "wrongReasons": {
+        "$\\frac{DB}{AD}$": "D から A へ向かう辺に対応するのは、D から B へ向かう辺だ。",
+        "$\\frac{AD}{AB}$": "D から A へ向かう辺に対応するのは、D から B へ向かう辺だ。"
+      }
+    },
+    "gp22-gp-guide-5-2-4-2-q": {
+      "validator": "exact",
+      "answer": "$13x$",
+      "wrongReasons": {
+        "$5x$": "同じ単位 x の係数を足そう。",
+        "$36x$": "同じ単位 x の係数を足そう。"
+      }
+    },
+    "gp22-gp-guide-5-2-8-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{DQ}{CD}$",
+      "wrongReasons": {
+        "$\\frac{CD}{DQ}$": "右辺の二つの長さをどちらも CD で割ろう。",
+        "$\\frac{DQ}{PD}$": "右辺の二つの長さをどちらも CD で割ろう。"
+      }
+    },
+    "gp22-gp-guide-5-2-8-5-q": {
+      "validator": "exact",
+      "answer": "$\\frac8{26}$",
+      "wrongReasons": {
+        "$\\frac4{26}$": "分母を2倍したら分子も2倍しよう。",
+        "$\\frac{17}{26}$": "分母を2倍したら分子も2倍しよう。"
+      }
+    },
+    "gp22-gp-guide-5-2-8-6-q": {
+      "validator": "exact",
+      "answer": "$\\frac{13}{26}$",
+      "wrongReasons": {
+        "$\\frac2{26}$": "分母の2を26にする倍率を分子にも掛けよう。",
+        "$\\frac1{26}$": "分母の2を26にする倍率を分子にも掛けよう。"
+      }
+    },
+    "gp22-gp-guide-5-2-11-3-q": {
+      "validator": "exact",
+      "answer": "$18:21$",
+      "wrongReasons": {
+        "$21:18$": "比の両方に26を掛けよう。",
+        "$18:26$": "比の両方に26を掛けよう。"
+      }
+    },
+    "gp22-gpr-geo-e02-reviewed-10-1-2-q": {
+      "validator": "exact",
+      "answer": "$DC$",
+      "wrongReasons": {
+        "$BC$": "頂点 B を含まない辺を探そう。",
+        "$BI$": "頂点 B を含まない辺を探そう。"
+      }
+    },
+    "gp22-gp-guide-5-3-4-2-q": {
+      "validator": "exact",
+      "answer": "$\\angle IAB$",
+      "wrongReasons": {
+        "$\\angle IBA$": "頂点 A はそのままで、辺 AD を半直線 AI に置き換えよう。",
+        "$\\angle AIB$": "頂点 A はそのままで、辺 AD を半直線 AI に置き換えよう。"
+      }
+    },
+    "gp22-geo-e02-reviewed-12-2-q": {
+      "validator": "exact",
+      "answer": "$\\angle CBD$",
+      "wrongReasons": {
+        "$\\angle BCD$": "頂点 B から出る BC と BD の間の角を使おう。",
+        "$\\angle BDC$": "頂点 B から出る BC と BD の間の角を使おう。"
+      }
+    },
+    "gp22-gpr-geo-e02-reviewed-14-3-1-q": {
+      "validator": "exact",
+      "answer": "$\\angle IBA+\\angle IAB$",
+      "wrongReasons": {
+        "$\\angle IBA+\\angle AIB$": "外角と隣り合わない二つの内角を足そう。",
+        "$\\angle IAB-\\angle IBA$": "外角と隣り合わない二つの内角を足そう。"
+      }
+    },
+    "gp22-gpr-geo-e03-reviewed-8-2-2-q": {
+      "validator": "exact",
+      "answer": "$\\angle BTS$",
+      "wrongReasons": {
+        "$\\angle TBS$": "頂点 T と半直線 TS を固定して考えよう。",
+        "$\\angle BST$": "頂点 T と半直線 TS を固定して考えよう。"
+      }
+    },
+    "gp22-gp-guide-5-4-3-1-q": {
+      "validator": "exact",
+      "answer": "$AB+BT$",
+      "wrongReasons": {
+        "$AB-BT$": "A から T までを B で二つに分けよう。",
+        "$BT-AB$": "A から T までを B で二つに分けよう。"
+      }
+    },
+    "gp22-gp-guide-5-4-5-1-q": {
+      "validator": "exact",
+      "answer": "$7:AC$",
+      "wrongReasons": {
+        "$AC:7$": "左辺は小さい三角形から大きい三角形の順だ。右辺も同じ順にしよう。",
+        "$5:AC$": "左辺は小さい三角形から大きい三角形の順だ。右辺も同じ順にしよう。"
+      }
+    },
+    "gp22-gp-guide-5-4-8-1-q": {
+      "validator": "exact",
+      "answer": "$77$",
+      "wrongReasons": {
+        "$66$": "比例式の内側の二項の積を計算しよう。",
+        "$42$": "比例式の内側の二項の積を計算しよう。"
+      }
+    },
+    "gp22-gpr-gp-guide-5-5-5-1-2-q": {
+      "validator": "exact",
+      "answer": "$AC$",
+      "wrongReasons": {
+        "$AB$": "中点を取っていない残りの一辺を探そう。",
+        "$BC$": "中点を取っていない残りの一辺を探そう。"
+      }
+    },
+    "gp22-geo-e04-r2-p4-2-q": {
+      "validator": "exact",
+      "answer": "平行だから",
+      "wrongReasons": {
+        "同じ長さだから": "空間で長さが等しいだけの二つの線分は、ねじれの位置にも置ける。",
+        "それぞれ中点を結ぶから": "空間で長さが等しいだけの二つの線分は、ねじれの位置にも置ける。"
+      }
+    },
+    "gp22-gp-guide-5-6-6-2-q": {
+      "validator": "exact",
+      "answer": "$AE\\cdot AC$",
+      "wrongReasons": {
+        "$AE\\cdot EC$": "二本目の直線でも、両方の線分を A から測ろう。",
+        "$EC\\cdot AC$": "二本目の直線でも、両方の線分を A から測ろう。"
+      }
+    },
+    "gp22-gp-guide-5-6-13-2-q": {
+      "validator": "exact",
+      "answer": "$3:EF$",
+      "wrongReasons": {
+        "$EF:3$": "BD と同じ三角形にある DF を右の比の前に置こう。",
+        "$3:5$": "BD と同じ三角形にある DF を右の比の前に置こう。"
+      }
+    },
+    "gp22-gp-guide-5-6-13-3-q": {
+      "validator": "exact",
+      "answer": "$5\\cdot3$",
+      "wrongReasons": {
+        "$9\\cdot3$": "比例式の外側の積と内側の積が等しい。",
+        "$5\\cdot9$": "比例式の外側の積と内側の積が等しい。"
+      }
+    },
+    "gp22-gp-guide-5-6-15-1-q": {
+      "validator": "exact",
+      "answer": "$\\frac{15}9$",
+      "wrongReasons": {
+        "$\\frac9{15}$": "EF の係数で両辺を割ろう。",
+        "$\\frac{15}5$": "EF の係数で両辺を割ろう。"
+      }
+    },
+    "gp22-gpr-gp-guide-5-7-1-2-2-q": {
+      "validator": "exact",
+      "answer": "$OQ-OP$",
+      "wrongReasons": {
+        "$OQ+OP$": "OQ は OP と PQ を合わせた長さだ。",
+        "$OP-OQ$": "OQ は OP と PQ を合わせた長さだ。"
+      }
+    },
+    "gp22-gpr-gp-guide-5-7-1-2-3-q": {
+      "validator": "exact",
+      "answer": "$OP+OR$",
+      "wrongReasons": {
+        "$OR-OP$": "P から R まで進むと途中に O がある。",
+        "$OP-OR$": "P から R まで進むと途中に O がある。"
+      }
+    },
+    "gp22-gp-guide-5-7-6-1-q": {
+      "validator": "exact",
+      "answer": "$\\frac{PA\\cdot PC}2$",
+      "wrongReasons": {
+        "$\\frac{PA\\cdot PB}2$": "直角をはさむ二辺の積を半分にしよう。",
+        "$PA\\cdot PC$": "直角をはさむ二辺の積を半分にしよう。"
+      }
+    },
+    "gp22-gp-guide-5-7-6-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{PB\\cdot PD}2$",
+      "wrongReasons": {
+        "$\\frac{PC\\cdot PD}2$": "二つ目の三角形の底辺と高さを使おう。",
+        "$\\frac{PA\\cdot PD}2$": "二つ目の三角形の底辺と高さを使おう。"
+      }
+    },
+    "gp22-geo-e06-reviewed-8-2-q": {
+      "validator": "exact",
+      "answer": "$4$",
+      "wrongReasons": {
+        "$2$": "分母どうしを掛けよう。",
+        "$8$": "分母どうしを掛けよう。"
+      }
+    },
+    "gp22-geo-e06-reviewed-8-5-q": {
+      "validator": "exact",
+      "answer": "$\\frac{12^2}4$",
+      "wrongReasons": {
+        "$\\frac{12+12}4$": "分子には同じ値の積が二組ある。",
+        "$\\frac{12}4$": "分子には同じ値の積が二組ある。"
+      }
+    },
+    "gp22-gp-guide-5-8-6-2-q": {
+      "validator": "exact",
+      "answer": "$10$",
+      "wrongReasons": {
+        "$7$": "CD と CA の長さを掛けよう。",
+        "$25$": "CD と CA の長さを掛けよう。"
+      }
+    },
+    "gp22-gp-guide-5-8-6-4-q": {
+      "validator": "exact",
+      "answer": "$\\sqrt5x$",
+      "wrongReasons": {
+        "$x$": "二つ目の項にも括弧の外の数を掛けよう。",
+        "$5x$": "二つ目の項にも括弧の外の数を掛けよう。"
+      }
+    },
+    "gp22-gp-guide-5-8-8-2-q": {
+      "validator": "exact",
+      "answer": "$10-5$",
+      "wrongReasons": {
+        "$10+5$": "左辺で足されていた5を右辺でも引こう。",
+        "$10\\div5$": "左辺で足されていた5を右辺でも引こう。"
+      }
+    },
+    "gp22-gp-guide-5-8-9-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac5{\\sqrt5}$",
+      "wrongReasons": {
+        "$\\frac{\\sqrt5}5$": "x に掛かっている数と同じ数で割ろう。",
+        "$\\frac{5}5$": "x に掛かっている数と同じ数で割ろう。"
+      }
+    },
+    "gp22-gp-guide-5-9-6-2-q": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$15$": "分母の3と掛けた3を約分しよう。",
+        "$\\frac59$": "分母の3と掛けた3を約分しよう。"
+      }
+    },
+    "gp22-gp-guide-5-9-8-2-q": {
+      "validator": "exact",
+      "answer": "$5$",
+      "wrongReasons": {
+        "$3$": "DP/PE に掛かっている数を取り除こう。",
+        "$15$": "DP/PE に掛かっている数を取り除こう。"
+      }
+    },
+    "gp22-gp-guide-5-10-1-2-q": {
+      "validator": "exact",
+      "answer": "$2\\sqrt5$",
+      "wrongReasons": {
+        "$\\sqrt{10}$": "同じ根号の係数を足そう。",
+        "$5$": "同じ根号の係数を足そう。"
+      }
+    },
+    "gp22-gp-guide-5-10-4-2-q": {
+      "validator": "exact",
+      "answer": "$\\left(\\frac12\\cdot\\frac23\\right)$",
+      "wrongReasons": {
+        "$\\left(\\frac12\\cdot\\frac32\\right)$": "BE/EC と CD/DA の順に代入しよう。",
+        "$\\left(2\\cdot\\frac23\\right)$": "BE/EC と CD/DA の順に代入しよう。"
+      }
+    },
+    "gp22-gp-guide-5-10-7-2-q": {
+      "validator": "exact",
+      "answer": "$3y$",
+      "wrongReasons": {
+        "$\\frac y3$": "比の一単位が PB だ。",
+        "$2y$": "比の一単位が PB だ。"
+      }
+    },
+    "gp22-gp-guide-5-10-7-3-q": {
+      "validator": "exact",
+      "answer": "$4y$",
+      "wrongReasons": {
+        "$3y$": "二つの部分を足すと AB 全体になる。",
+        "$2y$": "二つの部分を足すと AB 全体になる。"
+      }
+    },
+    "gp22-gp-guide-5-10-7-5-q": {
+      "validator": "exact",
+      "answer": "$\\frac34$",
+      "wrongReasons": {
+        "$\\frac31$": "全体の単位数を分母に、PA の単位数を分子に置こう。",
+        "$\\frac14$": "全体の単位数を分母に、PA の単位数を分子に置こう。"
+      }
+    },
+    "gp22-gp-guide-5-10-10-4-q": {
+      "validator": "exact",
+      "answer": "$\\frac1{15}$",
+      "wrongReasons": {
+        "$15$": "左辺の係数が1になるようにしよう。",
+        "$\\frac1{75}$": "左辺の係数が1になるようにしよう。"
+      }
+    },
+    "gp22-gp-guide-5-10-12-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{\\sqrt5}{\\sqrt{16}}$",
+      "wrongReasons": {
+        "$\\frac{\\sqrt5}{16}$": "分母も分子も平方根をとろう。",
+        "$\\frac5{\\sqrt{16}}$": "分母も分子も平方根をとろう。"
+      }
+    },
+    "gp22-gp-guide-5-10-14-2-q": {
+      "validator": "exact",
+      "answer": "$5\\cdot\\frac{\\sqrt5}4$",
+      "wrongReasons": {
+        "$3\\cdot\\frac{\\sqrt5}4$": "PD と PE のどちらを求めるかに注意しよう。",
+        "$\\frac{\\sqrt5}4\\div5$": "PD と PE のどちらを求めるかに注意しよう。"
+      }
+    },
+    "gp22-gp-guide-5-11-4-1-q": {
+      "validator": "exact",
+      "answer": "$90$",
+      "wrongReasons": {
+        "$45$": "面に垂直な辺はその面内のどの方向とも直角をなす。",
+        "$60$": "面に垂直な辺はその面内のどの方向とも直角をなす。"
+      }
+    },
+    "gp22-gpr-gp-guide-5-11-5-2-1-q": {
+      "validator": "exact",
+      "answer": "垂直",
+      "wrongReasons": {
+        "平行": "CA と CG の二方向に対して確かめたことを使おう。",
+        "平面に含まれる": "CA と CG の二方向に対して確かめたことを使おう。"
+      }
+    },
+    "gp22-gp-guide-5-11-9-1-q": {
+      "validator": "exact",
+      "answer": "$FGA$",
+      "wrongReasons": {
+        "$ABF$": "FA と FG の両方を含む平面を選ぼう。",
+        "$BDE$": "FA と FG の両方を含む平面を選ぼう。"
+      }
+    },
+    "gp22-gp-guide-5-11-9-3-q": {
+      "validator": "exact",
+      "answer": "$90$",
+      "wrongReasons": {
+        "$45$": "平面に垂直な直線と平面内の直線のなす角を考えよう。",
+        "$60$": "平面に垂直な直線と平面内の直線のなす角を考えよう。"
+      }
+    },
+    "gp22-gp-guide-5-12-3-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{AB\\cdot AD}2$",
+      "wrongReasons": {
+        "$\\frac{AB\\cdot BD}2$": "直角をはさむ二辺を底辺と高さに使おう。",
+        "$AB\\cdot AD$": "直角をはさむ二辺を底辺と高さに使おう。"
+      }
+    },
+    "gp22-gp-guide-5-12-4-1-q": {
+      "validator": "exact",
+      "answer": "$\\frac13 S_{ABD}\\cdot AE$",
+      "wrongReasons": {
+        "$\\frac12 S_{ABD}\\cdot AE$": "四面体は三角錐だ。底面積と高さの積の何倍になるだろう。",
+        "$S_{ABD}\\cdot AE$": "四面体は三角錐だ。底面積と高さの積の何倍になるだろう。"
+      }
+    },
+    "gp22-gpr-gp-guide-5-12-8-3-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{\\sqrt2}2$",
+      "wrongReasons": {
+        "$\\sqrt{\\frac22}$": "一辺の長さ全体を2で割ろう。",
+        "$2\\sqrt2$": "一辺の長さ全体を2で割ろう。"
+      }
+    },
+    "gp22-gp-guide-5-12-9-3-q": {
+      "validator": "exact",
+      "answer": "$BD^2-DM^2$",
+      "wrongReasons": {
+        "$DM^2-BD^2$": "左辺に BM の平方だけを残そう。",
+        "$BD^2+DM^2$": "左辺に BM の平方だけを残そう。"
+      }
+    },
+    "gp22-gp-guide-5-12-12-2-q": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$3$": "根号の中で分母と分子を2倍しよう。",
+        "$9$": "根号の中で分母と分子を2倍しよう。"
+      }
+    },
+    "gp22-gp-guide-5-12-13-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac{DE\\cdot BM}2$",
+      "wrongReasons": {
+        "$\\frac{DE\\cdot BD}2$": "高さは底辺と直交する線分だ。",
+        "$DE\\cdot BM$": "高さは底辺と直交する線分だ。"
+      }
+    },
+    "gp22-gp-guide-5-12-13-4-q": {
+      "validator": "exact",
+      "answer": "$12$",
+      "wrongReasons": {
+        "$8$": "二つの根号の中の数を掛けよう。",
+        "$4$": "二つの根号の中の数を掛けよう。"
+      }
+    },
+    "gp22-gp-guide-5-12-13-5-q": {
+      "validator": "exact",
+      "answer": "$2\\sqrt3$",
+      "wrongReasons": {
+        "$4\\sqrt3$": "平方数の4を根号の外に出そう。",
+        "$3\\sqrt2$": "平方数の4を根号の外に出そう。"
+      }
+    },
+    "gp22-gp-guide-5-12-16-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac13 S_{BDE}\\cdot AP$",
+      "wrongReasons": {
+        "$\\frac13 S_{BDE}\\cdot AE$": "底面 BDE に対応する高さを選び、錐の体積の式に入れよう。",
+        "$\\frac12 S_{BDE}\\cdot AP$": "底面 BDE に対応する高さを選び、錐の体積の式に入れよう。"
+      }
+    },
+    "gp22-gp-guide-5-12-18-2-q": {
+      "validator": "exact",
+      "answer": "$6$",
+      "wrongReasons": {
+        "$5$": "分母の3と2を掛けよう。",
+        "$3$": "分母の3と2を掛けよう。"
+      }
+    },
+    "gp22-gp-guide-5-12-20-2-q": {
+      "validator": "exact",
+      "answer": "$\\frac1{\\sqrt3}$",
+      "wrongReasons": {
+        "$\\sqrt3$": "AP の係数で両辺を割ろう。",
+        "$\\frac13$": "AP の係数で両辺を割ろう。"
+      }
     }
   }
 }
