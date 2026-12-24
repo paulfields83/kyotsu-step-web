@@ -445,7 +445,6 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const numbersZip = isNumbersZipUnit(unit.unitId)
   const revisedPhysics = unit.subject === 'physics' && unit.unitId.endsWith('-revised')
   const isGeometryMeasurement = unit.unitId === geometryMeasurementUnitId
-  const isGeometryExtension = isGeometryMeasurement && section.id === 's2-geometry-measurement'
   const isSineCosine = isGeometryMeasurement && section.id === 's3-geometry-measurement'
   const properties = unit.unitId === propertiesUnitId
   const isGeometryUnit = isGeometryMeasurement || properties
@@ -469,6 +468,9 @@ function TextbookReadingFlow({ unit, section, progress, requestedKnowledgeId }: 
   const planeSection = unit.unitId === 'math-1a-geometric-properties' && section.id !== 's4-geometric-properties'
   const selectedKnowledge = knowledgeGroups?.find((group) => group.id === selectedKnowledgeId)
     ?? (planeSection ? knowledgeGroups?.[0] : undefined)
+  const isGeometryExtension = isGeometryMeasurement && (section.id === 's2-geometry-measurement'
+    || (section.id === 's1-geometry-measurement' && ['expanded-definition', 'supplementary-angles',
+      'expanded-identities', 'angles-and-ranges', 'slope'].includes(selectedKnowledge?.id ?? '')))
   const planeReading = planeSection && selectedKnowledge?.id !== 'review-solid'
   const sharedGeometry = isGeometryUnit
 
@@ -1515,8 +1517,22 @@ function GoldenChapterGroupPage({
 export function TextbookUnitPage() {
   const { unitId = '' } = useParams()
   const [searchParams] = useSearchParams()
-  const targetKey = searchParams.get('target')
-  const requestedSectionId = searchParams.get('section')
+  // Resolve bookmarks from the five-section catalog without changing stored answer IDs.
+  const prefix = 'math-' + unitId + '-'
+  const rawTarget = searchParams.get('target')
+  const rawSection = rawTarget?.startsWith(prefix) ? rawTarget.slice(prefix.length) : searchParams.get('section')
+  const knowledge = searchParams.get('knowledge')
+  const legacy = unitId === geometryMeasurementUnitId && rawSection === 's2-geometry-measurement'
+    ? ['s1-geometry-measurement', knowledge || 'expanded-definition']
+    : unitId === geometryMeasurementUnitId && rawSection === 's5-geometry-measurement-review'
+      ? knowledge === 'review-ratios' ? ['s1-geometry-measurement', 'geometric-ratios']
+        : ['s4-geometry-measurement', knowledge || 'review-plane']
+      : unitId === propertiesUnitId && rawSection === 's5-geometric-properties-review'
+        ? knowledge === 'review-solid' ? ['s4-geometric-properties', knowledge]
+          : ['s2-geometric-properties', 'review-plane']
+        : undefined
+  const targetKey = legacy && rawTarget ? prefix + legacy[0] : rawTarget
+  const requestedSectionId = legacy?.[0] ?? searchParams.get('section')
   const isRevisedPhysicsGroup = Boolean(targetKey?.startsWith('physics-revised-ch01-'))
   const isNumbersChapterGroup = Boolean(targetKey?.startsWith(numbersZipGroupPrefix))
   const needsChapterCatalog = isRevisedPhysicsGroup || isNumbersChapterGroup
@@ -1718,7 +1734,7 @@ export function TextbookUnitPage() {
         </header>}
 
         {currentSection.readingFlow.length > 0
-          ? <TextbookReadingFlow unit={unit} section={currentSection} progress={progress} requestedKnowledgeId={searchParams.get('knowledge')} />
+          ? <TextbookReadingFlow unit={unit} section={currentSection} progress={progress} requestedKnowledgeId={legacy?.[1] ?? knowledge} />
           : null}
 
         {!targetSelected && !focusedSection && sectionComplete && !unitComplete && selectedSectionIndex < unit.sections.length - 1 && (
