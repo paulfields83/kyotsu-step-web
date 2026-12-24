@@ -1,0 +1,46 @@
+.native-guided { width: min(100%, 52rem); margin: 0 auto; overflow-wrap: anywhere; }
+.native-guided h1 { font-size: clamp(1.35rem, 4vw, 2rem); }
+.native-guided h2 { font-size: 1.15rem; }
+.native-step { background: var(--surface, white); border: 1px solid #c9d5df; border-radius: .75rem; padding: clamp(.7rem, 3vw, 1.4rem); }
+.native-step fieldset { min-width: 0; border: 0; margin: 1rem 0; padding: 0; }
+.native-step legend { margin-bottom: .6rem; font-weight: 600; }
+.native-guided button { font: inherit; cursor: pointer; border: 1px solid #8296a8; padding: .55rem .8rem; background: #fff; color: #143145; border-radius: .4rem; }
+.native-guided button:disabled { cursor: default; }
+.native-choice { display: block; width: 100%; text-align: left; margin: .35rem 0; }
+.native-choice[aria-pressed="true"] { border-color: #196656; background: #e8f4ee; }
+.native-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: .75rem 0; }
+.native-guided textarea { display: block; box-sizing: border-box; width: 100%; min-height: 7rem; padding: .65rem; font: inherit; }
+.native-criterion { display: flex; align-items: baseline; gap: .65rem; margin: .75rem 0; }
+.native-guided img { display: block; max-width: 100%; height: auto; }
+.native-guided .question-figure { margin: .75rem 0; }
+
+.direct-practice-figure { margin: .75rem 0; }
+.direct-figure-surface { position: relative; width: min(100%, 475px); margin-inline: auto; }
+.direct-figure-surface > img { display: block; width: 100%; height: auto; max-height: none; }
+.native-guided .direct-figure-point { position: absolute; transform: translate(-50%, -50%); width: 44px; height: 44px; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; touch-action: manipulation; }
+.native-guided .direct-figure-point:hover, .native-guided .direct-figure-point:focus-visible { border-color: #487d97; background: #72a9cc26; }
+.native-guided .direct-figure-point[aria-pressed=true] { border-color: #a65326; }
+.direct-practice-figure figcaption { text-align: right; }
+.native-guided .direct-zoom-opener { min-height: 44px; border: 0; background: transparent; text-decoration: underline; }
+.direct-zoom { width: min(46rem, 92vw); max-height: 92vh; box-sizing: border-box; padding: .8rem; border: 1px solid #879fac; border-radius: .6rem; }
+.direct-zoom::backdrop { background: #142c40a6; }
+.direct-zoom-scroll { overflow: auto; }
+.direct-zoom-scroll img { width: 100%; max-width: none; }
+.direct-zoom-scroll img.double { width: 200%; }
+.direct-notebook summary, .direct-related a { display: list-item; cursor: pointer; padding-block: .65rem; }
+.direct-related a { display: inline-block; }
+
+.tangent-model summary { cursor: pointer; padding-block: .65rem; }
+.tangent-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .65rem; }
+.tangent-inputs label, .tangent-inputs input, .tangent-model output, .tangent-model small { display: block; }
+.tangent-inputs input { width: 100%; min-height: 44px; box-sizing: border-box; padding: .4rem; font: inherit; }
+.tangent-model output { margin-block: .75rem; overflow-wrap: anywhere; }
+
+.figure-view-choices { margin-block: .5rem 0; }
+.figure-view-choices button { min-height: 44px; }
+.figure-view-choices button[aria-pressed=true] { outline: 2px solid #176578; outline-offset: -2px; }
+.hexagon-board { position: relative; width: min(100%, 22rem); aspect-ratio: 1; margin-inline: auto; }
+.hexagon-board svg { display: block; width: 100%; height: 100%; }
+.native-guided .hexagon-board button { position: absolute; transform: translate(-50%, -50%); width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; padding: 0; color: inherit; touch-action: manipulation; }
+.hexagon-board button span { display: inline-grid; min-width: 1.65rem; min-height: 1.65rem; place-items: center; border: 1px solid #477884; border-radius: 50%; background: #fff; font-weight: 650; }
+.hexagon-board button:focus-visible { outline: 2px solid #176578; }
