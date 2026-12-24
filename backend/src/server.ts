@@ -19,9 +19,16 @@ import { guidanceFor, listedForClient, nativeConfig, subcategoryForClient, verif
 verifyNativeQuestions(findPracticeQuestion)
 const practiceKnowledgeTitles = new Map<string, string>()
 function buildPracticeKnowledge(unit: (typeof loadedTextbookUnits)[number]['unit']) {
-  const sections = unit.sections.map(({ id, title, knowledgeGroups }) => ({ id, title, knowledgeGroups }))
+  const sections = unit.sections.map(({ id, title, knowledgeGroups }) => ({ id, title, knowledgeGroups: knowledgeGroups?.slice() }))
   if (unit.unitId === 'math-1a-geometric-properties' && !sections.some(s => s.id === constructionPractice.id)) {
-    sections.push(constructionPractice)
+    // Preserve construction practice without a fourth section in the picker.
+    for (const group of constructionPractice.knowledgeGroups) {
+      const target = group.id === 'circle-construction' ? 's2-geometric-properties' : 's1-geometric-properties'
+      const groups = sections.find(s => s.id === target)?.knowledgeGroups
+      if (!groups) throw new Error('Missing construction practice destination: ' + target)
+      const review = groups.findIndex(g => g.id.startsWith('review-'))
+      groups.splice(review < 0 ? groups.length : review, 0, group)
+    }
   }
   return {
     unitId: unit.unitId,
