@@ -1094,7 +1094,7 @@
             },
             {
               "type": "choice",
-              "itemId": "gp-bisect-area-BD"
+              "itemId": "gp-bisect-area-bd"
             },
             {
               "type": "math",
@@ -1112,7 +1112,7 @@
             },
             {
               "type": "choice",
-              "itemId": "gp-bisect-area-DC"
+              "itemId": "gp-bisect-area-dc"
             },
             {
               "type": "math",
@@ -1324,7 +1324,7 @@
             },
             {
               "type": "choice",
-              "itemId": "gp-bisect-area-DH"
+              "itemId": "gp-bisect-area-dh"
             }
           ]
         },
@@ -1338,7 +1338,7 @@
             },
             {
               "type": "choice",
-              "itemId": "gp-bisect-area-DK"
+              "itemId": "gp-bisect-area-dk"
             }
           ]
         },
@@ -15618,7 +15618,7 @@
           ]
         },
         {
-          "id": "gp-bisect-area-BD",
+          "id": "gp-bisect-area-bd",
           "label": "1",
           "prompt": "三角形 ABD の底辺",
           "answerType": "text",
@@ -15633,7 +15633,7 @@
           ]
         },
         {
-          "id": "gp-bisect-area-DC",
+          "id": "gp-bisect-area-dc",
           "label": "2",
           "prompt": "三角形 ACD の底辺",
           "answerType": "text",
@@ -15693,7 +15693,7 @@
           "retryOnWrong": true
         },
         {
-          "id": "gp-bisect-area-DH",
+          "id": "gp-bisect-area-dh",
           "label": "6",
           "prompt": "辺 AB に対する高さ",
           "answerType": "text",
@@ -15708,7 +15708,7 @@
           ]
         },
         {
-          "id": "gp-bisect-area-DK",
+          "id": "gp-bisect-area-dk",
           "label": "7",
           "prompt": "辺 AC に対する高さ",
           "answerType": "text",
