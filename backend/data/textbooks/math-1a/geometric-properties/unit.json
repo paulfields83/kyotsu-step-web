@@ -257,7 +257,7 @@
         {
           "id": "bisect-in",
           "src": "assets/bisect-in.svg",
-          "alt": "内角を二等分する AD と、底辺 BD、DC をもつ二つの三角形"
+          "alt": "内角を二等分する AD と、底辺 BD、DC をもつ二つの三角形と共通の高さ h"
         },
         {
           "id": "bisect-feet",
@@ -1015,7 +1015,7 @@
           "text": "同じ二つの面積を二通りに比べる"
         },
         {
-          "id": "gpv9-geo-c01-2",
+          "id": "gp-fb-1-4-0",
           "type": "paragraph",
           "parts": [
             {
@@ -1040,7 +1040,7 @@
             },
             {
               "type": "text",
-              "text": " とする。底辺を "
+              "text": " とする。底辺 "
             },
             {
               "type": "math",
@@ -1048,7 +1048,15 @@
             },
             {
               "type": "text",
-              "text": " と見ると、頂点 "
+              "text": " はともに直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " 上にあるので、頂点 "
             },
             {
               "type": "math",
@@ -1064,19 +1072,83 @@
             },
             {
               "type": "text",
-              "text": " までの高さは共通だから、"
+              "text": " までの距離 "
             },
             {
               "type": "math",
-              "latex": "S_1:S_2={}"
+              "latex": "h"
+            },
+            {
+              "type": "text",
+              "text": " が共通の高さになる。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-1-4-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_1=\\frac12 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp-bisect-area-BD"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot h"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-1-4-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_2=\\frac12 "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp-bisect-area-DC"
+            },
+            {
+              "type": "math",
+              "latex": "\\cdot h"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-1-4-3",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "面積の比をとり、両方を "
+            },
+            {
+              "type": "math",
+              "latex": "h/2"
+            },
+            {
+              "type": "text",
+              "text": " で割ると、"
+            }
+          ]
+        },
+        {
+          "id": "gpv9-geo-c01-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_1:S_2="
             },
             {
               "type": "choice",
               "itemId": "gpv9-geo-c01-2-b1"
-            },
-            {
-              "type": "text",
-              "text": "。"
             }
           ]
         },
@@ -1188,46 +1260,149 @@
           ]
         },
         {
-          "id": "gpv9-geo-c01-7",
+          "type": "figure",
+          "id": "gp-fb-1-9-0",
+          "figureId": "bisect-feet"
+        },
+        {
+          "id": "gp-fb-1-9-1",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "この見方でも高さが等しいので、"
+              "text": "底辺を "
             },
             {
               "type": "math",
-              "latex": "S_1:S_2={}"
+              "latex": "AB,AC"
+            },
+            {
+              "type": "text",
+              "text": " にとると、"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle ABD"
+            },
+            {
+              "type": "text",
+              "text": " の高さは "
+            },
+            {
+              "type": "math",
+              "latex": "DH"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle ACD"
+            },
+            {
+              "type": "text",
+              "text": " の高さは "
+            },
+            {
+              "type": "math",
+              "latex": "DK"
+            },
+            {
+              "type": "text",
+              "text": " になる。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-1-9-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_1=\\frac12 AB\\cdot "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp-bisect-area-DH"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-1-9-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_2=\\frac12 AC\\cdot "
+            },
+            {
+              "type": "choice",
+              "itemId": "gp-bisect-area-DK"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-1-9-4",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（5）より "
+            },
+            {
+              "type": "math",
+              "latex": "DH=DK"
+            },
+            {
+              "type": "text",
+              "text": " である。面積の比をとり、両方を "
+            },
+            {
+              "type": "math",
+              "latex": "DH/2"
+            },
+            {
+              "type": "text",
+              "text": " で割ると、"
+            }
+          ]
+        },
+        {
+          "id": "gpv9-geo-c01-7",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "S_1:S_2="
             },
             {
               "type": "choice",
               "itemId": "gpv9-geo-c01-7-b1"
-            },
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-1-10-0",
+          "type": "paragraph",
+          "parts": [
             {
               "type": "text",
-              "text": "。"
+              "text": "式（3）と式（8）の左辺は、同じ二つの三角形の面積比を表している。したがって、"
             }
           ]
         },
         {
           "id": "gpv9-geo-c01-8",
-          "type": "paragraph",
+          "type": "formula",
           "parts": [
             {
-              "type": "text",
-              "text": "同じ面積比を二通りに表したので、"
-            },
-            {
               "type": "math",
-              "latex": "BD:DC={}"
+              "latex": "BD:DC="
             },
             {
               "type": "choice",
               "itemId": "gpv9-geo-c01-8-b1"
-            },
-            {
-              "type": "text",
-              "text": "。"
             }
           ]
         },
@@ -1259,6 +1434,32 @@
           "figureId": "pg-ratio-fig"
         },
         {
+          "id": "gp-fb-1-15-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（9）に "
+            },
+            {
+              "type": "math",
+              "latex": "AB=8"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "AC=4"
+            },
+            {
+              "type": "text",
+              "text": " を代入する。"
+            }
+          ]
+        },
+        {
           "id": "gpv9-geo-c01-11",
           "type": "formula",
           "parts": [
@@ -1281,17 +1482,67 @@
           ]
         },
         {
-          "id": "gpv9-geo-c01-12",
+          "id": "gp-fb-1-16-0",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "式（10）より、"
+            },
+            {
+              "type": "math",
+              "latex": "BD:DC=2:1"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " を "
+            },
+            {
+              "type": "math",
+              "latex": "2+1"
+            },
+            {
+              "type": "text",
+              "text": " 等分すると、"
+            },
+            {
+              "type": "math",
+              "latex": "BD"
+            },
+            {
+              "type": "text",
+              "text": " はそのうちの "
+            },
+            {
+              "type": "math",
+              "latex": "2"
+            },
+            {
+              "type": "text",
+              "text": " つ分にあたる。"
+            },
             {
               "type": "math",
               "latex": "BC=6"
             },
             {
               "type": "text",
-              "text": " をこの比に分けると、"
-            },
+              "text": " だから、"
+            }
+          ]
+        },
+        {
+          "id": "gpv9-geo-c01-12",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
               "latex": "BD=6\\times{}"
@@ -1302,15 +1553,11 @@
             },
             {
               "type": "math",
-              "latex": "={}"
+              "latex": "="
             },
             {
               "type": "choice",
               "itemId": "gpv9-geo-c01-12-b2"
-            },
-            {
-              "type": "text",
-              "text": "。"
             }
           ]
         },
@@ -1611,12 +1858,12 @@
           ]
         },
         {
-          "id": "geo-derive-5",
+          "id": "gp-fb-2-10-0",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "両方の比を "
+              "text": "式（5）の両辺をそれぞれ "
             },
             {
               "type": "math",
@@ -1624,7 +1871,43 @@
             },
             {
               "type": "text",
-              "text": " から引くと、残りの部分が全体に占める割合になる。"
+              "text": " から引くと、"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-2-10-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "1-\\frac{BC}{BE}=1-\\frac{BQ}{BA}"
+            }
+          ]
+        },
+        {
+          "id": "geo-derive-5",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "左辺は分母を "
+            },
+            {
+              "type": "math",
+              "latex": "BE"
+            },
+            {
+              "type": "text",
+              "text": " に、右辺は分母を "
+            },
+            {
+              "type": "math",
+              "latex": "BA"
+            },
+            {
+              "type": "text",
+              "text": " にそろえる。"
             }
           ]
         },
@@ -1643,6 +1926,48 @@
           ]
         },
         {
+          "id": "gp-fb-2-12-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "点の並びは "
+            },
+            {
+              "type": "math",
+              "latex": "B,C,E"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "B,Q,A"
+            },
+            {
+              "type": "text",
+              "text": " だから、"
+            },
+            {
+              "type": "math",
+              "latex": "BE-BC=EC"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "BA-BQ=AQ"
+            },
+            {
+              "type": "text",
+              "text": " となる。"
+            }
+          ]
+        },
+        {
           "id": "geo-derive-7",
           "type": "formula",
           "parts": [
@@ -1657,12 +1982,32 @@
           ]
         },
         {
+          "id": "gp-fb-2-13-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（9）の両辺の逆数をとると、"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-2-13-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{BE}{EC}=\\frac{BA}{AQ}"
+            }
+          ]
+        },
+        {
           "id": "geo-derive-8",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "両辺の逆数をとり、"
+              "text": "ここで "
             },
             {
               "type": "math",
@@ -1670,7 +2015,7 @@
             },
             {
               "type": "text",
-              "text": " を使うと、"
+              "text": " を使う。"
             }
           ]
         },
@@ -1848,40 +2193,82 @@
           ]
         },
         {
-          "id": "gpv9-gp11c1-return-23",
+          "id": "gp-fb-3-3-0",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "外分比から、"
+              "text": "式（1）より、"
             },
             {
               "type": "math",
-              "latex": "BE={}"
+              "latex": "BE"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "CE"
+            },
+            {
+              "type": "text",
+              "text": " の "
+            },
+            {
+              "type": "math",
+              "latex": "2"
+            },
+            {
+              "type": "text",
+              "text": " 倍だから、"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-3-3-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BE="
             },
             {
               "type": "choice",
               "itemId": "gpv9-gp11c1-return-23-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-3-3-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "B,C,E"
             },
             {
               "type": "text",
-              "text": " なので、"
+              "text": " はこの順に並ぶ。"
             },
             {
               "type": "math",
-              "latex": "BE-CE=6"
+              "latex": "BE-CE=BC=6"
             },
             {
               "type": "text",
               "text": " に代入すると、"
-            },
+            }
+          ]
+        },
+        {
+          "id": "gpv9-gp11c1-return-23",
+          "type": "formula",
+          "parts": [
             {
               "type": "choice",
               "itemId": "gpv9-gp11c1-return-23-b2"
-            },
-            {
-              "type": "text",
-              "text": "。"
             }
           ]
         },
@@ -2556,6 +2943,36 @@
           "figureId": "geo-q03-reviewed-3"
         },
         {
+          "id": "gp-fb-5-3-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "A,B"
+            },
+            {
+              "type": "text",
+              "text": " の間にある。まず、内角の二等分線の定理で使う辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BA"
+            },
+            {
+              "type": "text",
+              "text": " の長さを求める。"
+            }
+          ]
+        },
+        {
           "id": "gpv9-geo-q03-40",
           "type": "formula",
           "parts": [
@@ -2638,6 +3055,40 @@
             {
               "type": "text",
               "text": "。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-5-6-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（1）で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "BA"
+            },
+            {
+              "type": "text",
+              "text": " と、"
+            },
+            {
+              "type": "math",
+              "latex": "AC=4"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "DC=2"
+            },
+            {
+              "type": "text",
+              "text": " をこの比に代入する。"
             }
           ]
         },
@@ -2736,6 +3187,32 @@
             {
               "type": "choice",
               "itemId": "gpv9-geo-q03-47-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-5-11-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（4）で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "BD"
+            },
+            {
+              "type": "text",
+              "text": " を使い、対応する辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BP,BA"
+            },
+            {
+              "type": "text",
+              "text": " の長さを代入する。"
             }
           ]
         },
@@ -2991,16 +3468,44 @@
           ]
         },
         {
-          "id": "gpv9-geo-s1e01-53",
+          "id": "gp-fb-6-5-0",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "二つの比の右辺は、それぞれ "
+            },
+            {
+              "type": "math",
+              "latex": "AM:MB"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "AM:MC"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
             {
               "type": "math",
               "latex": "M"
             },
             {
               "type": "text",
-              "text": " は中点だから "
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の中点だから、"
             },
             {
               "type": "choice",
@@ -3008,19 +3513,51 @@
             },
             {
               "type": "text",
-              "text": "。したがって "
-            },
+              "text": "。したがって、"
+            }
+          ]
+        },
+        {
+          "id": "gpv9-geo-s1e01-53",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
-              "latex": "AD:DB={}"
+              "latex": "AD:DB="
             },
             {
               "type": "choice",
               "itemId": "gpv9-geo-s1e01-53-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-6-6-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "D,E"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " は辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AB,AC"
+            },
+            {
+              "type": "text",
+              "text": " を頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " の側から同じ比に内分している。"
             }
           ]
         },
@@ -3404,13 +3941,55 @@
           ]
         },
         {
-          "id": "gpv9-geo-c02-71",
+          "id": "gp-fb-8-8-0",
           "type": "paragraph",
           "parts": [
             {
-              "type": "text",
-              "text": "錯角と対頂角がそれぞれ等しいので、"
+              "type": "math",
+              "latex": "AB\\parallel MN"
             },
+            {
+              "type": "text",
+              "text": " より錯角 "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle GAB"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle GMN"
+            },
+            {
+              "type": "text",
+              "text": " は等しい。また、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle AGB"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle MGN"
+            },
+            {
+              "type": "text",
+              "text": " は対頂角だから等しい。よって、"
+            }
+          ]
+        },
+        {
+          "id": "gpv9-geo-c02-71",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
               "latex": "\\triangle GAB\\sim{}"
@@ -3418,10 +3997,24 @@
             {
               "type": "choice",
               "itemId": "gpv9-geo-c02-71-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-8-9-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（2）の相似を使い、"
+            },
+            {
+              "type": "math",
+              "latex": "AG:GM"
             },
             {
               "type": "text",
-              "text": "。"
+              "text": " をもう一組の対応する辺の比で表す。"
             }
           ]
         },
@@ -3448,24 +4041,42 @@
           ]
         },
         {
-          "id": "gpv9-geo-c02-73",
+          "id": "gp-fb-8-10-0",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "同じ相似から "
+              "text": "式（2）で "
             },
             {
               "type": "math",
-              "latex": "BG:GN={}"
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " に対応する頂点は "
+            },
+            {
+              "type": "math",
+              "latex": "N"
+            },
+            {
+              "type": "text",
+              "text": " だから、"
+            }
+          ]
+        },
+        {
+          "id": "gpv9-geo-c02-73",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BG:GN="
             },
             {
               "type": "choice",
               "itemId": "gpv9-geo-c02-73-b1"
-            },
-            {
-              "type": "text",
-              "text": "。"
             }
           ]
         },
@@ -3631,6 +4242,52 @@
           "figureId": "med-area"
         },
         {
+          "id": "gp-fb-8-20-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "AG:GM=2:1"
+            },
+            {
+              "type": "text",
+              "text": " で、"
+            },
+            {
+              "type": "math",
+              "latex": "AM=AG+GM"
+            },
+            {
+              "type": "text",
+              "text": " だから、"
+            },
+            {
+              "type": "math",
+              "latex": "AM"
+            },
+            {
+              "type": "text",
+              "text": " 全体は "
+            },
+            {
+              "type": "math",
+              "latex": "GM"
+            },
+            {
+              "type": "text",
+              "text": " の "
+            },
+            {
+              "type": "math",
+              "latex": "2+1"
+            },
+            {
+              "type": "text",
+              "text": " 倍になる。"
+            }
+          ]
+        },
+        {
           "id": "gpv9-geo-c02-83",
           "type": "formula",
           "parts": [
@@ -3649,6 +4306,52 @@
             {
               "type": "choice",
               "itemId": "gpv9-geo-c02-83-b2"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-8-21-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\triangle GBM"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle ABM"
+            },
+            {
+              "type": "text",
+              "text": " の底辺を "
+            },
+            {
+              "type": "math",
+              "latex": "GM,AM"
+            },
+            {
+              "type": "text",
+              "text": " とすると、どちらの高さも点 "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " から直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AM"
+            },
+            {
+              "type": "text",
+              "text": " までの距離である。面積の比は式（8）の底辺の比に等しい。"
             }
           ]
         },
@@ -6363,11 +7066,35 @@
           "parts": [
             {
               "type": "math",
+              "latex": "\\triangle ABC"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle BDI"
+            },
+            {
+              "type": "text",
+              "text": " の面積を比べるため、両方と高さをそろえられる "
+            },
+            {
+              "type": "math",
               "latex": "\\triangle ABD"
             },
             {
               "type": "text",
-              "text": " を間に入れる。頂点 "
+              "text": " を間に入れる。まず "
+            },
+            {
+              "type": "math",
+              "latex": "BC,BD"
+            },
+            {
+              "type": "text",
+              "text": " を底辺にすると、頂点 "
             },
             {
               "type": "math",
@@ -6375,7 +7102,15 @@
             },
             {
               "type": "text",
-              "text": " からの高さが共通なので、"
+              "text": " から直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " までの高さが共通になる。"
             }
           ]
         },
@@ -6415,7 +7150,15 @@
           "parts": [
             {
               "type": "text",
-              "text": "次に、頂点 "
+              "text": "次に "
+            },
+            {
+              "type": "math",
+              "latex": "AD,ID"
+            },
+            {
+              "type": "text",
+              "text": " を底辺にすると、頂点 "
             },
             {
               "type": "math",
@@ -6431,7 +7174,23 @@
             },
             {
               "type": "text",
-              "text": " までの高さが共通なので、"
+              "text": " までの高さが共通になる。式（3）の "
+            },
+            {
+              "type": "math",
+              "latex": "AI:ID"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "AD=AI+ID"
+            },
+            {
+              "type": "text",
+              "text": " を使う。"
             }
           ]
         },
@@ -6462,6 +7221,44 @@
             {
               "type": "choice",
               "itemId": "gpv9-geo-s1e02-1-192-b3"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-16-13-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二つの比を掛けると、分母と分子の "
+            },
+            {
+              "type": "math",
+              "latex": "S_{ABD}"
+            },
+            {
+              "type": "text",
+              "text": " が約分できる。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-16-13-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{S_{ABC}}{S_{BDI}}=\\frac{S_{ABC}}{S_{ABD}}\\cdot\\frac{S_{ABD}}{S_{BDI}}"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-16-13-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（4）と式（5）を代入すると、"
             }
           ]
         },
@@ -9342,7 +10139,15 @@
             },
             {
               "type": "text",
-              "text": " では対頂角が等しいので、"
+              "text": " では対頂角が等しく、"
+            },
+            {
+              "type": "math",
+              "latex": "F,D"
+            },
+            {
+              "type": "text",
+              "text": " の角は直角だから、"
             },
             {
               "type": "math",
@@ -9350,15 +10155,7 @@
             },
             {
               "type": "text",
-              "text": " である。"
-            },
-            {
-              "type": "math",
-              "latex": "R"
-            },
-            {
-              "type": "text",
-              "text": " でも同様に考える。"
+              "text": " となる。"
             }
           ]
         },
@@ -9373,6 +10170,68 @@
             {
               "type": "choice",
               "itemId": "gp13-r117-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-26-12-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "R"
+            },
+            {
+              "type": "text",
+              "text": " では、直線 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\ell"
+            },
+            {
+              "type": "text",
+              "text": " のなす角が等しく、"
+            },
+            {
+              "type": "math",
+              "latex": "D,E"
+            },
+            {
+              "type": "text",
+              "text": " の角は直角だから、"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle RAD\\sim\\triangle RBE"
+            },
+            {
+              "type": "text",
+              "text": " である。斜辺 "
+            },
+            {
+              "type": "math",
+              "latex": "AR,RB"
+            },
+            {
+              "type": "text",
+              "text": " に対する高さは "
+            },
+            {
+              "type": "math",
+              "latex": "AD,BE"
+            },
+            {
+              "type": "text",
+              "text": " だ。"
             }
           ]
         },
@@ -9646,6 +10505,32 @@
           "figureId": "gp13-trans"
         },
         {
+          "id": "gp-fb-27-14-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "まず、"
+            },
+            {
+              "type": "math",
+              "latex": "QR"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " が平行でない場合を考える。"
+            }
+          ]
+        },
+        {
           "id": "gp13-r140",
           "type": "paragraph",
           "parts": [
@@ -9716,12 +10601,12 @@
           ]
         },
         {
-          "id": "gp13-r143",
+          "id": "gp-fb-27-17-0",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "もし "
+              "text": "次に "
             },
             {
               "type": "math",
@@ -9729,23 +10614,149 @@
             },
             {
               "type": "text",
-              "text": " なら相似から "
+              "text": " と仮定する。"
             },
             {
               "type": "math",
-              "latex": "AQ/AC=AR/AB"
+              "latex": "\\triangle AQR\\sim\\triangle ACB"
             },
             {
               "type": "text",
-              "text": " となり、"
+              "text": " より、"
             },
             {
               "type": "math",
-              "latex": "(CQ/QA)(AR/RB)=1"
+              "latex": "AQ:AC=AR:AB"
             },
             {
               "type": "text",
-              "text": " となる。このとき "
+              "text": " である。両辺の逆数をとり、それぞれから "
+            },
+            {
+              "type": "math",
+              "latex": "1"
+            },
+            {
+              "type": "text",
+              "text": " を引くと、"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-27-17-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{CQ}{QA}=\\frac{RB}{AR}"
+            }
+          ]
+        },
+        {
+          "id": "gp13-r143",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（1）に代入すると "
+            },
+            {
+              "type": "math",
+              "latex": "BP/PC=1"
+            },
+            {
+              "type": "text",
+              "text": " になる。ところが、"
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " の延長上に "
+            },
+            {
+              "type": "math",
+              "latex": "B,C"
+            },
+            {
+              "type": "text",
+              "text": " から等距離の点はない。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-27-18-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "3点がすべて延長上にある場合も確かめよう。もし "
+            },
+            {
+              "type": "math",
+              "latex": "QR\\parallel BC"
+            },
+            {
+              "type": "text",
+              "text": " なら、相似から "
+            },
+            {
+              "type": "math",
+              "latex": "AC/AQ=AB/AR"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
+            {
+              "type": "math",
+              "latex": "Q,R"
+            },
+            {
+              "type": "text",
+              "text": " が "
+            },
+            {
+              "type": "math",
+              "latex": "C,B"
+            },
+            {
+              "type": "text",
+              "text": " の先にあれば両辺を "
+            },
+            {
+              "type": "math",
+              "latex": "1"
+            },
+            {
+              "type": "text",
+              "text": " から引き、どちらも "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " の先にあれば両辺に "
+            },
+            {
+              "type": "math",
+              "latex": "1"
+            },
+            {
+              "type": "text",
+              "text": " を足す。どちらも "
+            },
+            {
+              "type": "math",
+              "latex": "CQ/QA=RB/AR"
+            },
+            {
+              "type": "text",
+              "text": " となり、やはり "
             },
             {
               "type": "math",
@@ -9753,7 +10764,7 @@
             },
             {
               "type": "text",
-              "text": " が必要だが、延長上にそのような点はない。"
+              "text": " となって矛盾する。"
             }
           ]
         },
@@ -9763,7 +10774,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "3点とも延長上の場合も、"
+              "text": "したがって "
             },
             {
               "type": "math",
@@ -9771,7 +10782,31 @@
             },
             {
               "type": "text",
-              "text": " は三角形の内部を通らない。平行な場合を同様に除けば、同じ外分比から "
+              "text": " は直線 "
+            },
+            {
+              "type": "math",
+              "latex": "BC"
+            },
+            {
+              "type": "text",
+              "text": " と交わる。"
+            },
+            {
+              "type": "math",
+              "latex": "Q,R"
+            },
+            {
+              "type": "text",
+              "text": " はともに延長上にあるので、交点 "
+            },
+            {
+              "type": "math",
+              "latex": "P'"
+            },
+            {
+              "type": "text",
+              "text": " も延長上にある。式（2）と同じ外分比をもつ点は一つだから、"
             },
             {
               "type": "math",
@@ -9779,7 +10814,7 @@
             },
             {
               "type": "text",
-              "text": " と分かる。"
+              "text": " となる。"
             }
           ]
         },
@@ -10817,6 +11852,48 @@
           ]
         },
         {
+          "id": "gp-fb-30-22-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（7）の "
+            },
+            {
+              "type": "math",
+              "latex": "AR:RB=3:7"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "BP:PC=4:3"
+            },
+            {
+              "type": "text",
+              "text": " を式（8）に代入し、"
+            },
+            {
+              "type": "math",
+              "latex": "CQ/QA"
+            },
+            {
+              "type": "text",
+              "text": " を "
+            },
+            {
+              "type": "math",
+              "latex": "y"
+            },
+            {
+              "type": "text",
+              "text": " と書く。"
+            }
+          ]
+        },
+        {
           "id": "gp13-r187",
           "type": "formula",
           "parts": [
@@ -11296,6 +12373,32 @@
           ]
         },
         {
+          "id": "gp-fb-31-18-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "（1）で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "BP:PC"
+            },
+            {
+              "type": "text",
+              "text": " と、問題で与えられた "
+            },
+            {
+              "type": "math",
+              "latex": "AR:RB"
+            },
+            {
+              "type": "text",
+              "text": " を代入する。"
+            }
+          ]
+        },
+        {
           "id": "gp13-r209",
           "type": "formula",
           "parts": [
@@ -11526,7 +12629,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "高さを "
+              "text": "二つの直角三角形で、高さが "
             },
             {
               "type": "math",
@@ -11534,7 +12637,7 @@
             },
             {
               "type": "text",
-              "text": " とする2つの直角三角形の斜辺は、それぞれ "
+              "text": " のときの斜辺はそれぞれ "
             },
             {
               "type": "choice",
@@ -11542,7 +12645,25 @@
             },
             {
               "type": "text",
-              "text": " だから、"
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-31-28-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "共通の底辺 "
+            },
+            {
+              "type": "math",
+              "latex": "BX"
+            },
+            {
+              "type": "text",
+              "text": " を使った式（12）の高さの比を、相似な直角三角形の斜辺の比に置き換える。その値には式（11）の結果を使う。"
             }
           ]
         },
@@ -14125,6 +15246,32 @@
           ]
         },
         {
+          "id": "gp-fb-42-11-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "（1）で求めた比を使って、"
+            },
+            {
+              "type": "math",
+              "latex": "CP,PD"
+            },
+            {
+              "type": "text",
+              "text": " も "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": " を基準に表そう。"
+            }
+          ]
+        },
+        {
           "id": "gp22-gp-guide-5-2-4-1",
           "type": "paragraph",
           "parts": [
@@ -14277,6 +15424,32 @@
             {
               "type": "choice",
               "itemId": "gp22-gp-guide-5-2-8-2-q"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-42-19-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（6）の "
+            },
+            {
+              "type": "math",
+              "latex": "PD/CD"
+            },
+            {
+              "type": "text",
+              "text": " と式（3）の "
+            },
+            {
+              "type": "math",
+              "latex": "DQ/CD"
+            },
+            {
+              "type": "text",
+              "text": " を式（8）に代入する。"
             }
           ]
         },
@@ -14445,8 +15618,38 @@
           ]
         },
         {
-          "id": "gpv9-geo-c01-2-b1",
+          "id": "gp-bisect-area-BD",
           "label": "1",
+          "prompt": "三角形 ABD の底辺",
+          "answerType": "text",
+          "choices": [
+            "$DC$",
+            "$BD$",
+            "$BC$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "底辺は直線 BC 上にあり、三角形の二つの頂点を結ぶ。"
+          ]
+        },
+        {
+          "id": "gp-bisect-area-DC",
+          "label": "2",
+          "prompt": "三角形 ACD の底辺",
+          "answerType": "text",
+          "choices": [
+            "$BD$",
+            "$DC$",
+            "$BC$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "底辺は直線 BC 上にあり、三角形の二つの頂点を結ぶ。"
+          ]
+        },
+        {
+          "id": "gpv9-geo-c01-2-b1",
+          "label": "3",
           "prompt": "$\\triangle ABD$ と $\\triangle ACD$ の面積をそれぞれ $S_1,S_2$ とする。底辺を $BD,DC$ と見ると、頂点 $A$ から直線 $BC$ までの高さは共通だから、$S_1:S_2={}$ 空欄 。",
           "choices": [
             "$DC:BD$",
@@ -14461,7 +15664,7 @@
         },
         {
           "id": "gpv9-geo-c01-5-b1",
-          "label": "2",
+          "label": "4",
           "prompt": "直角三角形 $ADH,ADK$ は斜辺 $AD$ が共通で、$AD$ は内角を二等分するから、$\\angle HAD={}$ 空欄 。",
           "choices": [
             "$\\angle KAD$",
@@ -14476,7 +15679,7 @@
         },
         {
           "id": "gpv9-geo-c01-6-b1",
-          "label": "3",
+          "label": "5",
           "prompt": "斜辺と一つの鋭角がそれぞれ等しいので合同である。したがって $DH={}$ 空欄 。",
           "choices": [
             "$AK$",
@@ -14490,8 +15693,38 @@
           "retryOnWrong": true
         },
         {
+          "id": "gp-bisect-area-DH",
+          "label": "6",
+          "prompt": "辺 AB に対する高さ",
+          "answerType": "text",
+          "choices": [
+            "$DK$",
+            "$DH$",
+            "$AD$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "点 D から底辺に下ろした垂線の足を確かめよう。"
+          ]
+        },
+        {
+          "id": "gp-bisect-area-DK",
+          "label": "7",
+          "prompt": "辺 AC に対する高さ",
+          "answerType": "text",
+          "choices": [
+            "$DH$",
+            "$DK$",
+            "$AD$"
+          ],
+          "retryOnWrong": true,
+          "hints": [
+            "点 D から底辺に下ろした垂線の足を確かめよう。"
+          ]
+        },
+        {
           "id": "gpv9-geo-c01-7-b1",
-          "label": "4",
+          "label": "8",
           "prompt": "この見方でも高さが等しいので、$S_1:S_2={}$ 空欄 。",
           "choices": [
             "$AC:AB$",
@@ -14506,7 +15739,7 @@
         },
         {
           "id": "gpv9-geo-c01-8-b1",
-          "label": "5",
+          "label": "9",
           "prompt": "同じ面積比を二通りに表したので、$BD:DC={}$ 空欄 。",
           "choices": [
             "$AB:AC$",
@@ -14521,7 +15754,7 @@
         },
         {
           "id": "gpv9-geo-c01-11-b1",
-          "label": "6",
+          "label": "10",
           "prompt": "$BD:DC=AB:AC={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$4:8$",
@@ -14536,7 +15769,7 @@
         },
         {
           "id": "gpv9-geo-c01-11-b2",
-          "label": "7",
+          "label": "11",
           "prompt": "$BD:DC=AB:AC={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$1:2$",
@@ -14551,7 +15784,7 @@
         },
         {
           "id": "gpv9-geo-c01-12-b1",
-          "label": "8",
+          "label": "12",
           "prompt": "$BC=6$ をこの比に分けると、$BD=6\\times{}$ 空欄 $={}$ 空欄 。",
           "choices": [
             "$\\frac{1}{2+1}$",
@@ -14566,7 +15799,7 @@
         },
         {
           "id": "gpv9-geo-c01-12-b2",
-          "label": "9",
+          "label": "13",
           "prompt": "$BC=6$ をこの比に分けると、$BD=6\\times{}$ 空欄 $={}$ 空欄 。",
           "choices": [
             "$2$",
@@ -14581,7 +15814,7 @@
         },
         {
           "id": "gpv9-geo-c01-13-b1",
-          "label": "10",
+          "label": "14",
           "prompt": "$DC=BC-BD={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$6+4$",
@@ -14596,7 +15829,7 @@
         },
         {
           "id": "gpv9-geo-c01-13-b2",
-          "label": "11",
+          "label": "15",
           "prompt": "$DC=BC-BD={}$ 空欄 $={}$ 空欄 ",
           "choices": [
             "$4$",
@@ -24236,7 +25469,7 @@
           "figureId": "gp21-near"
         },
         {
-          "id": "gp21-r134",
+          "id": "gp-fb-50-19-0",
           "type": "paragraph",
           "parts": [
             {
@@ -24249,15 +25482,85 @@
             },
             {
               "type": "text",
-              "text": " の順になる。先ほどの "
+              "text": " の順に並ぶ。"
             },
             {
               "type": "math",
-              "latex": "R,Q"
+              "latex": "\\triangle AQR"
             },
             {
               "type": "text",
-              "text": " を入れ替えると、"
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle BQR"
+            },
+            {
+              "type": "text",
+              "text": " で、頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "Q"
+            },
+            {
+              "type": "text",
+              "text": " の外角をそれぞれ求める。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-50-19-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle AQM=\\angle ARQ+\\angle QAR"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-50-19-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle MQB=\\angle QRB+\\angle QBR"
+            }
+          ]
+        },
+        {
+          "id": "gp21-r134",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両式を足すと、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle AQB"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ARB"
+            },
+            {
+              "type": "text",
+              "text": " より "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle QAR+\\angle QBR"
+            },
+            {
+              "type": "text",
+              "text": " だけ大きい。"
             }
           ]
         },
@@ -25765,7 +27068,47 @@
             },
             {
               "type": "text",
-              "text": " である。もう一組についても同様に考えられる。"
+              "text": " である。もう一組では、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BAD"
+            },
+            {
+              "type": "text",
+              "text": " は弧 "
+            },
+            {
+              "type": "math",
+              "latex": "BCD"
+            },
+            {
+              "type": "text",
+              "text": " を、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle BCD"
+            },
+            {
+              "type": "text",
+              "text": " は弧 "
+            },
+            {
+              "type": "math",
+              "latex": "BAD"
+            },
+            {
+              "type": "text",
+              "text": " を見込む。二つの弧で円を一周するから、円周角の和は "
+            },
+            {
+              "type": "math",
+              "latex": "360^\\circ"
+            },
+            {
+              "type": "text",
+              "text": " の半分になる。"
             }
           ]
         },
@@ -26783,7 +28126,7 @@
           "figureId": "gp22-near"
         },
         {
-          "id": "gp22-r97",
+          "id": "gp-fb-60-18-0",
           "type": "paragraph",
           "parts": [
             {
@@ -26796,7 +28139,7 @@
             },
             {
               "type": "math",
-              "latex": "D"
+              "latex": "\\triangle ADR"
             },
             {
               "type": "text",
@@ -26804,11 +28147,81 @@
             },
             {
               "type": "math",
-              "latex": "R"
+              "latex": "\\triangle CDR"
             },
             {
               "type": "text",
-              "text": " を入れ替えて考える。"
+              "text": " で頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " の外角を考える。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-60-18-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle ADM=\\angle ARD+\\angle DAR"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-60-18-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\angle MDC=\\angle DRC+\\angle DCR"
+            }
+          ]
+        },
+        {
+          "id": "gp22-r97",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "二式を足すと、"
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ADC"
+            },
+            {
+              "type": "text",
+              "text": " には "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle ARC"
+            },
+            {
+              "type": "text",
+              "text": " のほかに "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle DAR"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle DCR"
+            },
+            {
+              "type": "text",
+              "text": " が加わる。"
             }
           ]
         },
@@ -28271,12 +29684,16 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "text",
+              "text": "式（2）と式（3）より "
+            },
+            {
               "type": "math",
               "latex": "\\angle DPQ=\\angle CAH"
             },
             {
               "type": "text",
-              "text": " なので、"
+              "text": " である。式（4）と式（5）は、どちらも直角から同じ大きさの角を引いている。したがって、"
             }
           ]
         },
@@ -32964,7 +34381,47 @@
           "parts": [
             {
               "type": "text",
-              "text": "接弦定理から、円周角は"
+              "text": "接線 "
+            },
+            {
+              "type": "math",
+              "latex": "AT"
+            },
+            {
+              "type": "text",
+              "text": " と弦 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " がつくる "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle TAB"
+            },
+            {
+              "type": "text",
+              "text": " を式（6）で求めた。弦 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " を点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " から見込む円周角に接弦定理を使うと、"
             }
           ]
         },
@@ -34085,6 +35542,56 @@
           ]
         },
         {
+          "id": "gp-fb-91-11-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（3）で "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " が対応する。"
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " から各頂点までの長さを比べると、"
+            }
+          ]
+        },
+        {
           "id": "gp25-r38",
           "type": "formula",
           "parts": [
@@ -34095,6 +35602,32 @@
             {
               "type": "choice",
               "itemId": "gp25-r38-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-91-12-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（4）の外項 "
+            },
+            {
+              "type": "math",
+              "latex": "PA,PB"
+            },
+            {
+              "type": "text",
+              "text": " の積は、内項 "
+            },
+            {
+              "type": "math",
+              "latex": "PC,PD"
+            },
+            {
+              "type": "text",
+              "text": " の積に等しい。"
             }
           ]
         },
@@ -35065,6 +36598,32 @@
           ]
         },
         {
+          "id": "gp-fb-96-13-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（4）の外項どうし、内項どうしを掛ける。内項はどちらも "
+            },
+            {
+              "type": "math",
+              "latex": "PT"
+            },
+            {
+              "type": "text",
+              "text": " だから、積は "
+            },
+            {
+              "type": "math",
+              "latex": "PT\\times PT"
+            },
+            {
+              "type": "text",
+              "text": " となる。"
+            }
+          ]
+        },
+        {
           "id": "gp25-r94",
           "type": "formula",
           "parts": [
@@ -35678,15 +37237,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "先ほど求めた "
+              "text": "式（3）より "
             },
             {
               "type": "math",
-              "latex": "y^2"
+              "latex": "y^2=12"
             },
             {
               "type": "text",
-              "text": " と、今求めた長さを代入すると、"
+              "text": " である。中心を通る割線では "
+            },
+            {
+              "type": "math",
+              "latex": "PC=2"
+            },
+            {
+              "type": "text",
+              "text": "、"
+            },
+            {
+              "type": "math",
+              "latex": "PD=PC+CD=2+2r"
+            },
+            {
+              "type": "text",
+              "text": " だから、式（5）に代入すると、"
             }
           ]
         },
@@ -35853,6 +37428,188 @@
             {
               "type": "text",
               "text": " は同一円周上にある。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-100-5-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "なぜ積が等しいと同じ円周上にあるのだろう。"
+            },
+            {
+              "type": "math",
+              "latex": "A,B,C"
+            },
+            {
+              "type": "text",
+              "text": " を通る円を描き、直線 "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": " とこの円のもう一つの交点を "
+            },
+            {
+              "type": "math",
+              "latex": "D'"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-100-5-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " が円の外にあるときも、直線 "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": " は接線にはならない。もし "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " で接すれば、"
+            },
+            {
+              "type": "math",
+              "latex": "PC^2=PA\\cdot PB=PC\\cdot PD"
+            },
+            {
+              "type": "text",
+              "text": " より "
+            },
+            {
+              "type": "math",
+              "latex": "PC=PD"
+            },
+            {
+              "type": "text",
+              "text": " となり、同じ半直線上の "
+            },
+            {
+              "type": "math",
+              "latex": "C,D"
+            },
+            {
+              "type": "text",
+              "text": " が重なってしまう。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-100-5-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この円に方べきの定理を使い、式（1）と比べると、"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-100-5-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PC\\cdot PD'=PA\\cdot PB=PC\\cdot PD"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-100-5-4",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "両辺を "
+            },
+            {
+              "type": "math",
+              "latex": "PC"
+            },
+            {
+              "type": "text",
+              "text": " で割ると "
+            },
+            {
+              "type": "math",
+              "latex": "PD'=PD"
+            },
+            {
+              "type": "text",
+              "text": " となる。"
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " が円の内部なら "
+            },
+            {
+              "type": "math",
+              "latex": "D,D'"
+            },
+            {
+              "type": "text",
+              "text": " はともに "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " と反対側、外部ならともに "
+            },
+            {
+              "type": "math",
+              "latex": "C"
+            },
+            {
+              "type": "text",
+              "text": " と同じ側にある。したがって "
+            },
+            {
+              "type": "math",
+              "latex": "D'=D"
+            },
+            {
+              "type": "text",
+              "text": " であり、"
+            },
+            {
+              "type": "math",
+              "latex": "D"
+            },
+            {
+              "type": "text",
+              "text": " もこの円周上にある。"
             }
           ]
         },
@@ -37168,6 +38925,32 @@
           ]
         },
         {
+          "id": "gp-fb-106-11-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（1）と式（2）を辺々加えると、"
+            },
+            {
+              "type": "math",
+              "latex": "+r"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "-r"
+            },
+            {
+              "type": "text",
+              "text": " が打ち消し合う。"
+            }
+          ]
+        },
+        {
           "id": "gp26-r54",
           "type": "formula",
           "parts": [
@@ -37219,6 +39002,18 @@
           "id": "gp26-r56",
           "type": "paragraph",
           "parts": [
+            {
+              "type": "text",
+              "text": "式（4）で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "R"
+            },
+            {
+              "type": "text",
+              "text": " の値を式（1）の "
+            },
             {
               "type": "math",
               "latex": "R+r=10"
@@ -38231,6 +40026,40 @@
           ]
         },
         {
+          "id": "gp-fb-109-18-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（2）より "
+            },
+            {
+              "type": "math",
+              "latex": "AB=OH"
+            },
+            {
+              "type": "text",
+              "text": " である。式（1）の "
+            },
+            {
+              "type": "math",
+              "latex": "OO'=7"
+            },
+            {
+              "type": "text",
+              "text": " と式（4）の "
+            },
+            {
+              "type": "math",
+              "latex": "O'H=3"
+            },
+            {
+              "type": "text",
+              "text": " を式（6）に代入する。"
+            }
+          ]
+        },
+        {
           "id": "gp26-r105",
           "type": "formula",
           "parts": [
@@ -39146,6 +40975,11 @@
           ]
         },
         {
+          "id": "gp-fb-111-22-0",
+          "type": "figure",
+          "figureId": "geo-s2e05-reviewed-9"
+        },
+        {
           "id": "geo-derive-95",
           "type": "paragraph",
           "parts": [
@@ -39204,6 +41038,40 @@
             {
               "type": "choice",
               "itemId": "geo-derive-97-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-111-25-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "下の図の長方形から "
+            },
+            {
+              "type": "math",
+              "latex": "CD=OK"
+            },
+            {
+              "type": "text",
+              "text": " である。式（5）で半径の差から求めた "
+            },
+            {
+              "type": "math",
+              "latex": "O'K=1"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "OO'=10"
+            },
+            {
+              "type": "text",
+              "text": " を式（12）に代入する。"
             }
           ]
         },
@@ -39899,7 +41767,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "先ほどの等式から"
+              "text": "式（2）より "
             },
             {
               "type": "math",
@@ -39907,7 +41775,7 @@
             },
             {
               "type": "text",
-              "text": "だ。半直線"
+              "text": " である。半直線 "
             },
             {
               "type": "math",
@@ -39915,7 +41783,7 @@
             },
             {
               "type": "text",
-              "text": "と"
+              "text": " と "
             },
             {
               "type": "math",
@@ -39923,7 +41791,7 @@
             },
             {
               "type": "text",
-              "text": "は重なるので、"
+              "text": " は重なるので、"
             }
           ]
         },
@@ -40100,15 +41968,23 @@
           "parts": [
             {
               "type": "text",
-              "text": "右辺は先ほど求めた"
+              "text": "式（7）と式（8）の右辺は、どちらも "
             },
             {
               "type": "math",
-              "latex": "\\angle IBD"
+              "latex": "\\angle IBA"
             },
             {
               "type": "text",
-              "text": "と同じだから、"
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\angle IAB"
+            },
+            {
+              "type": "text",
+              "text": " の和だ。したがって、"
             },
             {
               "type": "math",
@@ -40116,7 +41992,7 @@
             },
             {
               "type": "text",
-              "text": "だ。"
+              "text": " である。"
             }
           ]
         },
@@ -41567,28 +43443,48 @@
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "PA\\cdot PB"
-            },
-            {
               "type": "text",
-              "text": "も"
+              "text": "弦 "
             },
             {
               "type": "math",
-              "latex": "PC\\cdot PD"
+              "latex": "AB"
             },
             {
               "type": "text",
-              "text": "も"
+              "text": " と直径 "
             },
             {
               "type": "math",
-              "latex": "PQ\\cdot PR"
+              "latex": "QR"
             },
             {
               "type": "text",
-              "text": "に等しい。したがって、"
+              "text": " に方べきの定理を使うと "
+            },
+            {
+              "type": "math",
+              "latex": "PA\\cdot PB=PQ\\cdot PR"
+            },
+            {
+              "type": "text",
+              "text": " となる。弦 "
+            },
+            {
+              "type": "math",
+              "latex": "CD"
+            },
+            {
+              "type": "text",
+              "text": " についても "
+            },
+            {
+              "type": "math",
+              "latex": "PC\\cdot PD=PQ\\cdot PR"
+            },
+            {
+              "type": "text",
+              "text": " だから、二つの積に式（5）の値を使える。"
             }
           ]
         },
@@ -42289,7 +44185,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "これらを代入して、"
+              "text": "式（2）の "
+            },
+            {
+              "type": "math",
+              "latex": "EB/BC=1"
+            },
+            {
+              "type": "text",
+              "text": " と式（3）の "
+            },
+            {
+              "type": "math",
+              "latex": "CA/AD=5/3"
+            },
+            {
+              "type": "text",
+              "text": " を、"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle DEC"
+            },
+            {
+              "type": "text",
+              "text": " で立てたメネラウスの定理の式に代入する。"
             }
           ]
         },
@@ -42652,7 +44572,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "先ほどのメネラウスの式に二つの比を入れよう。"
+              "text": "式（2）の "
+            },
+            {
+              "type": "math",
+              "latex": "BE/EC"
+            },
+            {
+              "type": "text",
+              "text": " と式（3）の "
+            },
+            {
+              "type": "math",
+              "latex": "CD/DA"
+            },
+            {
+              "type": "text",
+              "text": " を、"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle ABC"
+            },
+            {
+              "type": "text",
+              "text": " で立てたメネラウスの定理の式に代入する。"
             }
           ]
         },
@@ -42703,6 +44647,24 @@
             {
               "type": "choice",
               "itemId": "gp-guide-5-10-6-b1"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-119-17-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（6）で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "AP:PB"
+            },
+            {
+              "type": "text",
+              "text": " を使って、二つの長さを同じ文字で表そう。"
             }
           ]
         },
@@ -42961,7 +44923,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "同じ積を二通りに表したので、"
+              "text": "弦 "
+            },
+            {
+              "type": "math",
+              "latex": "DE"
+            },
+            {
+              "type": "text",
+              "text": " から得た "
+            },
+            {
+              "type": "math",
+              "latex": "PD\\cdot PE=15t^2"
+            },
+            {
+              "type": "text",
+              "text": " と、式（11）で求めた弦 "
+            },
+            {
+              "type": "math",
+              "latex": "AB"
+            },
+            {
+              "type": "text",
+              "text": " の積は、方べきの定理により等しい。"
             }
           ]
         },
@@ -54942,12 +56928,58 @@
           ]
         },
         {
+          "id": "gp-fb-130-24-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "この組は正八面体に対応する。式（7）を "
+            },
+            {
+              "type": "math",
+              "latex": "f"
+            },
+            {
+              "type": "text",
+              "text": " について解き、各組の "
+            },
+            {
+              "type": "math",
+              "latex": "2/f=n/k-n/2+1"
+            },
+            {
+              "type": "text",
+              "text": " と面数を表にまとめる。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-130-24-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "f=\\frac{2}{n/k-n/2+1}"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-130-24-2",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\begin{array}{ccc}(n,k)&2/f&f\\\\\\hline(3,3)&1/2&4\\\\(3,4)&1/4&8\\\\(3,5)&1/10&20\\\\(4,3)&1/3&6\\\\(5,3)&1/6&12\\end{array}"
+            }
+          ]
+        },
+        {
           "id": "gp-guide-4-10-20",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "この組が正八面体に対応する。残る四組も順に正四面体、正二十面体、正六面体、正十二面体で実現できる。"
+              "text": "面数を上から順に読むと、正四面体、正八面体、正二十面体、正六面体、正十二面体に対応する。"
             }
           ]
         },
@@ -55450,7 +57482,23 @@
             },
             {
               "type": "text",
-              "text": " が分かっている場合には、"
+              "text": " が分かっている場合を考える。"
+            },
+            {
+              "type": "math",
+              "latex": "OP\\perp\\alpha"
+            },
+            {
+              "type": "text",
+              "text": " だから "
+            },
+            {
+              "type": "math",
+              "latex": "OP"
+            },
+            {
+              "type": "text",
+              "text": " も "
             },
             {
               "type": "math",
@@ -55458,15 +57506,7 @@
             },
             {
               "type": "text",
-              "text": " に垂直な二方向として "
-            },
-            {
-              "type": "choice",
-              "itemId": "math-geo-c23-r2-directions"
-            },
-            {
-              "type": "text",
-              "text": " を使う。この二方向が作る平面 "
+              "text": " と直角をなす。平面 "
             },
             {
               "type": "math",
@@ -55474,7 +57514,7 @@
             },
             {
               "type": "text",
-              "text": " に "
+              "text": " 内で "
             },
             {
               "type": "math",
@@ -55482,7 +57522,39 @@
             },
             {
               "type": "text",
-              "text": " が垂直だから、その平面内の "
+              "text": " と直角をなす二直線 "
+            },
+            {
+              "type": "choice",
+              "itemId": "math-geo-c23-r2-directions"
+            },
+            {
+              "type": "text",
+              "text": " は、点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " で交わる。したがって "
+            },
+            {
+              "type": "math",
+              "latex": "\\ell"
+            },
+            {
+              "type": "text",
+              "text": " は平面 "
+            },
+            {
+              "type": "math",
+              "latex": "POH"
+            },
+            {
+              "type": "text",
+              "text": " に垂直で、その平面内の "
             },
             {
               "type": "math",
@@ -55499,6 +57571,11 @@
           "type": "marker",
           "kind": "proof",
           "text": "最初の仮定を外して考える"
+        },
+        {
+          "id": "gp-fb-132-13-0",
+          "type": "figure",
+          "figureId": "geo-c23-figure-0-0-1"
         },
         {
           "id": "gp-guide-4-12-4",
@@ -55557,16 +57634,20 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "math",
+              "latex": "PH"
+            },
+            {
               "type": "text",
-              "text": "初めの二つから、"
+              "text": " と "
             },
             {
               "type": "math",
-              "latex": "\\ell"
+              "latex": "OH"
             },
             {
               "type": "text",
-              "text": "は平面"
+              "text": " は平面 "
             },
             {
               "type": "math",
@@ -55574,15 +57655,15 @@
             },
             {
               "type": "text",
-              "text": "に垂直だ。よって、その平面内の"
+              "text": " 上で点 "
             },
             {
               "type": "math",
-              "latex": "OP"
+              "latex": "H"
             },
             {
               "type": "text",
-              "text": "と"
+              "text": " で交わり、どちらも "
             },
             {
               "type": "math",
@@ -55590,7 +57671,31 @@
             },
             {
               "type": "text",
-              "text": "は直角をなす。"
+              "text": " に垂直である。よって "
+            },
+            {
+              "type": "math",
+              "latex": "\\ell"
+            },
+            {
+              "type": "text",
+              "text": " は平面 "
+            },
+            {
+              "type": "math",
+              "latex": "POH"
+            },
+            {
+              "type": "text",
+              "text": " に垂直であり、その平面内の "
+            },
+            {
+              "type": "math",
+              "latex": "OP"
+            },
+            {
+              "type": "text",
+              "text": " とも直角をなす。"
             }
           ]
         },
@@ -55634,7 +57739,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "この二方向が"
+              "text": "平面 "
+            },
+            {
+              "type": "math",
+              "latex": "\\alpha"
+            },
+            {
+              "type": "text",
+              "text": " 上の "
+            },
+            {
+              "type": "math",
+              "latex": "OH"
+            },
+            {
+              "type": "text",
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "\\ell"
+            },
+            {
+              "type": "text",
+              "text": " は "
             },
             {
               "type": "math",
@@ -55642,7 +57771,15 @@
             },
             {
               "type": "text",
-              "text": "で交わるので、"
+              "text": " で交わる。"
+            },
+            {
+              "type": "math",
+              "latex": "OP"
+            },
+            {
+              "type": "text",
+              "text": " はこの二直線の両方と直角をなすから、"
             },
             {
               "type": "math",
@@ -55650,7 +57787,7 @@
             },
             {
               "type": "text",
-              "text": "がいえる。ここまでの三つの関係を三垂線の定理という。"
+              "text": " である。ここまでの三つの関係を三垂線の定理という。"
             }
           ]
         },
@@ -56244,7 +58381,23 @@
           "parts": [
             {
               "type": "text",
-              "text": "もう一方の面"
+              "text": "平面 "
+            },
+            {
+              "type": "math",
+              "latex": "AHGB"
+            },
+            {
+              "type": "text",
+              "text": " では "
+            },
+            {
+              "type": "math",
+              "latex": "HA\\perp HG"
+            },
+            {
+              "type": "text",
+              "text": "、平面 "
             },
             {
               "type": "math",
@@ -56252,15 +58405,15 @@
             },
             {
               "type": "text",
-              "text": "では"
+              "text": " では "
             },
             {
               "type": "math",
-              "latex": "DH"
+              "latex": "HD\\perp HG"
             },
             {
               "type": "text",
-              "text": "が"
+              "text": " である。交線 "
             },
             {
               "type": "math",
@@ -56268,7 +58421,7 @@
             },
             {
               "type": "text",
-              "text": "に垂直だ。同じ点"
+              "text": " 上の同じ点 "
             },
             {
               "type": "math",
@@ -56276,7 +58429,15 @@
             },
             {
               "type": "text",
-              "text": "から引いた二本の垂線を使うと、求める角は"
+              "text": " から引いた "
+            },
+            {
+              "type": "math",
+              "latex": "HA,HD"
+            },
+            {
+              "type": "text",
+              "text": " のなす角が二平面のなす角だから、求める角は "
             },
             {
               "type": "choice",
@@ -56284,7 +58445,7 @@
             },
             {
               "type": "text",
-              "text": "となる。"
+              "text": " となる。"
             }
           ]
         },
@@ -56715,6 +58876,77 @@
           "text": "対角線 OE を含む断面を見る"
         },
         {
+          "id": "gp-fb-137-10-0",
+          "type": "figure",
+          "figureId": "geo-s4e02-1-figure-0-0-1"
+        },
+        {
+          "id": "gp-fb-137-10-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "断面 "
+            },
+            {
+              "type": "math",
+              "latex": "ODE"
+            },
+            {
+              "type": "text",
+              "text": " では、"
+            },
+            {
+              "type": "math",
+              "latex": "M"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "OD"
+            },
+            {
+              "type": "text",
+              "text": " 上、"
+            },
+            {
+              "type": "math",
+              "latex": "N"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "OE"
+            },
+            {
+              "type": "text",
+              "text": " 上にある。小さい三角形の辺 "
+            },
+            {
+              "type": "math",
+              "latex": "OM,ON"
+            },
+            {
+              "type": "text",
+              "text": " は、それぞれ大きい三角形の辺 "
+            },
+            {
+              "type": "math",
+              "latex": "OD,OE"
+            },
+            {
+              "type": "text",
+              "text": " の一部だ。"
+            }
+          ]
+        },
+        {
           "id": "gpr-gp-guide-4-17-5-1",
           "type": "paragraph",
           "parts": [
@@ -56805,12 +59037,32 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "text",
+              "text": "式（2）より "
+            },
+            {
+              "type": "math",
+              "latex": "NM"
+            },
+            {
+              "type": "text",
+              "text": " は "
+            },
+            {
+              "type": "math",
+              "latex": "DE"
+            },
+            {
+              "type": "text",
+              "text": " の半分である。直方体の向かい合う辺は等しいから、"
+            },
+            {
               "type": "math",
               "latex": "DE=OB=4"
             },
             {
               "type": "text",
-              "text": "を代入しよう。"
+              "text": " を代入する。"
             }
           ]
         },
@@ -57197,20 +59449,30 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-4-18-13-3",
+          "id": "gp-fb-138-19-0",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "前問の結果から"
+              "text": "（1）で求めた "
             },
             {
               "type": "math",
-              "latex": "BG:GM=2:1"
+              "latex": "OB:NM=2:1"
             },
             {
               "type": "text",
-              "text": "となる。"
+              "text": " を相似な三角形の辺の比に代入すると、"
+            }
+          ]
+        },
+        {
+          "id": "gpr-gp-guide-4-18-13-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "BG:GM=BO:NM=2:1"
             }
           ]
         },
@@ -57251,6 +59513,24 @@
             {
               "type": "choice",
               "itemId": "math-geo-s4e02-2-r2-fraction"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-138-22-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（13）の割合を式（9）の "
+            },
+            {
+              "type": "math",
+              "latex": "BM"
+            },
+            {
+              "type": "text",
+              "text": " に掛ける。"
             }
           ]
         },
@@ -57694,7 +59974,31 @@
           "parts": [
             {
               "type": "text",
-              "text": "残りの三面も同じように考えて、四つの体積を足そう。"
+              "text": "残りの三つの四面体も、底面は正四面体の各面だから面積は "
+            },
+            {
+              "type": "math",
+              "latex": "S"
+            },
+            {
+              "type": "text",
+              "text": " である。頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " から各底面への高さは順に "
+            },
+            {
+              "type": "math",
+              "latex": "i,j,k"
+            },
+            {
+              "type": "text",
+              "text": " なので、四つの体積を足すと、"
             }
           ]
         },
@@ -57737,12 +60041,8 @@
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "S>0"
-            },
-            {
               "type": "text",
-              "text": "なので両辺を"
+              "text": "式（2）では四つの高さに同じ底面積 "
             },
             {
               "type": "math",
@@ -57750,7 +60050,23 @@
             },
             {
               "type": "text",
-              "text": "で割って整理すると、"
+              "text": " が掛かっている。"
+            },
+            {
+              "type": "math",
+              "latex": "S>0"
+            },
+            {
+              "type": "text",
+              "text": " だから、両辺を "
+            },
+            {
+              "type": "math",
+              "latex": "S"
+            },
+            {
+              "type": "text",
+              "text": " で割ると、"
             }
           ]
         },
@@ -57802,7 +60118,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "さらに、元の頂点から対面への高さを "
+              "text": "元の正四面体の高さを "
             },
             {
               "type": "math",
@@ -57818,15 +60134,15 @@
             },
             {
               "type": "text",
-              "text": " だから、この一定値は "
+              "text": " だから、式（3）の右辺は "
             },
             {
               "type": "math",
-              "latex": "H"
+              "latex": "3V/S=H"
             },
             {
               "type": "text",
-              "text": " にも等しい。"
+              "text": " になる。"
             }
           ]
         },
@@ -58145,12 +60461,12 @@
           ]
         },
         {
-          "id": "gpr-gp-guide-4-21-11-1",
+          "id": "gp-fb-141-15-0",
           "type": "paragraph",
           "parts": [
             {
               "type": "text",
-              "text": "隣の側面"
+              "text": "隣の側面 "
             },
             {
               "type": "math",
@@ -58158,23 +60474,7 @@
             },
             {
               "type": "text",
-              "text": "でも"
-            },
-            {
-              "type": "math",
-              "latex": "DQ\\parallel HG"
-            },
-            {
-              "type": "text",
-              "text": "で、"
-            },
-            {
-              "type": "math",
-              "latex": "DQ:HG=1:2"
-            },
-            {
-              "type": "text",
-              "text": "。"
+              "text": " で、"
             },
             {
               "type": "math",
@@ -58182,7 +60482,7 @@
             },
             {
               "type": "text",
-              "text": "を延ばして"
+              "text": " の延長と "
             },
             {
               "type": "math",
@@ -58190,7 +60490,109 @@
             },
             {
               "type": "text",
-              "text": "との交点を考えると、同じ相似の計算から"
+              "text": " の延長の交点を "
+            },
+            {
+              "type": "math",
+              "latex": "J"
+            },
+            {
+              "type": "text",
+              "text": " とする。"
+            },
+            {
+              "type": "math",
+              "latex": "DQ\\parallel HG"
+            },
+            {
+              "type": "text",
+              "text": " だから、"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle JDQ\\sim\\triangle JHG"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-141-15-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "\\frac{JD}{JH}=\\frac{DQ}{HG}=\\frac{a}{2a}=\\frac12"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-141-15-2",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "J,D,H"
+            },
+            {
+              "type": "text",
+              "text": " の順に並ぶので、"
+            },
+            {
+              "type": "math",
+              "latex": "JH=JD+2a"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-141-15-3",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "2JD=JD+2a"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-141-15-4",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "JD=2a"
+            }
+          ]
+        },
+        {
+          "id": "gpr-gp-guide-4-21-11-1",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（6）より "
+            },
+            {
+              "type": "math",
+              "latex": "ID=2a"
+            },
+            {
+              "type": "text",
+              "text": " で、"
+            },
+            {
+              "type": "math",
+              "latex": "I,J"
+            },
+            {
+              "type": "text",
+              "text": " はともに "
             },
             {
               "type": "math",
@@ -58198,15 +60600,31 @@
             },
             {
               "type": "text",
-              "text": "の先に"
+              "text": " から見て "
             },
             {
               "type": "math",
-              "latex": "2a"
+              "latex": "H"
             },
             {
               "type": "text",
-              "text": "だけ進んだ点になる。つまり、こちらも"
+              "text": " と反対側にある。したがって "
+            },
+            {
+              "type": "math",
+              "latex": "J=I"
+            },
+            {
+              "type": "text",
+              "text": " となり、"
+            },
+            {
+              "type": "math",
+              "latex": "GQ"
+            },
+            {
+              "type": "text",
+              "text": " の延長も "
             },
             {
               "type": "math",
@@ -58214,7 +60632,7 @@
             },
             {
               "type": "text",
-              "text": "を通る。"
+              "text": " を通る。"
             }
           ]
         },
@@ -58397,12 +60815,8 @@
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "H"
-            },
-            {
               "type": "text",
-              "text": "を含むのは二つの底面の間の部分だから、"
+              "text": "式（13）の大きい三角錐の体積から、式（15）の小さい三角錐の体積を引く。"
             }
           ]
         },
@@ -58663,24 +61077,56 @@
           ]
         },
         {
+          "id": "gp-fb-142-14-0",
+          "type": "paragraph",
+          "parts": [
+            {
+              "type": "text",
+              "text": "式（1）と式（3）を合わせると、"
+            }
+          ]
+        },
+        {
+          "id": "gp-fb-142-14-1",
+          "type": "formula",
+          "parts": [
+            {
+              "type": "math",
+              "latex": "PQ=\\frac12 AC=SR"
+            }
+          ]
+        },
+        {
           "id": "gp22-geo-e04-r2-p4-1",
           "type": "paragraph",
           "parts": [
             {
-              "type": "math",
-              "latex": "PQ,SR"
-            },
-            {
               "type": "text",
-              "text": "は同じ直線に平行で、長さもともに"
+              "text": "また、"
             },
             {
               "type": "math",
-              "latex": "AC/2"
+              "latex": "PQ"
             },
             {
               "type": "text",
-              "text": "だ。一組の対辺について"
+              "text": " と "
+            },
+            {
+              "type": "math",
+              "latex": "SR"
+            },
+            {
+              "type": "text",
+              "text": " はともに "
+            },
+            {
+              "type": "math",
+              "latex": "AC"
+            },
+            {
+              "type": "text",
+              "text": " に平行である。よって、一組の対辺について "
             },
             {
               "type": "choice",
@@ -58688,7 +61134,7 @@
             },
             {
               "type": "text",
-              "text": "が成り立つ。"
+              "text": " が成り立つ。"
             }
           ]
         },
@@ -59029,7 +61475,7 @@
           ]
         },
         {
-          "id": "gp22-gpr-gp-guide-5-11-5-2-2",
+          "id": "gp-fb-143-12-0",
           "type": "paragraph",
           "parts": [
             {
@@ -59038,7 +61484,7 @@
             },
             {
               "type": "text",
-              "text": "は平面"
+              "text": " は平面 "
             },
             {
               "type": "math",
@@ -59046,15 +61492,17 @@
             },
             {
               "type": "text",
-              "text": "に含まれるので、"
-            },
+              "text": " に含まれるので、"
+            }
+          ]
+        },
+        {
+          "id": "gp22-gpr-gp-guide-5-11-5-2-2",
+          "type": "formula",
+          "parts": [
             {
               "type": "math",
               "latex": "BD\\perp AG"
-            },
-            {
-              "type": "text",
-              "text": "となる。"
             }
           ]
         },
@@ -59063,6 +61511,11 @@
           "type": "marker",
           "kind": "proof",
           "text": "もう一つの面に移る"
+        },
+        {
+          "id": "gp-fb-143-14-0",
+          "type": "figure",
+          "figureId": "geo-e08-1-figure-0-0-1"
         },
         {
           "id": "gpr-gp-guide-5-11-7-1",
@@ -59222,7 +61675,7 @@
           "parts": [
             {
               "type": "text",
-              "text": "最後に平面 "
+              "text": "式（3）と式（5）から、平面 "
             },
             {
               "type": "math",
@@ -59230,15 +61683,7 @@
             },
             {
               "type": "text",
-              "text": " 内で交わる二直線として "
-            },
-            {
-              "type": "choice",
-              "itemId": "math-geo-e08-1-r2-directions"
-            },
-            {
-              "type": "text",
-              "text": " を選ぶ。"
+              "text": " 内で "
             },
             {
               "type": "math",
@@ -59246,15 +61691,31 @@
             },
             {
               "type": "text",
-              "text": " はその両方向に垂直であることをすでに示したので、"
+              "text": " と直角をなす二直線は "
             },
             {
-              "type": "math",
-              "latex": "AG\\perp"
+              "type": "choice",
+              "itemId": "math-geo-e08-1-r2-directions"
             },
             {
               "type": "text",
-              "text": " 平面 "
+              "text": " である。この二直線は点 "
+            },
+            {
+              "type": "math",
+              "latex": "B"
+            },
+            {
+              "type": "text",
+              "text": " で交わるから、"
+            },
+            {
+              "type": "math",
+              "latex": "AG"
+            },
+            {
+              "type": "text",
+              "text": " は平面 "
             },
             {
               "type": "math",
@@ -59262,7 +61723,7 @@
             },
             {
               "type": "text",
-              "text": " と結論する。"
+              "text": " に垂直である。"
             }
           ]
         },
@@ -59839,12 +62300,16 @@
           "type": "paragraph",
           "parts": [
             {
+              "type": "text",
+              "text": "（1）より "
+            },
+            {
               "type": "math",
               "latex": "AG"
             },
             {
               "type": "text",
-              "text": "が平面"
+              "text": " は平面 "
             },
             {
               "type": "math",
@@ -59852,7 +62317,31 @@
             },
             {
               "type": "text",
-              "text": "に垂直だから、高さは"
+              "text": " に垂直で、交点は "
+            },
+            {
+              "type": "math",
+              "latex": "P"
+            },
+            {
+              "type": "text",
+              "text": " である。"
+            },
+            {
+              "type": "math",
+              "latex": "\\triangle BDE"
+            },
+            {
+              "type": "text",
+              "text": " を底面にとると、頂点 "
+            },
+            {
+              "type": "math",
+              "latex": "A"
+            },
+            {
+              "type": "text",
+              "text": " からの高さは "
             },
             {
               "type": "math",
@@ -59860,7 +62349,15 @@
             },
             {
               "type": "text",
-              "text": "だ。底面を替えても体積は変わらないので、"
+              "text": " になる。底面を替えても四面体 "
+            },
+            {
+              "type": "math",
+              "latex": "ABDE"
+            },
+            {
+              "type": "text",
+              "text": " の体積は変わらないから、"
             }
           ]
         },
@@ -59884,7 +62381,23 @@
           "parts": [
             {
               "type": "text",
-              "text": "先に求めた体積と面積を代入すると、"
+              "text": "式（4）で求めた "
+            },
+            {
+              "type": "math",
+              "latex": "V=\\frac16"
+            },
+            {
+              "type": "text",
+              "text": " と式（17）の "
+            },
+            {
+              "type": "math",
+              "latex": "S_{BDE}=\\frac{\\sqrt3}{2}"
+            },
+            {
+              "type": "text",
+              "text": " を式（18）に代入すると、"
             }
           ]
         },

@@ -9681,6 +9681,38 @@
         "$\\sqrt3$": "AP の係数で両辺を割ろう。",
         "$\\frac13$": "AP の係数で両辺を割ろう。"
       }
+    },
+    "gp-bisect-area-BD": {
+      "validator": "exact",
+      "answer": "$BD$",
+      "wrongReasons": {
+        "$DC$": "底辺は直線 BC 上にあり、三角形の二つの頂点を結ぶ。",
+        "$BC$": "底辺は直線 BC 上にあり、三角形の二つの頂点を結ぶ。"
+      }
+    },
+    "gp-bisect-area-DC": {
+      "validator": "exact",
+      "answer": "$DC$",
+      "wrongReasons": {
+        "$BD$": "底辺は直線 BC 上にあり、三角形の二つの頂点を結ぶ。",
+        "$BC$": "底辺は直線 BC 上にあり、三角形の二つの頂点を結ぶ。"
+      }
+    },
+    "gp-bisect-area-DH": {
+      "validator": "exact",
+      "answer": "$DH$",
+      "wrongReasons": {
+        "$DK$": "点 D から底辺に下ろした垂線の足を確かめよう。",
+        "$AD$": "点 D から底辺に下ろした垂線の足を確かめよう。"
+      }
+    },
+    "gp-bisect-area-DK": {
+      "validator": "exact",
+      "answer": "$DK$",
+      "wrongReasons": {
+        "$DH$": "点 D から底辺に下ろした垂線の足を確かめよう。",
+        "$AD$": "点 D から底辺に下ろした垂線の足を確かめよう。"
+      }
     }
   }
 }
