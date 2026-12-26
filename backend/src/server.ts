@@ -17,6 +17,39 @@ import { changeProof, getProgress, isProgressRequest, loopbackHosts, ProgressErr
 import { guidanceFor, listedForClient, nativeConfig, subcategoryForClient, verifyNativeQuestions } from './nativePlaneRegistry'
 
 verifyNativeQuestions(findPracticeQuestion)
+// Keep historic question IDs and answer/progress routes intact, but limit the
+// two geometry practice catalogs to the approved 4STEP source questions.
+const hiddenGeometryPracticeIds = new Set([
+  'math-geo-practice-circle-review-1a',
+  'math-geo-practice-circle-review-1b',
+  'math-geo-practice-circle-review-2',
+  'math-geo-practice-circle-review-3',
+  'math-geo-practice-circle-review-4',
+  'math-geo-practice-circle-review-5',
+  'math-geo-practice-circle-end-2',
+  'math-geo-practice-circle-end-3',
+  'math-geo-practice-circle-end-6',
+  'math-geo-practice-circle-end-7a',
+  'math-geo-practice-circle-end-7b',
+  'math-geo-practice-circle-end-7c',
+  'math-trig-practice-practice-255-angle-0',
+  'math-trig-practice-practice-255-angle-30',
+  'math-trig-practice-practice-255-angle-45',
+  'math-trig-practice-practice-255-angle-60',
+  'math-trig-practice-practice-255-angle-90',
+  'math-trig-practice-practice-255-angle-120',
+  'math-trig-practice-practice-255-angle-135',
+  'math-trig-practice-practice-255-angle-150',
+  'math-trig-practice-practice-255-angle-180',
+  'math-trig-practice-practice-p65-tangent',
+])
+
+function belongsToFormalPractice(questionId: string, nativePlane: boolean) {
+  return !questionId.startsWith('math-plane-proto-')
+    && !hiddenGeometryPracticeIds.has(questionId)
+    && listedForClient(questionId, nativePlane)
+}
+
 const practiceKnowledgeTitles = new Map<string, string>()
 function buildPracticeKnowledge(unit: (typeof loadedTextbookUnits)[number]['unit']) {
   const sections = unit.sections.map(({ id, title, knowledgeGroups }) => ({ id, title, knowledgeGroups: knowledgeGroups?.slice() }))
@@ -203,7 +236,7 @@ const server = createServer(async (request, response) => {
         warnings: report.warnings,
       })),
       publishedPracticeQuestions: loadedPracticeUnits.reduce(
-        (total, unit) => total + unit.questions.filter((question) => question.status === 'published' && listedForClient(question.questionId, true)).length,
+        (total, unit) => total + unit.questions.filter((question) => question.status === 'published' && belongsToFormalPractice(question.questionId, true)).length,
         0,
       ),
       practiceSourceItems: loadedPracticeSourceItems.length,
@@ -212,7 +245,7 @@ const server = createServer(async (request, response) => {
         course: unit.catalog.course,
         majorUnit: unit.catalog.majorUnit.id,
         subcategories: unit.catalog.subcategories.length,
-        questions: unit.questions.filter((question) => question.status === 'published' && listedForClient(question.questionId, true)).length,
+        questions: unit.questions.filter((question) => question.status === 'published' && belongsToFormalPractice(question.questionId, true)).length,
       })),
     })
   }
@@ -250,14 +283,26 @@ const server = createServer(async (request, response) => {
       .filter((unit) => !majorUnit || unit.catalog.majorUnit.id === majorUnit)
       .map((unit) => {
         const published = unit.questions.filter((question) => question.status === 'published'
-          && (listedForClient(question.questionId, nativePlane)))
+          && belongsToFormalPractice(question.questionId, nativePlane))
         const knowledge = practiceKnowledgeByUnit.get(unit.catalog.majorUnit.id)
+        const geometryScope = ['geometry-measurement', 'geometric-properties'].includes(unit.catalog.majorUnit.id)
         return {
           ...unit.catalog,
           ...(knowledge && { knowledge: { ...knowledge,
-            sections: knowledge.sections.map((section) => ({ ...section, groups: groupsForClient(section.groups, nativePlane) })),
+            sections: knowledge.sections.map((section) => ({
+              ...section,
+              groups: groupsForClient(section.groups, nativePlane)
+                .map((group) => geometryScope ? {
+                  ...group,
+                  practiceQuestionIds: group.practiceQuestionIds.filter((id) => belongsToFormalPractice(id, nativePlane)),
+                } : group)
+                .filter((group) => !geometryScope || group.practiceQuestionIds.length > 0),
+            })),
           } }),
-          subcategories: unit.catalog.subcategories.filter(({ id }) => subcategoryForClient(unit.catalog.majorUnit.id, id, published.some(q => q.subcategory === id))).map((subcategory) => ({
+          subcategories: unit.catalog.subcategories.filter(({ id }) => {
+            const hasVisibleQuestions = published.some(q => q.subcategory === id)
+            return geometryScope ? hasVisibleQuestions : subcategoryForClient(unit.catalog.majorUnit.id, id, hasVisibleQuestions)
+          }).map((subcategory) => ({
             ...subcategory,
             questionCount: published.filter((question) => question.subcategory === subcategory.id).length,
             problemTypes: subcategory.problemTypes.map((problemType) => ({
@@ -283,7 +328,7 @@ const server = createServer(async (request, response) => {
     const questions = loadedPracticeUnits
       .filter((unit) => unit.catalog.majorUnit.id !== 'sets-and-logic')
       .flatMap((unit) => unit.questions)
-      .filter((question) => question.status === 'published' && (listedForClient(question.questionId, nativePlane)))
+      .filter((question) => question.status === 'published' && belongsToFormalPractice(question.questionId, nativePlane))
       .filter((question) => !subject || question.subject === subject)
       .filter((question) => !course || question.course === course)
       .filter((question) => !majorUnit || question.majorUnit === majorUnit)
