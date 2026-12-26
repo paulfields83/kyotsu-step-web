@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="327" viewBox="0 0 352 327" role="img" aria-labelledby="title description">
+  <title id="title">直径 BE と補助線 CE</title>
+  <desc id="description">中心 O を通る線分 BE を強調している。E と C の間には補助線がある。</desc>
+  <circle cx="172" cy="166" r="124" fill="none" stroke="#40566d" stroke-width="2.1"/>
+  <path d="M 79.85 83.03 L 172.00 290.00 M 79.85 83.03 L 295.53 176.81 M 172.00 290.00 L 295.53 176.81 M 172.00 290.00 L 264.15 83.03 M 295.53 176.81 L 264.15 83.03 M 172.00 290.00 L 172.00 42.00" fill="none" stroke="#40566d" stroke-width="2.05" stroke-linecap="round" data-feature="given-chords"/>
+  <path d="M 172.00 290.00 L 172.00 42.00" fill="none" stroke="#305b8d" stroke-width="4" stroke-linecap="round" data-feature="diameter"/>
+  <path d="M 295.53 176.81 L 172.00 42.00" fill="none" stroke="#40566d" stroke-width="2.1" stroke-dasharray="5 3" data-feature="auxiliary-ce"/>
+  <path d="M 121.66 59.27 L 116.55 48.42 M 126.37 57.18 L 121.73 46.11 M 217.63 57.18 L 222.27 46.11 M 222.34 59.27 L 227.45 48.42" fill="none" stroke="#34495e" stroke-width="1.75" stroke-linecap="round" data-feature="given-equal-arc-ticks"/>
+  <g fill="none" stroke="#34495e" stroke-width="1.75" stroke-linecap="round">
+    <path d="M 268.02 164.84 A 30 30 0 0 1 286.01 148.36" data-feature="given-angle-acd"/>
+    <path d="M 273.41 197.08 A 30 30 0 0 1 268.02 164.84" data-feature="beta-angle"/>
+    <path d="M 158.98 260.77 A 32 32 0 0 1 172.00 258.00" data-feature="alpha-angle"/>
+  </g>
+  <path d="M 307 115 Q 299 132 282 150 M 284 143 L 282 150 L 290 148" fill="none" stroke="#4f6075" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" data-feature="given-angle-leader"/>
+  <g fill="#284763">
+    <circle cx="79.85" cy="83.03" r="2.4" data-point="A"/>
+    <circle cx="172.00" cy="42.00" r="2.4" data-point="E"/>
+    <circle cx="264.15" cy="83.03" r="2.4" data-point="D"/>
+    <circle cx="295.53" cy="176.81" r="2.4" data-point="C"/>
+    <circle cx="172.00" cy="290.00" r="2.4" data-point="B"/>
+    <circle cx="172.00" cy="166.00" r="3" data-point="O"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-weight="600" fill="#233b54" text-anchor="middle" dominant-baseline="middle">
+    <text x="64.00" y="74.00" font-size="19" data-label="A">A</text>
+    <text x="172.00" y="29.00" font-size="19" data-label="E">E</text>
+    <text x="279.00" y="74.00" font-size="19" data-label="D">D</text>
+    <text x="316.00" y="182.00" font-size="19" data-label="C">C</text>
+    <text x="172.00" y="312.00" font-size="19" data-label="B">B</text>
+    <text x="150.00" y="172.00" font-size="19" data-label="O">O</text>
+    <text x="158.19" y="239.14" font-size="19" data-label="alpha">α</text>
+    <text x="249.17" y="184.56" font-size="19" data-label="beta">β</text>
+    <text x="322.00" y="110.00" font-size="18" data-label="given-angle">48°</text>
+  </g>
+</svg>

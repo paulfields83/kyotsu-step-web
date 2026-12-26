@@ -1,15 +1,115 @@
+import { constructionPractice } from './constructionPractice'
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http'
 import { createReadStream, existsSync } from 'node:fs'
 import { extname, join, normalize } from 'node:path'
 import { isTextbookAnswerCorrect } from '../../src/domain/textbook'
 import { findLoadedTextbook, loadedTextbookUnits, textbookContractReports, textbookImportDiagnostics } from './textbookData'
+import { isNumbersZipUnit } from './numbersZip'
 import { publicTextbookUnit } from './publicTextbook'
 import { textbookInteractionContract } from './textbookContract'
-import { findPracticeQuestion, loadedPracticeUnits } from './practiceData'
-import { publicPracticeQuestion, publicPracticeSummary } from './publicPractice'
+import { canonicalPracticeQuestionId, findPracticeQuestion, loadedPracticeUnits } from './practiceData'
+import { publicPracticeCompletion, publicPracticeQuestion, publicPracticeSummary } from './publicPractice'
 import { loadedPracticeSourceItems } from './practiceSourceData'
+import { groupsForClient, textbookForClient } from './nativePlaneVisibility'
+
+import { changeProof, getProgress, isProgressRequest, loopbackHosts, ProgressError, recordGrade, type NativeGrade } from './prototypeProgress'
+
+import { guidanceFor, listedForClient, nativeConfig, subcategoryForClient, verifyNativeQuestions } from './nativePlaneRegistry'
+
+verifyNativeQuestions(findPracticeQuestion)
+// Keep historic question IDs and answer/progress routes intact, but limit the
+// two geometry practice catalogs to the approved 4STEP source questions.
+const hiddenGeometryPracticeIds = new Set([
+  'math-geo-practice-circle-review-1a',
+  'math-geo-practice-circle-review-1b',
+  'math-geo-practice-circle-review-2',
+  'math-geo-practice-circle-review-3',
+  'math-geo-practice-circle-review-4',
+  'math-geo-practice-circle-review-5',
+  'math-geo-practice-circle-end-2',
+  'math-geo-practice-circle-end-3',
+  'math-geo-practice-circle-end-6',
+  'math-geo-practice-circle-end-7a',
+  'math-geo-practice-circle-end-7b',
+  'math-geo-practice-circle-end-7c',
+  'math-trig-practice-practice-255-angle-0',
+  'math-trig-practice-practice-255-angle-30',
+  'math-trig-practice-practice-255-angle-45',
+  'math-trig-practice-practice-255-angle-60',
+  'math-trig-practice-practice-255-angle-90',
+  'math-trig-practice-practice-255-angle-120',
+  'math-trig-practice-practice-255-angle-135',
+  'math-trig-practice-practice-255-angle-150',
+  'math-trig-practice-practice-255-angle-180',
+  'math-trig-practice-practice-p65-tangent',
+])
+
+function belongsToFormalPractice(questionId: string, nativePlane: boolean) {
+  return !questionId.startsWith('math-plane-proto-')
+    && !hiddenGeometryPracticeIds.has(questionId)
+    && listedForClient(questionId, nativePlane)
+}
+
+const practiceKnowledgeTitles = new Map<string, string>()
+function buildPracticeKnowledge(unit: (typeof loadedTextbookUnits)[number]['unit']) {
+  const sections = unit.sections.map(({ id, title, knowledgeGroups }) => ({ id, title, knowledgeGroups: knowledgeGroups?.slice() }))
+  if (unit.unitId === 'math-1a-geometric-properties' && !sections.some(s => s.id === constructionPractice.id)) {
+    // Preserve construction practice without a fourth section in the picker.
+    for (const group of constructionPractice.knowledgeGroups) {
+      const target = group.id === 'circle-construction' ? 's2-geometric-properties' : 's1-geometric-properties'
+      const groups = sections.find(s => s.id === target)?.knowledgeGroups
+      if (!groups) throw new Error('Missing construction practice destination: ' + target)
+      const review = groups.findIndex(g => g.id.startsWith('review-'))
+      groups.splice(review < 0 ? groups.length : review, 0, group)
+    }
+  }
+  return {
+    unitId: unit.unitId,
+    sections: sections.map(({ id, title, knowledgeGroups }) => ({
+      id,
+      title,
+      groups: (knowledgeGroups ?? []).map((group) => ({
+        ...group,
+        practiceQuestionIds: [...new Set(group.practiceQuestionIds.map(canonicalPracticeQuestionId))],
+      })),
+    })),
+  }
+}
+const practiceKnowledgeByUnit = new Map<string, ReturnType<typeof buildPracticeKnowledge>>()
+for (const { unit } of loadedTextbookUnits) {
+  if (!unit.sections.some(({ knowledgeGroups }) => knowledgeGroups?.length)) continue
+  const knowledge = buildPracticeKnowledge(unit)
+  const groups = knowledge.sections.flatMap((section) => section.groups)
+  const practice = loadedPracticeUnits.find(({ catalog }) =>
+    unit.unitId === `math-1a-${catalog.majorUnit.id}`)
+  if (!practice) throw new Error(`No practice catalog for ${unit.unitId}`)
+  practiceKnowledgeByUnit.set(practice.catalog.majorUnit.id, knowledge)
+  const remaining = new Set(practice.questions
+    .filter((question) => question.status === 'published').map((question) => question.questionId))
+  for (const group of groups) {
+    for (const id of group.practiceQuestionIds) {
+      if (!remaining.delete(id) || practiceKnowledgeTitles.has(id)) {
+        throw new Error(`Invalid practice knowledge group reference: ${unit.unitId}/${group.id}/${id}`)
+      }
+      practiceKnowledgeTitles.set(id, group.title)
+    }
+  }
+  if (remaining.size) throw new Error(`Ungrouped practice questions: ${unit.unitId}`)
+}
+
+// Hide only duplicated Chapter 1 physics source versions; keep older
+// Chapter 2–5 material visible until an actual revised source is supplied.
+function isArchivedPhysicsChapter1(unit:{subject:string;unitId:string}) {
+  return unit.subject==='physics'
+    && !unit.unitId.endsWith('-revised')
+    && (unit.unitId==='physics-a-displacement-velocity'
+      || /^physics-1[b-g]-/.test(unit.unitId))
+}
 
 const port = Number(process.env.PORT ?? 8787)
+const onRender = process.env.RENDER === 'true' && process.env.RENDER_SERVICE_ID === 'srv-db5jtsnlk1mc73a952v0'
+const host = onRender ? '0.0.0.0' : process.env.HOST ?? '127.0.0.1'
+if (!onRender && !loopbackHosts.has(host)) throw new Error('Prototype API must bind to a loopback host')
 const allowedOrigins = (process.env.FRONTEND_ORIGIN?.trim() || '*')
   .split(',')
   .map((origin) => origin.trim().replace(/\/$/, ''))
@@ -38,7 +138,7 @@ function headers(request: IncomingMessage) {
   return {
     'Content-Type': 'application/json; charset=utf-8',
     'Access-Control-Allow-Origin': corsOrigin(request),
-    'Access-Control-Allow-Headers': 'Content-Type',
+    'Access-Control-Allow-Headers': isProgressRequest(request.url ?? '') ? 'Content-Type, X-Local-Student' : 'Content-Type',
     'Access-Control-Allow-Methods': 'GET,POST,OPTIONS',
     'Cache-Control': 'no-store',
     Vary: 'Origin',
@@ -48,6 +148,15 @@ function headers(request: IncomingMessage) {
 function sendJson(request: IncomingMessage, response: ServerResponse, status: number, value: unknown) {
   response.writeHead(status, headers(request))
   response.end(JSON.stringify(value))
+}
+
+function sendProgressError(request: IncomingMessage, response: ServerResponse, error: unknown) {
+  if (error instanceof ProgressError) return sendJson(request, response, error.status, { error: error.message })
+  if (error instanceof SyntaxError || (error instanceof Error && error.message === 'request body too large')) {
+    return sendJson(request, response, 400, { error: 'invalid JSON request body' })
+  }
+  console.error('Prototype progress storage or material error', error)
+  return sendJson(request, response, 500, { error: 'progress unavailable' })
 }
 
 function assetContentType(fileName: string) {
@@ -85,7 +194,7 @@ async function readJsonBody(request: IncomingMessage) {
   for await (const chunk of request) {
     const buffer = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk)
     size += buffer.length
-    if (size > 16_384) throw new Error('request body too large')
+    if (size > (isProgressRequest(request.url ?? '') ? 65_536 : 16_384)) throw new Error('request body too large')
     chunks.push(buffer)
   }
   const text = Buffer.concat(chunks).toString('utf8')
@@ -102,6 +211,7 @@ const server = createServer(async (request, response) => {
 
   const url = new URL(request.url, `http://${request.headers.host ?? 'localhost'}`)
   const apiOrigin = requestOrigin(request)
+  const nativePlane = url.searchParams.get('nativePlane') === '1'
 
   if (request.method === 'GET' && url.pathname === '/health') {
     return sendJson(request, response, 200, {
@@ -126,7 +236,7 @@ const server = createServer(async (request, response) => {
         warnings: report.warnings,
       })),
       publishedPracticeQuestions: loadedPracticeUnits.reduce(
-        (total, unit) => total + unit.questions.filter((question) => question.status === 'published').length,
+        (total, unit) => total + unit.questions.filter((question) => question.status === 'published' && belongsToFormalPractice(question.questionId, true)).length,
         0,
       ),
       practiceSourceItems: loadedPracticeSourceItems.length,
@@ -135,19 +245,27 @@ const server = createServer(async (request, response) => {
         course: unit.catalog.course,
         majorUnit: unit.catalog.majorUnit.id,
         subcategories: unit.catalog.subcategories.length,
-        questions: unit.questions.filter((question) => question.status === 'published').length,
+        questions: unit.questions.filter((question) => question.status === 'published' && belongsToFormalPractice(question.questionId, true)).length,
       })),
     })
   }
 
   if (request.method === 'GET' && url.pathname === '/api/textbooks') {
+    // Old frontends still see the original catalog while either deployment is rolling out.
+    const includeNumbersZip = url.searchParams.get('include') === 'numbers-expressions-zip'
     return sendJson(
       request,
       response,
       200,
       loadedTextbookUnits
-        .filter(({ unit }) => unit.status === 'published')
-        .map(({ unit, answerBook }) => publicTextbookUnit(unit, answerBook, apiOrigin)),
+        .filter(({unit})=>!isArchivedPhysicsChapter1(unit))
+        .filter(({ unit }) => includeNumbersZip || !isNumbersZipUnit(unit.unitId))
+        .filter(({ unit }) => unit.status === 'published' || (
+          unit.status === 'review' && [
+            'math-propositions-reading','math-quantifiers-all-exists','math-propositions-proof',
+          ].includes(unit.unitId)
+        ))
+        .map(({ unit, answerBook }) => publicTextbookUnit(textbookForClient(unit, nativePlane), answerBook, apiOrigin)),
     )
   }
 
@@ -157,14 +275,34 @@ const server = createServer(async (request, response) => {
     const majorUnit = url.searchParams.get('majorUnit')
 
     const catalogs = loadedPracticeUnits
+      // Archived legacy 36-question version remains on disk (and old deep
+      // links remain valid), but is hidden from all student-facing catalogs.
+      .filter((unit) => unit.catalog.majorUnit.id !== 'sets-and-logic')
       .filter((unit) => !subject || unit.catalog.subject === subject)
       .filter((unit) => !course || unit.catalog.course === course)
       .filter((unit) => !majorUnit || unit.catalog.majorUnit.id === majorUnit)
       .map((unit) => {
-        const published = unit.questions.filter((question) => question.status === 'published')
+        const published = unit.questions.filter((question) => question.status === 'published'
+          && belongsToFormalPractice(question.questionId, nativePlane))
+        const knowledge = practiceKnowledgeByUnit.get(unit.catalog.majorUnit.id)
+        const geometryScope = ['geometry-measurement', 'geometric-properties'].includes(unit.catalog.majorUnit.id)
         return {
           ...unit.catalog,
-          subcategories: unit.catalog.subcategories.map((subcategory) => ({
+          ...(knowledge && { knowledge: { ...knowledge,
+            sections: knowledge.sections.map((section) => ({
+              ...section,
+              groups: groupsForClient(section.groups, nativePlane)
+                .map((group) => geometryScope ? {
+                  ...group,
+                  practiceQuestionIds: group.practiceQuestionIds.filter((id) => belongsToFormalPractice(id, nativePlane)),
+                } : group)
+                .filter((group) => !geometryScope || group.practiceQuestionIds.length > 0),
+            })),
+          } }),
+          subcategories: unit.catalog.subcategories.filter(({ id }) => {
+            const hasVisibleQuestions = published.some(q => q.subcategory === id)
+            return geometryScope ? hasVisibleQuestions : subcategoryForClient(unit.catalog.majorUnit.id, id, hasVisibleQuestions)
+          }).map((subcategory) => ({
             ...subcategory,
             questionCount: published.filter((question) => question.subcategory === subcategory.id).length,
             problemTypes: subcategory.problemTypes.map((problemType) => ({
@@ -188,8 +326,9 @@ const server = createServer(async (request, response) => {
     const problemType = url.searchParams.get('problemType')
 
     const questions = loadedPracticeUnits
+      .filter((unit) => unit.catalog.majorUnit.id !== 'sets-and-logic')
       .flatMap((unit) => unit.questions)
-      .filter((question) => question.status === 'published')
+      .filter((question) => question.status === 'published' && belongsToFormalPractice(question.questionId, nativePlane))
       .filter((question) => !subject || question.subject === subject)
       .filter((question) => !course || question.course === course)
       .filter((question) => !majorUnit || question.majorUnit === majorUnit)
@@ -200,11 +339,43 @@ const server = createServer(async (request, response) => {
     return sendJson(request, response, 200, questions)
   }
 
+  const progressMatch = url.pathname.match(/^\/api\/practice\/questions\/([a-z0-9-]+)\/progress$/)
+  if (progressMatch && (request.method === 'GET' || request.method === 'POST')) {
+    const loaded = nativeConfig(progressMatch[1]) && findPracticeQuestion(progressMatch[1])
+    if (!loaded) return sendJson(request, response, 404, { error: 'practice question not found' })
+    try {
+      const state = request.method === 'GET'
+        ? getProgress(request, loaded.question, url.searchParams.get('revision'), apiOrigin)
+        : changeProof(request, loaded.question, await readJsonBody(request), apiOrigin)
+      return sendJson(request, response, 200, state)
+    } catch (error) { return sendProgressError(request, response, error) }
+  }
+
   const practiceQuestionMatch = url.pathname.match(/^\/api\/practice\/questions\/([^/]+)$/)
   if (request.method === 'GET' && practiceQuestionMatch) {
     const loaded = findPracticeQuestion(decodeURIComponent(practiceQuestionMatch[1]))
-    if (!loaded) return sendJson(request, response, 404, { error: 'practice question not found' })
-    return sendJson(request, response, 200, publicPracticeQuestion(loaded.question))
+    if (!loaded || (!nativePlane && nativeConfig(loaded.question.questionId))) return sendJson(request, response, 404, { error: 'practice question not found' })
+    const question = {
+      ...publicPracticeQuestion(loaded.question, apiOrigin),
+      ...(nativePlane && nativeConfig(loaded.question.questionId) ? { nativeGuidance: guidanceFor(loaded.question.questionId, findPracticeQuestion) } : {}),
+    }
+    const knowledgeGroupTitle = practiceKnowledgeTitles.get(loaded.question.questionId)
+    return sendJson(request, response, 200, knowledgeGroupTitle ? { ...question, knowledgeGroupTitle } : question)
+  }
+
+  const practiceAssetMatch = url.pathname.match(/^\/api\/practice\/questions\/([^/]+)\/assets\/([^/]+)$/)
+  if (request.method === 'GET' && practiceAssetMatch) {
+    const loaded = findPracticeQuestion(decodeURIComponent(practiceAssetMatch[1]))
+    const fileName = decodeURIComponent(practiceAssetMatch[2])
+    if (!/^[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(fileName)) {
+      return sendJson(request, response, 400, { error: 'invalid asset name' })
+    }
+    if (!loaded?.question.assets?.some((asset) => asset.src === `assets/${fileName}`)) {
+      return sendJson(request, response, 404, { error: 'practice asset not found' })
+    }
+    const assetPath = join(loaded.unit.dataDir, 'assets', fileName)
+    if (!existsSync(assetPath)) return sendJson(request, response, 404, { error: 'practice asset not found' })
+    return sendAsset(request, response, assetPath, fileName)
   }
 
   const practiceAnswerMatch = url.pathname.match(/^\/api\/practice\/questions\/([^/]+)\/blanks\/([^/]+)\/answer$/)
@@ -228,18 +399,45 @@ const server = createServer(async (request, response) => {
       const correctIds = [...blank.correctOptionIds].sort()
       const correct = selected.length === correctIds.length && selected.every((value, index) => value === correctIds[index])
       const selectedWrongReason = blank.options.find((option) => selected.includes(option.id))?.wrongReason
-
-      return sendJson(request, response, 200, {
+      const validIds = new Set(blank.options.map((option) => option.id))
+      if (selected.some((id) => !validIds.has(id))) {
+        return sendJson(request, response, 400, { error: 'unknown practice option' })
+      }
+      function respond(grade: NativeGrade, last = false) {
+        // Only explicitly registered questions persist the authoritative grade.
+        const q = loaded!.question
+        if (nativeConfig(q.questionId)) {
+          return sendJson(request, response, 200, recordGrade(request, q, blankId, grade, body, apiOrigin))
+        }
+        return sendJson(request, response, 200, {
+          ...grade,
+          ...(last && q.fullExplanation ? { fullExplanation: q.fullExplanation } : {}),
+          ...(last ? publicPracticeCompletion(q, apiOrigin) : {}),
+        })
+      }
+      // New chapter revisions opt into reversible attempts. No key, final
+      // explanation, or completion artifact is returned for a wrong choice.
+      if (!correct && loaded.question.interaction.retryUntilCorrect) {
+        return respond({
+          correct: false,
+          resolved: false,
+          selectedOptionIds: selected,
+          ...(selectedWrongReason ? { wrongReason: selectedWrongReason } : {}),
+        })
+      }
+      // Existing unflagged questions retain their previous one-attempt flow.
+      const orderedBlankIds = loaded.question.solutionSteps.flatMap((step) => step.blankIds)
+      const isFinalBlank = orderedBlankIds[orderedBlankIds.length - 1] === blank.id
+      return respond({
         correct,
-        resolved: correct,
+        resolved: true,
         selectedOptionIds: selected,
-        ...(correct
-          ? { correctOptionIds: blank.correctOptionIds, explanation: blank.explanation }
-          : selectedWrongReason
-            ? { wrongReason: selectedWrongReason }
-            : {}),
-      })
+        correctOptionIds: blank.correctOptionIds,
+        explanation: blank.explanation,
+        ...(!correct && selectedWrongReason ? { wrongReason: selectedWrongReason } : {}),
+      }, isFinalBlank)
     } catch (error) {
+      if (nativeConfig(loaded.question.questionId)) return sendProgressError(request, response, error)
       return sendJson(request, response, 400, { error: error instanceof Error ? error.message : 'invalid request body' })
     }
   }
@@ -247,9 +445,10 @@ const server = createServer(async (request, response) => {
   if (request.method === 'GET' && url.pathname === '/api/textbooks/export') {
     const subject = url.searchParams.get('subject')
     const units = loadedTextbookUnits
+      .filter(({unit})=>!isArchivedPhysicsChapter1(unit))
       .filter(({ unit }) => unit.status === 'published')
       .filter(({ unit }) => !subject || unit.subject === subject)
-      .map(({ unit, answerBook }) => publicTextbookUnit(unit, answerBook, apiOrigin))
+      .map(({ unit, answerBook }) => publicTextbookUnit(textbookForClient(unit, nativePlane), answerBook, apiOrigin))
 
     return sendJson(request, response, 200, {
       schemaVersion: '1.0',
@@ -262,7 +461,7 @@ const server = createServer(async (request, response) => {
   if (request.method === 'GET' && unitMatch) {
     const loaded = findLoadedTextbook(decodeURIComponent(unitMatch[1]))
     if (!loaded) return sendJson(request, response, 404, { error: 'textbook unit not found' })
-    return sendJson(request, response, 200, publicTextbookUnit(loaded.unit, loaded.answerBook, apiOrigin))
+    return sendJson(request, response, 200, publicTextbookUnit(textbookForClient(loaded.unit, nativePlane), loaded.answerBook, apiOrigin))
   }
 
   const assetMatch = url.pathname.match(/^\/api\/textbooks\/([^/]+)\/assets\/([^/]+)$/)
@@ -303,10 +502,15 @@ const server = createServer(async (request, response) => {
       if (!value.trim()) return sendJson(request, response, 400, { error: 'answer value is required' })
 
       const correct = isTextbookAnswerCorrect(answer, value)
+      const wrongReason = !correct && answer.wrongReasons?.[value]
+      // Construction slots retain their authored retry behavior. Other
+      // textbook blanks still resolve on the first attempt.
+      const resolved = correct || !item.retryOnWrong
       return sendJson(request, response, 200, {
         correct,
-        resolved: true,
-        ...(correct ? {} : { correctAnswer: answer.answer }),
+        resolved,
+        ...(!correct && resolved ? { correctAnswer: answer.answer } : {}),
+        ...(wrongReason ? { wrongReason } : {}),
       })
     } catch (error) {
       return sendJson(request, response, 400, { error: error instanceof Error ? error.message : 'invalid request body' })
@@ -316,6 +520,6 @@ const server = createServer(async (request, response) => {
   return sendJson(request, response, 404, { error: 'not found' })
 })
 
-server.listen(port, '0.0.0.0', () => {
-  console.log(`kyotsu-step-api listening on 0.0.0.0:${port}`)
+server.listen(port, host, () => {
+  console.log(`kyotsu-step-api listening on ${host}:${port}`)
 })

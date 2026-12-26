@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 28 192 287" width="192" height="287" role="img" aria-labelledby="title description">
+  <title id="title">三角形 ACD と角 β</title>
+  <desc id="description">三角形 ACD。辺 CD の延長上で D の先に B がある。A の内角は55度、C の内角は α、頂点 D の外角は β。</desc>
+  <path d="M 67.1230 194.3171 L 173.4542 42.4604 L 168.1512 194.3171 Z" fill="#e8f1fc" stroke="#305b8d" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 168.1512 194.3171 L 165.0714 282.5103" fill="none" stroke="#305b8d" stroke-width="2.7" stroke-linecap="round"/>
+  <g fill="none" stroke="#3f617f" stroke-width="1.8">
+    <path d="M 78.5945 177.9341 A 20 20 0 0 1 87.1230 194.3171"/>
+    <path d="M 159.6883 62.1201 A 24 24 0 0 0 172.6166 66.4458"/>
+    <path d="M 149.1512 194.3171 A 19 19 0 0 0 167.4881 213.3055"/>
+  </g>
+  <g fill="#284763">
+    <circle cx="67.1230" cy="194.3171" r="2.5"/>
+    <circle cx="165.0714" cy="282.5103" r="2.5"/>
+    <circle cx="173.4542" cy="42.4604" r="2.5"/>
+    <circle cx="168.1512" cy="194.3171" r="2.5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="550" fill="#233b54" text-anchor="middle">
+    <text x="53" y="206">A</text>
+    <text x="164" y="305">B</text>
+    <text x="186" y="42">C</text>
+    <text x="182" y="208">D</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="550" fill="#233b54" text-anchor="middle">
+    <text x="106" y="185">55°</text>
+    <text x="151" y="90">α</text>
+    <text x="140" y="224">β</text>
+  </g>
+</svg>

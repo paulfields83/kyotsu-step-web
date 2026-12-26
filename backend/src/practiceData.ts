@@ -2,6 +2,8 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { gunzipSync } from 'node:zlib'
+import { zipPracticeCatalog, zipPracticeQuestions } from './zipPracticeImport'
+import { deliverGeometryMeasurementPractice } from './geometryMeasurementDelivery'
 import {
   PracticeCatalogSchema,
   PracticeQuestionSetSchema,
@@ -47,6 +49,16 @@ function validateHierarchy(catalog: PracticeCatalog, questions: PracticeQuestion
 
     const stepIds = new Set(question.solutionSteps.map((step) => step.id))
     const blankIds = new Set(question.blanks.map((blank) => blank.id))
+    const assetIds = new Set(question.assets?.map((asset) => asset.id) ?? [])
+    const blocks = [...question.stem, ...question.solutionSteps.flatMap((step) => step.content), ...(question.completionContent ?? [])]
+    for (const block of blocks) {
+      if (block.type === 'image' && !assetIds.has(block.assetId)) {
+        throw new Error(`unknown practice image ${block.assetId}: ${question.questionId}`)
+      }
+    }
+    if (question.referenceTable?.some((id) => !assetIds.has(id))) {
+      throw new Error(`unknown practice reference table asset: ${question.questionId}`)
+    }
 
     for (const step of question.solutionSteps) {
       for (const dependency of step.dependsOn) {
@@ -99,16 +111,47 @@ function loadPracticeUnits(): LoadedPracticeUnit[] {
       )
     }
 
-    validateHierarchy(catalog, questions)
-    return { catalog, questions, dataDir }
+    const delivered = questions.map(deliverGeometryMeasurementPractice)
+    validateHierarchy(catalog, delivered)
+    return { catalog, questions: delivered, dataDir }
   })
 }
 
-export const loadedPracticeUnits = loadPracticeUnits()
+// Kept separate from the existing 36-question bank so a trial import cannot
+// overwrite production history. Both are served through the SAME practice API.
+const zipPracticeUnit:LoadedPracticeUnit={
+  catalog:zipPracticeCatalog,
+  questions:zipPracticeQuestions,
+  dataDir:join(dataRoot,'_zip-practice-review-source'),
+}
+validateHierarchy(zipPracticeUnit.catalog,zipPracticeUnit.questions)
+export const loadedPracticeUnits = [...loadPracticeUnits(),zipPracticeUnit]
+
+const practiceQuestionAliases = new Map<string, string>()
+const publishedIds = new Set(loadedPracticeUnits.flatMap((unit) =>
+  unit.questions.filter(({ status }) => status === 'published').map(({ questionId }) => questionId)))
+for (const { questions } of loadedPracticeUnits) {
+  for (const question of questions) {
+    if (question.status !== 'published') continue
+    for (const { questionId } of question.previousVersions ?? []) {
+      if (questionId === question.questionId) continue
+      const existing = practiceQuestionAliases.get(questionId)
+      if (publishedIds.has(questionId) || (existing && existing !== question.questionId)) {
+        throw new Error(`Conflicting practice question alias: ${questionId}`)
+      }
+      practiceQuestionAliases.set(questionId, question.questionId)
+    }
+  }
+}
+
+export function canonicalPracticeQuestionId(questionId: string) {
+  return practiceQuestionAliases.get(questionId) ?? questionId
+}
 
 export function findPracticeQuestion(questionId: string) {
+  const canonicalId = canonicalPracticeQuestionId(questionId)
   for (const unit of loadedPracticeUnits) {
-    const question = unit.questions.find((candidate) => candidate.questionId === questionId && candidate.status === 'published')
+    const question = unit.questions.find((candidate) => candidate.questionId === canonicalId && candidate.status === 'published')
     if (question) return { unit, question }
   }
   return undefined
