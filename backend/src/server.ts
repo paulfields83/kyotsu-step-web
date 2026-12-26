@@ -17,6 +17,124 @@ import { changeProof, getProgress, isProgressRequest, loopbackHosts, ProgressErr
 import { guidanceFor, listedForClient, nativeConfig, subcategoryForClient, verifyNativeQuestions } from './nativePlaneRegistry'
 
 verifyNativeQuestions(findPracticeQuestion)
+// Supersede only matched exercises in the native practice picker. Textbook groups,
+// old deep links, grades and clients without native support keep their original IDs.
+const revisedGeometry = new Map<string, string>([
+  ['math-geo-practice-circle-end-3', 'math-plane-proto-path-circle-3'],
+  ['math-geo-practice-circle-end-6', 'math-plane-proto-orthogonal-panels'],
+  ['math-geo-practice-exercise-11-main', 'math-plane-proto-chapter-proof-11'],
+  ['math-geo-practice-exercise-12-1', 'math-plane-proto-chapter-ratio-12-1'],
+  ['math-geo-practice-exercise-12-2', 'math-plane-proto-chapter-ratio-12-2'],
+  ['math-geo-practice-exercise-12-3', 'math-plane-proto-chapter-ratio-12-3'],
+  ['math-geo-practice-exercise-13-main', 'math-plane-proto-median-relay'],
+  ['math-geo-practice-exercise-14-main', 'math-plane-proto-circle-metric-14'],
+  ['math-geo-practice-exercise-15-main', 'math-plane-proto-planar-proof-15'],
+  ['math-geo-practice-exercise-16-1', 'math-plane-proto-chapter-proof-16-1'],
+  ['math-geo-practice-exercise-16-2', 'math-plane-proto-chapter-proof-16-2'],
+  ['math-geo-practice-practice-150-1', 'math-plane-proto-construction-and-review-150-1'],
+  ['math-geo-practice-practice-150-2', 'math-plane-proto-construction-and-review-150-2'],
+  ['math-geo-practice-practice-150-3', 'math-plane-proto-construction-and-review-150-3'],
+  ['math-geo-practice-practice-150-4', 'math-plane-proto-construction-and-review-150-4'],
+  ['math-geo-practice-practice-151-1', 'math-plane-proto-line-ratio-151-1'],
+  ['math-geo-practice-practice-151-2', 'math-plane-proto-line-ratio-151-2'],
+  ['math-geo-practice-practice-152-main', 'math-plane-proto-line-ratio-152'],
+  ['math-geo-practice-practice-153-1', 'math-plane-proto-bisector-root-153'],
+  ['math-geo-practice-practice-154-1', 'math-plane-proto-center-angles-154'],
+  ['math-geo-practice-practice-155-1', 'math-plane-proto-center-angles-155'],
+  ['math-geo-practice-practice-156-1', 'math-plane-proto-triangle-ratio-156'],
+  ['math-geo-practice-practice-157-main', 'math-plane-proto-centers-157'],
+  ['math-geo-practice-practice-159-main', 'math-plane-proto-center-proof-159'],
+  ['math-geo-practice-practice-160-main', 'math-plane-proto-centers-160'],
+  ['math-geo-practice-practice-161-main', 'math-plane-proto-centers-161'],
+  ['math-geo-practice-practice-162-1', 'math-plane-proto-triangle-order-162'],
+  ['math-geo-practice-practice-163-main', 'math-plane-proto-center-proof-163'],
+  ['math-geo-practice-practice-164-1', 'math-plane-proto-bisector-root-164'],
+  ['math-geo-practice-practice-165-main', 'math-plane-proto-tangent-proof-165'],
+  ['math-geo-practice-practice-166-1', 'math-plane-proto-triangle-ratio-166'],
+  ['math-geo-practice-practice-173-main', 'math-plane-proto-planar-proof-173'],
+  ['math-geo-practice-practice-174-1', 'math-plane-proto-triangle-side-174'],
+  ['math-geo-practice-practice-175-1', 'math-plane-proto-triangle-order-175'],
+  ['math-geo-practice-practice-176-1', 'math-plane-proto-triangle-order-176'],
+  ['math-geo-practice-practice-179-1', 'math-plane-proto-triangle-side-179'],
+  ['math-geo-practice-practice-181-main', 'math-plane-proto-path-circle-181'],
+  ['math-geo-practice-practice-182-1', 'math-plane-proto-inscribed-182-1'],
+  ['math-geo-practice-practice-182-2', 'math-plane-proto-inscribed-182-2'],
+  ['math-geo-practice-practice-183-1', 'math-plane-proto-angle-synthesis-183-1'],
+  ['math-geo-practice-practice-183-2', 'math-plane-proto-angle-synthesis-183-2'],
+  ['math-geo-practice-practice-183-3', 'math-plane-proto-angle-synthesis-183-3'],
+  ['math-geo-practice-practice-184-1', 'math-plane-proto-inscribed-184-1'],
+  ['math-geo-practice-practice-184-2', 'math-plane-proto-inscribed-184-2'],
+  ['math-geo-practice-practice-185-1', 'math-plane-proto-cyclic-angle-185-1'],
+  ['math-geo-practice-practice-185-2', 'math-plane-proto-cyclic-angle-185-2'],
+  ['math-geo-practice-practice-185-3', 'math-plane-proto-cyclic-angle-185-3'],
+  ['math-geo-practice-practice-186-1', 'math-plane-proto-cyclic-angle-186-1'],
+  ['math-geo-practice-practice-186-2', 'math-plane-proto-cyclic-angle-186-2'],
+  ['math-geo-practice-practice-186-3', 'math-plane-proto-cyclic-angle-186-3'],
+  ['math-geo-practice-practice-187-main', 'math-plane-proto-angle-synthesis-187-1'],
+  ['math-geo-practice-practice-188-main', 'math-plane-proto-inscribed-188-1'],
+  ['math-geo-practice-practice-189-main', 'math-plane-proto-inscribed-189-1'],
+  ['math-geo-practice-practice-190-1', 'math-plane-proto-angle-synthesis-190-1'],
+  ['math-geo-practice-practice-190-2', 'math-plane-proto-angle-synthesis-190-2'],
+  ['math-geo-practice-practice-192-main', 'math-plane-proto-right-circle-192'],
+  ['math-geo-practice-practice-193-main', 'math-plane-proto-right-circle-193'],
+  ['math-geo-practice-practice-194-1', 'math-plane-proto-circle-angle-194-1'],
+  ['math-geo-practice-practice-194-2', 'math-plane-proto-circle-angle-194-2'],
+  ['math-geo-practice-practice-196-main', 'math-plane-proto-tangent-proof-196'],
+  ['math-geo-practice-practice-197-1', 'math-plane-proto-circle-angle-197-1'],
+  ['math-geo-practice-practice-197-2', 'math-plane-proto-circle-angle-197-2'],
+  ['math-geo-practice-practice-197-3', 'math-plane-proto-circle-angle-197-3'],
+  ['math-geo-practice-practice-199-main', 'math-plane-proto-tangent-proof-199'],
+  ['math-geo-practice-practice-200-1', 'math-plane-proto-power-200-1'],
+  ['math-geo-practice-practice-200-2', 'math-plane-proto-power-200-2'],
+  ['math-geo-practice-practice-200-3', 'math-plane-proto-power-200-3'],
+  ['math-geo-practice-practice-201-1', 'math-plane-proto-power-201-1'],
+  ['math-geo-practice-practice-201-2', 'math-plane-proto-power-201-2'],
+  ['math-geo-practice-practice-201-3', 'math-plane-proto-power-201-3'],
+  ['math-geo-practice-practice-203-1', 'math-plane-proto-power-203-1'],
+  ['math-geo-practice-practice-203-2', 'math-plane-proto-power-203-2'],
+  ['math-geo-practice-practice-203-3', 'math-plane-proto-power-203-3'],
+  ['math-geo-practice-practice-204-main', 'math-plane-proto-circle-metric-204'],
+  ['math-geo-practice-practice-205-main', 'math-plane-proto-converse-power-205'],
+  ['math-geo-practice-practice-206-main', 'math-plane-proto-converse-power-206'],
+  ['math-geo-practice-practice-207-1', 'math-plane-proto-two-circle-207-1'],
+  ['math-geo-practice-practice-207-2', 'math-plane-proto-two-circle-207-2'],
+  ['math-geo-practice-practice-207-3', 'math-plane-proto-two-circle-207-3'],
+  ['math-geo-practice-practice-207-4', 'math-plane-proto-two-circle-207-4'],
+  ['math-geo-practice-practice-207-5', 'math-plane-proto-two-circle-207-5'],
+  ['math-geo-practice-practice-208-main', 'math-plane-proto-two-circle-208'],
+  ['math-geo-practice-practice-211-main', 'math-plane-proto-circle-metric-211'],
+  ['math-geo-practice-practice-212-main', 'math-plane-proto-construction-212'],
+  ['math-geo-practice-practice-213-main', 'math-plane-proto-compass-213'],
+  ['math-geo-practice-practice-217-1', 'math-plane-proto-bisector-root-217-1'],
+  ['math-geo-practice-practice-217-2', 'math-plane-proto-bisector-root-217-2'],
+  ['math-geo-practice-practice-218-main', 'math-plane-proto-compass-218'],
+  ['math-geo-practice-practice-219-main', 'math-plane-proto-unmarked-rim'],
+  ['math-geo-practice-practice-220-main', 'math-plane-proto-construction-220'],
+  ['math-geo-practice-practice-221-main', 'math-plane-proto-compass-221'],
+])
+function inPracticeList(id: string, nativePlane: boolean) {
+  if (!listedForClient(id, nativePlane)) return false
+  const next = nativePlane && revisedGeometry.get(id)
+  return !next || !listedForClient(next, true) || !nativeConfig(next)
+}
+
+function practicePickerGroups<T extends { practiceQuestionIds: string[] }>(groups: T[], nativePlane: boolean) {
+  const visible = groupsForClient(groups, nativePlane)
+  if (!nativePlane) return visible
+  if (!visible.some(g => g.practiceQuestionIds.some(id => revisedGeometry.has(id)))) return visible
+  return visible.map(group => {
+    if (!group.practiceQuestionIds.some(id => revisedGeometry.has(id))) return group
+    const ids = new Set(group.practiceQuestionIds)
+    const ordered = new Set<string>()
+    for (const id of ids) {
+      const next = revisedGeometry.get(id)
+      if (!next || inPracticeList(id, true)) ordered.add(id)
+      else if (ids.has(next)) ordered.add(next) // Cross-group revisions stay in their new group.
+    }
+    return { ...group, practiceQuestionIds: [...ordered] }
+  })
+}
+
 const practiceKnowledgeTitles = new Map<string, string>()
 function buildPracticeKnowledge(unit: (typeof loadedTextbookUnits)[number]['unit']) {
   const sections = unit.sections.map(({ id, title, knowledgeGroups }) => ({ id, title, knowledgeGroups: knowledgeGroups?.slice() }))
@@ -203,7 +321,7 @@ const server = createServer(async (request, response) => {
         warnings: report.warnings,
       })),
       publishedPracticeQuestions: loadedPracticeUnits.reduce(
-        (total, unit) => total + unit.questions.filter((question) => question.status === 'published' && listedForClient(question.questionId, true)).length,
+        (total, unit) => total + unit.questions.filter((question) => question.status === 'published' && inPracticeList(question.questionId, true)).length,
         0,
       ),
       practiceSourceItems: loadedPracticeSourceItems.length,
@@ -212,7 +330,7 @@ const server = createServer(async (request, response) => {
         course: unit.catalog.course,
         majorUnit: unit.catalog.majorUnit.id,
         subcategories: unit.catalog.subcategories.length,
-        questions: unit.questions.filter((question) => question.status === 'published' && listedForClient(question.questionId, true)).length,
+        questions: unit.questions.filter((question) => question.status === 'published' && inPracticeList(question.questionId, true)).length,
       })),
     })
   }
@@ -250,12 +368,12 @@ const server = createServer(async (request, response) => {
       .filter((unit) => !majorUnit || unit.catalog.majorUnit.id === majorUnit)
       .map((unit) => {
         const published = unit.questions.filter((question) => question.status === 'published'
-          && (listedForClient(question.questionId, nativePlane)))
+          && (inPracticeList(question.questionId, nativePlane)))
         const knowledge = practiceKnowledgeByUnit.get(unit.catalog.majorUnit.id)
         return {
           ...unit.catalog,
           ...(knowledge && { knowledge: { ...knowledge,
-            sections: knowledge.sections.map((section) => ({ ...section, groups: groupsForClient(section.groups, nativePlane) })),
+            sections: knowledge.sections.map((section) => ({ ...section, groups: practicePickerGroups(section.groups, nativePlane) })),
           } }),
           subcategories: unit.catalog.subcategories.filter(({ id }) => subcategoryForClient(unit.catalog.majorUnit.id, id, published.some(q => q.subcategory === id))).map((subcategory) => ({
             ...subcategory,
@@ -283,7 +401,7 @@ const server = createServer(async (request, response) => {
     const questions = loadedPracticeUnits
       .filter((unit) => unit.catalog.majorUnit.id !== 'sets-and-logic')
       .flatMap((unit) => unit.questions)
-      .filter((question) => question.status === 'published' && (listedForClient(question.questionId, nativePlane)))
+      .filter((question) => question.status === 'published' && (inPracticeList(question.questionId, nativePlane)))
       .filter((question) => !subject || question.subject === subject)
       .filter((question) => !course || question.course === course)
       .filter((question) => !majorUnit || question.majorUnit === majorUnit)
