@@ -19,9 +19,9 @@ type Props = {
 }
 
 const functions = ['sin', 'cos', 'tan']
-const marks = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'
+const marks = Array.from('①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕㉖㉗㉘㉙㉚')
 
-export function GeometryPracticeFlow({ question, answers, busy, onBusyChange, onAnswered }: Props) {
+export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyChange, onAnswered }: Props) {
   const { text } = useI18n()
   const [expanded, setExpanded] = useState(false)
   const [failed, setFailed] = useState(false)
@@ -30,14 +30,19 @@ export function GeometryPracticeFlow({ question, answers, busy, onBusyChange, on
   const [zoomed, setZoomed] = useState('')
   const [hintCount, setHintCount] = useState(0)
   const key = exerciseKey(question.questionId)
-  const triangle = (key === '238-1' || key === '238-2') && question.blanks.length === 15
+  const triangle = (key === '238-1' || key === '238-2') && [15,17,21].includes(question.blanks.length)
   const second = key === '238-2'
+  const extended = triangle && question.blanks.length > 15
+  const lengthIndex = extended ? 4 : 2
+  const ratioStarts = extended ? (second ? [5,10,15] : [5,9,13]) : [3,7,11]
   const figure = initialFigure(question)
   const large = question.assets?.find(asset => asset.id === zoomed)
   const rows = triangle ? [] : geometryRows(question)
   const blanks = question.solutionSteps.flatMap(step => step.blankIds)
     .map(id => question.blanks.find(blank => blank.id === id)!)
-  const first = blanks.findIndex(blank => !answers[blank.id]?.resolved)
+  const first = blanks.findIndex(blank => !saved[blank.id]?.resolved)
+  // Keep later saved answers, but reveal them only after the missing calculation.
+  const answers = first < 0 ? saved : Object.fromEntries(blanks.slice(0, first).map(b => [b.id, saved[b.id]]))
   const current = first < 0 ? blanks.length : first
   const mistakes = blanks.flatMap(({ id }, index) => {
     const a = answers[id]
@@ -57,9 +62,13 @@ export function GeometryPracticeFlow({ question, answers, busy, onBusyChange, on
       if (row?.number) return text('式 ', '式 ') + '(' + row.number + ')'
       return text('空欄 ', '选择空 ') + (i + 1)
     }
-    if (i < 3) return [text('求める辺', '待求边'), second ? text('直角辺の平方', '直角边的平方') : text('斜辺の平方', '斜边的平方'), second ? text('直角辺の長さ', '直角边长') : text('斜辺の長さ', '斜边长')][i]
-    const pos = i - 3
-    return functions[Math.floor(pos / 4)] + ' θ · ' +
+    if (extended && i === 2) return text('平方の計算','计算平方和或差')
+    if (extended && i === 3) return text('正の平方根','正平方根')
+    if (i <= lengthIndex) return [text('求める辺', '待求边'), second ? text('直角辺の平方', '直角边的平方') : text('斜辺の平方', '斜边的平方'), second ? text('直角辺の長さ', '直角边长') : text('斜辺の長さ', '斜边长')][i === lengthIndex ? 2 : i]
+    const index = i >= ratioStarts[2] ? 2 : i >= ratioStarts[1] ? 1 : 0
+    const pos = i - ratioStarts[index]
+    if (pos >= 4) return functions[index] + (pos === 5 ? text(' θ · 有理化',' θ · 有理化') : text(' θ · 約分',' θ · 约分'))
+    return functions[index] + ' θ · ' +
       (pos % 4 < 2 ? text('辺の比', '边的比') : text('数値', '数值')) +
       (pos % 2 ? text('の分母', '的分母') : text('の分子', '的分子'))
   }
@@ -133,7 +142,7 @@ export function GeometryPracticeFlow({ question, answers, busy, onBusyChange, on
       {caption && <figcaption><MathText value={caption} /></figcaption>}
       {withLengths && <figcaption className="tr-sides">
         <InlineMath math={second ? 'AC=4' : 'AC=8'} /><InlineMath math={second ? 'AB=8' : 'BC=15'} />
-        <span><InlineMath math={second ? 'BC=' : 'AB='} /><MathText value={label(2)} /></span>
+        <span><InlineMath math={second ? 'BC=' : 'AB='} /><MathText value={label(lengthIndex)} /></span>
       </figcaption>}
     </figure>
   }
@@ -154,26 +163,28 @@ export function GeometryPracticeFlow({ question, answers, busy, onBusyChange, on
       {options(0)}
       {current >= 1 && <>
         <p><MathText value={second ? text('斜辺は $8$、一方の直角辺は $4$ です。三平方の定理より、', '已知斜边长为 $8$，一条直角边长为 $4$。由勾股定理得') : text('直角をつくる二辺の長さは $8$ と $15$ です。三平方の定理より、', '两条直角边长为 $8$ 和 $15$。由勾股定理得')} /></p>
-        {equation(1, <><InlineMath math={second ? 'BC^2=' : 'AB^2='} />{cell(1)}{current >= 2 && <InlineMath math={second ? '=48' : '=289'} />}</>)}
-        {options(1)}
+        {equation(1, <><InlineMath math={second ? 'BC^2=' : 'AB^2='} />{cell(1)}{extended ? <><InlineMath math="=" />{cell(2)}</> : current >= 2 && <InlineMath math={second ? '=48' : '=289'} />}</>)}
+        {options(1, extended ? 2 : 1)}
       </>}
-      {current >= 2 && <>
+      {current >= lengthIndex - (extended ? 1 : 0) && <>
         <p>{text('辺の長さは正なので、式 (1) から正の値を選びます。', '边长为正，对式 (1) 两边取正平方根。')}</p>
-        {equation(2, <><InlineMath math={second ? 'BC=\\sqrt{48}=' : 'AB=\\sqrt{289}='} />{cell(2)}</>)}
-        {options(2)}
+        {equation(2, extended ? <><InlineMath math={second ? 'BC=' : 'AB='} />{cell(3)}<InlineMath math="=" />{cell(4)}</> : <><InlineMath math={second ? 'BC=\\sqrt{48}=' : 'AB=\\sqrt{289}='} />{cell(2)}</>)}
+        {options(extended ? 3 : 2, extended ? 2 : 1)}
       </>}
-      {current >= 3 && <>
+      {current > lengthIndex && <>
         {figure && diagram(figure.assetId, undefined, true)}
         <p><MathText value={text('角 $\\theta$ は頂点 $A$ にあります。この角を基準に辺の比を書き、図と式 (2) の長さを代入しましょう。', '角 $\\theta$ 在顶点 $A$。以这个角为基准写出边的比，再代入图中和式 (2) 中的边长。').replace('$A$', second ? '$B$' : '$A$')} /></p>
         {functions.map((name, index) => {
-          const i = 3 + index * 4
+          const i = ratioStarts[index]
+          const count = (ratioStarts[index+1] ?? blanks.length) - i
           return current >= i && <div className="tr-ratio" key={name}>
             {equation(index + 3, <>
               <InlineMath math={'\\' + name + '\\theta='} />
               {fraction(i)}<InlineMath math="=" />{fraction(i + 2)}
-              {second && current > i + 3 && <InlineMath math={['=\\frac12','=\\frac{\\sqrt3}2','=\\frac1{\\sqrt3}'][index]} />}
+              {Array.from({length:count-4},(_,j) => current >= i+4+j && <span className="tr-reduce" key={j}><InlineMath math="=" />{cell(i+4+j)}</span>)}
+              {second && !extended && current > i + 3 && <InlineMath math={['=\\frac12','=\\frac{\\sqrt3}2','=\\frac1{\\sqrt3}'][index]} />}
             </>)}
-            {options(i, 4)}
+            {options(i, count)}
           </div>
         })}
       </>}

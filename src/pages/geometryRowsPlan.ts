@@ -2,7 +2,7 @@ import type { PublicPracticeQuestion } from '../domain/practice'
 
 // Each row uses one-based positions in the original step sequence. A new
 // segment is shown only after the preceding choices have been submitted.
-export type GeometryRow = { start: number; end: number; terms: string[]; number?: number }
+export type GeometryRow = { start: number; end: number; terms: string[]; number?: number; source?: number; origins?: number[] }
 const chains: Record<string, [number, number][]> = {
   '243-main': [[2,3]], '244-main': [[3,4],[12,13]],
   'example-35-main': [[3,4],[7,8]],
@@ -78,7 +78,7 @@ function template(key: string, n: number, source: string) {
   return value.replace('□', '@' + n + ' ').trim()
 }
 
-export function geometryRows(q: PublicPracticeQuestion) {
+function originalRows(q: PublicPracticeQuestion) {
   const key = exerciseKey(q.questionId)
   const rows: GeometryRow[] = []
   let serial = 0
@@ -102,6 +102,59 @@ export function geometryRows(q: PublicPracticeQuestion) {
     }
     rows.push({ start: n - 1, end: end - 1, terms, number: terms.length ? ++serial : undefined })
     n = end + 1
+  }
+  return rows
+}
+
+// Calculation steps sit on either side of their source blank. Plan the
+// original rows first so formula references and figure anchors never drift.
+export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
+  if (!q.blanks.some(b => b.id.startsWith('calc-'))) return originalRows(q)
+  const source = q.solutionSteps.filter(step => !step.blankIds[0].startsWith('calc-'))
+  const base = originalRows({...q, solutionSteps:source})
+  const key = exerciseKey(q.questionId)
+  const original = source.map(s => q.blanks.findIndex(b => b.id === s.blankIds[0]))
+  const rows: GeometryRow[] = []
+  for (const row of base) {
+    const start = q.blanks.findIndex(b => b.id.startsWith('calc-'+(row.start+1)+'-before-') || b.id === source[row.start].blankIds[0])
+    const end = original[row.end] + q.blanks.filter(b => b.id.startsWith('calc-'+(row.end+1)+'-after-')).length
+    let terms = row.terms
+    if (key === '241-2' && row.start === 9) terms = ['BD=@10','=@11','\\simeq @12\\,\\mathrm m']
+    if (key === '245-4' && row.start === 1) terms = ['=(@2)\\sin\\theta']
+    if (key === '245-3' && row.start === 3) terms = ['AD=@4','=@5']
+    if (key === '245-5' && row.start === 3) terms = ['=(@4)\\sin\\theta','=@5']
+    if (['259-main','270-2','270-3'].includes(key) && row.end > row.start) terms = [terms[0],'=@'+(row.end+1)]
+    if (/^249-[12345]$/.test(key) && row.start >= 5 && row.end > row.start) {
+      const op = key === '249-3' ? '\\cdot ' : '\\div '
+      const pos = row.start+2
+      terms = [terms[0], (['249-2','249-5'].includes(key)?'=':op)+'@'+pos,'=@'+(pos+1)]
+    }
+    if (key === '249-6' && row.start === 6) terms = [terms[0],terms[1],'=@9']
+    if (key === '308-1' && row.start === 0) terms = [terms[0],'=@2']
+    if (key === '249-5' && row.start === 4) terms = ['=\\dfrac{@5}{7}']
+    if (key.startsWith('249-') && row.start < 3 && row.end > row.start) terms = [...terms.slice(0,-1),'=@'+(row.end+1)]
+    if (['260-1','260-2','260-3','259-main'].includes(key) && start < original[row.start]) terms = ['=@'+(row.start+1)]
+    const pieces = new Map<number,string>()
+    for (const term of terms) {
+      const match = term.match(/@(\d+)/)
+      if (match) pieces.set(original[Number(match[1])-1],term.replace(/@(\d+)/g,(_,n) => '@'+(original[Number(n)-1]+1)))
+    }
+    let group: GeometryRow | undefined
+    for (let i = start; i <= end; i++) {
+      const made = q.blanks[i].id.startsWith('calc-')
+      const term = made ? template('', i+1, q.blanks[i].formulaTemplate!) : pieces.get(i)
+      const join = group && term && group.terms.length && /^(=|\\simeq|\\approx|\\div|\\cdot)/.test(term)
+      if (!group || (!join && (made || i === original[row.start]))) {
+        group = {start:i,end:i,terms:[],source:i===start?row.start:undefined,origins:[]}
+        rows.push(group)
+      }
+      group.end = i
+      if (term) group.terms.push(term)
+      if (!made) {
+        group.number = row.number
+        group.origins!.push(original.indexOf(i))
+      }
+    }
   }
   return rows
 }

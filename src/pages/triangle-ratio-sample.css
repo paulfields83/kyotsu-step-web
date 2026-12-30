@@ -212,3 +212,10 @@
 @container (max-width: 21rem) {
   .tr-ratio .tr-math:has(> :nth-child(5)) { gap: .18em; font-size: .78rem; flex-wrap: wrap; }
 }
+
+.tr-reduce { display: inline-flex; align-items: center; gap: .24em; }
+.tr-ratio .tr-math:has(.tr-reduce) { flex-wrap: wrap; }
+.tr-general .tr-equation:has(.gp-term:only-child) .gp-term { max-width: 100%; }
+@container (max-width: 24rem) {
+  .tr-sample:not(.tr-general) .tr-math { flex-wrap: wrap; gap: .2em; font-size: .86rem; }
+}

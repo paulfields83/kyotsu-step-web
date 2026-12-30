@@ -62,11 +62,11 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
   const { text } = useI18n()
   const key = exerciseKey(q.questionId)
   const given = initialFigure(q)
-  const original = blanks.flatMap((blank,i) => blank.formulaTemplate ? [i] : [])
+  const original = blanks.filter(b => !b.id.startsWith('calc-')).flatMap((blank,i) => blank.formulaTemplate ? [i] : [])
   function references(source: string) {
     return source.replace(/式\s*[(（](\d+)[)）]/g, (match, n) => {
       const i = original[Number(n)-1]
-      const number = rows.find(row => row.start <= i && row.end >= i)?.number
+      const number = rows.find(row => row.origins ? row.origins.includes(i) : row.start <= i && row.end >= i)?.number
       return number ? '式 (' + number + ')' : match
     })
   }
@@ -104,7 +104,7 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
       return !first || Number(first[1]) <= current + 1
     })
     // Carry the same annotated diagram forward, never a later construction.
-    const repeat = revisit[key]?.includes(start+1)
+    const repeat = revisit[key]?.includes((row.origins ? (row.source ?? -2) : start)+1)
       ? q.solutionSteps.slice(0,start).flatMap(s => s.content)
         .filter(b => b.type === 'image').at(-1) ?? given : undefined
     const seen = new Set<string>()
@@ -117,7 +117,7 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
           if (seen.has(line)) continue
           seen.add(line)
         }
-        if (block.type === 'latex') {
+        if (block.type === 'latex' && !row.origins) {
           if (['245-3','245-5'].includes(key) && i >= 3) continue
           if ((key === '245-1' && i === 1) || (key === '246-main' && i === 3)) continue
           if (key === '245-4' && i === 1) continue
@@ -135,12 +135,13 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
         blocks.push(<Fragment key={step.id + '/' + block.id}>{content(shown)}</Fragment>)
       }
     }
-    if (current > end && start === 0 && key === '245-1') visible.push('=\\dfrac{BC}{k}')
-    if (current > end && start === 2 && key === '246-main') visible.push('=\\dfrac{CH}{k}')
+    if (!row.origins && current > end && start === 0 && key === '245-1') visible.push('=\\dfrac{BC}{k}')
+    if (!row.origins && current > end && start === 2 && key === '246-main') visible.push('=\\dfrac{CH}{k}')
     const prompt = blanks[start].prompt.split(/【[^】]+】/)
     const solved = stepIds.map(i => {
       const a = answers[blanks[i].id]
-      if (!a?.resolved || !a.explanation) return null
+      if (!a?.resolved || !a.explanation || blanks[i].id.startsWith('calc-')) return null
+      if (blanks[i + 1]?.id.match(/^calc-\d+-after-/)) return null
       const output = a.explanation.split('\n').filter(line => {
         const clean = normalize(line)
         if (!clean || clean === normalize(label(i)) || seen.has(clean)) return false
@@ -154,11 +155,11 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
     return <div key={blanks[start].id} className="gp-step">
       {repeat && diagram(repeat.assetId, repeat.caption)}
       {blocks}
-      {number ? <div className="tr-equation" data-testid={'practice-formula-' + blanks[start].id}>
+      {terms.length ? <div className="tr-equation" data-testid={'practice-formula-' + blanks[start].id}>
         <div className="tr-math">
           {visible.flatMap(splitEquation).map((term,k) => math(term,String(k)))}
         </div>
-        <span className="tr-tag">({number})</span>
+        {number && <span className="tr-tag">({number})</span>}
       </div> : <p className={blanks[start].prompt.trim().length === 3 ? 'gp-alone' : 'gp-inline'}>
         <MathText value={references(prompt[0])} />{cell(start)}<MathText value={references(prompt[1] ?? '')} />
       </p>}
