@@ -14,6 +14,8 @@ type Props = {
   question: PublicPracticeQuestion
   answers: Record<string, Answer>
   busy: boolean
+  sharedFigure?: boolean
+  partId?: string
   onBusyChange: (id: string | null) => void
   onAnswered: (id: string, answer: Answer) => void
 }
@@ -21,7 +23,7 @@ type Props = {
 const functions = ['sin', 'cos', 'tan']
 const marks = Array.from('①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕㉖㉗㉘㉙㉚')
 
-export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyChange, onAnswered }: Props) {
+export function GeometryPracticeFlow({ question, answers: saved, busy, sharedFigure, partId, onBusyChange, onAnswered }: Props) {
   const { text } = useI18n()
   const [expanded, setExpanded] = useState(true)
   const [failedOption, setFailedOption] = useState<string>()
@@ -45,15 +47,20 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
   const answers = first < 0 ? saved : Object.fromEntries(blanks.slice(0, first).map(b => [b.id, saved[b.id]]))
   const current = first < 0 ? blanks.length : first
   const submitting = useRef(false)
+  const optionId = (id: string) => 'practice-options-' + (partId ? partId + '-' : '') + id
+  const reviewTitle = 'tr-review-title-' + question.questionId
+  const previousIndex = useRef(current)
   const panel = useRef<HTMLDivElement>(null)
   useEffect(() => {
-    if (!current || !panel.current) return
+    const moved = previousIndex.current !== current
+    previousIndex.current = current
+    if ((!moved && partId) || !current || !panel.current) return
     const el = panel.current
     const rect = el.getBoundingClientRect()
     if (rect.bottom > window.innerHeight-85 || rect.top < 120) {
       window.scrollTo({top:window.scrollY+rect.top-Math.max(140,window.innerHeight*.42),behavior:'instant'})
     }
-  }, [current])
+  }, [current, partId])
   const mistakes = blanks.flatMap(({ id }, index) => {
     const a = answers[id]
     return a?.resolved && (!a.correct || a.firstWrong) ? [index] : []
@@ -112,14 +119,14 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
       </span>
     )
     if (i !== current) return <span className="tr-cell tr-wait" aria-hidden="true">{marks[i]}</span>
-    return <button type="button" className="tr-cell tr-active" aria-controls={expanded ? "practice-options-" + blanks[i].id : undefined} disabled={busy}
+    return <button type="button" className="tr-cell tr-active" aria-controls={expanded ? optionId(blanks[i].id) : undefined} disabled={busy}
       aria-expanded={expanded} aria-label={marks[i] + ' ' + field(i)}
       onClick={() => setExpanded(open => !open)}>{marks[i]}</button>
   }
 
   function options(start: number, count = 1) {
     if (!expanded || current < start || current >= start + count) return null
-    return <div ref={panel} key={blanks[current].id} className="tr-options" id={"practice-options-" + blanks[current].id} role="group" aria-label={field(current)}>
+    return <div ref={panel} key={blanks[current].id} className="tr-options" id={optionId(blanks[current].id)} role="group" aria-label={field(current)}>
       {failedOption ? <>
         <span role="alert">{text('解答を送信できませんでした。', '提交失败。')}</span>
         <button type="button" disabled={busy} onClick={() => choose(failedOption)}>
@@ -149,6 +156,7 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
   }
 
   function diagram(assetId: string, caption?: string, withLengths = false) {
+    if (sharedFigure && figure?.assetId === assetId && !withLengths) return null
     const asset = question.assets?.find(a => a.id === assetId)
     if (!asset) return null
     return <figure className="tr-figure">
@@ -173,7 +181,7 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
         {text('誤答を確認する', '查看错答')}（{mistakes.length}）
       </button>
     </div>
-    {!triangle ? <GeometryRows {...{question, rows, current, answers, blanks, label, cell, options, diagram, expanded, busy}}
+    {!triangle ? <GeometryRows {...{question, rows, current, answers, blanks, label, cell, options, optionId, diagram, expanded, busy}}
       toggle={() => setExpanded(open => !open)} /> : <div className="tr-work">
       <p><MathText value={text('図の $\\theta$ は「シータ」と読みます。直角の向かいにある辺が斜辺です。', '图中的 $\\theta$ 读作“西塔”。直角对面的边就是斜边。')} /></p>
       <p>{text('先に求める辺は ', '先求 ')}{cell(0)}{text(' です。', '。')}</p>
@@ -206,8 +214,8 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
         })}
       </>}
     </div>}
-    <dialog ref={review} className="tr-dialog" aria-labelledby="tr-review-title">
-      <header><strong id="tr-review-title">{text('誤答の確認', '错答记录')}（{mistakes.length}）</strong>
+    <dialog ref={review} className="tr-dialog" aria-labelledby={reviewTitle}>
+      <header><strong id={reviewTitle}>{text('誤答の確認', '错答记录')}（{mistakes.length}）</strong>
         <button type="button" onClick={() => review.current?.close()}>{text('閉じる', '关闭')}</button></header>
       {mistakes.map(i => {
         const a = answers[blanks[i].id]

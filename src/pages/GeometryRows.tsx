@@ -20,6 +20,7 @@ type Props = {
   label: (i: number) => string
   cell: (i: number) => ReactNode
   options: (start: number, count: number) => ReactNode
+  optionId: (id: string) => string
   diagram: (assetId: string, caption?: string) => ReactNode
 }
 
@@ -59,7 +60,7 @@ export function splitEquation(value: string) {
 }
 
 export function GeometryRows({ question: q, rows, current, blanks, answers, busy, expanded,
-  toggle, label, cell, options, diagram }: Props) {
+  toggle, label, cell, options, optionId, diagram }: Props) {
   const { text } = useI18n()
   const key = exerciseKey(q.questionId)
   const given = initialFigure(q)
@@ -90,7 +91,7 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
     })
     const body = <InlineMath math={'\\displaystyle ' + latex} />
     return live ? <button type="button" key={id} className="gp-term gp-active" disabled={busy}
-      aria-expanded={expanded} aria-controls={expanded ? 'practice-options-' + blanks[current].id : undefined}
+      aria-expanded={expanded} aria-controls={expanded ? optionId(blanks[current].id) : undefined}
       aria-label={text('式の空欄を選ぶ ', '选择公式中的空格 ') + (current+1)} onClick={toggle}>{body}</button>
       : <span key={id} className="gp-term">{body}</span>
   }

@@ -1,3 +1,4 @@
+import { GeometryExercise, type LoadedPart } from './GeometryExercise'
 import { lookupRanges } from './PracticeTrigTable'
 import { gradeGeometryChoice, pendingChoice } from './geometryAnswer'
 import { GeometryPracticeFlow } from './TriangleRatioSample'
@@ -384,6 +385,29 @@ function PracticeBlankLine({
   )
 }
 
+async function restoreAnswers(value: PublicPracticeQuestion) {
+  const restored = value.nativeGuidance ? {} : readReviewedPracticeProgress(value)
+  if (isGeometryId(value.questionId)) {
+    const key = reviewedPracticeProgressKey(value)
+    // Earlier versions stored only the first wrong option while awaiting a retry.
+    // Recover its grade before exposing any choices for this question.
+    const pending = pendingChoice(value, restored)
+    if (pending) {
+      const { blank, option } = pending
+      const answer = await gradeGeometryChoice(value, blank, option)
+      restored[blank.id] = answer
+    }
+    try {
+      localStorage.setItem(key+':size',String(value.solutionSteps.flatMap(step => step.blankIds).length))
+      if (pending || (Object.keys(restored).length && !localStorage.getItem(key))) {
+        localStorage.setItem(key,JSON.stringify(restored))
+      }
+      localStorage.removeItem(key+':retry')
+    } catch { /* Answering is still possible without storage. */ }
+  }
+  return restored
+}
+
 export function PracticeSessionPage() {
   const { questionId = '' } = useParams()
   return <PracticeSession key={questionId} questionId={questionId} />
@@ -391,6 +415,7 @@ export function PracticeSessionPage() {
 
 function PracticeSession({ questionId }: { questionId: string }) {
   const { text } = useI18n()
+  const [parts, setParts] = useState<LoadedPart[]>([])
   const [question, setQuestion] = useState<PublicPracticeQuestion | undefined>()
   const [loading, setLoading] = useState(true)
   const [loadError, setLoadError] = useState(false)
@@ -418,36 +443,18 @@ function PracticeSession({ questionId }: { questionId: string }) {
 
   useEffect(() => {
     let current = true
-    setLoading(true)
-    setLoadError(false)
-    setBusyBlankId(null)
-    practiceRepository.getQuestion(questionId)
-      .then(async (value) => {
-        if (!current) return
-        setQuestion(value)
-        const restored = value?.nativeGuidance ? {} : readReviewedPracticeProgress(value)
-        if (value && isGeometryId(value.questionId)) {
-          const key = reviewedPracticeProgressKey(value)
-          // Earlier versions stored only the first wrong option while awaiting a retry.
-          // Recover its grade before exposing any choices for this question.
-          const pending = pendingChoice(value, restored)
-          if (pending) {
-            const { blank, option } = pending
-            const answer = await gradeGeometryChoice(value, blank, option)
-            if (!current) return
-            restored[blank.id] = answer
-          }
-          try {
-            localStorage.setItem(key+':size',String(value.solutionSteps.flatMap(step => step.blankIds).length))
-            if (pending || (Object.keys(restored).length && !localStorage.getItem(key))) {
-              localStorage.setItem(key,JSON.stringify(restored))
-            }
-            localStorage.removeItem(key+':retry')
-          } catch { /* Answering is still possible without storage. */ }
-        }
-        setAnswers(restored)
-      })
-      .catch(() => { if (current) setLoadError(true) })
+    const ids = exerciseParts(questionId)
+    Promise.all(ids.map(async id => {
+      const value = await practiceRepository.getQuestion(id)
+      if (!current || !value || value.questionId !== id) throw new Error('Missing practice question ' + id)
+      return { question: value, answers: await restoreAnswers(value) }
+    })).then(items => {
+      if (!current) return
+      const item = items[ids.indexOf(questionId)]
+      setQuestion(item.question)
+      setAnswers(item.answers)
+      if (items.length > 1) setParts(items)
+    }).catch(() => { if (current) setLoadError(true) })
       .finally(() => { if (current) setLoading(false) })
     return () => { current = false }
   }, [questionId])
@@ -503,9 +510,9 @@ function PracticeSession({ questionId }: { questionId: string }) {
   const isGeometryMeasurement = isGeometryMeasurementPractice(question)
   const geometryFlow = isGeometryMeasurement && /^math-(?:geo|trig)-practice-(?:practice|example|exercise)-/.test(question.questionId)
     && !question.interaction.retryUntilCorrect && question.solutionSteps.every(step => step.blankIds.length === 1)
-  const parts = exerciseParts(question.questionId)
-  const nextPart = parts[parts.indexOf(question.questionId) + 1]
-  const nextId = nextPart ?? (geometryRoute && order.includes(questionId) ? order[order.indexOf(questionId)+1] : undefined)
+  const lastId = parts.at(-1)?.question.questionId ?? questionId
+  const nextId = geometryRoute && order.includes(lastId) ? order[order.indexOf(lastId)+1] : undefined
+  if (parts.length) return <GeometryExercise parts={parts} requestedId={questionId} order={order} nextId={nextId} />
   const navigation = geometryRoute ? {geometryOrder:order} : undefined
   const formulaNumbers = new Map(orderedBlankIds.filter(id => blankById.get(id)?.formulaTemplate)
     .map((id, index) => [id, index + 1] as const))
@@ -583,11 +590,6 @@ function PracticeSession({ questionId }: { questionId: string }) {
       <article className="question-paper">
         {isGeometryMeasurement && <div className="geo-stem-label">
           <strong>{text('問題', '题目')}</strong>
-          {parts.length > 1 && <nav aria-label={text('小問', '小问')}>{parts.map((id, index) => (
-            <Link key={id} to={sessionHref(id)} state={navigation} aria-current={questionId === id ? 'page' : undefined}>
-              ({index + 1})
-            </Link>
-          ))}</nav>}
         </div>}
         <ContentRenderer blocks={geometryFlow ? question.stem.filter(block => block.type !== 'image') : question.stem} assets={assets} mathInText={hasGuidedMath || question.majorUnit === 'sets-and-logic-zip'} />
       </article>
@@ -689,7 +691,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
           {geometryRoute ? <div className="geo-complete-actions">
             <Link className="v2-secondary-action" to={listHref}>{text('問題一覧へ戻る', '返回题目列表')}</Link>
             {nextId && <Link className="v2-primary-action" to={sessionHref(nextId)} state={navigation}>
-              {nextPart ? text('次の小問へ', '下一小问') : text('次の問題へ', '下一题')}
+              {text('次の問題へ', '下一题')}
             </Link>}
           </div> : <Link className="v2-primary-action" to="/learn">{text('問題一覧へ戻る', '返回题目列表')}</Link>}
         </div>

@@ -57,48 +57,92 @@ it.each([
   expect(screen.queryByRole('link')).toBeNull()
   fireEvent.click(fold)
   fireEvent.click(screen.getByRole('link',{name:/テスト問題/}))
-  const option = async (id:string,value:string) => {
+  const part = (i:number) => screen.findByRole('region',{name:'小問 '+i})
+  const option = async (i:number,id:string,value:string) => {
     const panel = await waitFor(()=> {
-      const p=document.getElementById('practice-options-'+id)
+      const p=document.getElementById('practice-options-'+base+'-'+i+'-'+id)
       if (!p) throw Error('Waiting for '+id)
       return p
     })
-    expect(document.querySelectorAll('.tr-options')).toHaveLength(1)
     fireEvent.click(within(panel).getByText(value))
   }
-  await option('a','22')
-  await waitFor(() => expect(document.getElementById('practice-options-b')).toBeTruthy())
-  expect(document.getElementById('practice-options-a')).toBeNull()
-  expect(screen.queryByText('もう一度')).toBeNull()
-  expect(screen.getByTestId('practice-blank-resolved-a').textContent).toContain('11')
-  expect(document.querySelector('.tr-record')?.textContent).toMatch(/22.*11/)
+  const first = await part(1)
+  expect(screen.getAllByRole('region',{name:/小問/})).toHaveLength(catalog.length)
+  expect(screen.queryByRole('navigation',{name:'小問'})).toBeNull()
+  expect(document.querySelectorAll('.tr-options')).toHaveLength(catalog.length)
+  await option(1,'a','22')
+  await within(first).findByTestId('practice-blank-resolved-a')
+  expect(within(first).getByTestId('practice-blank-resolved-a').textContent).toContain('11')
+  expect(first.querySelector('.tr-record')?.textContent).toMatch(/22.*11/)
   expect(practiceRepository.submitAnswer).toHaveBeenCalledTimes(1)
-  await option('b','22')
-  await screen.findByText('この問題は完了しました。')
-  expect(document.querySelectorAll('.tr-options')).toHaveLength(0)
-  expect(document.querySelectorAll('.tr-record')).toHaveLength(2)
-  fireEvent.click(await screen.findByRole('link',{name:'問題一覧へ戻る'}))
+  await option(1,'b','22')
+  await within(first).findByTestId('practice-blank-resolved-b')
+  expect(first.querySelector('.tr-options')).toBeNull()
+  expect(screen.queryByText('この問題は完了しました。')).toBeNull()
+  expect(screen.queryByText('次の小問へ')).toBeNull()
+  await option(2,'a','22')
+  await within(await part(2)).findByTestId('practice-blank-resolved-a')
+  fireEvent.click(screen.getByRole('link',{name:/問題一覧へ/}))
   const resume=await screen.findByRole('link',{name:/続きから/})
   expect(resume.getAttribute('href')).toContain(base+'-2')
   fireEvent.click(resume)
-  await option('a','22')
-  await screen.findByText(/誤答を確認する（1）/)
-  await waitFor(()=>expect(document.getElementById('practice-options-b')).toBeTruthy())
-  fireEvent.click(screen.getByRole('link',{name:/問題一覧へ/}))
-  fireEvent.click(await screen.findByRole('link',{name:/続きから/}))
-  await screen.findByText(/誤答を確認する（1）/)
-  expect(document.getElementById('practice-options-a')).toBeNull()
-  await option('b','11')
-  expect((await screen.findByText('次の小問へ')).getAttribute('href')).toContain(base+'-3')
-  expect(practiceRepository.submitAnswer).toHaveBeenCalledTimes(4)
+  expect((await part(1)).querySelectorAll('.tr-record')).toHaveLength(2)
+  expect((await part(2)).querySelectorAll('.tr-record')).toHaveLength(1)
+  await option(2,'b','11')
+  for(let i=3;i<=catalog.length;i++){
+    await option(i,'a','11')
+    await option(i,'b','11')
+  }
+  await screen.findByText('この問題は完了しました。')
+  expect(practiceRepository.submitAnswer).toHaveBeenCalledTimes(catalog.length*2)
+  expect(document.querySelectorAll('.tr-options')).toHaveLength(0)
   fireEvent.click(screen.getByRole('button',{name:'この問題を最初から'}))
   expect(document.querySelectorAll('.tr-record')).toHaveLength(0)
-  expect(document.getElementById('practice-options-a')).toBeTruthy()
+  expect(document.querySelectorAll('.tr-options')).toHaveLength(catalog.length)
+})
+
+it('prints a shared stem and figure once, and waits to reveal previous results', async () => {
+  vi.stubGlobal('scrollTo',vi.fn())
+  const base='math-trig-practice-practice-245'
+  const q=makePart('geometry-measurement','acute-ratios',base)
+  const parts=['1','2','3','4','5'].map(q)
+  const ids=parts.map(p=>p.questionId)
+  for(const [i,p] of parts.entries()){
+    p.stem=[{id:'stem',type:'text',text:'共通条件。辺'+i+'を求めよ。'},
+      {id:'image',type:'image',assetId:'figure',alt:'共通図'}]
+    p.assets=[{id:'figure',type:'image',src:'/api/'+p.questionId+'/assets/common.svg',alt:'共通図'}]
+  }
+  parts[1].stem.push({id:'prior',type:'text',text:'ここで使う 245 (1) の結果：前問の値'})
+  vi.mocked(practiceRepository.getQuestion).mockImplementation(async id=>parts.find(p=>p.questionId===id))
+  vi.mocked(practiceRepository.submitAnswer).mockImplementation(async(_q,_b,ids)=>({
+    resolved:true,correct:true,selectedOptionIds:ids,correctOptionIds:ids,
+  }))
+  render(<MemoryRouter initialEntries={[{pathname:'/practice/session/'+ids[0],
+    state:{geometryOrder:[...ids,'math-trig-practice-practice-246-main']}}]}>
+    <Routes><Route path="/practice/session/:questionId" element={<PracticeSessionPage/>}/></Routes>
+  </MemoryRouter>)
+  await screen.findByText('共通条件。')
+  expect(screen.getAllByRole('img',{name:'共通図'})).toHaveLength(1)
+  expect(screen.getAllByText(/辺[0-4]を求めよ/)).toHaveLength(5)
+  expect(screen.queryByText(/前問の値/)).toBeNull()
+  for (const [i,id] of ids.entries()){
+    for(const b of ['a','b']){
+      const panel=await waitFor(()=>{
+        const el=document.getElementById('practice-options-'+id+'-'+b)
+        if (!el) throw Error('Missing '+id)
+        return el
+      })
+      fireEvent.click(within(panel).getByText('11'))
+    }
+    if (i===0) await screen.findByText(/前問の値/)
+  }
+  const next=await screen.findByRole('link',{name:'次の問題へ'})
+  expect(next.getAttribute('href')).toContain('246-main')
 })
 
 it('recovers a pending mistake and only resends the original choice on a network error', async () => {
   vi.stubGlobal('scrollTo', vi.fn())
-  const question = makePart('geometric-properties', 'theme-1', 'math-geo-practice-practice-150')('1')
+  const question = makePart('geometric-properties', 'theme-1', 'math-geo-practice-practice-152')('main')
   const key = 'kyotsu-geometry-guided-practice:' + question.questionId + ':r1:retry'
   localStorage.setItem(key, JSON.stringify({ blank: 'a', option: 'y', reason: 'first try' }))
   vi.mocked(practiceRepository.getQuestion).mockResolvedValue(question)
