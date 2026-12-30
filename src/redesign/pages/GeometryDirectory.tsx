@@ -30,7 +30,7 @@ export function GeometryDirectory({section, questions, catalog, returnId}: Props
   const [open, setOpen] = useState(() => new Set([...(saved?.open ?? []), (selected ?? groups[0]).id]))
   const wrap = useRef<HTMLDivElement>(null)
   const [states, setStates] = useState(() => new Map(parts.map(q => [q.questionId,partState(q)])))
-  const progress = questions.map(q => rowProgress(q.questionId,states,last))
+  const progress = questions.map(q => rowProgress(q.questionId,states))
   const count = progress.filter(row => row.complete).length
 
   // Only older saved answers lack the question size. Read these once, not the whole bank.

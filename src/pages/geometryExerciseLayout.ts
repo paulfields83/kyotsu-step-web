@@ -87,17 +87,12 @@ export function exerciseLayout(questions: Question[]) {
     split('円に内接する四角形 $ABCD$ で、$AB=4,BC=3,CD=1,DA=2$ とします。',
       ['対角線 $AC$ を求めよ。','四角形 $ABCD$ の面積を求めよ。'])
   }
-  const parts = stems.map((blocks,i) => {
+  const parts = stems.map(blocks => {
     const result = (b: Block) => b.type === 'text' && b.text.startsWith('ここで使う ')
     const starred = blocks.some(b => b.type === 'text' && b.text === '＊')
     const previous = blocks.filter(result).map(b => b.type === 'text'
       ? {...b, text:b.text.replace(/^ここで使う .*?(\(\d+\)) の結果：/,'$1 の結果より、')} : b)
-    const requires = previous.flatMap(b => {
-      const number = b.type === 'text' && b.text.match(/^\((\d+)\)/)
-      return number ? [Number(number[1])-1] : []
-    })
-    if (i > 0 && questions[i].questionId.startsWith('math-trig-practice-practice-268-')) requires.push(0)
-    return { prompt: blocks.filter(b => !result(b) && !(b.type === 'text' && b.text === '＊')), previous, requires, starred }
+    return { prompt: blocks.filter(b => !result(b) && !(b.type === 'text' && b.text === '＊')), previous, starred }
   })
   return { shared, parts }
 }

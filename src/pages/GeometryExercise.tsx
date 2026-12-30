@@ -16,8 +16,7 @@ type Answer = PracticeAnswerResult & { selectedLabel: string }
 export type LoadedPart = { question: Question; answers: Record<string, Answer> }
 type Props = { parts: LoadedPart[]; requestedId: string; order: string[]; nextId?: string }
 
-// Keep the drawing with its own prompt, even if the answer still depends on
-// a preceding part. Later construction steps remain in GeometryPracticeFlow.
+// Each revealed part has its own drawing. Construction steps stay in GeometryPracticeFlow.
 function PartDiagram({question}: {question: Question}) {
   const { text } = useI18n()
   const zoom = useRef<HTMLDialogElement>(null)
@@ -68,16 +67,34 @@ export function GeometryExercise({parts, requestedId, order, nextId}: Props) {
   const list = directoryHref(requestedId)
   const counts = items.map(({question,answers}) => question.blanks.filter(b => answers[b.id]?.resolved).length)
   const total = items.reduce((sum,item) => sum + item.question.blanks.length,0)
-  const done = counts.reduce((sum,n) => sum + n,0)
-  const complete = items.map(({question},i) => counts[i] === question.blanks.length)
+  // A legacy session may have answers beyond a gap. Keep them in storage,
+  // but expose only the completed prefix and the first unfinished part.
+  const active = counts.findIndex((n,i) => n < items[i].question.blanks.length)
+  const visible = active < 0 ? items.length : active + 1
+  const done = counts.slice(0,visible).reduce((sum,n) => sum+n,0)
+  const focusIndex = active < 0 ? items.findIndex(item => item.question.questionId === requestedId) : active
+  const lastActive = useRef(active)
 
   useEffect(() => {
-    if (requestedId === first.questionId) return
-    const frame = requestAnimationFrame(() => target.current?.scrollIntoView?.({block:'start'}))
+    const prior = lastActive.current
+    lastActive.current = active
+    if (focusIndex <= 0 || (active < 0 && prior >= 0)) return
+    const frame = requestAnimationFrame(() => {
+      const section = target.current
+      if (!section) return
+      if (prior === active) {
+        section.scrollIntoView?.({block:'start'})
+      } else {
+        // Leave room above the next prompt for the last graded answer.
+        const delta = section.getBoundingClientRect().top - Math.max(180, window.innerHeight * .38)
+        if (delta > 0) window.scrollBy({top:delta, behavior:'instant'})
+      }
+    })
     return () => cancelAnimationFrame(frame)
-  }, [first.questionId, requestedId])
+  }, [active, focusIndex])
 
   function record(i: number, id: string, answer: Answer) {
+    if (i !== active) return
     const {question, answers} = items[i]
     const next = {...answers, [id]:answer}
     setItems(current => current.map((item,j) => j === i ? {...item, answers:next} : item))
@@ -113,30 +130,27 @@ export function GeometryExercise({parts, requestedId, order, nextId}: Props) {
       <div className="geo-stem-label"><strong>{text('問題','题目')}</strong></div>
       <ContentRenderer blocks={layout.shared} mathInText />
     </article>}
-    {items.map(({question,answers},i) => {
+    {items.slice(0,visible).map(({question,answers},i) => {
       const {questionId:id, assets} = question
-      const {prompt, previous, requires, starred} = layout.parts[i]
-      const ready = requires.every(part => complete[part]) || counts[i] > 0
+      const {prompt, previous, starred} = layout.parts[i]
       const images = question.referenceTable?.flatMap(key => assets?.filter(a => a.id === key) ?? [])
-      return <section key={id} ref={requestedId===id ? target : undefined} className="geo-part"
+      return <section key={id} ref={focusIndex === i ? target : undefined} className="geo-part"
         aria-label={text('小問 ', '小问 ') + (i+1)}>
         <div className="geo-part-prompt">
           <strong>{starred && '＊'}({i+1})</strong>
           {!!prompt.length && <ContentRenderer blocks={prompt} assets={assets} mathInText />}
         </div>
         <PartDiagram question={question} />
-        {ready ? <>
-          {!!previous.length && <ContentRenderer blocks={previous} mathInText />}
-          {!!images?.length && !question.blanks.some(b => lookupRanges[b.id]) &&
-            <TrigonometryReferenceTable images={images} />}
-          <GeometryPracticeFlow key={attempt} question={question} partId={id}
-            answers={answers} busy={!!busy} onBusyChange={setBusy}
-            onAnswered={(blankId,answer) => record(i,blankId,answer)} />
-          {complete[i] && <Completion question={question} answers={answers} />}
-        </> : <p className="geo-wait">{text('前の小問の結果を使います。','本问将用到前面小问的结果。')}</p>}
+        {!!previous.length && <ContentRenderer blocks={previous} mathInText />}
+        {!!images?.length && !question.blanks.some(b => lookupRanges[b.id]) &&
+          <TrigonometryReferenceTable images={images} />}
+        <GeometryPracticeFlow key={attempt} question={question} partId={id}
+          answers={answers} busy={!!busy} onBusyChange={setBusy}
+          onAnswered={(blankId,answer) => record(i,blankId,answer)} />
+        {i !== active && <Completion question={question} answers={answers} />}
       </section>
     })}
-    {done === total && <div className="v2-empty-card">
+    {active < 0 && <div className="v2-empty-card">
       <strong>{text('この問題は完了しました。','这道题已完成。')}</strong>
       <div className="geo-complete-actions">
         <Link className="v2-secondary-action" to={list}>{text('問題一覧へ戻る','返回题目列表')}</Link>

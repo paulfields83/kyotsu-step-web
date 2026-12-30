@@ -77,11 +77,11 @@ export function partState(q: Summary): PartState {
   } catch { return 'new' }
 }
 
-export function rowProgress(id: string, states: Map<string,PartState>, last?: string) {
+export function rowProgress(id: string, states: Map<string,PartState>) {
   const parts = exerciseParts(id)
-  const done = parts.filter(p => states.get(p) === 'done').length
-  const started = parts.find(p => states.get(p) === 'started')
-  const resume = last && parts.includes(last) && states.get(last) === 'started' ? last : started
-  const target = resume ?? parts.find(p => states.get(p) !== 'done') ?? parts[0]
-  return {done, target, total:parts.length, complete:done === parts.length, started:!!started || done > 0}
+  const firstOpen = parts.findIndex(p => states.get(p) !== 'done')
+  const done = firstOpen < 0 ? parts.length : firstOpen
+  const target = parts[done] ?? parts[0]
+  const started = parts.some(p => states.get(p) === 'started' || states.get(p) === 'done')
+  return {done, target, total:parts.length, complete:done === parts.length, started}
 }

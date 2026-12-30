@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-li
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { afterEach, expect, it, vi } from 'vitest'
 import type { PublicPracticeQuestion } from '../domain/practice'
+import { progressKey, rowProgress } from '../domain/geometryDirectory'
 import { PracticeSessionPage } from './PracticeSessionPage'
 import { practiceRepository } from '../repositories/practiceRepository'
 import { LearningHubPage } from '../redesign/pages/LearningHubPage'
@@ -67,17 +68,20 @@ it.each([
     fireEvent.click(within(panel).getByText(value))
   }
   const first = await part(1)
-  expect(screen.getAllByRole('region',{name:/小問/})).toHaveLength(catalog.length)
+  expect(screen.getAllByRole('region',{name:/小問/})).toHaveLength(1)
   expect(screen.queryByRole('navigation',{name:'小問'})).toBeNull()
-  expect(document.querySelectorAll('.tr-options')).toHaveLength(catalog.length)
+  expect(document.querySelectorAll('.tr-options')).toHaveLength(1)
   await option(1,'a','22')
   await within(first).findByTestId('practice-blank-resolved-a')
   expect(within(first).getByTestId('practice-blank-resolved-a').textContent).toContain('11')
   expect(first.querySelector('.tr-record')?.textContent).toMatch(/22.*11/)
   expect(practiceRepository.submitAnswer).toHaveBeenCalledTimes(1)
+  expect(screen.queryByRole('region',{name:'小問 2'})).toBeNull()
   await option(1,'b','22')
   await within(first).findByTestId('practice-blank-resolved-b')
   expect(first.querySelector('.tr-options')).toBeNull()
+  expect((await part(2)).querySelector('.tr-options')).toBeTruthy()
+  expect(screen.queryByRole('region',{name:'小問 3'})).toBeNull()
   expect(screen.queryByText('この問題は完了しました。')).toBeNull()
   expect(screen.queryByText('次の小問へ')).toBeNull()
   await option(2,'a','22')
@@ -98,7 +102,8 @@ it.each([
   expect(document.querySelectorAll('.tr-options')).toHaveLength(0)
   fireEvent.click(screen.getByRole('button',{name:'この問題を最初から'}))
   expect(document.querySelectorAll('.tr-record')).toHaveLength(0)
-  expect(document.querySelectorAll('.tr-options')).toHaveLength(catalog.length)
+  expect(screen.getAllByRole('region',{name:/小問/})).toHaveLength(1)
+  expect(document.querySelectorAll('.tr-options')).toHaveLength(1)
 })
 
 it('prints the stem once and a zoomable diagram above every part without revealing previous results', async () => {
@@ -122,16 +127,15 @@ it('prints the stem once and a zoomable diagram above every part without reveali
     <Routes><Route path="/practice/session/:questionId" element={<PracticeSessionPage/>}/></Routes>
   </MemoryRouter>)
   await screen.findByText('共通条件。')
-  expect(screen.getAllByRole('img',{name:'共通図'})).toHaveLength(5)
-  for(const [i,id] of ids.entries()){
-    const region = screen.getByRole('region',{name:'小問 '+(i+1)})
+  expect(screen.queryByText(/前問の値/)).toBeNull()
+  for (const [i,id] of ids.entries()){
+    const region = await screen.findByRole('region',{name:'小問 '+(i+1)})
+    expect(screen.getAllByRole('img',{name:'共通図'})).toHaveLength(i+1)
+    expect(screen.getAllByText(/辺[0-4]を求めよ/)).toHaveLength(i+1)
+    expect(document.querySelectorAll('.tr-options')).toHaveLength(1)
     const diagram = within(region).getByRole('img',{name:'共通図'})
     expect(diagram.getAttribute('src')).toBe('/api/'+id+'/assets/common.svg')
     expect(within(region).getByRole('button',{name:/図を拡大/})).toBeTruthy()
-  }
-  expect(screen.getAllByText(/辺[0-4]を求めよ/)).toHaveLength(5)
-  expect(screen.queryByText(/前問の値/)).toBeNull()
-  for (const [i,id] of ids.entries()){
     for(const b of ['a','b']){
       const panel=await waitFor(()=>{
         const el=document.getElementById('practice-options-'+id+'-'+b)
@@ -145,6 +149,38 @@ it('prints the stem once and a zoomable diagram above every part without reveali
   expect(screen.getAllByRole('img',{name:'共通図'})).toHaveLength(5)
   const next=await screen.findByRole('link',{name:'次の問題へ'})
   expect(next.getAttribute('href')).toContain('246-main')
+})
+
+it('keeps a saved later part hidden until the earlier gap is finished, including deep links',async()=>{
+  vi.stubGlobal('scrollTo',vi.fn())
+  const make=makePart('geometry-measurement','acute-ratios','math-trig-practice-practice-239')
+  const parts=['1','2','3'].map(make)
+  const ids=parts.map(p=>p.questionId)
+  const answer={resolved:true,correct:true,selectedOptionIds:['x'],correctOptionIds:['x'],selectedLabel:'11'}
+  localStorage.setItem(progressKey(parts[0]), JSON.stringify({a:answer}))
+  localStorage.setItem(progressKey(parts[2]), JSON.stringify({a:answer,b:answer}))
+  expect(rowProgress(ids[0],new Map([[ids[1],'started'],[ids[2],'done']]))).toMatchObject({target:ids[0],done:0})
+  vi.mocked(practiceRepository.getQuestion).mockImplementation(async id=>parts.find(q=>q.questionId===id))
+  vi.mocked(practiceRepository.listQuestions).mockResolvedValue(parts)
+  vi.mocked(practiceRepository.submitAnswer).mockResolvedValue(answer)
+  render(<MemoryRouter initialEntries={['/practice/session/'+ids[2]]}>
+    <Routes><Route path="/practice/session/:questionId" element={<PracticeSessionPage/>}/></Routes>
+  </MemoryRouter>)
+  await screen.findByRole('region',{name:'小問 1'})
+  expect(screen.getAllByRole('region',{name:/小問/})).toHaveLength(1)
+  for (const [i,b] of [[0,'b'],[1,'a'],[1,'b']] as const) {
+    const panel=await waitFor(()=>{
+      const el=document.getElementById('practice-options-'+ids[i]+'-'+b)
+      if(!el) throw Error('Missing '+b)
+      return el
+    })
+    expect(screen.queryByRole('region',{name:'小問 3'})).toBeNull()
+    fireEvent.click(within(panel).getByText('11'))
+  }
+  await screen.findByText('この問題は完了しました。')
+  expect(screen.getAllByRole('region',{name:/小問/})).toHaveLength(3)
+  expect(practiceRepository.submitAnswer).toHaveBeenCalledTimes(3)
+  expect(document.querySelectorAll('.tr-options')).toHaveLength(0)
 })
 
 it('recovers a pending mistake and only resends the original choice on a network error', async () => {
