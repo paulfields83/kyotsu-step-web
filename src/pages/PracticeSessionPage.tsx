@@ -1,3 +1,4 @@
+import { InlineMath } from 'react-katex'
 import { GuidedPracticePage } from './GuidedPracticePage'
 import { Check, Circle, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
@@ -151,7 +152,7 @@ function PracticeBlankLine({
   const filledFormula = formulaTemplate && fillResolvedMathHoles(formulaTemplate, [blank.id], formulaValue
     ? { [blank.id]: { resolved: true, value: formulaValue.replace(/^\$|\$$/g, '') } }
     : undefined, (value, state) => revealCorrectFormula
-    ? markMathHole(state === 'resolved' ? value : String.raw`\phantom{00}`, state === 'resolved' ? 'active' : state)
+    ? state === 'resolved' ? String.raw`\textcolor{#265e96}{\boxed{\textcolor{#18283a}{${value}}}}` : markMathHole(String.raw`\phantom{00}`, state)
     : value)
   const inlineGeometryAnswer = <span className="geometry-filled-answer" data-testid={`practice-blank-resolved-${blank.id}`}>
     <MathText value={formulaValue ?? correctLabels.join('、')} />
@@ -187,13 +188,13 @@ function PracticeBlankLine({
           <div className="geo-equation" data-testid={`practice-formula-${blank.id}`}>
             <div className="geo-equation-body">
               {answer?.resolved ? (
-                <span data-testid={`practice-blank-resolved-${blank.id}`}><MathText value={'$' + filledFormula + '$'} /></span>
+                <span data-testid={`practice-blank-resolved-${blank.id}`}><InlineMath math={filledFormula} /></span>
               ) : (
                 <button type="button" className="geo-equation-button" aria-expanded={choicesOpen}
                   aria-label={text('式の空欄を選ぶ', '选择公式中的空格') + ' ' + equationNumber}
                   aria-controls={`practice-options-${blank.id}`}
                   onClick={() => setChoicesOpen(!choicesOpen)}>
-                  <MathText value={'$' + filledFormula + '$'} />
+                  <InlineMath math={filledFormula} />
                 </button>
               )}
             </div>
