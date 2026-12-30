@@ -1,15 +1,16 @@
-import { useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { InlineMath } from 'react-katex'
 import { MathText } from '../components/learning/MathText'
 import { resolveAssetSrc } from '../components/question/ContentRenderer'
 import type { PracticeAnswerResult, PublicPracticeQuestion } from '../domain/practice'
 import { useI18n } from '../i18n/runtime'
 import { practiceRepository } from '../repositories/practiceRepository'
+import { progressKey } from '../domain/geometryDirectory'
 import { GeometryRows, initialFigure } from './GeometryRows'
 import { exerciseKey, geometryRows } from './geometryRowsPlan'
 import './triangle-ratio-sample.css'
 
-type Answer = PracticeAnswerResult & { selectedLabel: string }
+type Answer = PracticeAnswerResult & { selectedLabel: string; firstWrong?: Retry }
 type Props = {
   question: PublicPracticeQuestion
   answers: Record<string, Answer>
@@ -18,12 +19,20 @@ type Props = {
   onAnswered: (id: string, answer: Answer) => void
 }
 
+type Retry = { blank: string; option: string; reason?: string }
+function readRetry(key: string, blank?: PublicPracticeQuestion['blanks'][number]): Retry | undefined {
+  try {
+    const value = JSON.parse(localStorage.getItem(key) ?? 'null')
+    if (blank && value?.blank === blank.id && blank.options.some(o => o.id === value.option)) return value
+  } catch { /* The in-memory choice still works without persistent storage. */ }
+}
+
 const functions = ['sin', 'cos', 'tan']
 const marks = Array.from('①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕㉖㉗㉘㉙㉚')
 
 export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyChange, onAnswered }: Props) {
   const { text } = useI18n()
-  const [expanded, setExpanded] = useState(false)
+  const [expanded, setExpanded] = useState(true)
   const [failed, setFailed] = useState(false)
   const review = useRef<HTMLDialogElement>(null)
   const zoom = useRef<HTMLDialogElement>(null)
@@ -44,11 +53,24 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
   // Keep later saved answers, but reveal them only after the missing calculation.
   const answers = first < 0 ? saved : Object.fromEntries(blanks.slice(0, first).map(b => [b.id, saved[b.id]]))
   const current = first < 0 ? blanks.length : first
+  const retryKey = progressKey(question) + ':retry'
+  const [retry, setRetry] = useState(() => readRetry(retryKey,blanks[current]))
+  const [wrong, setWrong] = useState(retry?.option)
+  const panel = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (!current || !panel.current) return
+    const el = panel.current
+    const rect = el.getBoundingClientRect()
+    if (rect.bottom > window.innerHeight-85 || rect.top < 120) {
+      window.scrollTo({top:window.scrollY+rect.top-Math.max(140,window.innerHeight*.42),behavior:'instant'})
+    }
+  }, [current])
   const mistakes = blanks.flatMap(({ id }, index) => {
     const a = answers[id]
-    return a?.resolved && !a.correct ? [index] : []
+    return a?.resolved && (!a.correct || a.firstWrong) ? [index] : []
   })
 
+  const reviewed = retry ? [...mistakes,current] : mistakes
   function label(i: number) {
     const blank = blanks[i]
     const a = answers[blank.id]
@@ -81,9 +103,21 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
     onBusyChange(blank.id)
     try {
       const result = await practiceRepository.submitAnswer(question.questionId, blank.id, [optionId])
+      // Keep the first attempt for review, but advance only after the learner corrects it.
+      if (!result.correct) {
+        const firstTry = retry ?? {blank:blank.id, option:option.id, reason:result.wrongReason}
+        setRetry(firstTry)
+        setWrong(option.id)
+        try { localStorage.setItem(retryKey, JSON.stringify(firstTry)) } catch { /* In memory only. */ }
+        onBusyChange(null)
+        return
+      }
       setHintCount(0)
-      setExpanded(false)
-      onAnswered(blank.id, { ...result, selectedLabel: option.label })
+      setExpanded(true)
+      setWrong(undefined)
+      setRetry(undefined)
+      try { localStorage.removeItem(retryKey) } catch { /* In memory only. */ }
+      onAnswered(blank.id, { ...result, selectedLabel:option.label, ...(retry && {firstWrong:retry}) })
     } catch {
       onBusyChange(null)
       setFailed(true)
@@ -106,9 +140,10 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
 
   function options(start: number, count = 1) {
     if (!expanded || current < start || current >= start + count) return null
-    return <div className="tr-options" id={"practice-options-" + blanks[current].id} role="group" aria-label={field(current)}>
+    return <div ref={panel} key={blanks[current].id} className="tr-options" id={"practice-options-" + blanks[current].id} role="group" aria-label={field(current)}>
+      {wrong && <span className="tr-retry" role="status">{text('もう一度', '再试一次')}</span>}
       {blanks[current].options.map((option, i) => (
-        <button type="button" disabled={busy} key={option.id} onClick={() => choose(option.id)}>
+        <button type="button" disabled={busy} aria-invalid={wrong === option.id} key={option.id} onClick={() => choose(option.id)}>
           <small>{i + 1}</small><span className={option.label.length > 26 ? 'tr-choice tr-choice-long' : 'tr-choice'}><MathText value={option.label} /></span>
         </button>
       ))}
@@ -151,9 +186,9 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
     {figure && diagram(figure.assetId, figure.caption)}
     <div className="tr-top">
       <h2 className="solution-heading">{text('解答', '解答')}</h2>
-      <button type="button" className="tr-review" disabled={!mistakes.length}
+      <button type="button" className="tr-review" disabled={!reviewed.length}
         onClick={() => review.current?.showModal()}>
-        {text('誤答を確認する', '查看错答')}（{mistakes.length}）
+        {text('誤答を確認する', '查看错答')}（{reviewed.length}）
       </button>
     </div>
     {!triangle ? <GeometryRows {...{question, rows, current, answers, blanks, label, cell, options, diagram, expanded, busy}}
@@ -190,15 +225,22 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, onBusyCha
       </>}
     </div>}
     <dialog ref={review} className="tr-dialog" aria-labelledby="tr-review-title">
-      <header><strong id="tr-review-title">{text('誤答の確認', '错答记录')}（{mistakes.length}）</strong>
+      <header><strong id="tr-review-title">{text('誤答の確認', '错答记录')}（{reviewed.length}）</strong>
         <button type="button" onClick={() => review.current?.close()}>{text('閉じる', '关闭')}</button></header>
-      {mistakes.map(i => {
+      {reviewed.map(i => {
+        if (retry && i === current) return <div className="tr-record" key={retry.blank}>
+          <strong>{marks[i]} {field(i)}</strong>
+          <div>{text('選んだ答え ', '所选答案 ')}<MathText value={blanks[i].options.find(o => o.id === retry.option)?.label ?? ''} /></div>
+          {retry.reason && <p><MathText value={retry.reason} /></p>}
+        </div>
         const a = answers[blanks[i].id]
+        const chosen = blanks[i].options.find(o => o.id === a.firstWrong?.option)?.label ?? a.selectedLabel
+        const reason = a.firstWrong?.reason ?? a.wrongReason
         return <div className="tr-record" key={blanks[i].id}>
           <strong>{marks[i]} {field(i)}</strong>
-          <div><span>{text('選んだ答え ', '所选答案 ')}<MathText value={a.selectedLabel} /></span>
+          <div><span>{text('選んだ答え ', '所选答案 ')}<MathText value={chosen} /></span>
             <span>{text('正解 ', '正确答案 ')}<MathText value={label(i)} /></span></div>
-          {a.wrongReason && <p><MathText value={a.wrongReason} /></p>}
+          {reason && <p><MathText value={reason} /></p>}
         </div>
       })}
     </dialog>

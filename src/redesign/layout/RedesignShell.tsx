@@ -6,10 +6,13 @@ import { languageMeta, type AppLanguage } from '../../i18n/types'
 import { useAppStore } from '../../stores/useAppStore'
 import type { TermGlossarySubject } from '../../domain/termGlossary'
 import { TermGlossaryPanel } from '../components/TermGlossaryPanel'
+import { directoryHref, isGeometryId } from '../../domain/geometryDirectory'
 import './app-v2.css'
 
 function backTarget(pathname: string) {
   if (pathname === '/' || pathname === '/learn' || pathname === '/progress' || pathname === '/settings') return null
+  const practiceId = pathname.match(/^\/practice\/session\/([^/]+)$/)?.[1]
+  if (practiceId && isGeometryId(practiceId)) return directoryHref(practiceId)
   if (pathname.startsWith('/learning/')) return '/learn'
   if (pathname.startsWith('/simulation/')) return '/learn'
   if (pathname.startsWith('/analysis') || pathname === '/mistakes' || pathname === '/history') return '/progress'

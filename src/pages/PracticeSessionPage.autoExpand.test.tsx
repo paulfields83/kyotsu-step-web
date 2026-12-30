@@ -209,7 +209,7 @@ it('fills the geometry formula once and retains wrong feedback below when a prin
   expect(feedback.textContent).toContain('選んだ答え 3')
   expect(feedback.textContent).toContain('長さを二乗しよう。')
   const formula = screen.getByTestId('practice-formula-blank-1')
-  expect(formula.querySelector('annotation')?.textContent?.trim()).toBe(String.raw`AB^2=\boxed{9}`)
+  expect(formula.querySelector('annotation')?.textContent?.trim()).toBe(String.raw`AB^2=\textcolor{#265e96}{\boxed{\textcolor{#18283a}{9}}}`)
   expect(screen.queryByTestId('practice-explanation-blank-1')).toBeNull()
   expect(screen.getByRole('group', { name: '第二の空欄【②】' })).toBeTruthy()
 })

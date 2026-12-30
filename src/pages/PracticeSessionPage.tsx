@@ -4,10 +4,11 @@ import { InlineMath } from 'react-katex'
 import { GuidedPracticePage } from './GuidedPracticePage'
 import { Check, Circle, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useLocation, useParams } from 'react-router-dom'
+import { directoryHref, isGeometryId, progressKey as reviewedPracticeProgressKey, sessionHref } from '../domain/geometryDirectory'
 import { ContentRenderer } from '../components/question/ContentRenderer'
 import { MathText } from '../components/learning/MathText'
-import { exerciseParts, geometryUnit } from '../domain/geometryExercises'
+import { exerciseParts, geometryCategories, geometryUnit } from '../domain/geometryExercises'
 import './geometry-practice.css'
 import { fillResolvedMathHoles, markMathHole } from '../domain/textbookFormulaFill'
 import { TrigonometryReferenceTable } from '../components/learning/TrigonometryReferenceTable'
@@ -27,10 +28,6 @@ function isGeometryMeasurementPractice(question: PublicPracticeQuestion) {
 
 function keepsReviewedPracticeProgress(question: PublicPracticeQuestion) {
   return question.interaction.retryUntilCorrect || isGeometryMeasurementPractice(question)
-}
-
-function reviewedPracticeProgressKey(question: Pick<PublicPracticeQuestion, 'questionId' | 'revision'>) {
-  return 'kyotsu-geometry-guided-practice:' + question.questionId + ':r' + question.revision
 }
 
 function readPracticeAnswers(value: string | null): Record<string, BlankState | undefined> {
@@ -130,7 +127,7 @@ function PracticeBlankLine({
   const { text } = useI18n()
   const [submitError, setSubmitError] = useState('')
   const [hintCount, setHintCount] = useState(0)
-  const [choicesOpen, setChoicesOpen] = useState(false)
+  const [choicesOpen, setChoicesOpen] = useState(revealCorrectFormula || inlineRetry)
   const formulaTemplate = revealCorrectFormula
     ? blank.formulaTemplate?.replaceAll('□', '\\square ')
     : blank.formulaTemplate
@@ -161,7 +158,7 @@ function PracticeBlankLine({
   </span>
   const inlineTrigger = <button type="button" className="reading-inline-blank" aria-expanded={choicesOpen}
     aria-controls={`practice-options-${blank.id}`} onClick={() => setChoicesOpen(!choicesOpen)}>
-    {revealCorrectFormula ? <span aria-label={text('選択肢を開く', '展开选项')}>　</span> : answer ? text('もう一度', '重试') : text('選択', '选择')}
+    {revealCorrectFormula ? <span aria-label={text('選択肢を開く', '展开选项')}>{'\u3000'}</span> : answer ? text('もう一度', '重试') : text('選択', '选择')}
   </button>
   const explanation = (revealCorrectFormula || inlineRetry) && answer?.explanation?.trim().replace(/。$/, '') === formulaValue?.trim()
     ? undefined
@@ -387,6 +384,23 @@ function PracticeSession({ questionId }: { questionId: string }) {
   const [busyBlankId, setBusyBlankId] = useState<string | null>(null)
   const [openReviews, setOpenReviews] = useState<string[]>([])
   const [attempt, setAttempt] = useState(0)
+  const {state: routeState} = useLocation()
+  const geometryRoute = isGeometryId(questionId)
+  const listHref = geometryRoute ? directoryHref(questionId) : '/learn'
+  const [order, setOrder] = useState<string[]>(() =>
+    Array.isArray(routeState?.geometryOrder) && routeState.geometryOrder.includes(questionId) ? routeState.geometryOrder : [])
+  // A bookmarked exercise has no incoming directory state.
+  useEffect(() => {
+    if (!geometryRoute || order.length || !question) return
+    let active = true
+    const unit = question.majorUnit
+    practiceRepository.listQuestions({majorUnit:unit}).then(rows => {
+      const section = geometryCategories(unit,rows).find(c =>
+        c.questions.some(q => exerciseParts(q.questionId).includes(questionId)))
+      if (active && section) setOrder(section.questions.flatMap(q => exerciseParts(q.questionId)))
+    }).catch(() => { /* The return link still works without a next question. */ })
+    return () => { active = false }
+  }, [geometryRoute,order.length,question,questionId])
 
   useEffect(() => {
     let current = true
@@ -397,7 +411,17 @@ function PracticeSession({ questionId }: { questionId: string }) {
       .then((value) => {
         if (!current) return
         setQuestion(value)
-        setAnswers(value?.nativeGuidance ? {} : readReviewedPracticeProgress(value))
+        const restored = value?.nativeGuidance ? {} : readReviewedPracticeProgress(value)
+        setAnswers(restored)
+        if (value && isGeometryId(value.questionId)) {
+          try {
+            const key = reviewedPracticeProgressKey(value)
+            localStorage.setItem(key+':size',String(value.solutionSteps.flatMap(step => step.blankIds).length))
+            if (Object.keys(restored).length && !localStorage.getItem(key)) {
+              localStorage.setItem(key,JSON.stringify(restored))
+            }
+          } catch { /* Answering is still possible without storage. */ }
+        }
       })
       .catch(() => { if (current) setLoadError(true) })
       .finally(() => { if (current) setLoading(false) })
@@ -440,7 +464,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
   if (loadError || !question || question.questionId !== questionId) return (
     <div className="page-stack">
       <div className="v2-empty-card">{text('後端から問題を読み込めませんでした。', '无法从后端读取题目。')}</div>
-      <Link className="v2-primary-action" to="/learn">{text('学習へ戻る', '返回学习')}</Link>
+      <Link className="v2-primary-action" to={listHref}>{text('学習へ戻る', '返回学习')}</Link>
     </div>
   )
 
@@ -457,6 +481,8 @@ function PracticeSession({ questionId }: { questionId: string }) {
     && !question.interaction.retryUntilCorrect && question.solutionSteps.every(step => step.blankIds.length === 1)
   const parts = exerciseParts(question.questionId)
   const nextPart = parts[parts.indexOf(question.questionId) + 1]
+  const nextId = nextPart ?? (geometryRoute && order.includes(questionId) ? order[order.indexOf(questionId)+1] : undefined)
+  const navigation = geometryRoute ? {geometryOrder:order} : undefined
   const formulaNumbers = new Map(orderedBlankIds.filter(id => blankById.get(id)?.formulaTemplate)
     .map((id, index) => [id, index + 1] as const))
   const keepProgress = keepsReviewedPracticeProgress(question)
@@ -476,6 +502,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
   const restartReviewedPractice = () => {
     try {
       const key = reviewedPracticeProgressKey(question)
+      if (geometryRoute) localStorage.removeItem(key+':retry')
       if (question.previousVersions) window.localStorage.setItem(key, '{}')
       else window.localStorage.removeItem(key)
     } catch { /* Session reset still works. */ }
@@ -508,6 +535,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
 
   return (
     <div className={'page-stack learning-page practice-session-page' + (isGeometryMeasurement ? ' geo-practice' : '')}>
+      {geometryRoute && <Link className="geo-list-back" to={listHref}>{text('← 問題一覧へ', '← 返回题目列表')}</Link>}
       <header className="session-header">
         <div>
           <p className="eyebrow">{text('問題練習', '练习')}</p>
@@ -530,7 +558,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
         {isGeometryMeasurement && <div className="geo-stem-label">
           <strong>{text('問題', '题目')}</strong>
           {parts.length > 1 && <nav aria-label={text('小問', '小问')}>{parts.map((id, index) => (
-            <Link key={id} to={'/practice/session/' + id} aria-current={questionId === id ? 'page' : undefined}>
+            <Link key={id} to={sessionHref(id)} state={navigation} aria-current={questionId === id ? 'page' : undefined}>
               ({index + 1})
             </Link>
           ))}</nav>}
@@ -632,8 +660,12 @@ function PracticeSession({ questionId }: { questionId: string }) {
               {completionContent && <ContentRenderer blocks={completionContent} assets={assets} mathInText={hasGuidedMath} />}
             </div>
           )}
-          {nextPart && <Link className="v2-primary-action" to={'/practice/session/' + nextPart}>{text('次の小問へ', '下一小问')}</Link>}
-          <Link className="v2-primary-action" to="/learn">{text('問題一覧へ戻る', '返回题目列表')}</Link>
+          {geometryRoute ? <div className="geo-complete-actions">
+            <Link className="v2-secondary-action" to={listHref}>{text('問題一覧へ戻る', '返回题目列表')}</Link>
+            {nextId && <Link className="v2-primary-action" to={sessionHref(nextId)} state={navigation}>
+              {nextPart ? text('次の小問へ', '下一小问') : text('次の問題へ', '下一题')}
+            </Link>}
+          </div> : <Link className="v2-primary-action" to="/learn">{text('問題一覧へ戻る', '返回题目列表')}</Link>}
         </div>
       )}
     </div>

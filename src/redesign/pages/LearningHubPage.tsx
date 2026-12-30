@@ -1,7 +1,9 @@
 import { exerciseParts, geometryUnit, groupExercises, geometryCategories, chapterLabel } from '../../domain/geometryExercises'
 import { ArrowLeft, ArrowRight, Atom, BookOpen, Check, ListChecks, Sigma } from 'lucide-react'
 import { Fragment, useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { directoryHref, isGeometryId } from '../../domain/geometryDirectory'
+import { GeometryDirectory } from './GeometryDirectory'
 import { buildTextbookChapters, textbookLessonHref, textbookLessonItemIds, type TextbookLessonTarget } from '../../domain/textbookCatalog'
 import type { PublicTextbookUnit } from '../../domain/textbookPublic'
 import type { PracticeCatalog, PracticeQuestionSummary } from '../../domain/practice'
@@ -35,14 +37,24 @@ export function LearningHubPage() {
   const { language, text } = useI18n()
   const [units, setUnits] = useState<PublicTextbookUnit[]>([])
   const [loading, setLoading] = useState(true)
-  const [subject, setSubject] = useState<Question['subject']>(defaultSubject)
-  const [mode, setMode] = useState<Mode>('knowledge')
+  const [params] = useSearchParams()
+  const navigate = useNavigate()
+  const target = params.get('geometry') ?? ''
+  const inDirectory = isGeometryId(target) || geometryUnit(target.split('/')[0])
+  const [subject, setSubject] = useState<Question['subject']>(inDirectory ? 'math-1a' : defaultSubject)
+  const [mode, setMode] = useState<Mode>(inDirectory ? 'practice' : 'knowledge')
   const [practiceMode, setPracticeMode] = useState<PracticeMode>('practice')
   const [practiceCatalogs, setPracticeCatalogs] = useState<PracticeCatalog[]>([])
   const [practiceQuestions, setPracticeQuestions] = useState<PracticeQuestionSummary[]>([])
   const [practiceLoading, setPracticeLoading] = useState(false)
   const [practiceError, setPracticeError] = useState(false)
-  const [selectedPracticeCategory, setSelectedPracticeCategory] = useState<string | null>(null)
+  const [selectedPracticeCategory, selectCategory] = useState<string | null>(null)
+  function setSelectedPracticeCategory(key: string | null) {
+    const geometry = key && geometryUnit(key.split('/')[0])
+    selectCategory(geometry ? null : key)
+    if (geometry) navigate(directoryHref(key), {replace:true})
+    else if (inDirectory) navigate('/learn', {replace:true})
+  }
   const [selectedPracticeKnowledgeId, setSelectedPracticeKnowledgeId] = useState<string | null>(null)
 
   useEffect(() => {
@@ -131,7 +143,11 @@ export function LearningHubPage() {
       }
     }).filter(category => !geometry || category.questions.length > 0)
   }), [sortedPracticeCatalogs, practiceQuestionGroups, practiceQuestions])
-  const selectedCategory = practiceCategories.find((category) => category.key === selectedPracticeCategory)
+  const returnId = isGeometryId(target) ? target : undefined
+  const selectedCategory = practiceCategories.find(category => returnId
+    ? category.questions.some(q => exerciseParts(q.questionId).includes(returnId))
+    : category.key === (inDirectory ? target : selectedPracticeCategory))
+  const geometryList = selectedCategory && geometryUnit(selectedCategory.questions[0]?.majorUnit ?? '')
   const selectedPracticeKnowledge = selectedCategory?.knowledge?.points.find((point) => point.id === selectedPracticeKnowledgeId)
 
   return (
@@ -278,9 +294,12 @@ export function LearningHubPage() {
                   <div className="v2-practice-topic-heading">
                     <small>{selectedCategory.majorLabel}</small>
                     <h2>{selectedCategory.title}</h2>
-                    <p>{text(`${selectedCategory.questions.length} 問題`, `共 ${selectedCategory.questions.length} 道题`)}</p>
+                    {!geometryList && <p>{text(`${selectedCategory.questions.length} 問題`, `共 ${selectedCategory.questions.length} 道题`)}</p>}
                   </div>
-                  {selectedCategory.knowledge ? (
+                  {geometryList ? (
+                    <GeometryDirectory key={selectedCategory.key} section={selectedCategory.key} questions={selectedCategory.questions}
+                      catalog={practiceQuestions} returnId={returnId} />
+                  ) : selectedCategory.knowledge ? (
                     <>
                       <KnowledgePointGrid label={text('知識項目', '知识点')}
                         points={selectedCategory.knowledge.points.map((point) => ({
