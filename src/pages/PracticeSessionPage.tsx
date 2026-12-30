@@ -50,6 +50,9 @@ function readReviewedPracticeProgress(question: PublicPracticeQuestion | undefin
     const saved = current !== null
       ? readPracticeAnswers(current)
       : Object.assign({}, ...previous.map((version) => readPracticeAnswers(storage.getItem(reviewedPracticeProgressKey(version)))))
+    // Keep graded selections and mistake history, but retire text from the old solution.
+    const priorTower = current === null && question.questionId === 'math-trig-practice-example-35-main' && question.revision === 4
+    const priorTree = current === null && question.questionId === 'math-trig-practice-practice-244-main' && question.revision === 9
     const valid: Record<string, BlankState> = {}
     for (const id of question.solutionSteps.flatMap((step) => step.blankIds)) {
       const state = saved[id]
@@ -62,7 +65,12 @@ function readReviewedPracticeProgress(question: PublicPracticeQuestion | undefin
         && blank && Array.isArray(correctIds) && correctIds.length > 0
         && correctIds.every((id) => blank.options.some((option) => option.id === id)))
       if (validSelection && validFeedback && state) {
-        valid[id] = state
+        valid[id] = priorTower || priorTree ? {
+          ...state, explanation: undefined, fullExplanation: undefined,
+          completionContent: priorTower
+            ? state.completionContent?.filter((block: { id: string }) => block.id === 'r07-ex35-1-b32')
+            : state.completionContent,
+        } : state
       } else if (!previous.length) {
         break
       }

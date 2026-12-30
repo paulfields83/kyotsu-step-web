@@ -146,6 +146,10 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
       const a = answers[blanks[i].id]
       if (!a?.resolved || !a.explanation || blanks[i].id.startsWith('calc-')) return null
       if (blanks[i + 1]?.id.match(/^calc-\d+-after-/)) return null
+      // The filled sentence already supplies the feedback, including on resume.
+      if (!terms.length && i === start) {
+        seen.add(normalize(blanks[i].prompt.replace(/【[^】]+】/, () => label(i))))
+      }
       const output = a.explanation.split('\n').filter(line => {
         const clean = normalize(line)
         if (!clean || clean === normalize(label(i)) || seen.has(clean)) return false

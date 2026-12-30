@@ -106,9 +106,57 @@ function originalRows(q: PublicPracticeQuestion) {
   return rows
 }
 
+// Preserve continuous equations while revealing each substitution in order.
+// Only the revised sequences use this layout. Older deliveries keep their plan.
+function heightRows(q: PublicPracticeQuestion): GeometryRow[] | undefined {
+  const raw = String.raw
+  const rows: GeometryRow[] = []
+  let index = 0
+  function row(...parts: string[]) {
+    const start = index
+    const terms = parts.map(part => part.replace(/□/g, () => '@' + (++index)))
+    if (!terms.length) index++
+    rows.push({ start, end: index - 1, terms })
+  }
+  if (q.questionId === 'math-trig-practice-example-35-main' && q.blanks[3]?.id === 'tower-near-x') {
+    row()
+    row()
+    row(raw`\tan45^\circ=\dfrac{PH}{□}`, raw`=\dfrac{□}{BH}`, '=□')
+    row('BH=□')
+    row('AH=□')
+    row(raw`\tan30^\circ=\dfrac{PH}{□}`, raw`=\dfrac{□}{□}`, '=□')
+    row('x=□')
+    row('□=10+x')
+    row(raw`\sqrt{3}x-□=10`)
+    row('□=10')
+    row('x=□')
+    row(raw`x=\dfrac{10}{\sqrt{3}-1}\times\dfrac{□}{□}`, raw`=\dfrac{□}{□}`,
+      raw`=\dfrac{10(\sqrt{3}+1)}{□}`, '=□')
+  } else if (q.questionId === 'math-trig-practice-practice-244-main' && q.blanks[2]?.id === 'tree-near-height') {
+    row()
+    row()
+    row(raw`\tan60^\circ=\dfrac{□}{□}`, raw`=\dfrac{□}{BH}`, '=□')
+    row('BH=□')
+    row('AH=□')
+    row('PH=□')
+    row(raw`\tan45^\circ=□`)
+    row('PH=□')
+    row('x=□')
+    row('□')
+    row(raw`(□)x=4\sqrt{3}`)
+    row('x=□')
+    row(raw`(\sqrt{3}-1)(□)`, '=□')
+    row(raw`4\sqrt{3}(\sqrt{3}+1)=□`)
+    row('x=□', '=□')
+  }
+  return index && index === q.blanks.length ? rows : undefined
+}
+
 // Calculation steps sit on either side of their source blank. Plan the
 // original rows first so formula references and figure anchors never drift.
 export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
+  const height = heightRows(q)
+  if (height) return height
   if (!q.blanks.some(b => b.id.startsWith('calc-'))) return originalRows(q)
   const source = q.solutionSteps.filter(step => !step.blankIds[0].startsWith('calc-'))
   const base = originalRows({...q, solutionSteps:source})

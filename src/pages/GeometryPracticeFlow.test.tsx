@@ -123,3 +123,35 @@ it('recovers a pending mistake and only resends the original choice on a network
     [question.questionId, 'a', ['y']], [question.questionId, 'b', ['y']], [question.questionId, 'b', ['y']],
   ])
 })
+
+it('reveals the annotated diagram after both observations and prints only new feedback', async () => {
+  vi.stubGlobal('scrollTo', vi.fn())
+  const q = makePart('geometry-measurement', 'acute-ratios', 'math-trig-practice-practice-244')('main')
+  q.assets = ['outline', 'annotated'].map(id => ({ id, type: 'image', alt: id, src: id + '.svg' }))
+  q.stem = [{ id: 'outline', type: 'image', assetId: 'outline', alt: 'outline' }]
+  q.blanks = ['a', 'b', 'c'].map(id => ({
+    id, stepId: id, prompt: '答えは【1】です。', answerType: 'single-choice',
+    options: [{ id: 'x', label: '11' }, { id: 'y', label: '22' }],
+  }))
+  q.solutionSteps.push({ ...q.solutionSteps[0], id: 'c', blankIds: ['c'],
+    content: [{ id: 'annotated', type: 'image', assetId: 'annotated', alt: 'annotated' }] })
+  vi.mocked(practiceRepository.listQuestions).mockResolvedValue([q])
+  vi.mocked(practiceRepository.getQuestion).mockResolvedValue(q)
+  vi.mocked(practiceRepository.submitAnswer).mockImplementation(async (_q, _b, ids) => ({
+    resolved: true, correct: ids[0] === 'x', selectedOptionIds: ids, correctOptionIds: ['x'],
+    explanation: '答えは 11 です。\n追加の説明です。',
+  }))
+  render(<MemoryRouter initialEntries={['/practice/session/' + q.questionId]}>
+    <Routes><Route path="/practice/session/:questionId" element={<PracticeSessionPage/>}/></Routes>
+  </MemoryRouter>)
+  await screen.findByAltText('outline')
+  expect(screen.queryByAltText('annotated')).toBeNull()
+  fireEvent.click(screen.getByText('22'))
+  await screen.findByTestId('practice-blank-resolved-a')
+  expect(screen.queryByAltText('annotated')).toBeNull()
+  expect(Array.from(document.querySelectorAll('.gp-result'), e => e.textContent)).toEqual(['追加の説明です。'])
+  fireEvent.click(within(document.getElementById('practice-options-b')!).getByText('11'))
+  await screen.findByAltText('annotated')
+  expect(screen.getByAltText('outline')).toBeTruthy()
+  expect(document.querySelectorAll('.gp-result')).toHaveLength(2)
+})
