@@ -159,3 +159,56 @@
   .tr-fraction:has(.tr-active) .tr-cell { min-height: 44px; }
   .tr-tag { font-size: .81rem; }
 }
+
+/* Common full-width geometry practice. Long chains wrap at equals signs. */
+.tr-sample .tr-options button { min-width: 0; max-width: 100%; }
+.tr-sample .tr-options button > small { flex-shrink: 0; }
+.tr-sample .tr-options button > .tr-choice { min-width: 0; overflow-x: auto; padding-block: .22rem; }
+.tr-sample .tr-options button > .tr-choice, .tr-general .tr-cell { overflow-wrap: anywhere; }
+.tr-general .tr-options button { flex: 1 1 auto; flex-basis: max-content; }
+.tr-general .tr-options button:has(.tr-choice-long) { flex-basis: 100%; text-align: left; justify-content: start; }
+.tr-general .tr-hints { flex: 1 0 100%; min-width: 0; }
+.tr-general .tr-hints button { min-height: 36px; font-size: .9rem; }
+.tr-general .tr-hints p { margin: .3rem .4rem; }
+.tr-general .tr-figure figcaption { text-align: center; font-size: .88rem; }
+.tr-general .tr-work .content-renderer { display: block; margin: 0; padding: 0; }
+.tr-general .tr-work .content-renderer p { line-height: 1.72; margin: .2rem 0; }
+.tr-general .gp-step { margin: .55rem 0; min-width: 0; }
+.tr-general .tr-math { flex-wrap: wrap; gap: .35rem .28em; min-width: 0; }
+.tr-general .gp-term {
+  display: inline-flex;
+  align-items: center;
+  gap: .27em;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-block: .15em;
+  color: inherit;
+  vertical-align: middle;
+}
+.tr-general .gp-term > :is(.katex,.tr-cell) { flex: none; }
+.tr-general .gp-active { min-height: 44px; background: transparent; border: none; padding-inline: .1em; }
+.tr-general .gp-active .fbox { background: #e7f3ff; border-color: #215a86; }
+.tr-general .gp-active:hover, .tr-general .gp-active[aria-expanded=true] { background: #e7f3ff; border-radius: .25rem; }
+.tr-general .tr-cell { display: inline-block; max-width: 100%; padding: .2em .36em; text-align: center; vertical-align: middle; }
+.tr-general .gp-inline .tr-cell, .tr-general .gp-alone .tr-cell { white-space: normal; line-height: 1.55; overflow-x: auto; }
+.tr-general .gp-inline .tr-cell { margin-inline: .1em; max-width: calc(100% - .2em); }
+.tr-general .gp-alone { text-align: center; }
+.tr-general .tr-work .gp-result { margin-block: .25rem; }
+.tr-general :is(.tr-work,.tr-record) :is(p,summary,.formula-scroll,.table-scroll) {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.tr-general .tr-record > div > span { max-width: 100%; overflow-x: auto; }
+.tr-sample .tr-record .katex { white-space: nowrap; }
+.tr-general .tr-work details { margin-block: .5rem; }
+.tr-general .tr-work h3 { font-size: 1rem; margin: .75rem 0 .45rem; }
+.tr-general .tr-equation { margin: .35rem 0 .65rem; }
+@container (max-width: 32rem) {
+  .tr-general .tr-math { font-size: clamp(.84rem, 4.25cqw, 1rem); }
+  .tr-general .tr-equation { grid-template-columns: minmax(0,1fr) 1.9rem; }
+  .tr-general .tr-math { grid-column: 1; }
+}
+@container (max-width: 21rem) {
+  .tr-ratio .tr-math:has(> :nth-child(5)) { gap: .18em; font-size: .78rem; flex-wrap: wrap; }
+}

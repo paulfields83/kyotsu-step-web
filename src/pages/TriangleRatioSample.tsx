@@ -5,6 +5,8 @@ import { resolveAssetSrc } from '../components/question/ContentRenderer'
 import type { PracticeAnswerResult, PublicPracticeQuestion } from '../domain/practice'
 import { useI18n } from '../i18n/runtime'
 import { practiceRepository } from '../repositories/practiceRepository'
+import { GeometryRows, initialFigure } from './GeometryRows'
+import { exerciseKey, geometryRows } from './geometryRowsPlan'
 import './triangle-ratio-sample.css'
 
 type Answer = PracticeAnswerResult & { selectedLabel: string }
@@ -17,15 +19,22 @@ type Props = {
 }
 
 const functions = ['sin', 'cos', 'tan']
-const marks = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮'
+const marks = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'
 
-export function TriangleRatioSample({ question, answers, busy, onBusyChange, onAnswered }: Props) {
+export function GeometryPracticeFlow({ question, answers, busy, onBusyChange, onAnswered }: Props) {
   const { text } = useI18n()
   const [expanded, setExpanded] = useState(false)
   const [failed, setFailed] = useState(false)
   const review = useRef<HTMLDialogElement>(null)
   const zoom = useRef<HTMLDialogElement>(null)
-  const figure = question.assets?.find(asset => asset.id === 'trig-238-1-figure')
+  const [zoomed, setZoomed] = useState('')
+  const [hintCount, setHintCount] = useState(0)
+  const key = exerciseKey(question.questionId)
+  const triangle = (key === '238-1' || key === '238-2') && question.blanks.length === 15
+  const second = key === '238-2'
+  const figure = initialFigure(question)
+  const large = question.assets?.find(asset => asset.id === zoomed)
+  const rows = triangle ? [] : geometryRows(question)
   const blanks = question.solutionSteps.flatMap(step => step.blankIds)
     .map(id => question.blanks.find(blank => blank.id === id)!)
   const first = blanks.findIndex(blank => !answers[blank.id]?.resolved)
@@ -43,7 +52,12 @@ export function TriangleRatioSample({ question, answers, busy, onBusyChange, onA
   }
 
   function field(i: number) {
-    if (i < 3) return [text('求める辺', '待求边'), text('斜辺の平方', '斜边的平方'), text('斜辺の長さ', '斜边长')][i]
+    if (!triangle) {
+      const row = rows.find(r => r.start <= i && r.end >= i)
+      if (row?.number) return text('式 ', '式 ') + '(' + row.number + ')'
+      return text('空欄 ', '选择空 ') + (i + 1)
+    }
+    if (i < 3) return [text('求める辺', '待求边'), second ? text('直角辺の平方', '直角边的平方') : text('斜辺の平方', '斜边的平方'), second ? text('直角辺の長さ', '直角边长') : text('斜辺の長さ', '斜边长')][i]
     const pos = i - 3
     return functions[Math.floor(pos / 4)] + ' θ · ' +
       (pos % 4 < 2 ? text('辺の比', '边的比') : text('数値', '数值')) +
@@ -58,6 +72,7 @@ export function TriangleRatioSample({ question, answers, busy, onBusyChange, onA
     onBusyChange(blank.id)
     try {
       const result = await practiceRepository.submitAnswer(question.questionId, blank.id, [optionId])
+      setHintCount(0)
       setExpanded(false)
       onAnswered(blank.id, { ...result, selectedLabel: option.label })
     } catch {
@@ -85,9 +100,14 @@ export function TriangleRatioSample({ question, answers, busy, onBusyChange, onA
     return <div className="tr-options" id={"practice-options-" + blanks[current].id} role="group" aria-label={field(current)}>
       {blanks[current].options.map((option, i) => (
         <button type="button" disabled={busy} key={option.id} onClick={() => choose(option.id)}>
-          <small>{i + 1}</small><MathText value={option.label} />
+          <small>{i + 1}</small><span className={option.label.length > 26 ? 'tr-choice tr-choice-long' : 'tr-choice'}><MathText value={option.label} /></span>
         </button>
       ))}
+      {!!blanks[current].hints?.length && <div className="tr-hints">
+        <button type="button" disabled={hintCount >= blanks[current].hints!.length}
+          onClick={() => setHintCount(n => n + 1)}>{text('ヒントを見る', '查看提示')} {hintCount}/{blanks[current].hints!.length}</button>
+        {blanks[current].hints!.slice(0, hintCount).map((hint,i) => <p key={i}><MathText value={hint} /></p>)}
+      </div>}
       {failed && <span role="alert">{text('送信できませんでした。もう一度お試しください。', '提交失败，请重试。')}</span>}
     </div>
   }
@@ -102,22 +122,24 @@ export function TriangleRatioSample({ question, answers, busy, onBusyChange, onA
     return <span className="tr-fraction">{cell(i)}{cell(i + 1)}</span>
   }
 
-  function diagram(withLengths = false) {
-    if (!figure) return null
+  function diagram(assetId: string, caption?: string, withLengths = false) {
+    const asset = question.assets?.find(a => a.id === assetId)
+    if (!asset) return null
     return <figure className="tr-figure">
-      <button type="button" onClick={() => zoom.current?.showModal()}>
-        <img src={resolveAssetSrc(figure.src)} alt={figure.alt} />
+      <button type="button" onClick={() => { setZoomed(asset.id); zoom.current?.showModal() }}>
+        <img src={resolveAssetSrc(asset.src)} alt={asset.alt} />
         <span>{text('図を拡大', '放大图形')}</span>
       </button>
+      {caption && <figcaption><MathText value={caption} /></figcaption>}
       {withLengths && <figcaption className="tr-sides">
-        <InlineMath math="AC=8" /><InlineMath math="BC=15" />
-        <span><InlineMath math="AB=" /><MathText value={label(2)} /></span>
+        <InlineMath math={second ? 'AC=4' : 'AC=8'} /><InlineMath math={second ? 'AB=8' : 'BC=15'} />
+        <span><InlineMath math={second ? 'BC=' : 'AB='} /><MathText value={label(2)} /></span>
       </figcaption>}
     </figure>
   }
 
-  return <section className="tr-sample">
-    {diagram()}
+  return <section className={'tr-sample' + (triangle ? '' : ' tr-general')}>
+    {figure && diagram(figure.assetId, figure.caption)}
     <div className="tr-top">
       <h2 className="solution-heading">{text('解答', '解答')}</h2>
       <button type="button" className="tr-review" disabled={!mistakes.length}
@@ -125,35 +147,37 @@ export function TriangleRatioSample({ question, answers, busy, onBusyChange, onA
         {text('誤答を確認する', '查看错答')}（{mistakes.length}）
       </button>
     </div>
-    <div className="tr-work">
+    {!triangle ? <GeometryRows {...{question, rows, current, answers, blanks, label, cell, options, diagram, expanded, busy}}
+      toggle={() => setExpanded(open => !open)} /> : <div className="tr-work">
       <p><MathText value={text('図の $\\theta$ は「シータ」と読みます。直角の向かいにある辺が斜辺です。', '图中的 $\\theta$ 读作“西塔”。直角对面的边就是斜边。')} /></p>
       <p>{text('先に求める辺は ', '先求 ')}{cell(0)}{text(' です。', '。')}</p>
       {options(0)}
       {current >= 1 && <>
-        <p><MathText value={text('直角をつくる二辺の長さは $8$ と $15$ です。三平方の定理より、', '两条直角边长为 $8$ 和 $15$。由勾股定理得')} /></p>
-        {equation(1, <><InlineMath math="AB^2=" />{cell(1)}{current >= 2 && <InlineMath math="=289" />}</>)}
+        <p><MathText value={second ? text('斜辺は $8$、一方の直角辺は $4$ です。三平方の定理より、', '已知斜边长为 $8$，一条直角边长为 $4$。由勾股定理得') : text('直角をつくる二辺の長さは $8$ と $15$ です。三平方の定理より、', '两条直角边长为 $8$ 和 $15$。由勾股定理得')} /></p>
+        {equation(1, <><InlineMath math={second ? 'BC^2=' : 'AB^2='} />{cell(1)}{current >= 2 && <InlineMath math={second ? '=48' : '=289'} />}</>)}
         {options(1)}
       </>}
       {current >= 2 && <>
         <p>{text('辺の長さは正なので、式 (1) から正の値を選びます。', '边长为正，对式 (1) 两边取正平方根。')}</p>
-        {equation(2, <><InlineMath math={'AB=\\sqrt{289}='} />{cell(2)}</>)}
+        {equation(2, <><InlineMath math={second ? 'BC=\\sqrt{48}=' : 'AB=\\sqrt{289}='} />{cell(2)}</>)}
         {options(2)}
       </>}
       {current >= 3 && <>
-        {diagram(true)}
-        <p><MathText value={text('角 $\\theta$ は頂点 $A$ にあります。この角を基準に辺の比を書き、図と式 (2) の長さを代入しましょう。', '角 $\\theta$ 在顶点 $A$。以这个角为基准写出边的比，再代入图中和式 (2) 中的边长。')} /></p>
+        {figure && diagram(figure.assetId, undefined, true)}
+        <p><MathText value={text('角 $\\theta$ は頂点 $A$ にあります。この角を基準に辺の比を書き、図と式 (2) の長さを代入しましょう。', '角 $\\theta$ 在顶点 $A$。以这个角为基准写出边的比，再代入图中和式 (2) 中的边长。').replace('$A$', second ? '$B$' : '$A$')} /></p>
         {functions.map((name, index) => {
           const i = 3 + index * 4
           return current >= i && <div className="tr-ratio" key={name}>
             {equation(index + 3, <>
               <InlineMath math={'\\' + name + '\\theta='} />
               {fraction(i)}<InlineMath math="=" />{fraction(i + 2)}
+              {second && current > i + 3 && <InlineMath math={['=\\frac12','=\\frac{\\sqrt3}2','=\\frac1{\\sqrt3}'][index]} />}
             </>)}
             {options(i, 4)}
           </div>
         })}
       </>}
-    </div>
+    </div>}
     <dialog ref={review} className="tr-dialog" aria-labelledby="tr-review-title">
       <header><strong id="tr-review-title">{text('誤答の確認', '错答记录')}（{mistakes.length}）</strong>
         <button type="button" onClick={() => review.current?.close()}>{text('閉じる', '关闭')}</button></header>
@@ -167,10 +191,10 @@ export function TriangleRatioSample({ question, answers, busy, onBusyChange, onA
         </div>
       })}
     </dialog>
-    {figure && <dialog ref={zoom} className="tr-dialog" aria-label={text('図の拡大', '放大图形')}>
-      <header><strong>{text('直角三角形', '直角三角形')} ABC</strong>
+    <dialog ref={zoom} className="tr-dialog" aria-label={text('図の拡大', '放大图形')}>
+      <header><strong>{text('図の拡大', '放大图形')}</strong>
         <button type="button" onClick={() => zoom.current?.close()}>{text('閉じる', '关闭')}</button></header>
-      <img src={resolveAssetSrc(figure.src)} alt={figure.alt} />
-    </dialog>}
+      {large && <img src={resolveAssetSrc(large.src)} alt={large.alt} />}
+    </dialog>
   </section>
 }

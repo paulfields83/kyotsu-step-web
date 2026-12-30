@@ -1,0 +1,107 @@
+import type { PublicPracticeQuestion } from '../domain/practice'
+
+// Each row uses one-based positions in the original step sequence. A new
+// segment is shown only after the preceding choices have been submitted.
+export type GeometryRow = { start: number; end: number; terms: string[]; number?: number }
+const chains: Record<string, [number, number][]> = {
+  '243-main': [[2,3]], '244-main': [[3,4],[12,13]],
+  'example-35-main': [[3,4],[7,8]],
+  '245-3': [[4,5]], '245-5': [[4,5]], '247-main': [[9,10],[12,13]],
+  '248-1': [[6,7]], '248-2': [[4,5],[6,7]],
+  '249-1': [[2,4],[7,9]], '249-2': [[2,4],[7,9]], '249-3': [[2,3],[7,9]],
+  '249-4': [[1,3],[6,8]], '249-5': [[1,3],[6,8]], '249-6': [[1,3],[7,9]],
+  '251-main': [[2,3]], '265-1': [[4,5],[11,12]], '265-2': [[4,5],[6,7],[8,11]],
+  '270-1': [[2,3]], '270-2': [[1,2]], '270-3': [[1,2]],
+  '271-1': [[2,3]], '271-3': [[1,2]], '272-1': [[1,3]], '272-2': [[1,2],[3,4]],
+  '274-1': [[1,3]], '274-2': [[1,3],[5,6]], '279-main': [[1,2]], '284-1': [[3,4]],
+  '293-1': [[5,6]], '293-2': [[6,7]],
+  '302-1': [[7,8],[10,11]], '302-2': [[6,7],[10,11]],
+  '305-1': [[5,6]], '305-2': [[5,6]], '306-1': [[5,6]], '308-1': [[1,2]],
+  '310-main': [[1,2],[6,7],[18,19]], 'exercise-28-1': [[5,6],[15,16]],
+  'exercise-34-1': [[11,12]],
+  '241-1': [[3,6],[9,12]], '241-2': [[6,8],[10,12]], '241-3': [[2,3],[4,5]],
+  '240-1': [[1,2]], '240-2': [[1,2]], '240-3': [[1,2]],
+  'example-36-main': [[14,15]],
+  '259-main': [[2,3],[6,7]], '260-1': [[1,2]], '260-3': [[6,7]], '262-1': [[1,2]],
+}
+for (const id of ['195-2','200-1','200-3','201-1','203-1','203-2','209-1','209-2']) {
+  chains['geo-' + id] = [[1,2]]
+}
+
+// Restore fraction bars and division signs lost in the flattened source.
+// Terms never contain answer keys. @n is replaced by the graded choice.
+const layout: Record<string, Record<number, string[]>> = {
+  '240-1': {1:['@1<0.37<@2']}, '240-2': {1:['@1<0.73<@2']}, '240-3': {1:['@1<0.75<@2']},
+  '241-1': {
+    3: ['BC=@3','\\simeq 10\\times @4','=@5','\\simeq @6\\,\\mathrm m'],
+    9: ['AC=@9','\\simeq 10\\times @10','=@11','\\simeq @12\\,\\mathrm m'],
+  },
+  '241-2': {6:['BC=@6','\\simeq 5\\times @7','=@8'],10:['BD=@10','\\simeq 7.1405+1.6=@11','\\simeq @12\\,\\mathrm m']},
+  '241-3': {2:['\\sin\\theta=@2','=@3'],4:['@4<0.1<@5']},
+  '244-main': {12:['(\\sqrt3-1)\\times(@12)','=@13']},
+  '245-4': {2:['CD=AC\\sin\\theta','=(@2)\\sin\\theta']},
+  '245-3': {4:['AD=@4','=(k\\cos\\theta)\\cos\\theta','=@5']},
+  '245-5': {4:['BD=BC\\sin\\theta=(@4)\\sin\\theta','=@5']},
+  'example-36-main': {14:['\\sin18^\\circ=\\dfrac{@14}{@15}']},
+  '249-5': {5:['\\sin\\theta=\\dfrac{@5}{7}']},
+  '250-3': {3:['\\tan50^\\circ=\\dfrac{1}{@3}']},
+  '259-main': {2:['\\cos^2\\theta=@2','=1-\\left(\\dfrac13\\right)^2=@3'],5:['\\cos\\theta=@5'],6:['\\tan\\theta=@6','=@7']},
+  '260-1': {1:['\\cos^2\\theta=@1','=@2'],4:['|\\cos\\theta|=@4'],5:['|\\tan\\theta|=@5']},
+  '260-2': {1:['\\sin^2\\theta=@1'],2:['\\sin\\theta=@2'],3:['\\tan\\theta=@3']},
+  '260-3': {2:['\\dfrac{1}{\\cos^2\\theta}=@2'],3:['\\cos^2\\theta=@3'],5:['\\cos\\theta=@5'],6:['\\sin\\theta=@6','=@7']},
+  '262-1': {1:['\\text{傾き}=@1','=@2']},
+  '265-1': {11:['\\text{与式}=@11','=@12']},
+  '265-2': {8:['\\tan110^\\circ=\\dfrac{@8}{@9}','=@10','=@11'],13:['\\text{与式}=\\dfrac{@13}{\\sin^220^\\circ}']},
+  '270-2': {1:['\\sin A=@1','=\\dfrac{1}{\\sqrt2}\\cdot\\dfrac{\\sqrt2}{2}=@2']},
+  '270-3': {1:['\\sin B=@1','=\\sqrt2\\cdot\\dfrac12=@2']},
+  '274-1': {1:['\\cos A=\\dfrac{@1}{2bc}','=\\dfrac{@2}{@3}']},
+  '274-2': {1:['\\cos B=\\dfrac{@1}{2ac}','=\\dfrac{@2}{@3}']},
+  'exercise-34-1': {11:['\\cos\\angle BAP=@11','=@12']},
+}
+for (const id of Object.keys(chains)) {
+  if (id.startsWith('geo-')) layout[id] = {1: ['@1','=@2']}
+}
+
+export function exerciseKey(id: string) {
+  return id.replace(/^math-geo-practice-/, 'geo-').replace(/^math-trig-practice-/, '').replace(/^(geo-)?practice-/, '$1')
+}
+
+function template(key: string, n: number, source: string) {
+  let value = source.replace(/\\square\s*/g, '□')
+  if (/^(24[1-6]-)/.test(key)) {
+    value = value.replace(/=□([A-Z]{2})$/, '=\\dfrac{□}{$1}')
+      .replace(/=(PH|CH|x)□$/, '=\\dfrac{$1}{□}')
+  }
+  if (key.startsWith('249-') && value.startsWith('\\tan')) {
+    value = value.replace(/}□$/, '}\\div □').replace('=□\\dfrac', '=□\\div\\dfrac')
+  }
+  return value.replace('□', '@' + n + ' ').trim()
+}
+
+export function geometryRows(q: PublicPracticeQuestion) {
+  const key = exerciseKey(q.questionId)
+  const rows: GeometryRow[] = []
+  let serial = 0
+  const inputs = q.solutionSteps.map((step, i) => {
+    const blank = q.blanks.find(b => b.id === step.blankIds[0])!
+    return template(key, i + 1, blank.formulaTemplate ?? '')
+  })
+  for (let n = 1; n <= inputs.length;) {
+    const end = chains[key]?.find(([first]) => first === n)?.[1] ?? n
+    let terms = layout[key]?.[n]
+    if (!terms) {
+      terms = inputs.slice(n - 1, end).map((source, j) => {
+        if (!j) return source
+        const tail = source.slice(source.indexOf('='))
+        // Some steps restate the previous result before the new blank.
+        if (key.startsWith('265-') || (key.startsWith('249-') && n >= 6 && j === 2 && key !== '249-6')) {
+          return source.slice(source.lastIndexOf('='))
+        }
+        return tail
+      }).filter(Boolean)
+    }
+    rows.push({ start: n - 1, end: end - 1, terms, number: terms.length ? ++serial : undefined })
+    n = end + 1
+  }
+  return rows
+}

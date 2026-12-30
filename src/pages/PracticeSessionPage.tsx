@@ -1,4 +1,4 @@
-import { TriangleRatioSample } from './TriangleRatioSample'
+import { GeometryPracticeFlow } from './TriangleRatioSample'
 import { InlineMath } from 'react-katex'
 import { GuidedPracticePage } from './GuidedPracticePage'
 import { Check, Circle, X } from 'lucide-react'
@@ -452,6 +452,8 @@ function PracticeSession({ questionId }: { questionId: string }) {
   }
 
   const isGeometryMeasurement = isGeometryMeasurementPractice(question)
+  const geometryFlow = isGeometryMeasurement && /^math-(?:geo|trig)-practice-(?:practice|example|exercise)-/.test(question.questionId)
+    && !question.interaction.retryUntilCorrect && question.solutionSteps.every(step => step.blankIds.length === 1)
   const parts = exerciseParts(question.questionId)
   const nextPart = parts[parts.indexOf(question.questionId) + 1]
   const formulaNumbers = new Map(orderedBlankIds.filter(id => blankById.get(id)?.formulaTemplate)
@@ -532,12 +534,12 @@ function PracticeSession({ questionId }: { questionId: string }) {
             </Link>
           ))}</nav>}
         </div>}
-        <ContentRenderer blocks={question.stem} assets={assets} mathInText={hasGuidedMath || question.majorUnit === 'sets-and-logic-zip'} />
+        <ContentRenderer blocks={geometryFlow ? question.stem.filter(block => block.type !== 'image') : question.stem} assets={assets} mathInText={hasGuidedMath || question.majorUnit === 'sets-and-logic-zip'} />
       </article>
       {tableImages.length > 0 && <TrigonometryReferenceTable key={question.questionId} images={tableImages} />}
 
-      {question.questionId === 'math-trig-practice-practice-238-1' && question.revision === 7 && orderedBlankIds.length === 15 ? (
-        <TriangleRatioSample key={attempt} question={question} answers={answers}
+      {geometryFlow ? (
+        <GeometryPracticeFlow key={question.questionId + ':' + attempt} question={question} answers={answers}
           busy={busyBlankId !== null} onBusyChange={setBusyBlankId} onAnswered={handleAnswered} />
       ) : <section>
         <h2 className="solution-heading">{isGeometryMeasurement ? text('解答', '解答') : text('連続解答', '连续解答')}</h2>
