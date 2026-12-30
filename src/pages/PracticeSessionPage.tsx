@@ -1,3 +1,4 @@
+import { lookupRanges } from './PracticeTrigTable'
 import { GeometryPracticeFlow } from './TriangleRatioSample'
 import { InlineMath } from 'react-katex'
 import { GuidedPracticePage } from './GuidedPracticePage'
@@ -536,7 +537,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
         </div>}
         <ContentRenderer blocks={geometryFlow ? question.stem.filter(block => block.type !== 'image') : question.stem} assets={assets} mathInText={hasGuidedMath || question.majorUnit === 'sets-and-logic-zip'} />
       </article>
-      {tableImages.length > 0 && <TrigonometryReferenceTable key={question.questionId} images={tableImages} />}
+      {tableImages.length > 0 && !(geometryFlow && orderedBlankIds.some(id => lookupRanges[id])) && <TrigonometryReferenceTable key={question.questionId} images={tableImages} />}
 
       {geometryFlow ? (
         <GeometryPracticeFlow key={question.questionId + ':' + attempt} question={question} answers={answers}

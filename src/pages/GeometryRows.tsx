@@ -1,3 +1,4 @@
+import { lookupRanges, PracticeTrigTable } from './PracticeTrigTable'
 import { Fragment, type ReactNode } from 'react'
 import { InlineMath } from 'react-katex'
 import { ContentRenderer } from '../components/question/ContentRenderer'
@@ -111,7 +112,9 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
     const blocks: ReactNode[] = []
     for (const i of stepIds) {
       const step = q.solutionSteps[i]
+      const ranges = lookupRanges[blanks[i].id]
       for (const block of step.content) {
+        if (ranges && block.type === 'table' && block.caption?.startsWith('三角比の表')) continue
         if (block.type === 'text') {
           const line = normalize(block.text)
           if (seen.has(line)) continue
@@ -134,6 +137,7 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
         if (block.type === 'latex' && key === '245-2') shown = {...block, latex: '\\cos\\theta=\\dfrac{AC}{AB}=\\dfrac{AC}{k}'}
         blocks.push(<Fragment key={step.id + '/' + block.id}>{content(shown)}</Fragment>)
       }
+      if (ranges) blocks.push(<PracticeTrigTable key={step.id + '/lookup'} ranges={ranges} />)
     }
     if (!row.origins && current > end && start === 0 && key === '245-1') visible.push('=\\dfrac{BC}{k}')
     if (!row.origins && current > end && start === 2 && key === '246-main') visible.push('=\\dfrac{CH}{k}')
