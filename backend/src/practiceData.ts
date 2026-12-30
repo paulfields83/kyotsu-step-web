@@ -1,3 +1,4 @@
+import { addGeometryCalculations } from './addGeometryCalculations'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -111,7 +112,7 @@ function loadPracticeUnits(): LoadedPracticeUnit[] {
       )
     }
 
-    const delivered = questions.map(deliverGeometryMeasurementPractice)
+    const delivered = questions.map(deliverGeometryMeasurementPractice).map(addGeometryCalculations)
     validateHierarchy(catalog, delivered)
     return { catalog, questions: delivered, dataDir }
   })
