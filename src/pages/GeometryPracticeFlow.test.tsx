@@ -101,7 +101,7 @@ it.each([
   expect(document.querySelectorAll('.tr-options')).toHaveLength(catalog.length)
 })
 
-it('prints a shared stem and figure once, and waits to reveal previous results', async () => {
+it('prints the stem once and a zoomable diagram above every part without revealing previous results', async () => {
   vi.stubGlobal('scrollTo',vi.fn())
   const base='math-trig-practice-practice-245'
   const q=makePart('geometry-measurement','acute-ratios',base)
@@ -122,7 +122,13 @@ it('prints a shared stem and figure once, and waits to reveal previous results',
     <Routes><Route path="/practice/session/:questionId" element={<PracticeSessionPage/>}/></Routes>
   </MemoryRouter>)
   await screen.findByText('共通条件。')
-  expect(screen.getAllByRole('img',{name:'共通図'})).toHaveLength(1)
+  expect(screen.getAllByRole('img',{name:'共通図'})).toHaveLength(5)
+  for(const [i,id] of ids.entries()){
+    const region = screen.getByRole('region',{name:'小問 '+(i+1)})
+    const diagram = within(region).getByRole('img',{name:'共通図'})
+    expect(diagram.getAttribute('src')).toBe('/api/'+id+'/assets/common.svg')
+    expect(within(region).getByRole('button',{name:/図を拡大/})).toBeTruthy()
+  }
   expect(screen.getAllByText(/辺[0-4]を求めよ/)).toHaveLength(5)
   expect(screen.queryByText(/前問の値/)).toBeNull()
   for (const [i,id] of ids.entries()){
@@ -136,6 +142,7 @@ it('prints a shared stem and figure once, and waits to reveal previous results',
     }
     if (i===0) await screen.findByText(/前問の値/)
   }
+  expect(screen.getAllByRole('img',{name:'共通図'})).toHaveLength(5)
   const next=await screen.findByRole('link',{name:'次の問題へ'})
   expect(next.getAttribute('href')).toContain('246-main')
 })

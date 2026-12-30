@@ -14,7 +14,6 @@ type Props = {
   question: PublicPracticeQuestion
   answers: Record<string, Answer>
   busy: boolean
-  sharedFigure?: boolean
   partId?: string
   onBusyChange: (id: string | null) => void
   onAnswered: (id: string, answer: Answer) => void
@@ -23,7 +22,7 @@ type Props = {
 const functions = ['sin', 'cos', 'tan']
 const marks = Array.from('①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕㉖㉗㉘㉙㉚')
 
-export function GeometryPracticeFlow({ question, answers: saved, busy, sharedFigure, partId, onBusyChange, onAnswered }: Props) {
+export function GeometryPracticeFlow({ question, answers: saved, busy, partId, onBusyChange, onAnswered }: Props) {
   const { text } = useI18n()
   const [expanded, setExpanded] = useState(true)
   const [failedOption, setFailedOption] = useState<string>()
@@ -156,7 +155,7 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, sharedFig
   }
 
   function diagram(assetId: string, caption?: string, withLengths = false) {
-    if (sharedFigure && figure?.assetId === assetId && !withLengths) return null
+    if (partId && figure?.assetId === assetId && !withLengths) return null
     const asset = question.assets?.find(a => a.id === assetId)
     if (!asset) return null
     return <figure className="tr-figure">

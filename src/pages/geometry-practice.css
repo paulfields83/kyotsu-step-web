@@ -39,7 +39,7 @@
 }
 .geo-exercise .geo-part-prompt .content-renderer { flex: 1; min-width: 0; }
 .geo-exercise .geo-part-prompt p { margin: 0; }
-.geo-exercise .question-paper .tr-figure { margin: .8rem 0 0; }
+.geo-exercise .geo-part-diagram .tr-figure img { height: clamp(10rem, 30dvh, 14rem); }
 .geo-exercise .geo-wait { color: #50657c; font-size: .95rem; }
 .geo-exercise .geo-part .practice-full-explanation { margin-top: .9rem; }
 .geo-practice .solution-heading { font-size: 1.1rem; color: var(--geo-ink); margin: .25rem 0 .55rem; }

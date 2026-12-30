@@ -2,14 +2,20 @@ import type { PublicPracticeQuestion as Question } from '../domain/practice'
 
 type Block = Question['stem'][number]
 
-// The API scopes asset URLs to individual questions. Compare the underlying
-// file name, including the diagram digest on the geometric properties sheets.
-export function figureKey(src: string) {
-  const name = src.split('/').at(-1) ?? src
-  const digest = name.match(/-diagram-([a-f0-9]{12,}\.\w+)$/)
-  if (digest) return digest[1]
-  // These legacy illustrations have identical copies under part-specific names.
-  return name.replace(/^(practice-(?:example-4[57]|practice-(?:307|308|311|312)|exercise-3[23]))-\d+\./,'$1.')
+// Only for parts without a source drawing. Never borrow measurements
+// from another part or show a diagram from a later solution step early.
+export function supplementaryFigure(id: string) {
+  if (/^math-trig-practice-(?:example-39|practice-(?:256|260|265|269))-\d+$/.test(id)) {
+    return { src:'geometry-parts/semicircle.svg', alt:'原点 O を中心とする単位円の上半分。正の x 軸上の端点は A です。' }
+  }
+  const descriptions: Record<string,string> = {
+    '261-1': '原点を通る直線 y = −x と、x 軸の正の向きから測った角 θ。',
+    '270-3': '三角形 ABC で、角 A は 30 度、辺 BC は 2、辺 AC は 2√2。図は一例です。',
+    '271-2': '半径 8 の円に内接する三角形 ABC。角 A は 120 度、辺 BC の長さを a とします。',
+    '271-3': '半径 5 の円と長さ 5√3 の弦 BC。頂点 A の位置を考えます。',
+  }
+  const key = id.replace(/^math-trig-practice-practice-/,'')
+  if (key !== id && descriptions[key]) return { src:'geometry-parts/' + key + '.svg', alt:descriptions[key] }
 }
 
 function clean(block: Block, index: number): Block[] {

@@ -7,7 +7,7 @@ import { ProgressBar } from '../components/ui/Primitives'
 import { directoryHref, progressKey, sessionHref } from '../domain/geometryDirectory'
 import type { PracticeAnswerResult, PublicPracticeQuestion as Question } from '../domain/practice'
 import { useI18n } from '../i18n/runtime'
-import { exerciseLayout, figureKey } from './geometryExerciseLayout'
+import { exerciseLayout, supplementaryFigure } from './geometryExerciseLayout'
 import { initialFigure } from './GeometryRows'
 import { GeometryPracticeFlow } from './TriangleRatioSample'
 import { lookupRanges } from './PracticeTrigTable'
@@ -16,17 +16,30 @@ type Answer = PracticeAnswerResult & { selectedLabel: string }
 export type LoadedPart = { question: Question; answers: Record<string, Answer> }
 type Props = { parts: LoadedPart[]; requestedId: string; order: string[]; nextId?: string }
 
-function prepare(parts: LoadedPart[]) {
-  const questions = parts.map(item => item.question)
-  const layout = exerciseLayout(questions)
-  const figures = questions.map(q => {
-    const figure = initialFigure(q)
-    const asset = figure && q.assets?.find(a => a.id === figure.assetId)
-    return asset && { ...asset, caption: figure.caption, key: figureKey(asset.src) }
-  })
-  const present = figures.filter(f => !!f)
-  const shared = present.length > 1 && present.every(f => f.key === present[0].key) ? present[0] : undefined
-  return { ...layout, figure: shared }
+// Keep the drawing with its own prompt, even if the answer still depends on
+// a preceding part. Later construction steps remain in GeometryPracticeFlow.
+function PartDiagram({question}: {question: Question}) {
+  const { text } = useI18n()
+  const zoom = useRef<HTMLDialogElement>(null)
+  const given = initialFigure(question)
+  const figure = given ? question.assets?.find(a => a.id === given.assetId) : supplementaryFigure(question.questionId)
+  if (!figure) return null
+  const src = resolveAssetSrc(figure.src)
+  const alt = given?.alt ?? figure.alt
+  return <div className="tr-sample tr-general geo-part-diagram">
+    <figure className="tr-figure">
+      <button type="button" onClick={() => zoom.current?.showModal()}>
+        <img src={src} alt={alt} />
+        <span>{text('図を拡大','放大图形')}</span>
+      </button>
+      {given?.caption && <figcaption><MathText value={given.caption}/></figcaption>}
+    </figure>
+    <dialog ref={zoom} className="tr-dialog" aria-label={text('図の拡大','放大图形')}>
+      <header><strong>{text('図の拡大','放大图形')}</strong>
+        <button type="button" onClick={() => zoom.current?.close()}>{text('閉じる','关闭')}</button></header>
+      <img src={src} alt={alt} />
+    </dialog>
+  </div>
 }
 
 function Completion({question, answers}: LoadedPart) {
@@ -49,10 +62,8 @@ export function GeometryExercise({parts, requestedId, order, nextId}: Props) {
   const [items, setItems] = useState(parts)
   const [attempt, setAttempt] = useState(0)
   const [busy, setBusy] = useState<string | null>(null)
-  const zoom = useRef<HTMLDialogElement>(null)
   const target = useRef<HTMLElement>(null)
-  const layout = useMemo(() => prepare(parts), [parts])
-  const {figure} = layout
+  const layout = useMemo(() => exerciseLayout(parts.map(item => item.question)), [parts])
   const first = parts[0].question
   const list = directoryHref(requestedId)
   const counts = items.map(({question,answers}) => question.blanks.filter(b => answers[b.id]?.resolved).length)
@@ -98,23 +109,9 @@ export function GeometryExercise({parts, requestedId, order, nextId}: Props) {
     {done > 0 && <button className="v2-secondary-action" type="button" disabled={!!busy} onClick={restart}>
       {text('この問題を最初から','重做本题')}
     </button>}
-    {(layout.shared.length > 0 || figure) && <article className="question-paper">
+    {layout.shared.length > 0 && <article className="question-paper">
       <div className="geo-stem-label"><strong>{text('問題','题目')}</strong></div>
-      {layout.shared.length > 0 && <ContentRenderer blocks={layout.shared} mathInText />}
-      {figure && <div className="tr-sample tr-general">
-        <figure className="tr-figure">
-          <button type="button" onClick={() => zoom.current?.showModal()}>
-            <img src={resolveAssetSrc(figure.src)} alt={figure.alt}/>
-            <span>{text('図を拡大','放大图形')}</span>
-          </button>
-          {figure.caption && <figcaption><MathText value={figure.caption}/></figcaption>}
-        </figure>
-        <dialog ref={zoom} className="tr-dialog" aria-label={text('図の拡大','放大图形')}>
-          <header><strong>{text('図の拡大','放大图形')}</strong>
-            <button type="button" onClick={() => zoom.current?.close()}>{text('閉じる','关闭')}</button></header>
-          <img src={resolveAssetSrc(figure.src)} alt={figure.alt}/>
-        </dialog>
-      </div>}
+      <ContentRenderer blocks={layout.shared} mathInText />
     </article>}
     {items.map(({question,answers},i) => {
       const {questionId:id, assets} = question
@@ -127,11 +124,12 @@ export function GeometryExercise({parts, requestedId, order, nextId}: Props) {
           <strong>{starred && '＊'}({i+1})</strong>
           {!!prompt.length && <ContentRenderer blocks={prompt} assets={assets} mathInText />}
         </div>
+        <PartDiagram question={question} />
         {ready ? <>
           {!!previous.length && <ContentRenderer blocks={previous} mathInText />}
           {!!images?.length && !question.blanks.some(b => lookupRanges[b.id]) &&
             <TrigonometryReferenceTable images={images} />}
-          <GeometryPracticeFlow key={attempt} question={question} partId={id} sharedFigure={!!figure}
+          <GeometryPracticeFlow key={attempt} question={question} partId={id}
             answers={answers} busy={!!busy} onBusyChange={setBusy}
             onAnswered={(blankId,answer) => record(i,blankId,answer)} />
           {complete[i] && <Completion question={question} answers={answers} />}
