@@ -17,13 +17,10 @@ afterEach(() => {
   window.localStorage.clear()
   window.sessionStorage.clear()
   vi.unstubAllGlobals()
+  vi.clearAllMocks()
 })
 
-it.each([
-  ['geometry-measurement','acute-ratios','math-trig-practice-practice-239','三角比の基礎'],
-  ['geometric-properties','theme-1','math-geo-practice-practice-150','三角形の辺の比'],
-])('keeps the current choice and part in %s', async (majorUnit,subcategory,base,heading) => {
-  vi.stubGlobal('scrollTo',vi.fn())
+function makePart(majorUnit: string, subcategory: string, base: string) {
   const q = (part:string):PublicPracticeQuestion => ({
     schemaVersion:'1.0',questionId:base+'-'+part,revision:1,status:'published',majorUnit,subcategory,
     subject:'math-1a',course:'math-i',problemType:'practice',title:'テスト問題',difficulty:'standard',
@@ -33,6 +30,15 @@ it.each([
       formulaTemplate:'x=□',options:[{id:'x',label:'11'},{id:'y',label:'22'}]})),
     interaction:{reveal:'sequential',options:'inline-expand',substituteCorrectAnswer:true,lockFutureSteps:true},
   })
+  return q
+}
+
+it.each([
+  ['geometry-measurement','acute-ratios','math-trig-practice-practice-239','三角比の基礎'],
+  ['geometric-properties','theme-1','math-geo-practice-practice-150','三角形の辺の比'],
+])('locks each choice, advances on a mistake and resumes the correct part in %s', async (majorUnit,subcategory,base,heading) => {
+  vi.stubGlobal('scrollTo',vi.fn())
+  const q = makePart(majorUnit, subcategory, base)
   const catalog = ['1','2','3',...(subcategory==='theme-1'?['4']:[])].map(q)
   vi.mocked(practiceRepository.listQuestions).mockResolvedValue(catalog)
   vi.mocked(practiceRepository.listCatalog).mockResolvedValue([{
@@ -61,19 +67,59 @@ it.each([
     fireEvent.click(within(panel).getByText(value))
   }
   await option('a','22')
-  await screen.findByText('もう一度')
-  expect(document.getElementById('practice-options-b')).toBeNull()
-  await option('a','11')
-  await option('b','11')
+  await waitFor(() => expect(document.getElementById('practice-options-b')).toBeTruthy())
+  expect(document.getElementById('practice-options-a')).toBeNull()
+  expect(screen.queryByText('もう一度')).toBeNull()
+  expect(screen.getByTestId('practice-blank-resolved-a').textContent).toContain('11')
+  expect(document.querySelector('.tr-record')?.textContent).toMatch(/22.*11/)
+  expect(practiceRepository.submitAnswer).toHaveBeenCalledTimes(1)
+  await option('b','22')
+  await screen.findByText('この問題は完了しました。')
+  expect(document.querySelectorAll('.tr-options')).toHaveLength(0)
+  expect(document.querySelectorAll('.tr-record')).toHaveLength(2)
   fireEvent.click(await screen.findByRole('link',{name:'問題一覧へ戻る'}))
   const resume=await screen.findByRole('link',{name:/続きから/})
   expect(resume.getAttribute('href')).toContain(base+'-2')
   fireEvent.click(resume)
-  await option('a','11')
-  await screen.findByText(/誤答を確認する/)
+  await option('a','22')
+  await screen.findByText(/誤答を確認する（1）/)
   await waitFor(()=>expect(document.getElementById('practice-options-b')).toBeTruthy())
   fireEvent.click(screen.getByRole('link',{name:/問題一覧へ/}))
   fireEvent.click(await screen.findByRole('link',{name:/続きから/}))
+  await screen.findByText(/誤答を確認する（1）/)
+  expect(document.getElementById('practice-options-a')).toBeNull()
   await option('b','11')
   expect((await screen.findByText('次の小問へ')).getAttribute('href')).toContain(base+'-3')
+  expect(practiceRepository.submitAnswer).toHaveBeenCalledTimes(4)
+  fireEvent.click(screen.getByRole('button',{name:'この問題を最初から'}))
+  expect(document.querySelectorAll('.tr-record')).toHaveLength(0)
+  expect(document.getElementById('practice-options-a')).toBeTruthy()
+})
+
+it('recovers a pending mistake and only resends the original choice on a network error', async () => {
+  vi.stubGlobal('scrollTo', vi.fn())
+  const question = makePart('geometric-properties', 'theme-1', 'math-geo-practice-practice-150')('1')
+  const key = 'kyotsu-geometry-guided-practice:' + question.questionId + ':r1:retry'
+  localStorage.setItem(key, JSON.stringify({ blank: 'a', option: 'y', reason: 'first try' }))
+  vi.mocked(practiceRepository.getQuestion).mockResolvedValue(question)
+  vi.mocked(practiceRepository.listQuestions).mockResolvedValue([question])
+  const wrong = { resolved: true, correct: false, selectedOptionIds: ['y'], correctOptionIds: ['x'] }
+  vi.mocked(practiceRepository.submitAnswer)
+    .mockResolvedValueOnce(wrong).mockRejectedValueOnce(new Error('offline')).mockResolvedValueOnce(wrong)
+  render(<MemoryRouter initialEntries={['/practice/session/' + question.questionId]}>
+    <Routes><Route path="/practice/session/:questionId" element={<PracticeSessionPage/>}/></Routes>
+  </MemoryRouter>)
+  await screen.findByText(/誤答を確認する（1）/)
+  expect(document.getElementById('practice-options-a')).toBeNull()
+  expect(localStorage.getItem(key)).toBeNull()
+  const panel = document.getElementById('practice-options-b')!
+  fireEvent.click(within(panel).getByText('22'))
+  const resend = await screen.findByRole('button', { name: '同じ解答を再送する' })
+  expect(within(panel).queryByText('11')).toBeNull()
+  fireEvent.click(resend)
+  await screen.findByText('この問題は完了しました。')
+  expect(localStorage.getItem(key)).toBeNull()
+  expect(vi.mocked(practiceRepository.submitAnswer).mock.calls).toEqual([
+    [question.questionId, 'a', ['y']], [question.questionId, 'b', ['y']], [question.questionId, 'b', ['y']],
+  ])
 })

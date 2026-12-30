@@ -131,8 +131,3 @@
   gap:.65rem; margin-top:1rem;
 }
 .geo-practice .geo-complete-actions a { flex:1 1 9rem; min-height:44px; }
-.geo-practice .tr-retry { flex:0 0 100%; color:var(--tr-red); font-weight:700; }
-.geo-practice .tr-options button[aria-invalid=true] { border-color:var(--tr-red); color:var(--tr-red); background:#fff5f3; }
-.geo-practice .tr-sample:has(.tr-retry) :is(.tr-active,.gp-active .fbox) {
-  color:var(--tr-red); border-color:var(--tr-red); background:#fff5f3;
-}

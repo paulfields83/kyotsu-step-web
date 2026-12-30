@@ -1,4 +1,5 @@
 import { lookupRanges } from './PracticeTrigTable'
+import { gradeGeometryChoice, pendingChoice } from './geometryAnswer'
 import { GeometryPracticeFlow } from './TriangleRatioSample'
 import { InlineMath } from 'react-katex'
 import { GuidedPracticePage } from './GuidedPracticePage'
@@ -408,20 +409,30 @@ function PracticeSession({ questionId }: { questionId: string }) {
     setLoadError(false)
     setBusyBlankId(null)
     practiceRepository.getQuestion(questionId)
-      .then((value) => {
+      .then(async (value) => {
         if (!current) return
         setQuestion(value)
         const restored = value?.nativeGuidance ? {} : readReviewedPracticeProgress(value)
-        setAnswers(restored)
         if (value && isGeometryId(value.questionId)) {
+          const key = reviewedPracticeProgressKey(value)
+          // Earlier versions stored only the first wrong option while awaiting a retry.
+          // Recover its grade before exposing any choices for this question.
+          const pending = pendingChoice(value, restored)
+          if (pending) {
+            const { blank, option } = pending
+            const answer = await gradeGeometryChoice(value, blank, option)
+            if (!current) return
+            restored[blank.id] = answer
+          }
           try {
-            const key = reviewedPracticeProgressKey(value)
             localStorage.setItem(key+':size',String(value.solutionSteps.flatMap(step => step.blankIds).length))
-            if (Object.keys(restored).length && !localStorage.getItem(key)) {
+            if (pending || (Object.keys(restored).length && !localStorage.getItem(key))) {
               localStorage.setItem(key,JSON.stringify(restored))
             }
+            localStorage.removeItem(key+':retry')
           } catch { /* Answering is still possible without storage. */ }
         }
+        setAnswers(restored)
       })
       .catch(() => { if (current) setLoadError(true) })
       .finally(() => { if (current) setLoading(false) })
@@ -491,9 +502,11 @@ function PracticeSession({ questionId }: { questionId: string }) {
     setAnswers(next)
     if (keepProgress && state.resolved && (state.correct || isGeometryMeasurement)) {
       try {
-        window.localStorage.setItem(reviewedPracticeProgressKey(question), JSON.stringify(
+        const key = reviewedPracticeProgressKey(question)
+        window.localStorage.setItem(key, JSON.stringify(
           Object.fromEntries(Object.entries(next).filter(([, answer]) => answer.resolved && (answer.correct || isGeometryMeasurement))),
         ))
+        if (geometryRoute) window.localStorage.removeItem(key + ':retry')
       } catch { /* Keep current-session answers available when storage is disabled. */ }
     }
     setBusyBlankId(null)
