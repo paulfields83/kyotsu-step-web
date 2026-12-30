@@ -1,0 +1,123 @@
+.geo-practice.practice-session-page {
+  --geo-ink: #244e76;
+  min-width: 0;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+.geo-practice .question-paper {
+  padding: clamp(.8rem, 2.2vw, 1.4rem);
+  border: 1px solid #a9bed0;
+  border-radius: .6rem;
+  background: #f9fcff;
+}
+.geo-practice .geo-stem-label, .geo-practice .geo-stem-label nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem;
+  color: var(--geo-ink);
+}
+.geo-practice .geo-stem-label { justify-content: space-between; margin-bottom: .5rem; }
+.geo-practice .geo-stem-label a {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  border-radius: .35rem;
+  border: 1px solid #b1c5d6;
+  background: white;
+  color: var(--geo-ink);
+  text-decoration: none;
+}
+.geo-practice .geo-stem-label a[aria-current] { background: var(--geo-ink); color: white; }
+.geo-practice .solution-heading { font-size: 1.1rem; color: var(--geo-ink); margin: .25rem 0 .55rem; }
+.geo-practice :is(.practice-step-block,.practice-blank-line,.practice-blank-block,.content-renderer,.learning-flow,.practice-option-content,section) {
+  min-width: 0;
+  max-width: 100%;
+}
+.geo-practice .learning-flow.learning-flow--practice { display: grid; grid-template-columns: minmax(0,1fr); gap: .7rem; }
+.geo-practice .learning-flow .practice-step-block,
+.geo-practice .learning-flow .practice-blank-block {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.geo-practice .practice-step-block .content-renderer { gap: .4rem; }
+.geo-practice .practice-step-block p { margin: .2rem 0; }
+.geo-practice .practice-step-block .practice-blank-line { display: block; margin: .15rem 0; padding: 0; }
+.geo-practice .geo-equation {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 2.25rem minmax(0,1fr) 2.25rem;
+  margin: .3rem 0;
+  width: 100%;
+}
+.geo-practice .geo-equation-body {
+  grid-column: 2;
+  text-align: center;
+  min-width: 0;
+  overflow-x: auto;
+  padding-block: .45rem;
+}
+.geo-practice .geo-equation-label { grid-column: 3; text-align: right; font-size: .9rem; }
+.geo-practice .geo-equation-button {
+  border: 0;
+  border-radius: .3rem;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  min-height: 44px;
+  padding: .3rem;
+}
+.geo-practice .geo-equation-button:is(:hover,:focus-visible) { outline: 2px solid #4980a8; outline-offset: -2px; }
+.geo-practice .practice-blank-line .reading-inline-blank,
+.geo-practice .practice-blank-line .geometry-filled-answer {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  color: #17364f;
+  border: 1.5px solid #265e96;
+  border-radius: 0;
+  background: #fff;
+  padding: .05em .4em;
+  line-height: 1.55;
+  vertical-align: middle;
+  white-space: normal;
+}
+.geo-practice .practice-blank-line .reading-inline-blank {
+  background: #e8f3ff;
+  min-width: 3.2rem;
+  min-height: 2.15rem;
+  cursor: pointer;
+}
+.geo-practice .reading-inline-choice-panel { margin-top: .6rem; max-width: 100%; }
+.geo-practice .reading-choice-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr));
+  gap: .5rem;
+}
+.geo-practice .reading-choice-option {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr);
+  align-items: center;
+  gap: .6rem;
+  min-width: 0;
+  min-height: 44px;
+  text-align: left;
+}
+.geo-practice :is(.practice-option-content,.geometry-inline-feedback,.practice-reading-continuation,.practice-full-explanation,.content-renderer) p,
+.geo-practice .practice-blank-line > span .katex {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.geo-practice .practice-blank-line > span .katex { display: inline-block; vertical-align: middle; padding-block: .15em; }
+.geo-practice .geometry-inline-feedback { margin-block: .5rem; }
+@media (max-width: 480px) {
+  .geo-practice .geo-equation { grid-template-columns: minmax(0,1fr) 2rem; font-size: .94rem; }
+  .geo-practice .geo-equation-body { grid-column: 1; }
+  .geo-practice .geo-equation-label { grid-column: 2; }
+  .geo-practice .reading-choice-options { grid-template-columns: minmax(0,1fr); }
+}

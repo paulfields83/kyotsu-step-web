@@ -1,3 +1,4 @@
+import { exerciseParts, geometryUnit, groupExercises } from '../../domain/geometryExercises'
 import { ArrowLeft, ArrowRight, Atom, BookOpen, Check, ListChecks, Sigma } from 'lucide-react'
 import { Fragment, useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -90,7 +91,8 @@ export function LearningHubPage() {
     return grouped
   }, [practiceQuestions])
   const practiceCategories = useMemo(() => sortedPracticeCatalogs.flatMap((catalog): PracticeCategory[] => {
-    const knowledge = catalog.knowledge
+    const geometry = geometryUnit(catalog.majorUnit.id)
+    const knowledge = geometry ? undefined : catalog.knowledge
     if (knowledge) {
       const byId = new Map(practiceQuestions
         .filter((question) => question.majorUnit === catalog.majorUnit.id)
@@ -121,9 +123,9 @@ export function LearningHubPage() {
         key,
         majorLabel: catalog.majorUnit.label,
         title: subcategory.label,
-        questions: practiceQuestionGroups.get(key) ?? [],
+        questions: geometry ? groupExercises(practiceQuestionGroups.get(key) ?? []) : practiceQuestionGroups.get(key) ?? [],
       }
-    })
+    }).filter(category => !geometry || category.questions.length > 0)
   }), [sortedPracticeCatalogs, practiceQuestionGroups, practiceQuestions])
   const selectedCategory = practiceCategories.find((category) => category.key === selectedPracticeCategory)
   const selectedPracticeKnowledge = selectedCategory?.knowledge?.points.find((point) => point.id === selectedPracticeKnowledgeId)
@@ -313,7 +315,11 @@ export function LearningHubPage() {
                           className="v2-practice-topic-tile">
                           <span className="v2-practice-topic-index">{index + 1}</span>
                           <strong>{question.title}</strong>
-                          <small>{difficultyLabel(question.difficulty, language)}</small>
+                          <small>{difficultyLabel(question.difficulty, language)}
+                            {exerciseParts(question.questionId).length > 1 && text(
+                              ' · 小問 ' + exerciseParts(question.questionId).length,
+                              ' · ' + exerciseParts(question.questionId).length + ' 小问',
+                            )}</small>
                         </Link>
                       ))}
                     </div>

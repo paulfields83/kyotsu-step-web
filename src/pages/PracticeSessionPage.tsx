@@ -4,7 +4,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ContentRenderer } from '../components/question/ContentRenderer'
 import { MathText } from '../components/learning/MathText'
-import { fillResolvedMathHoles } from '../domain/textbookFormulaFill'
+import { exerciseParts, geometryUnit } from '../domain/geometryExercises'
+import './geometry-practice.css'
+import { fillResolvedMathHoles, markMathHole } from '../domain/textbookFormulaFill'
 import { TrigonometryReferenceTable } from '../components/learning/TrigonometryReferenceTable'
 import { ProgressBar } from '../components/ui/Primitives'
 import type { PracticeAnswerResult, PublicPracticeBlank, PublicPracticeQuestion } from '../domain/practice'
@@ -17,7 +19,7 @@ type BlankState = PracticeAnswerResult & {
 }
 
 function isGeometryMeasurementPractice(question: PublicPracticeQuestion) {
-  return question.majorUnit === 'geometry-measurement'
+  return geometryUnit(question.majorUnit)
 }
 
 function keepsReviewedPracticeProgress(question: PublicPracticeQuestion) {
@@ -100,6 +102,7 @@ function PracticeBlankLine({
   busy,
   onBusyChange,
   onAnswered,
+  equationNumber,
   currentMarker,
   resolvedLabelsByMarker,
   continuous,
@@ -113,6 +116,7 @@ function PracticeBlankLine({
   busy: boolean
   onBusyChange: (blankId: string | null) => void
   onAnswered: (blankId: string, state: BlankState) => void
+  equationNumber?: number
   currentMarker: string
   resolvedLabelsByMarker: Record<string, string>
   continuous: boolean
@@ -127,7 +131,8 @@ function PracticeBlankLine({
   const formulaTemplate = revealCorrectFormula
     ? blank.formulaTemplate?.replaceAll('□', '\\square ')
     : blank.formulaTemplate
-  const parts = promptParts(revealCorrectFormula && formulaTemplate
+  const parts = promptParts(revealCorrectFormula && formulaTemplate && /^【[^】]+】$/.test(blank.prompt) ? ''
+    : revealCorrectFormula && formulaTemplate
     ? geometryFormulaPrompt(blank.prompt, formulaTemplate)
     : blank.prompt)
   const hasInteractiveMarker = parts.some((part) => markerValue(part) === currentMarker)
@@ -145,17 +150,17 @@ function PracticeBlankLine({
     : undefined
   const filledFormula = formulaTemplate && fillResolvedMathHoles(formulaTemplate, [blank.id], formulaValue
     ? { [blank.id]: { resolved: true, value: formulaValue.replace(/^\$|\$$/g, '') } }
-    : undefined, (value, state) => revealCorrectFormula && state === 'resolved'
-    ? String.raw`\boxed{${value}}`
+    : undefined, (value, state) => revealCorrectFormula
+    ? markMathHole(state === 'resolved' ? value : String.raw`\phantom{00}`, state === 'resolved' ? 'active' : state)
     : value)
   const inlineGeometryAnswer = <span className="geometry-filled-answer" data-testid={`practice-blank-resolved-${blank.id}`}>
     <MathText value={formulaValue ?? correctLabels.join('、')} />
   </span>
   const inlineTrigger = <button type="button" className="reading-inline-blank" aria-expanded={choicesOpen}
     aria-controls={`practice-options-${blank.id}`} onClick={() => setChoicesOpen(!choicesOpen)}>
-    {answer ? text('もう一度', '重试') : text('選択', '选择')}
+    {revealCorrectFormula ? <span aria-label={text('選択肢を開く', '展开选项')}>　</span> : answer ? text('もう一度', '重试') : text('選択', '选择')}
   </button>
-  const explanation = (revealCorrectFormula || inlineRetry) && answer?.explanation?.trim() === formulaValue?.trim()
+  const explanation = (revealCorrectFormula || inlineRetry) && answer?.explanation?.trim().replace(/。$/, '') === formulaValue?.trim()
     ? undefined
     : answer?.explanation?.trim()
 
@@ -178,7 +183,24 @@ function PracticeBlankLine({
   return (
     <div className={`practice-blank-block${!answer?.resolved ? ' practice-blank-block--active' : ''}`}>
       <div className="practice-blank-line">
-        {filledFormula && (
+        {filledFormula && revealCorrectFormula && (
+          <div className="geo-equation" data-testid={`practice-formula-${blank.id}`}>
+            <div className="geo-equation-body">
+              {answer?.resolved ? (
+                <span data-testid={`practice-blank-resolved-${blank.id}`}><MathText value={'$' + filledFormula + '$'} /></span>
+              ) : (
+                <button type="button" className="geo-equation-button" aria-expanded={choicesOpen}
+                  aria-label={text('式の空欄を選ぶ', '选择公式中的空格') + ' ' + equationNumber}
+                  aria-controls={`practice-options-${blank.id}`}
+                  onClick={() => setChoicesOpen(!choicesOpen)}>
+                  <MathText value={'$' + filledFormula + '$'} />
+                </button>
+              )}
+            </div>
+            <span className="geo-equation-label">({equationNumber})</span>
+          </div>
+        )}
+        {filledFormula && !revealCorrectFormula && (
           <div className={revealCorrectFormula ? 'geometry-practice-formula' : undefined}
             data-testid={`practice-formula-${blank.id}`}>
             <MathText value={'$' + filledFormula + '$'} />
@@ -194,7 +216,7 @@ function PracticeBlankLine({
               : <span key={`${blank.id}-ref-${index}`}>{part}</span>
           }
           if ((revealCorrectFormula || inlineRetry) && answer?.resolved) return <span key={`${blank.id}-current-${index}`}>{inlineGeometryAnswer}</span>
-          if (inlineRetry) return <span key={`${blank.id}-current-${index}`}>{inlineTrigger}</span>
+          if (inlineRetry || revealCorrectFormula) return <span key={`${blank.id}-current-${index}`}>{inlineTrigger}</span>
           return answer?.resolved ? (
             <span key={`${blank.id}-current-${index}`} className="practice-answer-pair">
               <span data-testid={`practice-blank-resolved-${blank.id}`}
@@ -300,7 +322,7 @@ function PracticeBlankLine({
             </div>
           )}
         </div>
-      ) : (!inlineRetry || choicesOpen) && (
+      ) : ((!inlineRetry && !revealCorrectFormula) || choicesOpen) && (
         <div className="reading-inline-choice-panel" id={`practice-options-${blank.id}`}>
           {!continuous && <div className="reading-inline-choice-panel__head">
             <strong><MathText value={resolvedPrompt} /></strong>
@@ -428,6 +450,10 @@ function PracticeSession({ questionId }: { questionId: string }) {
   }
 
   const isGeometryMeasurement = isGeometryMeasurementPractice(question)
+  const parts = exerciseParts(question.questionId)
+  const nextPart = parts[parts.indexOf(question.questionId) + 1]
+  const formulaNumbers = new Map(orderedBlankIds.filter(id => blankById.get(id)?.formulaTemplate)
+    .map((id, index) => [id, index + 1] as const))
   const keepProgress = keepsReviewedPracticeProgress(question)
   const handleAnswered = (blankId: string, state: BlankState) => {
     const next = { ...answers, [blankId]: state }
@@ -476,7 +502,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
     : <p>{fullExplanation}</p>)
 
   return (
-    <div className="page-stack learning-page practice-session-page">
+    <div className={'page-stack learning-page practice-session-page' + (isGeometryMeasurement ? ' geo-practice' : '')}>
       <header className="session-header">
         <div>
           <p className="eyebrow">{text('問題練習', '练习')}</p>
@@ -496,12 +522,20 @@ function PracticeSession({ questionId }: { questionId: string }) {
       )}
 
       <article className="question-paper">
+        {isGeometryMeasurement && <div className="geo-stem-label">
+          <strong>{text('問題', '题目')}</strong>
+          {parts.length > 1 && <nav aria-label={text('小問', '小问')}>{parts.map((id, index) => (
+            <Link key={id} to={'/practice/session/' + id} aria-current={questionId === id ? 'page' : undefined}>
+              ({index + 1})
+            </Link>
+          ))}</nav>}
+        </div>}
         <ContentRenderer blocks={question.stem} assets={assets} mathInText={hasGuidedMath || question.majorUnit === 'sets-and-logic-zip'} />
       </article>
       {tableImages.length > 0 && <TrigonometryReferenceTable key={question.questionId} images={tableImages} />}
 
       <section>
-        <h2 className="solution-heading">{text('連続解答', '连续解答')}</h2>
+        <h2 className="solution-heading">{isGeometryMeasurement ? text('解答', '解答') : text('連続解答', '连续解答')}</h2>
         {recall.map((part) => {
           const lastId = part.steps.at(-1)?.blankIds.at(-1) ?? ''
           const result = answers[lastId]?.explanation?.trim()
@@ -519,7 +553,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
                 const blank = blankById.get(id)
                 if (!answer?.resolved || !blank) return null
                 return <div key={id}>
-                  <p><MathText value={blank.prompt.replace(/【[^】]+】/, () => answer.selectedLabel)} /></p>
+                  <p><MathText value={blank.prompt.replace(/【[^】]+】/, () => isGeometryMeasurement && !answer.correct ? (blank.options.find(o => answer.correctOptionIds?.includes(o.id))?.label ?? answer.selectedLabel) : answer.selectedLabel)} /></p>
                   {answer.explanation?.trim() && <p><MathText value={answer.explanation} /></p>}
                 </div>
               })}
@@ -555,6 +589,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
                       blank={blank}
                       answer={answers[blankId]}
                       busy={busyBlankId === blankId}
+                      equationNumber={formulaNumbers.get(blankId)}
                       currentMarker={circledMarkers[blankIndex] ?? String(blankIndex + 1)}
                       resolvedLabelsByMarker={resolvedLabelsByMarker}
                       continuous={continuous}
@@ -589,6 +624,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
               {completionContent && <ContentRenderer blocks={completionContent} assets={assets} mathInText={hasGuidedMath} />}
             </div>
           )}
+          {nextPart && <Link className="v2-primary-action" to={'/practice/session/' + nextPart}>{text('次の小問へ', '下一小问')}</Link>}
           <Link className="v2-primary-action" to="/learn">{text('問題一覧へ戻る', '返回题目列表')}</Link>
         </div>
       )}
