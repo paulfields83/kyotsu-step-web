@@ -1,3 +1,4 @@
+import { TriangleRatioSample } from './TriangleRatioSample'
 import { InlineMath } from 'react-katex'
 import { GuidedPracticePage } from './GuidedPracticePage'
 import { Check, Circle, X } from 'lucide-react'
@@ -535,7 +536,10 @@ function PracticeSession({ questionId }: { questionId: string }) {
       </article>
       {tableImages.length > 0 && <TrigonometryReferenceTable key={question.questionId} images={tableImages} />}
 
-      <section>
+      {question.questionId === 'math-trig-practice-practice-238-1' && question.revision === 7 && orderedBlankIds.length === 15 ? (
+        <TriangleRatioSample key={attempt} question={question} answers={answers}
+          busy={busyBlankId !== null} onBusyChange={setBusyBlankId} onAnswered={handleAnswered} />
+      ) : <section>
         <h2 className="solution-heading">{isGeometryMeasurement ? text('解答', '解答') : text('連続解答', '连续解答')}</h2>
         {recall.map((part) => {
           const lastId = part.steps.at(-1)?.blankIds.at(-1) ?? ''
@@ -606,7 +610,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
             )
           })}
         </div>
-      </section>
+      </section>}
 
       {complete && (
         <div className="v2-empty-card">
