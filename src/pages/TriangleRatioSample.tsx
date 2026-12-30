@@ -102,7 +102,22 @@ export function TriangleRatioSample({ question, answers, busy, onBusyChange, onA
     return <span className="tr-fraction">{cell(i)}{cell(i + 1)}</span>
   }
 
+  function diagram(withLengths = false) {
+    if (!figure) return null
+    return <figure className="tr-figure">
+      <button type="button" onClick={() => zoom.current?.showModal()}>
+        <img src={resolveAssetSrc(figure.src)} alt={figure.alt} />
+        <span>{text('図を拡大', '放大图形')}</span>
+      </button>
+      {withLengths && <figcaption className="tr-sides">
+        <InlineMath math="AC=8" /><InlineMath math="BC=15" />
+        <span><InlineMath math="AB=" /><MathText value={label(2)} /></span>
+      </figcaption>}
+    </figure>
+  }
+
   return <section className="tr-sample">
+    {diagram()}
     <div className="tr-top">
       <h2 className="solution-heading">{text('解答', '解答')}</h2>
       <button type="button" className="tr-review" disabled={!mistakes.length}
@@ -110,45 +125,34 @@ export function TriangleRatioSample({ question, answers, busy, onBusyChange, onA
         {text('誤答を確認する', '查看错答')}（{mistakes.length}）
       </button>
     </div>
-    <div className="tr-layout">
-      {figure && <aside className="tr-figure">
-        <button type="button" onClick={() => zoom.current?.showModal()}>
-          <img src={resolveAssetSrc(figure.src)} alt={figure.alt} />
-          <span>{text('図を拡大', '放大图形')}</span>
-        </button>
-        <div className="tr-sides">
-          <InlineMath math="AC=8" /><InlineMath math="BC=15" />
-          {current >= 3 && <span><InlineMath math="AB=" /><MathText value={label(2)} /></span>}
-        </div>
-      </aside>}
-      <div className="tr-work">
-        <p><MathText value={text('図の $\\theta$ は「シータ」と読みます。直角の向かいにある辺が斜辺です。', '图中的 $\\theta$ 读作“西塔”。直角对面的边就是斜边。')} /></p>
-        <p>{text('先に求める辺は ', '先求 ')}{cell(0)}{text(' です。', '。')}</p>
-        {options(0)}
-        {current >= 1 && <>
-          <p><MathText value={text('直角をつくる二辺の長さは $8$ と $15$ です。三平方の定理より、', '两条直角边长为 $8$ 和 $15$。由勾股定理得')} /></p>
-          {equation(1, <><InlineMath math="AB^2=" />{cell(1)}{current >= 2 && <InlineMath math="=289" />}</>)}
-          {options(1)}
-        </>}
-        {current >= 2 && <>
-          <p>{text('辺の長さは正なので、式 (1) から正の値を選びます。', '边长为正，对式 (1) 两边取正平方根。')}</p>
-          {equation(2, <><InlineMath math={'AB=\\sqrt{289}='} />{cell(2)}</>)}
-          {options(2)}
-        </>}
-        {current >= 3 && <>
-          <p className="tr-intro"><MathText value={text('角 $\\theta$ は頂点 $A$ にあります。この角を基準に辺の比を書き、図と式 (2) の長さを代入しましょう。', '角 $\\theta$ 在顶点 $A$。以这个角为基准写出边的比，再代入图中和式 (2) 中的边长。')} /></p>
-          {functions.map((name, index) => {
-            const i = 3 + index * 4
-            return current >= i && <div className="tr-ratio" key={name}>
-              {equation(index + 3, <>
-                <InlineMath math={'\\' + name + '\\theta='} />
-                {fraction(i)}<InlineMath math="=" />{fraction(i + 2)}
-              </>)}
-              {options(i, 4)}
-            </div>
-          })}
-        </>}
-      </div>
+    <div className="tr-work">
+      <p><MathText value={text('図の $\\theta$ は「シータ」と読みます。直角の向かいにある辺が斜辺です。', '图中的 $\\theta$ 读作“西塔”。直角对面的边就是斜边。')} /></p>
+      <p>{text('先に求める辺は ', '先求 ')}{cell(0)}{text(' です。', '。')}</p>
+      {options(0)}
+      {current >= 1 && <>
+        <p><MathText value={text('直角をつくる二辺の長さは $8$ と $15$ です。三平方の定理より、', '两条直角边长为 $8$ 和 $15$。由勾股定理得')} /></p>
+        {equation(1, <><InlineMath math="AB^2=" />{cell(1)}{current >= 2 && <InlineMath math="=289" />}</>)}
+        {options(1)}
+      </>}
+      {current >= 2 && <>
+        <p>{text('辺の長さは正なので、式 (1) から正の値を選びます。', '边长为正，对式 (1) 两边取正平方根。')}</p>
+        {equation(2, <><InlineMath math={'AB=\\sqrt{289}='} />{cell(2)}</>)}
+        {options(2)}
+      </>}
+      {current >= 3 && <>
+        {diagram(true)}
+        <p><MathText value={text('角 $\\theta$ は頂点 $A$ にあります。この角を基準に辺の比を書き、図と式 (2) の長さを代入しましょう。', '角 $\\theta$ 在顶点 $A$。以这个角为基准写出边的比，再代入图中和式 (2) 中的边长。')} /></p>
+        {functions.map((name, index) => {
+          const i = 3 + index * 4
+          return current >= i && <div className="tr-ratio" key={name}>
+            {equation(index + 3, <>
+              <InlineMath math={'\\' + name + '\\theta='} />
+              {fraction(i)}<InlineMath math="=" />{fraction(i + 2)}
+            </>)}
+            {options(i, 4)}
+          </div>
+        })}
+      </>}
     </div>
     <dialog ref={review} className="tr-dialog" aria-labelledby="tr-review-title">
       <header><strong id="tr-review-title">{text('誤答の確認', '错答记录')}（{mistakes.length}）</strong>
