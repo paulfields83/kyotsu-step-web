@@ -66,7 +66,13 @@
           ],
           "purpose": "その比をAB全体に対する割合に直す。Pを置く位置は、必要な判断を補う となる。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-212-1",
+              "type": "text",
+              "text": "式 (1) より、$AB=8u$ のうち $AP$ は $3u$ なので、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-150-1-step-2"
           ]
@@ -103,7 +109,7 @@
         {
           "id": "math-geo-practice-practice-150-1-step-2",
           "stepId": "step-2",
-          "prompt": "式 (1) より、$AB=8u$ のうち $AP$ は $3u$ なので、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -124,7 +130,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "Pは線分の内側に置く。 内分では2つの部分の長さの和がABになる。 $AP=\\frac38 AB$となる位置を原図に記入する。"
+          "explanation": "Pは線分の内側に置く。 内分では2つの部分の長さの和がABになる。 $AP=\\frac38 AB$となる位置を原図に記入する。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "Pは線分の内側に置く。\n内分では2つの部分の長さの和がABになる。\n$AP=\\frac38 AB$となる位置を原図に記入する。",
@@ -352,7 +359,13 @@
           ],
           "purpose": "その比をAB全体に対する割合に直す。Rを置く位置は、必要な判断を補う となる。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-214-1",
+              "type": "text",
+              "text": "式 (1) より、$AB=8u$ のうち $AR$ は $5u$ なので、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-150-3-step-2"
           ]
@@ -389,7 +402,7 @@
         {
           "id": "math-geo-practice-practice-150-3-step-2",
           "stepId": "step-2",
-          "prompt": "式 (1) より、$AB=8u$ のうち $AR$ は $5u$ なので、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -410,7 +423,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "Rは線分の内側に置く。 内分では2つの部分の長さの和がABになる。 $AR=\\frac58 AB$となる位置を原図に記入する。"
+          "explanation": "Rは線分の内側に置く。 内分では2つの部分の長さの和がABになる。 $AR=\\frac58 AB$となる位置を原図に記入する。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "Rは線分の内側に置く。\n内分では2つの部分の長さの和がABになる。\n$AR=\\frac58 AB$となる位置を原図に記入する。",
@@ -617,6 +631,11 @@
               "id": "approach-216",
               "type": "text",
               "text": "平行な直線で区切られた部分を、両側で同じ順にたどろう。長さが端からの合計で示されていれば、差をとって区間の長さに直す。"
+            },
+            {
+              "id": "relation-216-0",
+              "type": "text",
+              "text": "まず$x=EC$を求める。$BC\\parallel DE$なので、二辺AD・DBとAE・ECの分割比を対応させると、"
             }
           ],
           "blankIds": [
@@ -648,7 +667,13 @@
           ],
           "purpose": "$AD=6$、$AB=10$、$BC=7$なので$6:10=y:7$。前に求めたxと合わせると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-216-2",
+              "type": "text",
+              "text": "$AD=6$、$AB=10$、$BC=7$なので$6:10=y:7$。前に求めたxと合わせると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-151-1-step-3"
           ]
@@ -658,7 +683,7 @@
         {
           "id": "math-geo-practice-practice-151-1-step-1",
           "stepId": "step-1",
-          "prompt": "まず$x=EC$を求める。$BC\\parallel DE$なので、二辺AD・DBとAE・ECの分割比を対応させると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -679,7 +704,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$6:4=5:x$。"
+          "explanation": "$6:4=5:x$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-151-1-step-2",
@@ -710,7 +736,7 @@
         {
           "id": "math-geo-practice-practice-151-1-step-3",
           "stepId": "step-3",
-          "prompt": "$AD=6$、$AB=10$、$BC=7$なので$6:10=y:7$。前に求めたxと合わせると、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -731,7 +757,8 @@
           "correctOptionIds": [
             "step-3-option-1"
           ],
-          "explanation": "平行線より $AD:DB=AE:EC$。したがって $6:4=5:x$ より $6x=20$、$x=10/3$。 $\\triangle ADE\\sim\\triangle ABC$ より $AD:AB=DE:BC$。$6:10=y:7$ より $10y=42$、$y=21/5$。"
+          "explanation": "平行線より $AD:DB=AE:EC$。したがって $6:4=5:x$ より $6x=20$、$x=10/3$。 $\\triangle ADE\\sim\\triangle ABC$ より $AD:AB=DE:BC$。$6:10=y:7$ より $10y=42$、$y=21/5$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "平行線より $AD:DB=AE:EC$。したがって $6:4=5:x$ より $6x=20$、$x=10/3$。\n$\\triangle ADE\\sim\\triangle ABC$ より $AD:AB=DE:BC$。$6:10=y:7$ より $10y=42$、$y=21/5$。",
@@ -795,6 +822,11 @@
               "id": "approach-217",
               "type": "text",
               "text": "平行な直線で区切られた部分を、両側で同じ順にたどろう。長さが端からの合計で示されていれば、差をとって区間の長さに直す。"
+            },
+            {
+              "id": "relation-217-0",
+              "type": "text",
+              "text": "BからAEに平行な直線を引き、CD,EFとの交点をG,Hとする。$CG=EH=AB=2$なので、$GD=3-2$、$HF=5-2$。$\\triangle BDG\\sim\\triangle BFH$の対応から、"
             }
           ],
           "blankIds": [
@@ -811,7 +843,13 @@
           ],
           "purpose": "前段の式を$2:(2+x)=1:3$と整理し、内項と外項の積を等しくする。$6=2+x$から、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-217-1",
+              "type": "text",
+              "text": "式 (1) の式を$2:(2+x)=1:3$と整理し、内項と外項の積を等しくする。$6=2+x$から、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-151-2-step-2"
           ]
@@ -821,7 +859,7 @@
         {
           "id": "math-geo-practice-practice-151-2-step-1",
           "stepId": "step-1",
-          "prompt": "BからAEに平行な直線を引き、CD,EFとの交点をG,Hとする。$CG=EH=AB=2$なので、$GD=3-2$、$HF=5-2$。$\\triangle BDG\\sim\\triangle BFH$の対応から、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -842,12 +880,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$2:(2+x)=(3-2):(5-2)$。"
+          "explanation": "$2:(2+x)=(3-2):(5-2)$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-151-2-step-2",
           "stepId": "step-2",
-          "prompt": "直前の式を$2:(2+x)=1:3$と整理し、内項と外項の積を等しくする。$6=2+x$から、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -868,7 +907,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "Bを通りAEに平行な線を引き、CD,EFとの交点をG,Hとする。$CG=EH=AB=2$。 $GD=3-2=1,\\ HF=5-2=3$。相似より $BD:BF=GD:HF$。 $2:(2+x)=1:3$ より $6=2+x$、$x=4$。"
+          "explanation": "Bを通りAEに平行な線を引き、CD,EFとの交点をG,Hとする。$CG=EH=AB=2$。 $GD=3-2=1,\\ HF=5-2=3$。相似より $BD:BF=GD:HF$。 $2:(2+x)=1:3$ より $6=2+x$、$x=4$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "Bを通りAEに平行な線を引き、CD,EFとの交点をG,Hとする。$CG=EH=AB=2$。\n$GD=3-2=1,\\ HF=5-2=3$。相似より $BD:BF=GD:HF$。\n$2:(2+x)=1:3$ より $6=2+x$、$x=4$。",
@@ -4887,6 +4927,11 @@
               "id": "content-2",
               "type": "text",
               "text": "三角形 $ABC$ で $AP$、$BQ$、$CR$ は点 $O$ で交わる。辺の順を $B,P,C$、$C,Q,A$、$A,R,B$ にそろえ、チェバの定理を使う。"
+            },
+            {
+              "id": "relation-233-0",
+              "type": "text",
+              "text": "$u=\\frac{BP}{PC}$ とすると、図の値を代入した式は"
             }
           ],
           "blankIds": [
@@ -4924,7 +4969,7 @@
         {
           "id": "properties-practice-167-1-ceva",
           "stepId": "step-1",
-          "prompt": "$u=\\frac{BP}{PC}$ とすると、図の値を代入した式は 【①】 である。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -4948,7 +4993,8 @@
           "explanation": "$u\\cdot\\frac{8}{3}=1$ なので $u=\\frac{3}{8}$ である。したがって $BP:PC=3:8$ となる。\n$BP:PC=3:8$。",
           "hints": [
             "辺 $CA$ は $C$ 側を、辺 $AB$ は $A$ 側を、それぞれ先に書こう。"
-          ]
+          ],
+          "formulaTemplate": "□"
         },
         {
           "id": "properties-practice-167-2-ceva",
@@ -5075,6 +5121,11 @@
               "id": "content-2",
               "type": "text",
               "text": "三角形 $ABC$ と直線 $PR$ に着目する。$P$、$Q$、$R$ はこの直線上にある。点 $P$ は辺 $BC$ を $C$ の先まで延ばしたところにあるから、$BP=BC+CP=5+4=9$ である。"
+            },
+            {
+              "id": "relation-234-0",
+              "type": "text",
+              "text": "三角形 $ABC$ と直線 $PR$ にメネラウスの定理を使って、長さの比を並べると、"
             }
           ],
           "blankIds": [
@@ -5120,6 +5171,11 @@
               "id": "content-1",
               "type": "text",
               "text": "$R$ は辺 $BC$ 上、$Q$ は辺 $CP$ 上、$A$ は辺 $PB$ の延長上にある。$B$、$P$、$A$ はこの順に並ぶので、$AB=BP+PA=3+3=6$ である。"
+            },
+            {
+              "id": "relation-234-2",
+              "type": "text",
+              "text": "辺を $BC$、$CP$、$PB$ の順にたどって比の向きをそろえると、"
             }
           ],
           "blankIds": [
@@ -5131,7 +5187,7 @@
         {
           "id": "properties-practice-168-1-menelaus",
           "stepId": "step-1",
-          "prompt": "三角形 $ABC$ と直線 $PR$ にメネラウスの定理を使って、長さの比を並べると、【①】 となる。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -5155,7 +5211,8 @@
           "explanation": "$\\frac{y}{x}\\cdot\\frac{9}{4}=1$ より $\\frac{x}{y}=\\frac{9}{4}$ である。したがって $x:y=9:4$ となる。\n$x:y=9:4$。",
           "hints": [
             "式に書くときは辺 $AB$ の因子を $\\frac{AR}{RB}$、辺 $BC$ の因子を $\\frac{BP}{PC}$、辺 $CA$ の因子を $\\frac{CQ}{QA}$ とする。"
-          ]
+          ],
+          "formulaTemplate": "□"
         },
         {
           "id": "properties-practice-168-2-triangle",
@@ -5189,7 +5246,7 @@
         {
           "id": "properties-practice-168-2-menelaus",
           "stepId": "step-3",
-          "prompt": "辺を $BC$、$CP$、$PB$ の順にたどって比の向きをそろえると、【③】 である。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -5213,7 +5270,8 @@
           "explanation": "$\\frac{x}{y}\\cdot\\frac{1}{2}=1$ なので $\\frac{x}{y}=2$ である。したがって $x:y=2:1$ となる。\n$x:y=2:1$。",
           "hints": [
             "三つ目は $P$、$A$、$B$ の順に置き、交点 $A$ までの長さを使おう。"
-          ]
+          ],
+          "formulaTemplate": "□"
         }
       ],
       "completionContent": [
@@ -5926,7 +5984,7 @@
             {
               "id": "approach-238",
               "type": "text",
-              "text": "図でそう見えるだけでは、交点や直線の位置は決まらない。三辺を分ける比をそれぞれ求め、その積を調べよう。"
+              "text": "三本の直線が一点で交わることを示すため、三辺が分けられる比を調べよう。それぞれの比を点 $P$ から頂点までの距離で表すと、積を簡単にできる。"
             },
             {
               "id": "content-1",
@@ -5934,9 +5992,9 @@
               "text": "$PD$、$PE$、$PF$ は、それぞれ三角形 $PBC$、$PCA$、$PAB$ で頂点 $P$ の角を二等分する。"
             },
             {
-              "id": "focus-238-0",
+              "id": "ratio-base",
               "type": "text",
-              "text": "三角形 $PBC$ で、"
+              "text": "$PD$ は $\\angle BPC$ を二等分するので、三角形 $PBC$ に内角の二等分線の定理を使う。"
             }
           ],
           "blankIds": [
@@ -6064,6 +6122,11 @@
               "id": "content-1",
               "type": "text",
               "text": "メネラウスの定理より $\\frac{CD}{DG}\\cdot\\frac{GQ}{QB}\\cdot\\frac{BF}{FC}=1$。平行四辺形の向かい合う辺は等しいので、$CD=BA$、$DG=AE$、$BF=EP$、$FC=PG$ である。"
+            },
+            {
+              "id": "relation-239-1",
+              "type": "text",
+              "text": "これらを代入すると、三角形 $GBE$ の辺またはその延長上の三点に対し、積 1 になる式は"
             }
           ],
           "blankIds": [
@@ -6104,7 +6167,7 @@
         {
           "id": "properties-p173-transfer",
           "stepId": "step-2",
-          "prompt": "これらを代入すると、三角形 $GBE$ の辺またはその延長上の三点に対し、積 1 になる式は 【②】 である。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -6128,7 +6191,8 @@
           "explanation": "$\\frac{BA}{AE}\\cdot\\frac{EP}{PG}\\cdot\\frac{GQ}{QB}=1$",
           "hints": [
             "辺 $BE$ の延長上の $A$、辺 $EG$ 上の $P$、辺 $GB$ 上の $Q$ に対応させよう。"
-          ]
+          ],
+          "formulaTemplate": "□"
         }
       ],
       "completionContent": [
@@ -6343,7 +6407,13 @@
           "basis": [],
           "purpose": "＊（2）等しい辺がある場合",
           "operation": "＊（2）等しい辺がある場合",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-241-1",
+              "type": "text",
+              "text": "$AB=CA<BC$ なので、内角の順は"
+            }
+          ],
           "blankIds": [
             "properties-p175-equal"
           ]
@@ -6420,7 +6490,7 @@
         {
           "id": "properties-p175-equal",
           "stepId": "step-2",
-          "prompt": "$AB=CA<BC$ なので、内角の順は 【②】 である。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -6444,7 +6514,8 @@
           "explanation": "$\\angle B=\\angle C<\\angle A$",
           "hints": [
             "長さが等しい二辺の向かいの角も等しい。"
-          ]
+          ],
+          "formulaTemplate": "□"
         },
         {
           "id": "properties-p175-right",
@@ -7739,7 +7810,13 @@
           ],
           "purpose": "βは同じ弧に対する中心角である。前段のαとの関係は、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-250-1",
+              "type": "text",
+              "text": "βは同じ弧に対する中心角である。式 (1) のαとの関係は、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-182-1-step-2"
           ]
@@ -7750,7 +7827,7 @@
             {
               "id": "bridge-250-intro",
               "type": "text",
-              "text": "式 (1)に角の大きさを入れ、$\\beta$ を求めよう。"
+              "text": "式 (1) の $\\alpha$ を式 (2) に代入する。"
             }
           ],
           "basis": [
@@ -7797,7 +7874,7 @@
         {
           "id": "math-geo-practice-practice-182-1-step-2",
           "stepId": "step-2",
-          "prompt": "βは同じ弧に対する中心角である。直前のαとの関係は、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -7818,7 +7895,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\beta=2\\alpha$"
+          "explanation": "$\\beta=2\\alpha$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-250",
@@ -7910,6 +7988,11 @@
               "id": "approach-251",
               "type": "text",
               "text": "角を作る二本の線を円周までたどり、弧の両端を確かめよう。同じ弧を見ていても、頂点が円の中心にあるか円周上にあるかで角の大きさが変わる。"
+            },
+            {
+              "id": "relation-251-0",
+              "type": "text",
+              "text": "BDは直径なので$\\angle BAD=90^\\circ$。この角は55°とαに分かれるから、"
             }
           ],
           "blankIds": [
@@ -7927,7 +8010,13 @@
           ],
           "purpose": "ACも直径なので$\\angle ABC=90^\\circ$。$\\triangle ABC$で残る角βを決める式は、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-251-1",
+              "type": "text",
+              "text": "ACも直径なので$\\angle ABC=90^\\circ$。$\\triangle ABC$で残る角βを決める式は、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-182-2-step-2"
           ]
@@ -7938,7 +8027,7 @@
             {
               "id": "bridge-251-intro",
               "type": "text",
-              "text": "直前の式に角の大きさを入れ、$\\beta$ を求めよう。"
+              "text": "式 (2) で、分かっている角を $180^\\circ$ から引く。"
             }
           ],
           "basis": [
@@ -7958,7 +8047,7 @@
         {
           "id": "math-geo-practice-practice-182-2-step-1",
           "stepId": "step-1",
-          "prompt": "BDは直径なので$\\angle BAD=90^\\circ$。この角は55°とαに分かれるから、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -7979,12 +8068,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\alpha=35^\\circ$。"
+          "explanation": "$\\alpha=35^\\circ$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-182-2-step-2",
           "stepId": "step-2",
-          "prompt": "ACも直径なので$\\angle ABC=90^\\circ$。$\\triangle ABC$で残る角βを決める式は、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -8005,7 +8095,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\beta+90^\\circ+55^\\circ=180^\\circ$"
+          "explanation": "$\\beta+90^\\circ+55^\\circ=180^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-251",
@@ -8119,7 +8210,13 @@
           ],
           "purpose": "弧BCへの中心角は$2\\theta$。二つの中心角を合わせて150°になるから、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-252-1",
+              "type": "text",
+              "text": "弧BCへの中心角は$2\\theta$。二つの中心角を合わせて150°になるから、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-183-1-step-2"
           ]
@@ -8130,7 +8227,7 @@
             {
               "id": "bridge-252-intro",
               "type": "text",
-              "text": "両辺から $100^\\circ$ を引くと $2\\theta=50^\\circ$ になる。両辺を $2$ で割ろう。"
+              "text": "式 (2) の両辺から $100^\\circ$ を引くと $2\\theta=50^\\circ$ になる。両辺を $2$ で割ろう。"
             }
           ],
           "basis": [
@@ -8177,7 +8274,7 @@
         {
           "id": "math-geo-practice-practice-183-1-step-2",
           "stepId": "step-2",
-          "prompt": "弧BCへの中心角は$2\\theta$。二つの中心角を合わせて150°になるから、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -8198,7 +8295,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$2\\theta+100^\\circ=150^\\circ$"
+          "explanation": "$2\\theta+100^\\circ=150^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-252",
@@ -8312,7 +8410,13 @@
           ],
           "purpose": "$\\triangle BCD$の外角は$\\angle ADB=50^\\circ+30^\\circ=80^\\circ$。同じ角を$\\triangle AOD$の外角として表すと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-253-1",
+              "type": "text",
+              "text": "$\\triangle BCD$の外角は$\\angle ADB=50^\\circ+30^\\circ=80^\\circ$。同じ角を$\\triangle AOD$の外角として表すと、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-183-2-step-2"
           ]
@@ -8370,7 +8474,7 @@
         {
           "id": "math-geo-practice-practice-183-2-step-2",
           "stepId": "step-2",
-          "prompt": "$\\triangle BCD$の外角は$\\angle ADB=50^\\circ+30^\\circ=80^\\circ$。同じ角を$\\triangle AOD$の外角として表すと、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -8391,7 +8495,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+60^\\circ=80^\\circ$"
+          "explanation": "$\\theta+60^\\circ=80^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-253",
@@ -8500,7 +8605,13 @@
           ],
           "purpose": "図では弧BCと弧BDが等しい。対応する円周角をそろえると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-254-1",
+              "type": "text",
+              "text": "図では弧BCと弧BDが等しい。対応する円周角をそろえると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-183-3-step-2"
           ]
@@ -8536,7 +8647,7 @@
         {
           "id": "math-geo-practice-practice-183-3-step-2",
           "stepId": "step-2",
-          "prompt": "図では弧BCと弧BDが等しい。対応する円周角をそろえると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -8557,7 +8668,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta=25^\\circ$。"
+          "explanation": "$\\theta=25^\\circ$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "ABは直径なので∠ACB=90°。△ABCで∠BAC=180°−90°−65°=25°。\n等しい弧BC,BDの円周角は等しくθ=∠BAD=∠BAC=25°。",
@@ -8622,6 +8734,11 @@
               "id": "approach-255",
               "type": "text",
               "text": "角を作る二本の線を円周までたどり、弧の両端を確かめよう。同じ弧を見ていても、頂点が円の中心にあるか円周上にあるかで角の大きさが変わる。"
+            },
+            {
+              "id": "relation-255-0",
+              "type": "text",
+              "text": "B,CはADの同じ側にある。4点の共円性を示すため、同じ線分ADを見る二角を比べると、"
             }
           ],
           "blankIds": [
@@ -8655,7 +8772,7 @@
         {
           "id": "math-geo-practice-practice-184-1-step-1",
           "stepId": "step-1",
-          "prompt": "B,CはADの同じ側にある。4点の共円性を示すため、同じ線分ADを見る二角を比べると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -8676,7 +8793,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "円周角の定理の逆からA,B,C,Dは同一円周上。"
+          "explanation": "円周角の定理の逆からA,B,C,Dは同一円周上。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-184-1-step-2",
@@ -8768,6 +8886,11 @@
               "id": "approach-256",
               "type": "text",
               "text": "角を作る二本の線を円周までたどり、弧の両端を確かめよう。同じ弧を見ていても、頂点が円の中心にあるか円周上にあるかで角の大きさが変わる。"
+            },
+            {
+              "id": "relation-256-0",
+              "type": "text",
+              "text": "$\\triangle ABC$の内角和から$\\angle BAC=65^\\circ$。4点を同一円周上と判断できる等角は、"
             }
           ],
           "blankIds": [
@@ -8785,7 +8908,13 @@
           ],
           "purpose": "同じ弧ABより$\\angle ADB=\\angle ACB=25^\\circ$。$\\triangle AED$の外角55°へ対応させると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-256-1",
+              "type": "text",
+              "text": "同じ弧ABより$\\angle ADB=\\angle ACB=25^\\circ$。$\\triangle AED$の外角55°へ対応させると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-184-2-step-2"
           ]
@@ -8816,7 +8945,7 @@
         {
           "id": "math-geo-practice-practice-184-2-step-1",
           "stepId": "step-1",
-          "prompt": "$\\triangle ABC$の内角和から$\\angle BAC=65^\\circ$。4点を同一円周上と判断できる等角は、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -8837,12 +8966,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "円周角の定理の逆からA,B,C,Dは共円。"
+          "explanation": "円周角の定理の逆からA,B,C,Dは共円。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-184-2-step-2",
           "stepId": "step-2",
-          "prompt": "同じ弧ABより$\\angle ADB=\\angle ACB=25^\\circ$。$\\triangle AED$の外角55°へ対応させると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -8863,7 +8993,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+25^\\circ=55^\\circ$"
+          "explanation": "$\\theta+25^\\circ=55^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-256",
@@ -8955,6 +9086,11 @@
               "id": "approach-257",
               "type": "text",
               "text": "四角形の頂点を円周に沿って順に読もう。向かい合う二つの内角が見ている弧を合わせると、円一周になる。"
+            },
+            {
+              "id": "relation-257-0",
+              "type": "text",
+              "text": "内接四角形で80°とαは向かい合う内角だから、"
             }
           ],
           "blankIds": [
@@ -8988,7 +9124,7 @@
         {
           "id": "math-geo-practice-practice-185-1-step-1",
           "stepId": "step-1",
-          "prompt": "内接四角形で80°とαは向かい合う内角だから、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -9009,7 +9145,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\alpha=100^\\circ$。"
+          "explanation": "$\\alpha=100^\\circ$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-185-1-step-2",
@@ -9101,6 +9238,11 @@
               "id": "approach-258",
               "type": "text",
               "text": "四角形の頂点を円周に沿って順に読もう。向かい合う二つの内角が見ている弧を合わせると、円一周になる。"
+            },
+            {
+              "id": "relation-258-0",
+              "type": "text",
+              "text": "$\\triangle ABD$の三内角を一つの式へつなぐと、"
             }
           ],
           "blankIds": [
@@ -9118,7 +9260,13 @@
           ],
           "purpose": "αとβは内接四角形の対角である。前段の結果を使う関係は、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-258-1",
+              "type": "text",
+              "text": "αとβは内接四角形の対角である。式 (1) の結果を使う関係は、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-185-2-step-2"
           ]
@@ -9149,7 +9297,7 @@
         {
           "id": "math-geo-practice-practice-185-2-step-1",
           "stepId": "step-1",
-          "prompt": "$\\triangle ABD$の三内角を一つの式へつなぐと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -9170,12 +9318,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\alpha=80^\\circ$。"
+          "explanation": "$\\alpha=80^\\circ$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-185-2-step-2",
           "stepId": "step-2",
-          "prompt": "αとβは内接四角形の対角である。直前の結果を使う関係は、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -9196,7 +9345,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\alpha+\\beta=180^\\circ$"
+          "explanation": "$\\alpha+\\beta=180^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-258",
@@ -9288,6 +9438,11 @@
               "id": "approach-259",
               "type": "text",
               "text": "四角形の頂点を円周に沿って順に読もう。向かい合う二つの内角が見ている弧を合わせると、円一周になる。"
+            },
+            {
+              "id": "relation-259-0",
+              "type": "text",
+              "text": "80°と向かい合う内角は、図でαと40°に分かれている。対角の和を使うと、"
             }
           ],
           "blankIds": [
@@ -9305,7 +9460,13 @@
           ],
           "purpose": "BDは直径なので$\\angle BAD=90^\\circ$。$\\triangle ABD$の残り二角は、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-259-1",
+              "type": "text",
+              "text": "BDは直径なので$\\angle BAD=90^\\circ$。$\\triangle ABD$の残り二角は、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-185-3-step-2"
           ]
@@ -9336,7 +9497,7 @@
         {
           "id": "math-geo-practice-practice-185-3-step-1",
           "stepId": "step-1",
-          "prompt": "80°と向かい合う内角は、図でαと40°に分かれている。対角の和を使うと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -9357,12 +9518,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\alpha=60^\\circ$。"
+          "explanation": "$\\alpha=60^\\circ$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-185-3-step-2",
           "stepId": "step-2",
-          "prompt": "BDは直径なので$\\angle BAD=90^\\circ$。$\\triangle ABD$の残り二角は、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -9383,7 +9545,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\alpha+\\beta=90^\\circ$"
+          "explanation": "$\\alpha+\\beta=90^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-259",
@@ -9497,7 +9660,13 @@
           ],
           "purpose": "$\\triangle DEC$の外角$\\angle DEF=120^\\circ$を、遠い二内角で表すと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-260-1",
+              "type": "text",
+              "text": "$\\triangle DEC$の外角$\\angle DEF=120^\\circ$を、遠い二内角で表すと、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-186-1-step-2"
           ]
@@ -9555,7 +9724,7 @@
         {
           "id": "math-geo-practice-practice-186-1-step-2",
           "stepId": "step-2",
-          "prompt": "$\\triangle DEC$の外角$\\angle DEF=120^\\circ$を、遠い二内角で表すと、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -9576,7 +9745,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+75^\\circ=120^\\circ$"
+          "explanation": "$\\theta+75^\\circ=120^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-260",
@@ -9685,7 +9855,13 @@
           ],
           "purpose": "四角形OBCDの内角を全部合わせると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-261-1",
+              "type": "text",
+              "text": "四角形OBCDの内角を全部合わせると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-186-2-step-2"
           ]
@@ -9742,7 +9918,7 @@
         {
           "id": "math-geo-practice-practice-186-2-step-2",
           "stepId": "step-2",
-          "prompt": "四角形OBCDの内角を全部合わせると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -9763,7 +9939,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+122^\\circ+54^\\circ+116^\\circ=360^\\circ$"
+          "explanation": "$\\theta+122^\\circ+54^\\circ+116^\\circ=360^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-261",
@@ -9877,7 +10054,13 @@
           ],
           "purpose": "$\\triangle QAD$の外角より$\\angle CDP=52^\\circ+40^\\circ=92^\\circ$。$\\triangle PCD$の内角を合わせると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-262-1",
+              "type": "text",
+              "text": "$\\triangle QAD$の外角より$\\angle CDP=52^\\circ+40^\\circ=92^\\circ$。$\\triangle PCD$の内角を合わせると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-186-3-step-2"
           ]
@@ -9935,7 +10118,7 @@
         {
           "id": "math-geo-practice-practice-186-3-step-2",
           "stepId": "step-2",
-          "prompt": "$\\triangle QAD$の外角より$\\angle CDP=52^\\circ+40^\\circ=92^\\circ$。$\\triangle PCD$の内角を合わせると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -9956,7 +10139,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+52^\\circ+92^\\circ=180^\\circ$"
+          "explanation": "$\\theta+52^\\circ+92^\\circ=180^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-262",
@@ -10241,6 +10425,11 @@
               "id": "approach-264",
               "type": "text",
               "text": "四角形の頂点を円周に沿って順に読もう。向かい合う二つの内角が見ている弧を合わせると、円一周になる。"
+            },
+            {
+              "id": "relation-264-0",
+              "type": "text",
+              "text": "BEを結ぶ。等しい弧BC,DEに対する円周角より、$\\angle DBE=$"
             }
           ],
           "blankIds": [
@@ -10258,7 +10447,13 @@
           ],
           "purpose": "四角形BCDEから$\\angle CDE=180^\\circ-(30^\\circ+40^\\circ)=110^\\circ$、よって$\\angle BDE=110^\\circ-40^\\circ=70^\\circ$。四角形ABDEを使うと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-264-1",
+              "type": "text",
+              "text": "四角形BCDEから$\\angle CDE=180^\\circ-(30^\\circ+40^\\circ)=110^\\circ$、よって$\\angle BDE=110^\\circ-40^\\circ=70^\\circ$。四角形ABDEを使うと、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-190-2-step-2"
           ]
@@ -10289,7 +10484,7 @@
         {
           "id": "math-geo-practice-practice-190-2-step-1",
           "stepId": "step-1",
-          "prompt": "BEを結ぶ。等しい弧BC,DEに対する円周角より、$\\angle DBE=$ 【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -10310,12 +10505,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\angle DBE=40^\\circ$。"
+          "explanation": "$\\angle DBE=40^\\circ$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-190-2-step-2",
           "stepId": "step-2",
-          "prompt": "四角形BCDEから$\\angle CDE=180^\\circ-(30^\\circ+40^\\circ)=110^\\circ$、よって$\\angle BDE=110^\\circ-40^\\circ=70^\\circ$。四角形ABDEを使うと、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -10336,7 +10532,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+70^\\circ=180^\\circ$"
+          "explanation": "$\\theta+70^\\circ=180^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-264",
@@ -10428,6 +10625,11 @@
               "id": "approach-265",
               "type": "text",
               "text": "接点に向かう半径は接線と直角に交わる。弦の両端も確かめ、同じ弦を見込む円周角を探そう。"
+            },
+            {
+              "id": "relation-265-0",
+              "type": "text",
+              "text": "A,Bが接点なので$OA\\perp PA$、$OB\\perp PB$。四角形APBOで中心角を求める式は、"
             }
           ],
           "blankIds": [
@@ -10476,7 +10678,7 @@
         {
           "id": "math-geo-practice-practice-194-1-step-1",
           "stepId": "step-1",
-          "prompt": "A,Bが接点なので$OA\\perp PA$、$OB\\perp PB$。四角形APBOで中心角を求める式は、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -10497,7 +10699,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\angle AOB=140^\\circ$。"
+          "explanation": "$\\angle AOB=140^\\circ$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-194-1-step-2",
@@ -10632,7 +10835,13 @@
           ],
           "purpose": "二つの接点の角はいずれも90°。四角形APBOの内角和を使うと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-266-1",
+              "type": "text",
+              "text": "二つの接点の角はいずれも90°。四角形APBOの内角和を使うと、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-194-2-step-2"
           ]
@@ -10689,7 +10898,7 @@
         {
           "id": "math-geo-practice-practice-194-2-step-2",
           "stepId": "step-2",
-          "prompt": "二つの接点の角はいずれも90°。四角形APBOの内角和を使うと、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -10710,7 +10919,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+150^\\circ+90^\\circ+90^\\circ=360^\\circ$"
+          "explanation": "$\\theta+150^\\circ+90^\\circ+90^\\circ=360^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-266",
@@ -10802,6 +11012,11 @@
               "id": "approach-267",
               "type": "text",
               "text": "接点に向かう半径は接線と直角に交わる。弦の両端も確かめ、同じ弦を見込む円周角を探そう。"
+            },
+            {
+              "id": "relation-267-0",
+              "type": "text",
+              "text": "接線ATと弦ABの角32°を円周角へ移すと、"
             }
           ],
           "blankIds": [
@@ -10819,7 +11034,13 @@
           ],
           "purpose": "BCは直径だから$\\angle BAC=90^\\circ$。三角形ABCの内角をまとめると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-267-1",
+              "type": "text",
+              "text": "BCは直径だから$\\angle BAC=90^\\circ$。三角形ABCの内角をまとめると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-197-1-step-2"
           ]
@@ -10850,7 +11071,7 @@
         {
           "id": "math-geo-practice-practice-197-1-step-1",
           "stepId": "step-1",
-          "prompt": "接線ATと弦ABの角32°を円周角へ移すと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -10871,12 +11092,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "接弦定理から$\\angle ACB=32^\\circ$。"
+          "explanation": "接弦定理から$\\angle ACB=32^\\circ$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-197-1-step-2",
           "stepId": "step-2",
-          "prompt": "BCは直径だから$\\angle BAC=90^\\circ$。三角形ABCの内角をまとめると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -10897,7 +11119,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+32^\\circ+90^\\circ=180^\\circ$"
+          "explanation": "$\\theta+32^\\circ+90^\\circ=180^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-267",
@@ -10989,6 +11212,11 @@
               "id": "approach-268",
               "type": "text",
               "text": "接点に向かう半径は接線と直角に交わる。弦の両端も確かめ、同じ弦を見込む円周角を探そう。"
+            },
+            {
+              "id": "relation-268-0",
+              "type": "text",
+              "text": "接線と弦の角θを、同じ弦を見る円周角へ移すと、"
             }
           ],
           "blankIds": [
@@ -11006,7 +11234,13 @@
           ],
           "purpose": "交点Eでは対頂角より$\\angle BEC=103^\\circ$。$\\triangle BCE$で内角和を取ると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-268-1",
+              "type": "text",
+              "text": "交点Eでは対頂角より$\\angle BEC=103^\\circ$。$\\triangle BCE$で内角和を取ると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-197-2-step-2"
           ]
@@ -11037,7 +11271,7 @@
         {
           "id": "math-geo-practice-practice-197-2-step-1",
           "stepId": "step-1",
-          "prompt": "接線と弦の角θを、同じ弦を見る円周角へ移すと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -11058,12 +11292,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "接弦定理からθをCの角として扱える。"
+          "explanation": "接弦定理からθをCの角として扱える。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-197-2-step-2",
           "stepId": "step-2",
-          "prompt": "交点Eでは対頂角より$\\angle BEC=103^\\circ$。$\\triangle BCE$で内角和を取ると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -11084,7 +11319,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+41^\\circ+103^\\circ=180^\\circ$"
+          "explanation": "$\\theta+41^\\circ+103^\\circ=180^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-268",
@@ -11176,6 +11412,11 @@
               "id": "approach-269",
               "type": "text",
               "text": "接点に向かう半径は接線と直角に交わる。弦の両端も確かめ、同じ弦を見込む円周角を探そう。"
+            },
+            {
+              "id": "relation-269-0",
+              "type": "text",
+              "text": "接弦定理より$\\angle ADB=40^\\circ$。さらに弧ABと弧BCが等しいので、"
             }
           ],
           "blankIds": [
@@ -11193,7 +11434,13 @@
           ],
           "purpose": "θは$\\angle ADC$と内接四角形の対角をなす。従って、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-269-1",
+              "type": "text",
+              "text": "θは$\\angle ADC$と内接四角形の対角をなす。したがって、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-197-3-step-2"
           ]
@@ -11224,7 +11471,7 @@
         {
           "id": "math-geo-practice-practice-197-3-step-1",
           "stepId": "step-1",
-          "prompt": "接弦定理より$\\angle ADB=40^\\circ$。さらに弧ABと弧BCが等しいので、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -11245,12 +11492,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\angle ADC=40^\\circ+40^\\circ=80^\\circ$。"
+          "explanation": "$\\angle ADC=40^\\circ+40^\\circ=80^\\circ$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-197-3-step-2",
           "stepId": "step-2",
-          "prompt": "θは$\\angle ADC$と内接四角形の対角をなす。したがって、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -11271,7 +11519,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$\\theta+80^\\circ=180^\\circ$"
+          "explanation": "$\\theta+80^\\circ=180^\\circ$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-269",
@@ -11490,6 +11739,11 @@
               "id": "approach-271",
               "type": "text",
               "text": "交点の角を三角形の外角として見よう。平行線の錯角と、同じ弧に対する円周角を使えば、二つの角を一つの弧にそろえられる。"
+            },
+            {
+              "id": "relation-271-0",
+              "type": "text",
+              "text": "$AA′\\parallel BB′$の錯角より$\\angle PBB′=\\angle AA′P$。さらに同じ弧ABへの円周角を使って右辺を置き換えると、"
             }
           ],
           "blankIds": [
@@ -11516,7 +11770,7 @@
         {
           "id": "math-geo-practice-practice-188-main-step-1",
           "stepId": "step-1",
-          "prompt": "$AA′\\parallel BB′$の錯角より$\\angle PBB′=\\angle AA′P$。さらに同じ弧ABへの円周角を使って右辺を置き換えると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -11537,7 +11791,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\angle PBB′=\\angle PB′B$。"
+          "explanation": "$\\angle PBB′=\\angle PB′B$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-188-main-step-2",
@@ -11764,6 +12019,11 @@
               "id": "approach-273",
               "type": "text",
               "text": "$AD$ と $AE$ は別々の三角形の辺だ。二組の辺の長さが等しいので、その間の角も等しいかを調べよう。"
+            },
+            {
+              "id": "relation-273-0",
+              "type": "text",
+              "text": "$\\triangle ABD$と$\\triangle ACE$では$AB=AC$、$BD=CE$が既知である。間の角について、内接四角形の内角と外角を対応させると、"
             }
           ],
           "blankIds": [
@@ -11790,7 +12050,7 @@
         {
           "id": "math-geo-practice-practice-191-main-step-1",
           "stepId": "step-1",
-          "prompt": "$\\triangle ABD$と$\\triangle ACE$では$AB=AC$、$BD=CE$が既知である。間の角について、内接四角形の内角と外角を対応させると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -11811,7 +12071,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\angle ABD=\\angle ACE$。"
+          "explanation": "$\\angle ABD=\\angle ACE$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-191-main-step-2",
@@ -12175,6 +12436,11 @@
               "id": "approach-276",
               "type": "text",
               "text": "同じ点から円に引いた二本の接線は、接点までの長さが等しい。各辺を接点で分け、等しい部分に同じ印をつけよう。"
+            },
+            {
+              "id": "relation-276-0",
+              "type": "text",
+              "text": "同じ外部点から引く二本の接線の長さは等しい。頂点C,B,Aからの対応をそろえると、"
             }
           ],
           "blankIds": [
@@ -12191,7 +12457,13 @@
           ],
           "purpose": "$CQ=3$、$BR=4$なので$AQ=AR=AB-BR=10-4=6$。ACはAQとCQを足した長さであるから、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-276-1",
+              "type": "text",
+              "text": "$CQ=3$、$BR=4$なので$AQ=AR=AB-BR=10-4=6$。ACはAQとCQを足した長さであるから、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-195-1-step-2"
           ]
@@ -12201,7 +12473,7 @@
         {
           "id": "math-geo-practice-practice-195-1-step-1",
           "stepId": "step-1",
-          "prompt": "同じ外部点から引く二本の接線の長さは等しい。頂点C,B,Aからの対応をそろえると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -12222,12 +12494,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$CQ=CP,\\ BR=BP,\\ AQ=AR$。"
+          "explanation": "$CQ=CP,\\ BR=BP,\\ AQ=AR$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-195-1-step-2",
           "stepId": "step-2",
-          "prompt": "$CQ=3$、$BR=4$なので$AQ=AR=AB-BR=10-4=6$。ACはAQとCQを足した長さであるから、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -12248,7 +12521,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "接線の長さが等しいのでCQ=CP=3、BR=BP=4。 AQ=AR=AB−BR=10−4=6。したがってx=AC=AQ+CQ=6+3=9。"
+          "explanation": "接線の長さが等しいのでCQ=CP=3、BR=BP=4。 AQ=AR=AB−BR=10−4=6。したがってx=AC=AQ+CQ=6+3=9。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "接線の長さが等しいのでCQ=CP=3、BR=BP=4。\nAQ=AR=AB−BR=10−4=6。したがってx=AC=AQ+CQ=6+3=9。",
@@ -12312,6 +12586,11 @@
               "id": "approach-277",
               "type": "text",
               "text": "同じ点から円に引いた二本の接線は、接点までの長さが等しい。各辺を接点で分け、等しい部分に同じ印をつけよう。"
+            },
+            {
+              "id": "relation-277-0",
+              "type": "text",
+              "text": "$BR=BP=x$だから$AQ=AR=5-x$。また$CQ=CP=6-x$である。辺AC全体の長さ4を表すと、"
             }
           ],
           "blankIds": [
@@ -12349,7 +12628,13 @@
           ],
           "purpose": "前段の式を整理すると$2x=7$。従って必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-277-2",
+              "type": "text",
+              "text": "式 (2) の式を整理すると$2x=7$。したがって"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-195-2-step-2"
           ]
@@ -12359,7 +12644,7 @@
         {
           "id": "math-geo-practice-practice-195-2-step-1",
           "stepId": "step-1",
-          "prompt": "$BR=BP=x$だから$AQ=AR=5-x$。また$CQ=CP=6-x$である。辺AC全体の長さ4を表すと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -12380,7 +12665,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$4=(5-x)+(6-x)$"
+          "explanation": "$4=(5-x)+(6-x)$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-277",
@@ -12412,7 +12698,7 @@
         {
           "id": "math-geo-practice-practice-195-2-step-2",
           "stepId": "step-2",
-          "prompt": "直前の式を整理すると$2x=7$。したがって【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -12433,7 +12719,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "BR=BP=x、CQ=CP=6−x、AQ=AR=5−x。 AC=AQ+CQより4=(5−x)+(6−x)。したがって2x=7、x=7/2。"
+          "explanation": "BR=BP=x、CQ=CP=6−x、AQ=AR=5−x。 AC=AQ+CQより4=(5−x)+(6−x)。したがって2x=7、x=7/2。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "BR=BP=x、CQ=CP=6−x、AQ=AR=5−x。\nAC=AQ+CQより4=(5−x)+(6−x)。したがって2x=7、x=7/2。",
@@ -12497,6 +12784,11 @@
               "id": "approach-278",
               "type": "text",
               "text": "同じ点から円に引いた二本の接線は、接点までの長さが等しい。各辺を接点で分け、等しい部分に同じ印をつけよう。"
+            },
+            {
+              "id": "relation-278-0",
+              "type": "text",
+              "text": "同じ点からの接線の等長性を頂点B,Cに使うと、"
             }
           ],
           "blankIds": [
@@ -12513,7 +12805,13 @@
           ],
           "purpose": "周長は$AB+(BD+DC)+CA$。前段で置き換えると$(AB+BF)+(CE+CA)$となる。さらにAからの接線長が等しいことを使えば、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-278-1",
+              "type": "text",
+              "text": "周長は$AB+(BD+DC)+CA$。ここまでに置き換えると$(AB+BF)+(CE+CA)$となる。さらにAからの接線長が等しいことを使えば、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-196-main-step-2"
           ]
@@ -12523,7 +12821,7 @@
         {
           "id": "math-geo-practice-practice-196-main-step-1",
           "stepId": "step-1",
-          "prompt": "同じ点からの接線の等長性を頂点B,Cに使うと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -12544,12 +12842,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$BD=BF,\\ CD=CE$。"
+          "explanation": "$BD=BF,\\ CD=CE$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-196-main-step-2",
           "stepId": "step-2",
-          "prompt": "周長は$AB+(BD+DC)+CA$。ここまでに置き換えると$(AB+BF)+(CE+CA)$となる。さらにAからの接線長が等しいことを使えば、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -12570,7 +12869,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "同じ点からの接線長よりBD=BF、CD=CE、AF=AE。 AB+BC+CA=AB+(BD+DC)+CA=(AB+BF)+(CE+CA)=AF+AE。 AF=AEだから周長=2AE。"
+          "explanation": "同じ点からの接線長よりBD=BF、CD=CE、AF=AE。 AB+BC+CA=AB+(BD+DC)+CA=(AB+BF)+(CE+CA)=AF+AE。 AF=AEだから周長=2AE。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "同じ点からの接線長よりBD=BF、CD=CE、AF=AE。\nAB+BC+CA=AB+(BD+DC)+CA=(AB+BF)+(CE+CA)=AF+AE。\nAF=AEだから周長=2AE。",
@@ -12634,6 +12934,11 @@
               "id": "approach-279",
               "type": "text",
               "text": "同じ点から円に引いた二本の接線は、接点までの長さが等しい。各辺を接点で分け、等しい部分に同じ印をつけよう。"
+            },
+            {
+              "id": "relation-279-0",
+              "type": "text",
+              "text": "$BD=x$、$CE=y$、$AF=z$とおく。同じ頂点からの接線長より$BF=x$、$CD=y$、$AE=z$。各辺全体の長さを式にすると、"
             }
           ],
           "blankIds": [
@@ -12681,7 +12986,7 @@
         {
           "id": "math-geo-practice-practice-198-1-step-1",
           "stepId": "step-1",
-          "prompt": "$BD=x$、$CE=y$、$AF=z$とおく。同じ頂点からの接線長より$BF=x$、$CD=y$、$AE=z$。各辺全体の長さを式にすると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -12702,7 +13007,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$x+y=a,\\ y+z=b,\\ z+x=c$"
+          "explanation": "$x+y=a,\\ y+z=b,\\ z+x=c$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-279",
@@ -12941,7 +13247,13 @@
           ],
           "purpose": "面積は$S=3\\times4/2=6$。前問の$S=r(a+b+c)/2$へ三辺を入れてできる半径の式は、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-281-1",
+              "type": "text",
+              "text": "面積は$S=3\\times4/2=6$。前問の$S=r(a+b+c)/2$へ三辺を入れてできる半径の式は、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-198-3-step-2"
           ]
@@ -12977,7 +13289,7 @@
         {
           "id": "math-geo-practice-practice-198-3-step-2",
           "stepId": "step-2",
-          "prompt": "面積は$S=3\\times4/2=6$。前問の$S=r(a+b+c)/2$へ三辺を入れてできる半径の式は、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -12998,7 +13310,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$6=6r$より$r=1$。"
+          "explanation": "$6=6r$より$r=1$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "3²+4²=5²なので∠A=90°。面積S=3×4/2=6。\n(2)よりS=r(5+3+4)/2=6r。したがってr=1。",
@@ -13062,6 +13375,11 @@
               "id": "approach-282",
               "type": "text",
               "text": "接点になる点を通る弦を一本選ぼう。直線と弦が作る角を、弦の反対側にある円周角と比べればよい。"
+            },
+            {
+              "id": "relation-282-0",
+              "type": "text",
+              "text": "OPをPの先へ延長しTをとる。対頂角より$\\angle APT=\\angle BPO$。$OP=OB$より$\\angle BPO=\\angle PBO$で、内接四角形PBCQの内角と外角から$\\angle PBO=\\angle PQA$。これらをつなぐと、"
             }
           ],
           "blankIds": [
@@ -13073,7 +13391,7 @@
         {
           "id": "math-geo-practice-practice-199-main-step-1",
           "stepId": "step-1",
-          "prompt": "OPをPの先へ延長しTをとる。対頂角より$\\angle APT=\\angle BPO$。$OP=OB$より$\\angle BPO=\\angle PBO$で、内接四角形PBCQの内角と外角から$\\angle PBO=\\angle PQA$。これらをつなぐと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13094,7 +13412,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\angle APT=\\angle PQA$。 ここでは直線PTと弦PAの作る角が、弦PAを見る円周角に等しいと分かった。接弦定理の逆 を使えば、PTすなわちOPがPでの接線と結論できる。"
+          "explanation": "$\\angle APT=\\angle PQA$。 ここでは直線PTと弦PAの作る角が、弦PAを見る円周角に等しいと分かった。接弦定理の逆 を使えば、PTすなわちOPがPでの接線と結論できる。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "OPをPの先へ延長してTとする。対頂角より∠APT=∠BPO。\nOP=OBなので△OPBは二等辺、∠BPO=∠PBO。\n四角形PBCQは円Oに内接するので内角∠PBO=∠PBCはQの外角∠PQAに等しい。\n以上より∠APT=∠PQA。接弦定理の逆からPT、すなわちOPは△APQの外接円のPでの接線。",
@@ -13158,6 +13477,11 @@
               "id": "approach-283",
               "type": "text",
               "text": "二直線の交点を出発点にして、各直線と円との交点までの距離を測る。図に一部分しか長さがないときは、先に全体の長さを作ろう。"
+            },
+            {
+              "id": "relation-283-0",
+              "type": "text",
+              "text": "交わる二弦について、同じ点Pからの二距離をそれぞれ組にする。図の5,x,4,3を方べきへ対応させると、"
             }
           ],
           "blankIds": [
@@ -13170,7 +13494,7 @@
             {
               "id": "bridge-283-intro",
               "type": "text",
-              "text": "交点から測った二つの長さの積を先に計算する。"
+              "text": "式 (1) の右辺の積を計算する。"
             }
           ],
           "basis": [
@@ -13195,7 +13519,13 @@
           ],
           "purpose": "前段の等式をxについて解くと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-283-2",
+              "type": "text",
+              "text": "式 (2) の両辺を $5$ で割る。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-200-1-step-2"
           ]
@@ -13205,7 +13535,7 @@
         {
           "id": "math-geo-practice-practice-200-1-step-1",
           "stepId": "step-1",
-          "prompt": "交わる二弦について、同じ点Pからの二距離をそれぞれ組にする。図の5,x,4,3を方べきへ対応させると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13226,7 +13556,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$5x=4\\cdot3$"
+          "explanation": "$5x=4\\cdot3$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-283",
@@ -13258,7 +13589,7 @@
         {
           "id": "math-geo-practice-practice-200-1-step-2",
           "stepId": "step-2",
-          "prompt": "直前の等式をxについて解くと、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13279,7 +13610,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "方べきの定理よりPA·PB=PC·PD。 $5x=4\\cdot3=12$ より $x=12/5$。"
+          "explanation": "方べきの定理よりPA·PB=PC·PD。 $5x=4\\cdot3=12$ より $x=12/5$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "方べきの定理よりPA·PB=PC·PD。\n$5x=4\\cdot3=12$ より $x=12/5$。",
@@ -13343,6 +13675,11 @@
               "id": "approach-284",
               "type": "text",
               "text": "二直線の交点を出発点にして、各直線と円との交点までの距離を測る。図に一部分しか長さがないときは、先に全体の長さを作ろう。"
+            },
+            {
+              "id": "relation-284-0",
+              "type": "text",
+              "text": "図のxはAB全体を表すため、$PA=x-4$である。Pを起点に二弦の積をそろえると、"
             }
           ],
           "blankIds": [
@@ -13355,7 +13692,7 @@
             {
               "id": "bridge-284-intro",
               "type": "text",
-              "text": "両辺を $4$ で割り、最後に $4$ を足す。"
+              "text": "式 (1) の両辺を $4$ で割って $x-4$ を求める。"
             }
           ],
           "basis": [
@@ -13380,7 +13717,13 @@
           ],
           "purpose": "$4(x-4)=42$から$4x=58$となるので、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-284-2",
+              "type": "text",
+              "text": "式 (2) の両辺に $4$ を足す。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-200-2-step-2"
           ]
@@ -13390,7 +13733,7 @@
         {
           "id": "math-geo-practice-practice-200-2-step-1",
           "stepId": "step-1",
-          "prompt": "図のxはAB全体を表すため、$PA=x-4$である。Pを起点に二弦の積をそろえると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13411,7 +13754,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$(x-4)4=7\\cdot6$"
+          "explanation": "$(x-4)4=7\\cdot6$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-284",
@@ -13443,7 +13787,7 @@
         {
           "id": "math-geo-practice-practice-200-2-step-2",
           "stepId": "step-2",
-          "prompt": "$4(x-4)=42$から$4x=58$となるので、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13464,7 +13808,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "図のxはAB全体なのでPA=x−4。 方べきの定理より $(x-4)4=7\\cdot6=42$。$4x=58$ より $x=29/2$。"
+          "explanation": "図のxはAB全体なのでPA=x−4。 方べきの定理より $(x-4)4=7\\cdot6=42$。$4x=58$ より $x=29/2$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "図のxはAB全体なのでPA=x−4。\n方べきの定理より $(x-4)4=7\\cdot6=42$。$4x=58$ より $x=29/2$。",
@@ -13528,6 +13873,11 @@
               "id": "approach-285",
               "type": "text",
               "text": "二直線の交点を出発点にして、各直線と円との交点までの距離を測る。図に一部分しか長さがないときは、先に全体の長さを作ろう。"
+            },
+            {
+              "id": "relation-285-0",
+              "type": "text",
+              "text": "$OA=OB=6$、$PB=2$なので$OP=4$、$PA=6+4=10$。これをPの方べきへ入れると、"
             }
           ],
           "blankIds": [
@@ -13540,7 +13890,7 @@
             {
               "id": "bridge-285-intro",
               "type": "text",
-              "text": "積を計算して、$x$ がある辺を左に書く。"
+              "text": "式 (1) の左右を入れ替え、積を計算する。"
             }
           ],
           "basis": [
@@ -13565,7 +13915,13 @@
           ],
           "purpose": "前段から$5x=20$。従って必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-285-2",
+              "type": "text",
+              "text": "式 (2) の両辺を $5$ で割る。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-200-3-step-2"
           ]
@@ -13575,7 +13931,7 @@
         {
           "id": "math-geo-practice-practice-200-3-step-1",
           "stepId": "step-1",
-          "prompt": "$OA=OB=6$、$PB=2$なので$OP=4$、$PA=6+4=10$。これをPの方べきへ入れると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13596,7 +13952,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$10\\cdot2=5x$"
+          "explanation": "$10\\cdot2=5x$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-285",
@@ -13628,7 +13985,7 @@
         {
           "id": "math-geo-practice-practice-200-3-step-2",
           "stepId": "step-2",
-          "prompt": "前段から$5x=20$。したがって【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13649,7 +14006,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "OA=OB=6、PB=2よりOP=4、PA=6+4=10。 方べきの定理より $PA\\cdot PB=PC\\cdot PD$、$10\\cdot2=x\\cdot5$。したがって $x=4$。"
+          "explanation": "OA=OB=6、PB=2よりOP=4、PA=6+4=10。 方べきの定理より $PA\\cdot PB=PC\\cdot PD$、$10\\cdot2=x\\cdot5$。したがって $x=4$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "OA=OB=6、PB=2よりOP=4、PA=6+4=10。\n方べきの定理より $PA\\cdot PB=PC\\cdot PD$、$10\\cdot2=x\\cdot5$。したがって $x=4$。",
@@ -13713,6 +14071,11 @@
               "id": "approach-286",
               "type": "text",
               "text": "二直線の交点を出発点にして、各直線と円との交点までの距離を測る。図に一部分しか長さがないときは、先に全体の長さを作ろう。"
+            },
+            {
+              "id": "relation-286-0",
+              "type": "text",
+              "text": "二本の割線について、Pから近い交点までと遠い交点までの距離を組にする。図の長さを使えば、"
             }
           ],
           "blankIds": [
@@ -13725,7 +14088,7 @@
             {
               "id": "bridge-286-intro",
               "type": "text",
-              "text": "$x$ を含まない側の積を先に計算する。"
+              "text": "式 (1) の右辺を計算する。"
             }
           ],
           "basis": [
@@ -13750,7 +14113,13 @@
           ],
           "purpose": "前段の積を計算してxを求めると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-286-2",
+              "type": "text",
+              "text": "式 (2) の両辺を $10$ で割る。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-201-1-step-2"
           ]
@@ -13760,7 +14129,7 @@
         {
           "id": "math-geo-practice-practice-201-1-step-1",
           "stepId": "step-1",
-          "prompt": "二本の割線について、Pから近い交点までと遠い交点までの距離を組にする。図の長さを使えば、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13781,7 +14150,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$10x=5\\cdot12$"
+          "explanation": "$10x=5\\cdot12$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-286",
@@ -13813,7 +14183,7 @@
         {
           "id": "math-geo-practice-practice-201-1-step-2",
           "stepId": "step-2",
-          "prompt": "直前の積を計算してxを求めると、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13834,7 +14204,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "同じ点Pからの2本の割線に方べきの定理。 $x\\cdot10=5\\cdot12$ より $x=6$。"
+          "explanation": "同じ点Pからの2本の割線に方べきの定理。 $x\\cdot10=5\\cdot12$ より $x=6$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "同じ点Pからの2本の割線に方べきの定理。\n$x\\cdot10=5\\cdot12$ より $x=6$。",
@@ -13898,6 +14269,11 @@
               "id": "approach-287",
               "type": "text",
               "text": "二直線の交点を出発点にして、各直線と円との交点までの距離を測る。図に一部分しか長さがないときは、先に全体の長さを作ろう。"
+            },
+            {
+              "id": "relation-287-0",
+              "type": "text",
+              "text": "遠い交点までの距離は、円外部分も含めて$PB=7+9$、$PD=8+x$である。二本の割線に方べきの定理を使うと、"
             }
           ],
           "blankIds": [
@@ -13910,7 +14286,7 @@
             {
               "id": "bridge-287-intro",
               "type": "text",
-              "text": "両辺から $64$ を引くと、右辺には $8x$ だけが残る。"
+              "text": "式 (1) を展開すると $112=64+8x$ になる。両辺から $64$ を引く。"
             }
           ],
           "basis": [
@@ -13935,7 +14311,13 @@
           ],
           "purpose": "前段を展開すると$112=64+8x$。従って必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-287-2",
+              "type": "text",
+              "text": "式 (2) の両辺を $8$ で割る。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-201-2-step-2"
           ]
@@ -13945,7 +14327,7 @@
         {
           "id": "math-geo-practice-practice-201-2-step-1",
           "stepId": "step-1",
-          "prompt": "遠い交点までの距離は、円外部分も含めて$PB=7+9$、$PD=8+x$である。二本の割線に方べきの定理を使うと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -13966,7 +14348,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$7(7+9)=8(8+x)$"
+          "explanation": "$7(7+9)=8(8+x)$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-287",
@@ -13998,7 +14381,7 @@
         {
           "id": "math-geo-practice-practice-201-2-step-2",
           "stepId": "step-2",
-          "prompt": "前段を展開すると$112=64+8x$。したがって【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14019,7 +14402,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "全割線の長さはPB=7+9=16、PD=8+x。 $7(7+9)=8(8+x)$ より $112=64+8x$、$x=6$。"
+          "explanation": "全割線の長さはPB=7+9=16、PD=8+x。 $7(7+9)=8(8+x)$ より $112=64+8x$、$x=6$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "全割線の長さはPB=7+9=16、PD=8+x。\n$7(7+9)=8(8+x)$ より $112=64+8x$、$x=6$。",
@@ -14083,6 +14467,11 @@
               "id": "approach-288",
               "type": "text",
               "text": "二直線の交点を出発点にして、各直線と円との交点までの距離を測る。図に一部分しか長さがないときは、先に全体の長さを作ろう。"
+            },
+            {
+              "id": "relation-288-0",
+              "type": "text",
+              "text": "Pから遠い交点までの距離は$PB=4+5$、$PD=x+x$。二割線の積を等しくすると、"
             }
           ],
           "blankIds": [
@@ -14095,7 +14484,7 @@
             {
               "id": "bridge-288-intro",
               "type": "text",
-              "text": "遠い交点までの長さは $2x$ だから、積は $2x^2$ になる。"
+              "text": "式 (1) の両辺を $2$ で割る。"
             }
           ],
           "basis": [
@@ -14120,7 +14509,13 @@
           ],
           "purpose": "前段より$x^2=18$。xは線分の長さなので、許される解は必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-288-2",
+              "type": "text",
+              "text": "式 (2) で $x$ は長さなので、正の平方根をとる。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-201-3-step-2"
           ]
@@ -14130,7 +14525,7 @@
         {
           "id": "math-geo-practice-practice-201-3-step-1",
           "stepId": "step-1",
-          "prompt": "Pから遠い交点までの距離は$PB=4+5$、$PD=x+x$。二割線の積を等しくすると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14151,7 +14546,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$4\\cdot9=2x^2$"
+          "explanation": "$4\\cdot9=2x^2$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-288",
@@ -14183,7 +14579,7 @@
         {
           "id": "math-geo-practice-practice-201-3-step-2",
           "stepId": "step-2",
-          "prompt": "前段より$x^2=18$。xは線分の長さなので、許される解は【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14204,7 +14600,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "PA=4、PB=4+5=9、PC=CD=xなのでPD=2x。 $4(4+5)=x\\cdot2x$ より $x^2=18$。長さは正だから $x=3\\sqrt2$。"
+          "explanation": "PA=4、PB=4+5=9、PC=CD=xなのでPD=2x。 $4(4+5)=x\\cdot2x$ より $x^2=18$。長さは正だから $x=3\\sqrt2$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "PA=4、PB=4+5=9、PC=CD=xなのでPD=2x。\n$4(4+5)=x\\cdot2x$ より $x^2=18$。長さは正だから $x=3\\sqrt2$。",
@@ -14268,6 +14665,11 @@
               "id": "approach-289",
               "type": "text",
               "text": "円の外の点を出発点にそろえよう。割線上では近い交点と遠い交点までの二つの距離を使い、接線上では接点までの距離を二回使う。"
+            },
+            {
+              "id": "relation-289-0",
+              "type": "text",
+              "text": "接線PTの長さを二乗し、割線上でPからの二距離の積と等しくする。図の値で表すと、"
             }
           ],
           "blankIds": [
@@ -14280,7 +14682,7 @@
             {
               "id": "bridge-289-intro",
               "type": "text",
-              "text": "接線の長さを二乗してから、両辺を $9$ で割ろう。"
+              "text": "式 (1) で接線の長さを二乗する。"
             }
           ],
           "basis": [
@@ -14305,7 +14707,13 @@
           ],
           "purpose": "接線長の二乗は36だから$9x=36$。従って必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-289-2",
+              "type": "text",
+              "text": "式 (2) の両辺を $9$ で割る。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-203-1-step-2"
           ]
@@ -14315,7 +14723,7 @@
         {
           "id": "math-geo-practice-practice-203-1-step-1",
           "stepId": "step-1",
-          "prompt": "接線PTの長さを二乗し、割線上でPからの二距離の積と等しくする。図の値で表すと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14336,7 +14744,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$9x=6^2$"
+          "explanation": "$9x=6^2$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-289",
@@ -14368,7 +14777,7 @@
         {
           "id": "math-geo-practice-practice-203-1-step-2",
           "stepId": "step-2",
-          "prompt": "接線長の二乗は36だから$9x=36$。したがって【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14389,7 +14798,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "接線と割線の方べきよりPA·PB=PT²。 $9x=6^2=36$ より $x=4$。"
+          "explanation": "接線と割線の方べきよりPA·PB=PT²。 $9x=6^2=36$ より $x=4$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "接線と割線の方べきよりPA·PB=PT²。\n$9x=6^2=36$ より $x=4$。",
@@ -14453,6 +14863,11 @@
               "id": "approach-290",
               "type": "text",
               "text": "円の外の点を出発点にそろえよう。割線上では近い交点と遠い交点までの二つの距離を使い、接線上では接点までの距離を二回使う。"
+            },
+            {
+              "id": "relation-290-0",
+              "type": "text",
+              "text": "接線長はx、割線上の距離は$PA=2$と$PB=2+6$である。方べきの関係は、"
             }
           ],
           "blankIds": [
@@ -14465,7 +14880,7 @@
             {
               "id": "bridge-290-intro",
               "type": "text",
-              "text": "長さを求める前に、接線の長さの平方を計算する。"
+              "text": "式 (1) の左辺を計算して $x$ の平方を求める。"
             }
           ],
           "basis": [
@@ -14490,7 +14905,13 @@
           ],
           "purpose": "前段より$x^2=16$。長さの条件に合う解を取れば、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-290-2",
+              "type": "text",
+              "text": "式 (2) から、正の平方根をとる。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-203-2-step-2"
           ]
@@ -14500,7 +14921,7 @@
         {
           "id": "math-geo-practice-practice-203-2-step-1",
           "stepId": "step-1",
-          "prompt": "接線長はx、割線上の距離は$PA=2$と$PB=2+6$である。方べきの関係は、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14521,7 +14942,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$2(2+6)=x^2$"
+          "explanation": "$2(2+6)=x^2$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-290",
@@ -14553,7 +14975,7 @@
         {
           "id": "math-geo-practice-practice-203-2-step-2",
           "stepId": "step-2",
-          "prompt": "前段より$x^2=16$。長さの条件に合う解を取れば、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14574,7 +14996,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "PA=2、PB=2+6=8、PT=x。 $2(2+6)=x^2$、$x^2=16$。長さは正だからx=4。"
+          "explanation": "PA=2、PB=2+6=8、PT=x。 $2(2+6)=x^2$、$x^2=16$。長さは正だからx=4。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "PA=2、PB=2+6=8、PT=x。\n$2(2+6)=x^2$、$x^2=16$。長さは正だからx=4。",
@@ -14638,6 +15061,11 @@
               "id": "approach-291",
               "type": "text",
               "text": "円の外の点を出発点にそろえよう。割線上では近い交点と遠い交点までの二つの距離を使い、接線上では接点までの距離を二回使う。"
+            },
+            {
+              "id": "relation-291-0",
+              "type": "text",
+              "text": "POを延長し、円との遠い交点をBとする。半径3なので直径ABは6、$PA=x$、$PB=x+6$。接線長4も使って方べきを表すと、"
             }
           ],
           "blankIds": [
@@ -14650,7 +15078,7 @@
             {
               "id": "bridge-291-intro",
               "type": "text",
-              "text": "右辺の $16$ を左辺に移し、積が $-16$、和が $6$ の二数を探す。"
+              "text": "式 (1) の右辺を左辺に移す。積が $-16$、和が $6$ となる二数を使って因数分解しよう。"
             }
           ],
           "basis": [
@@ -14675,7 +15103,13 @@
           ],
           "purpose": "前段を整理すると$(x-2)(x+8)=0$。線分の長さに適する解は、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-291-2",
+              "type": "text",
+              "text": "式 (2) の積が $0$ になる解のうち、正のものをとる。"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-203-3-step-2"
           ]
@@ -14685,7 +15119,7 @@
         {
           "id": "math-geo-practice-practice-203-3-step-1",
           "stepId": "step-1",
-          "prompt": "POを延長し、円との遠い交点をBとする。半径3なので直径ABは6、$PA=x$、$PB=x+6$。接線長4も使って方べきを表すと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14706,7 +15140,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$x(x+6)=16$"
+          "explanation": "$x(x+6)=16$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-291",
@@ -14738,7 +15173,7 @@
         {
           "id": "math-geo-practice-practice-203-3-step-2",
           "stepId": "step-2",
-          "prompt": "前段を整理すると$(x-2)(x+8)=0$。線分の長さに適する解は、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -14759,7 +15194,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "POを延長して円との遠い交点Bをとる。直径AB=6、PA=x、PB=x+6。 $x(x+6)=4^2$ より $x^2+6x-16=(x-2)(x+8)=0$。 長さx>0なのでx=2。"
+          "explanation": "POを延長して円との遠い交点Bをとる。直径AB=6、PA=x、PB=x+6。 $x(x+6)=4^2$ より $x^2+6x-16=(x-2)(x+8)=0$。 長さx>0なのでx=2。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "POを延長して円との遠い交点Bをとる。直径AB=6、PA=x、PB=x+6。\n$x(x+6)=4^2$ より $x^2+6x-16=(x-2)(x+8)=0$。\n長さx>0なのでx=2。",
@@ -14953,6 +15389,11 @@
               "id": "approach-293",
               "type": "text",
               "text": "円の外の点を出発点にそろえよう。割線上では近い交点と遠い交点までの二つの距離を使い、接線上では接点までの距離を二回使う。"
+            },
+            {
+              "id": "relation-293-0",
+              "type": "text",
+              "text": "$BC=2AB=4$、$CA=BC+BA=6$。Cからの接線と割線に方べきを使うと、$CT^2=$"
             }
           ],
           "blankIds": [
@@ -14984,7 +15425,13 @@
           ],
           "purpose": "相似から$AT:BT=TC:BC=\\sqrt6:2$。$AT=\\sqrt6k$、$BT=2k$とおく。ABが直径だから三平方で$6k^2+4k^2=4$、$k=\\sqrt{10}/5$となる。これをATへ戻し、CTと合わせると必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-293-2",
+              "type": "text",
+              "text": "相似から$AT:BT=TC:BC=\\sqrt6:2$。$AT=\\sqrt6k$、$BT=2k$とおく。ABが直径だから三平方で$6k^2+4k^2=4$、$k=\\sqrt{10}/5$となる。これをATへ戻し、CTと合わせると"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-204-main-step-3"
           ]
@@ -14994,7 +15441,7 @@
         {
           "id": "math-geo-practice-practice-204-main-step-1",
           "stepId": "step-1",
-          "prompt": "$BC=2AB=4$、$CA=BC+BA=6$。Cからの接線と割線に方べきを使うと、$CT^2=$ 【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -15015,7 +15462,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$CB\\cdot CA=4\\cdot6$。"
+          "explanation": "$CB\\cdot CA=4\\cdot6$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-204-main-step-2",
@@ -15046,7 +15494,7 @@
         {
           "id": "math-geo-practice-practice-204-main-step-3",
           "stepId": "step-3",
-          "prompt": "相似から$AT:BT=TC:BC=\\sqrt6:2$。$AT=\\sqrt6k$、$BT=2k$とおく。ABが直径だから三平方で$6k^2+4k^2=4$、$k=\\sqrt{10}/5$となる。これをATへ戻し、CTと合わせると【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -15067,7 +15515,8 @@
           "correctOptionIds": [
             "step-3-option-1"
           ],
-          "explanation": "BC=4、CA=6。方べきからCT²=CB·CA=24、CT=2√6。 接弦定理と共通角Cにより△ATC∽△TBC。よってAT:BT=TC:BC=√6:2。 AT=√6k、BT=2kとおく。ABは直径なので∠ATB=90°、AT²+BT²=AB²=4。 10k²=4よりk=√10/5。したがってAT=2√15/5。"
+          "explanation": "BC=4、CA=6。方べきからCT²=CB·CA=24、CT=2√6。 接弦定理と共通角Cにより△ATC∽△TBC。よってAT:BT=TC:BC=√6:2。 AT=√6k、BT=2kとおく。ABは直径なので∠ATB=90°、AT²+BT²=AB²=4。 10k²=4よりk=√10/5。したがってAT=2√15/5。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "BC=4、CA=6。方べきからCT²=CB·CA=24、CT=2√6。\n接弦定理と共通角Cにより△ATC∽△TBC。よってAT:BT=TC:BC=√6:2。\nAT=√6k、BT=2kとおく。ABは直径なので∠ATB=90°、AT²+BT²=AB²=4。\n10k²=4よりk=√10/5。したがってAT=2√15/5。",
@@ -15155,7 +15604,13 @@
           ],
           "purpose": "二つの等式の右辺はいずれも$BA^2$である。これを消去すると、必要な判断を補う が得られる。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-294-2",
+              "type": "text",
+              "text": "二つの等式の右辺はいずれも$BA^2$である。これを消去すると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-205-main-step-3"
           ]
@@ -15217,7 +15672,7 @@
         {
           "id": "math-geo-practice-practice-205-main-step-3",
           "stepId": "step-3",
-          "prompt": "二つの等式の右辺はいずれも$BA^2$である。これを消去すると、【③】 が得られる。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -15238,7 +15693,8 @@
           "correctOptionIds": [
             "step-3-option-1"
           ],
-          "explanation": "共通の$BA^2$を介して、二割線の積が等しいことが分かった。 原図ではB,C,DとB,E,Fがこの順に二本の半直線上に並び、四点はBと異なる。ここまでにBからの二距離の積が等しいことを示したので、方べきの定理の逆 により、C,D,E,Fは同一円周上にある。"
+          "explanation": "共通の$BA^2$を介して、二割線の積が等しいことが分かった。 原図ではB,C,DとB,E,Fがこの順に二本の半直線上に並び、四点はBと異なる。ここまでにBからの二距離の積が等しいことを示したので、方べきの定理の逆 により、C,D,E,Fは同一円周上にある。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "4点C,D,E,Fを結ぶ二つの割線はBで交わる。まず、それぞれの円で点Bの方べきを計算する。\n円OではBAが接線なので $BC\\cdot BD=BA^2$。\n円O′でもBAが接線なので $BE\\cdot BF=BA^2$。\n従って $BC\\cdot BD=BE\\cdot BF$。\nB,C,DおよびB,E,Fがそれぞれ一直線上にあり、二つの積が等しい。方べきの定理の逆よりC,D,E,Fは同一円周上にある。",
@@ -15433,6 +15889,11 @@
               "id": "approach-296",
               "type": "text",
               "text": "中心を結ぶ直線上で二つの半径を並べよう。外側で接するときと内側で接するときの中心間の距離が、位置関係の境目になる。"
+            },
+            {
+              "id": "relation-296-0",
+              "type": "text",
+              "text": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、"
             }
           ],
           "blankIds": [
@@ -15459,7 +15920,7 @@
         {
           "id": "math-geo-practice-practice-207-1-step-1",
           "stepId": "step-1",
-          "prompt": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -15480,7 +15941,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$|r-r′|=3,\\ r+r′=11$。"
+          "explanation": "$|r-r′|=3,\\ r+r′=11$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-207-1-step-2",
@@ -15556,6 +16018,11 @@
               "id": "approach-297",
               "type": "text",
               "text": "中心を結ぶ直線上で二つの半径を並べよう。外側で接するときと内側で接するときの中心間の距離が、位置関係の境目になる。"
+            },
+            {
+              "id": "relation-297-0",
+              "type": "text",
+              "text": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、"
             }
           ],
           "blankIds": [
@@ -15582,7 +16049,7 @@
         {
           "id": "math-geo-practice-practice-207-2-step-1",
           "stepId": "step-1",
-          "prompt": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -15603,7 +16070,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$|r-r′|=2,\\ r+r′=8$。"
+          "explanation": "$|r-r′|=2,\\ r+r′=8$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-207-2-step-2",
@@ -15679,6 +16147,11 @@
               "id": "approach-298",
               "type": "text",
               "text": "中心を結ぶ直線上で二つの半径を並べよう。外側で接するときと内側で接するときの中心間の距離が、位置関係の境目になる。"
+            },
+            {
+              "id": "relation-298-0",
+              "type": "text",
+              "text": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、"
             }
           ],
           "blankIds": [
@@ -15705,7 +16178,7 @@
         {
           "id": "math-geo-practice-practice-207-3-step-1",
           "stepId": "step-1",
-          "prompt": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -15726,7 +16199,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$|r-r′|=4,\\ r+r′=8$。"
+          "explanation": "$|r-r′|=4,\\ r+r′=8$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-207-3-step-2",
@@ -15802,6 +16276,11 @@
               "id": "approach-299",
               "type": "text",
               "text": "中心を結ぶ直線上で二つの半径を並べよう。外側で接するときと内側で接するときの中心間の距離が、位置関係の境目になる。"
+            },
+            {
+              "id": "relation-299-0",
+              "type": "text",
+              "text": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、"
             }
           ],
           "blankIds": [
@@ -15828,7 +16307,7 @@
         {
           "id": "math-geo-practice-practice-207-4-step-1",
           "stepId": "step-1",
-          "prompt": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -15849,7 +16328,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$|r-r′|=3,\\ r+r′=9$。"
+          "explanation": "$|r-r′|=3,\\ r+r′=9$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-207-4-step-2",
@@ -15925,6 +16405,11 @@
               "id": "approach-300",
               "type": "text",
               "text": "中心を結ぶ直線上で二つの半径を並べよう。外側で接するときと内側で接するときの中心間の距離が、位置関係の境目になる。"
+            },
+            {
+              "id": "relation-300-0",
+              "type": "text",
+              "text": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、"
             }
           ],
           "blankIds": [
@@ -15951,7 +16436,7 @@
         {
           "id": "math-geo-practice-practice-207-5-step-1",
           "stepId": "step-1",
-          "prompt": "二つの円の中心間距離を比較する境界は、半径の差の絶対値と半径の和である。与えられた半径を代入すると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -15972,7 +16457,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$|r-r′|=1,\\ r+r′=5$。"
+          "explanation": "$|r-r′|=1,\\ r+r′=5$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-207-5-step-2",
@@ -16161,6 +16647,11 @@
               "id": "approach-302",
               "type": "text",
               "text": "二つの中心から接点へ引いた半径は、どちらも接線に垂直だ。半径が接線の同じ側にあるか、反対側にあるかに注目しよう。"
+            },
+            {
+              "id": "relation-302-0",
+              "type": "text",
+              "text": "O′からOAへ垂線を下ろして足をHとする。接点の半径は共通外接線に垂直なのでAHO′Bは長方形。$OH=OA-AH$に使う長さは"
             }
           ],
           "blankIds": [
@@ -16214,7 +16705,7 @@
         {
           "id": "math-geo-practice-example-28-main-step-1",
           "stepId": "step-1",
-          "prompt": "O′からOAへ垂線を下ろして足をHとする。接点の半径は共通外接線に垂直なのでAHO′Bは長方形。$OH=OA-AH$に使う長さは【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -16235,7 +16726,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$4-2=2$"
+          "explanation": "$4-2=2$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-302",
@@ -16353,6 +16845,11 @@
               "id": "approach-303",
               "type": "text",
               "text": "二つの中心から接点へ引いた半径は、どちらも接線に垂直だ。半径が接線の同じ側にあるか、反対側にあるかに注目しよう。"
+            },
+            {
+              "id": "relation-303-0",
+              "type": "text",
+              "text": "共通外接線では二中心が接線の同じ側にある。半径に平行な辺と中心間距離20を使って接点間の距離を表すと、"
             }
           ],
           "blankIds": [
@@ -16390,7 +16887,13 @@
           ],
           "purpose": "前段の平方の差を計算し、線分の長さとして正の平方根を取れば、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-303-2",
+              "type": "text",
+              "text": "式 (2) の平方の差を計算し、線分の長さとして正の平方根を取れば、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-209-1-step-2"
           ]
@@ -16400,7 +16903,7 @@
         {
           "id": "math-geo-practice-practice-209-1-step-1",
           "stepId": "step-1",
-          "prompt": "共通外接線では二中心が接線の同じ側にある。半径に平行な辺と中心間距離20を使って接点間の距離を表すと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -16421,7 +16924,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$AB^2=20^2-(10-6)^2$"
+          "explanation": "$AB^2=20^2-(10-6)^2$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-303",
@@ -16453,7 +16957,7 @@
         {
           "id": "math-geo-practice-practice-209-1-step-2",
           "stepId": "step-2",
-          "prompt": "直前の平方の差を計算し、線分の長さとして正の平方根を取れば、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -16474,7 +16978,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "共通外接線に直角な半径の差は10−6=4。 中心間距離20を斜辺として $AB=\\sqrt{20^2-4^2}=\\sqrt{384}=8\\sqrt6$。"
+          "explanation": "共通外接線に直角な半径の差は10−6=4。 中心間距離20を斜辺として $AB=\\sqrt{20^2-4^2}=\\sqrt{384}=8\\sqrt6$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "共通外接線に直角な半径の差は10−6=4。\n中心間距離20を斜辺として $AB=\\sqrt{20^2-4^2}=\\sqrt{384}=8\\sqrt6$。",
@@ -16538,6 +17043,11 @@
               "id": "approach-304",
               "type": "text",
               "text": "二つの中心から接点へ引いた半径は、どちらも接線に垂直だ。半径が接線の同じ側にあるか、反対側にあるかに注目しよう。"
+            },
+            {
+              "id": "relation-304-0",
+              "type": "text",
+              "text": "共通内接線では二中心が接線の反対側にある。半径方向の辺を和で表し、中心間距離20を斜辺とすれば、"
             }
           ],
           "blankIds": [
@@ -16575,7 +17085,13 @@
           ],
           "purpose": "前段の平方の差を計算し、正の平方根を取ると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-304-2",
+              "type": "text",
+              "text": "式 (2) の平方の差を計算し、正の平方根を取ると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-209-2-step-2"
           ]
@@ -16585,7 +17101,7 @@
         {
           "id": "math-geo-practice-practice-209-2-step-1",
           "stepId": "step-1",
-          "prompt": "共通内接線では二中心が接線の反対側にある。半径方向の辺を和で表し、中心間距離20を斜辺とすれば、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -16606,7 +17122,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$CD^2=20^2-(10+6)^2$"
+          "explanation": "$CD^2=20^2-(10+6)^2$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-304",
@@ -16638,7 +17155,7 @@
         {
           "id": "math-geo-practice-practice-209-2-step-2",
           "stepId": "step-2",
-          "prompt": "直前の平方の差を計算し、正の平方根を取ると、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -16659,7 +17176,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "共通内接線では2つの中心が接線の反対側にあるので半径方向の辺は10+6=16。 $CD=\\sqrt{20^2-16^2}=12$。"
+          "explanation": "共通内接線では2つの中心が接線の反対側にあるので半径方向の辺は10+6=16。 $CD=\\sqrt{20^2-16^2}=12$。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "共通内接線では2つの中心が接線の反対側にあるので半径方向の辺は10+6=16。\n$CD=\\sqrt{20^2-16^2}=12$。",
@@ -16733,6 +17251,11 @@
               "id": "approach-305",
               "type": "text",
               "text": "二つの中心から接点へ引いた半径は、どちらも接線に垂直だ。半径が接線の同じ側にあるか、反対側にあるかに注目しよう。"
+            },
+            {
+              "id": "relation-305-0",
+              "type": "text",
+              "text": "$BE=x$とおく。小円への接線長より$DE=x$である。大円への接線長は$EA=EC$。前問のABとCDを用い、Eの両側の線分の和・差を区別して書くと、"
             }
           ],
           "blankIds": [
@@ -16770,7 +17293,13 @@
           ],
           "purpose": "前段の式でxの項を一方に集めると$2x=8\\sqrt6-12$。従って必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-305-2",
+              "type": "text",
+              "text": "式 (2) の式でxの項を一方に集めると$2x=8\\sqrt6-12$。したがって"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-209-3-step-2"
           ]
@@ -16780,7 +17309,7 @@
         {
           "id": "math-geo-practice-practice-209-3-step-1",
           "stepId": "step-1",
-          "prompt": "$BE=x$とおく。小円への接線長より$DE=x$である。大円への接線長は$EA=EC$。前問のABとCDを用い、Eの両側の線分の和・差を区別して書くと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -16801,7 +17330,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$8\\sqrt6-x=12+x$"
+          "explanation": "$8\\sqrt6-x=12+x$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-305",
@@ -16833,7 +17363,7 @@
         {
           "id": "math-geo-practice-practice-209-3-step-2",
           "stepId": "step-2",
-          "prompt": "直前の式でxの項を一方に集めると$2x=8\\sqrt6-12$。したがって【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -16854,7 +17384,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "BE=DE=xとおく。大円への接線長よりEA=EC。 EA=AB−BE=8√6−x、EC=CD+DE=12+x。 8√6−x=12+xよりx=4√6−6。"
+          "explanation": "BE=DE=xとおく。大円への接線長よりEA=EC。 EA=AB−BE=8√6−x、EC=CD+DE=12+x。 8√6−x=12+xよりx=4√6−6。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "BE=DE=xとおく。大円への接線長よりEA=EC。\nEA=AB−BE=8√6−x、EC=CD+DE=12+x。\n8√6−x=12+xよりx=4√6−6。",
@@ -16917,7 +17448,7 @@
             {
               "id": "approach-306",
               "type": "text",
-              "text": "円が接するとき、二つの中心と接点は一直線上に並ぶ。接点が中心の間にあるかどうかで、半径を足すか引くかが決まる。"
+              "text": "点 $P$ が原点の右にあっても左にあっても、中心間の距離は $|t|$ だ。共通接線が四本あるときは、円の外側にも内側にも二本ずつ接線が引ける。"
             }
           ],
           "blankIds": [
@@ -17054,7 +17585,7 @@
             {
               "id": "approach-307",
               "type": "text",
-              "text": "円が接するとき、二つの中心と接点は一直線上に並ぶ。接点が中心の間にあるかどうかで、半径を足すか引くかが決まる。"
+              "text": "共有点が一つなら、二円は外接するか内接する。中心間の距離が半径の和になる場合と、差になる場合に分けよう。"
             }
           ],
           "blankIds": [
@@ -17071,7 +17602,13 @@
           ],
           "purpose": "前段の二つの絶対値方程式で、原点の左右両側の解を取ると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-307-1",
+              "type": "text",
+              "text": "直前の二つの絶対値方程式で、原点の左右両側の解を取ると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-210-2-step-2"
           ]
@@ -17107,7 +17644,7 @@
         {
           "id": "math-geo-practice-practice-210-2-step-2",
           "stepId": "step-2",
-          "prompt": "直前の二つの絶対値方程式で、原点の左右両側の解を取ると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -17128,7 +17665,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "共有点が1個なのは内接または外接。 外接では|t|=3+2=5、内接では|t|=3−2=1。したがってt=±5,±1。"
+          "explanation": "共有点が1個なのは内接または外接。 外接では|t|=3+2=5、内接では|t|=3−2=1。したがってt=±5,±1。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "共有点が1個なのは内接または外接。\n外接では|t|=3+2=5、内接では|t|=3−2=1。したがってt=±5,±1。",
@@ -17192,6 +17730,11 @@
               "id": "approach-308",
               "type": "text",
               "text": "点 $A$ から接点までの線分と半径は直角に交わる。直角三角形の相似を使い、中心までの距離の比を半径の比で表そう。"
+            },
+            {
+              "id": "relation-308-0",
+              "type": "text",
+              "text": "Aから共通接線を引き、O,Pからその直線への垂足をH,H′とする。直角三角形AOHとAPH′は相似だから、中心間の距離と半径を対応させると、"
             }
           ],
           "blankIds": [
@@ -17208,7 +17751,13 @@
           ],
           "purpose": "$AO=6$なので前段の比から$AP=4$。Pは座標6のAの左にも右にも置けるため、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-308-1",
+              "type": "text",
+              "text": "$AO=6$なので式 (1) の比から$AP=4$。Pは座標6のAの左にも右にも置けるため、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-210-3-step-2"
           ]
@@ -17218,7 +17767,7 @@
         {
           "id": "math-geo-practice-practice-210-3-step-1",
           "stepId": "step-1",
-          "prompt": "Aから共通接線を引き、O,Pからその直線への垂足をH,H′とする。直角三角形AOHとAPH′は相似だから、中心間の距離と半径を対応させると、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -17239,12 +17788,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$AO:AP=3:2$。"
+          "explanation": "$AO:AP=3:2$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-210-3-step-2",
           "stepId": "step-2",
-          "prompt": "$AO=6$なので直前の比から$AP=4$。Pは座標6のAの左にも右にも置けるため、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -17265,7 +17815,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "A=(6,0)から円Oへの接線を引き、接点への垂線の足をHとする。円Pの中心から同じ接線へ垂線PH′を下ろす。 直角三角形AOHとAPH′は相似なのでAO:AP=OH:PH′=3:2。AO=6よりAP=4。 PはAの左または右にありt=6−4=2、または6+4=10。"
+          "explanation": "A=(6,0)から円Oへの接線を引き、接点への垂線の足をHとする。円Pの中心から同じ接線へ垂線PH′を下ろす。 直角三角形AOHとAPH′は相似なのでAO:AP=OH:PH′=3:2。AO=6よりAP=4。 PはAの左または右にありt=6−4=2、または6+4=10。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "A=(6,0)から円Oへの接線を引き、接点への垂線の足をHとする。円Pの中心から同じ接線へ垂線PH′を下ろす。\n直角三角形AOHとAPH′は相似なのでAO:AP=OH:PH′=3:2。AO=6よりAP=4。\nPはAの左または右にありt=6−4=2、または6+4=10。",
@@ -17329,6 +17880,11 @@
               "id": "approach-309",
               "type": "text",
               "text": "円が接するとき、二つの中心と接点は一直線上に並ぶ。接点が中心の間にあるかどうかで、半径を足すか引くかが決まる。"
+            },
+            {
+              "id": "relation-309-0",
+              "type": "text",
+              "text": "求める円Cの半径をrとする。円Aとは外接、円Oとは内接するので、二つの中心距離は"
             }
           ],
           "blankIds": [
@@ -17345,7 +17901,13 @@
           ],
           "purpose": "ABの中点をHとする。対称性からC,O,Hは一直線で、$AH=3$、$OA=5$、従って$OH=4$。$CH=CO+OH$を用いて直角三角形CAHの式を作ると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-309-1",
+              "type": "text",
+              "text": "ABの中点をHとする。対称性からC,O,Hは一直線で、$AH=3$、$OA=5$、したがって$OH=4$。$CH=CO+OH$を用いて直角三角形CAHの式を作ると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-211-main-step-2"
           ]
@@ -17370,7 +17932,7 @@
         {
           "id": "math-geo-practice-practice-211-main-step-1",
           "stepId": "step-1",
-          "prompt": "求める円Cの半径をrとする。円Aとは外接、円Oとは内接するので、二つの中心距離は【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -17391,12 +17953,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$CA=r+3,\\ CO=8-r$。"
+          "explanation": "$CA=r+3,\\ CO=8-r$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-211-main-step-2",
           "stepId": "step-2",
-          "prompt": "ABの中点をHとする。対称性からC,O,Hは一直線で、$AH=3$、$OA=5$、したがって$OH=4$。$CH=CO+OH$を用いて直角三角形CAHの式を作ると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -17417,7 +17980,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$(r+3)^2=3^2+(12-r)^2$。"
+          "explanation": "$(r+3)^2=3^2+(12-r)^2$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-211-main-step-3",
@@ -19383,7 +19947,13 @@
           ],
           "purpose": "与えられたbを割線二部分の積にする",
           "operation": "与えられたbを割線二部分の積にする",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-322-1",
+              "type": "text",
+              "text": "長さaのABを直径とする円Oを描き、AでABへの垂線上に $AC=b$ となるCを取る。直線COと円の交点を近い方からD、Eとする。CAは接線なので"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-example-29-main-step-2"
           ]
@@ -19434,7 +20004,7 @@
         {
           "id": "math-geo-practice-example-29-main-step-2",
           "stepId": "step-2",
-          "prompt": "長さaのABを直径とする円Oを描き、AでABへの垂線上に $AC=b$ となるCを取る。直線COと円の交点を近い方からD、Eとする。CAは接線なので 【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -19458,7 +20028,8 @@
           "explanation": "COは円の中心を通るのでDEは直径であり、$CE-CD=DE=a$。積が $b^2$、差がaの二つの長さが得られた。",
           "hints": [
             "割線の近い交点と遠い交点への距離は、同じ点Cを始点にして測る。"
-          ]
+          ],
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-example-29-main-step-3",
@@ -19566,7 +20137,13 @@
           ],
           "purpose": "与えられたbを割線二部分の積にする",
           "operation": "与えられたbを割線二部分の積にする",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-323-1",
+              "type": "text",
+              "text": "長さaのABを直径とする円Oを描き、AでABへの垂線上に $AC=b$ となるCを取る。直線COと円の交点を近い方からD、Eとする。CAは接線なので"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-221-main-step-2"
           ]
@@ -19617,7 +20194,7 @@
         {
           "id": "math-geo-practice-practice-221-main-step-2",
           "stepId": "step-2",
-          "prompt": "長さaのABを直径とする円Oを描き、AでABへの垂線上に $AC=b$ となるCを取る。直線COと円の交点を近い方からD、Eとする。CAは接線なので 【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -19641,7 +20218,8 @@
           "explanation": "COは円の中心を通るのでDEは直径であり、$CE-CD=DE=a$。積が $b^2$、差がaの二つの長さが得られた。",
           "hints": [
             "割線の近い交点と遠い交点への距離は、同じ点Cを始点にして測る。"
-          ]
+          ],
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-221-main-step-3",
@@ -21112,7 +21690,7 @@
             {
               "id": "approach-338",
               "type": "text",
-              "text": "条件を満たす直線や平面を、箱の辺や面に当てはめてみよう。必ず成り立つかを調べるときは、向きや位置を変えても条件が保たれるかを考える。"
+              "text": "正六角柱の向かい合う側面は平行だ。この二つの面を同じ平面で切ると、切り口には平行な二辺が現れる。"
             }
           ],
           "blankIds": [
@@ -21954,6 +22532,11 @@
               "id": "approach-345",
               "type": "text",
               "text": "空間の点から平面に下ろした垂線の足を確かめよう。その足から平面内の直線に垂線を引くと、二つの直角三角形を順に使える。"
+            },
+            {
+              "id": "relation-345-0",
+              "type": "text",
+              "text": "前問よりEKは$\\triangle EFH$のFHに対する高さである。$FH=\\sqrt{a^2+b^2}$を使い、底面積を二通りに表して1/2を除けば、"
             }
           ],
           "blankIds": [
@@ -22001,7 +22584,7 @@
         {
           "id": "math-geo-practice-practice-230-2-step-1",
           "stepId": "step-1",
-          "prompt": "前問よりEKは$\\triangle EFH$のFHに対する高さである。$FH=\\sqrt{a^2+b^2}$を使い、底面積を二通りに表して1/2を除けば、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -22022,7 +22605,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$\\sqrt{a^2+b^2}\\,EK=ab$。"
+          "explanation": "$\\sqrt{a^2+b^2}\\,EK=ab$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-practice-230-2-step-2",
@@ -23568,7 +24152,13 @@
           ],
           "purpose": "一つの角の四面体は底面積$8^2/2=32$、高さ8。立方体の体積$8^3$からこの体積を4個引くと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-355-1",
+              "type": "text",
+              "text": "立方体から四つ分を引くと、$V=8^3-4\\cdot\\frac{256}3=$"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-example-30-1-step-2"
           ]
@@ -23605,7 +24195,7 @@
         {
           "id": "math-geo-practice-example-30-1-step-2",
           "stepId": "step-2",
-          "prompt": "立方体から四つ分を引くと、$V=8^3-4\\cdot\\frac{256}3=$ 【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -23626,7 +24216,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "立方体の体積8³=512から4つの合同な三直角四面体を除く。 各四面体の底面積は8²/2=32、高さ8。体積は(1/3)×32×8=256/3。 V=512−4×256/3=512/3。"
+          "explanation": "立方体の体積8³=512から4つの合同な三直角四面体を除く。 各四面体の底面積は8²/2=32、高さ8。体積は(1/3)×32×8=256/3。 V=512−4×256/3=512/3。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "立方体の体積8³=512から4つの合同な三直角四面体を除く。\n各四面体の底面積は8²/2=32、高さ8。体積は(1/3)×32×8=256/3。\nV=512−4×256/3=512/3。",
@@ -23721,7 +24312,13 @@
           ],
           "purpose": "正四面体の辺は$8\\sqrt2$、一面の面積は$32\\sqrt3$。前問の体積を使い$512/3=4\\times(1/3)\\times32\\sqrt3\\times r$を解くと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-356-1",
+              "type": "text",
+              "text": "体積 $V$ と表面積 $S$ は $V=rS/3$ を満たす。$V=512/3$ と今求めた $S$ を代入すると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-example-30-2-step-2"
           ]
@@ -23758,7 +24355,7 @@
         {
           "id": "math-geo-practice-example-30-2-step-2",
           "stepId": "step-2",
-          "prompt": "体積 $V$ と表面積 $S$ は $V=rS/3$ を満たす。$V=512/3$ と今求めた $S$ を代入すると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -23779,7 +24376,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "正四面体の1辺は立方体の面対角線8√2。各正三角形の面積は(√3/4)(8√2)²=32√3。 内接球中心Oと各面で4つの三角錐に分けると、各高さはr。 V=4×(1/3)×32√3×r。V=512/3からr=4√3/3。"
+          "explanation": "正四面体の1辺は立方体の面対角線8√2。各正三角形の面積は(√3/4)(8√2)²=32√3。 内接球中心Oと各面で4つの三角錐に分けると、各高さはr。 V=4×(1/3)×32√3×r。V=512/3からr=4√3/3。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "正四面体の1辺は立方体の面対角線8√2。各正三角形の面積は(√3/4)(8√2)²=32√3。\n内接球中心Oと各面で4つの三角錐に分けると、各高さはr。\nV=4×(1/3)×32√3×r。V=512/3からr=4√3/3。",
@@ -23869,6 +24467,11 @@
               "id": "fact-357-0",
               "type": "text",
               "text": "高さは正なので $h=5\\sqrt2/2$ となる。上下に同じ四角錐が二つある。"
+            },
+            {
+              "id": "relation-357-1",
+              "type": "text",
+              "text": "式 (1) の分割で$V=2\\times(1/3)\\times25\\times(5\\sqrt2/2)$。整理すると、"
             }
           ],
           "blankIds": [
@@ -23907,7 +24510,7 @@
         {
           "id": "math-geo-practice-practice-234-1-step-2",
           "stepId": "step-2",
-          "prompt": "直前の分割で$V=2\\times(1/3)\\times25\\times(5\\sqrt2/2)$。整理すると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -23928,7 +24531,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "中央の正方形の辺が5なので面積25。対角線は5√2で、上の頂点までの高さはその半分5√2/2。 上下2つの四角錐の体積よりV=2×(1/3)×25×(5√2/2)=125√2/3。"
+          "explanation": "中央の正方形の辺が5なので面積25。対角線は5√2で、上の頂点までの高さはその半分5√2/2。 上下2つの四角錐の体積よりV=2×(1/3)×25×(5√2/2)=125√2/3。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "中央の正方形の辺が5なので面積25。対角線は5√2で、上の頂点までの高さはその半分5√2/2。\n上下2つの四角錐の体積よりV=2×(1/3)×25×(5√2/2)=125√2/3。",
@@ -24023,7 +24627,13 @@
           ],
           "purpose": "一面の面積は$25\\sqrt3/4$。前問の体積に合わせ$125\\sqrt2/3=8\\times(1/3)\\times(25\\sqrt3/4)\\times r$を解くと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-358-1",
+              "type": "text",
+              "text": "八つの三角錐の体積を足すと $V=rS/3$ になる。$V=125\\sqrt2/3$ と今求めた表面積を代入すると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-practice-234-2-step-2"
           ]
@@ -24060,7 +24670,7 @@
         {
           "id": "math-geo-practice-practice-234-2-step-2",
           "stepId": "step-2",
-          "prompt": "八つの三角錐の体積を足すと $V=rS/3$ になる。$V=125\\sqrt2/3$ と今求めた表面積を代入すると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -24081,7 +24691,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "正八面体の内接球中心と8つの正三角形の面で8つの三角錐に分ける。 1面の面積は25√3/4なのでV=8×(1/3)×(25√3/4)×r。 (1)のV=125√2/3を代入しr=(125√2/3)/(50√3/3)=5√6/6。"
+          "explanation": "正八面体の内接球中心と8つの正三角形の面で8つの三角錐に分ける。 1面の面積は25√3/4なのでV=8×(1/3)×(25√3/4)×r。 (1)のV=125√2/3を代入しr=(125√2/3)/(50√3/3)=5√6/6。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "正八面体の内接球中心と8つの正三角形の面で8つの三角錐に分ける。\n1面の面積は25√3/4なのでV=8×(1/3)×(25√3/4)×r。\n(1)のV=125√2/3を代入しr=(125√2/3)/(50√3/3)=5√6/6。",
@@ -24139,6 +24750,11 @@
               "id": "approach-359",
               "type": "text",
               "text": "ある点が重心であることを示すには、その点が中線上にあり、頂点側から中線を $2:1$ に分けることを確かめればよい。"
+            },
+            {
+              "id": "relation-359-0",
+              "type": "text",
+              "text": "ACとDFの交点をMとする。$DB\\parallel EF$、$BE\\parallel DF$なのでDBEFは平行四辺形。この対辺から"
             }
           ],
           "blankIds": [
@@ -24165,7 +24781,7 @@
         {
           "id": "math-geo-practice-exercise-11-main-step-1",
           "stepId": "step-1",
-          "prompt": "ACとDFの交点をMとする。$DB\\parallel EF$、$BE\\parallel DF$なのでDBEFは平行四辺形。この対辺から【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -24186,7 +24802,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$DB=EF$。"
+          "explanation": "$DB=EF$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-11-main-step-2",
@@ -24268,6 +24885,11 @@
               "id": "approach-360",
               "type": "text",
               "text": "円と直線の交点を順にたどろう。線分の積を作るときは、二つの長さをどの点から測ったかをそろえる。"
+            },
+            {
+              "id": "relation-360-0",
+              "type": "text",
+              "text": "$PC=x$とおく。$PA=PB+BA=6$、$PD=x+5$である。Pからの二割線に方べきを使うと、"
             }
           ],
           "blankIds": [
@@ -24300,7 +24922,7 @@
         {
           "id": "math-geo-practice-exercise-12-1-step-1",
           "stepId": "step-1",
-          "prompt": "$PC=x$とおく。$PA=PB+BA=6$、$PD=x+5$である。Pからの二割線に方べきを使うと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -24321,7 +24943,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$4\\cdot6=x(x+5)$。"
+          "explanation": "$4\\cdot6=x(x+5)$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-12-1-step-2",
@@ -24417,6 +25040,11 @@
               "id": "approach-361",
               "type": "text",
               "text": "円と直線の交点を順にたどろう。線分の積を作るときは、二つの長さをどの点から測ったかをそろえる。"
+            },
+            {
+              "id": "relation-361-0",
+              "type": "text",
+              "text": "前問の$PC=3$を用い、$\\triangle APD$にチェバの定理を使う。$(3/5)(DR/RA)(2/4)=1$を解くと、"
             }
           ],
           "blankIds": [
@@ -24470,7 +25098,7 @@
         {
           "id": "math-geo-practice-exercise-12-2-step-1",
           "stepId": "step-1",
-          "prompt": "前問の$PC=3$を用い、$\\triangle APD$にチェバの定理を使う。$(3/5)(DR/RA)(2/4)=1$を解くと、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -24491,7 +25119,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$DR:RA=10:3$。"
+          "explanation": "$DR:RA=10:3$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-12-2-step-2",
@@ -24630,7 +25259,13 @@
           ],
           "purpose": "円周角から$\\angle ABQ=\\angle DCQ$、対頂角から$\\angle AQB=\\angle DQC$。従って$\\triangle ABQ\\sim\\triangle DCQ$であり、対応する辺から必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-362-1",
+              "type": "text",
+              "text": "円周角から$\\angle ABQ=\\angle DCQ$、対頂角から$\\angle AQB=\\angle DQC$。したがって$\\triangle ABQ\\sim\\triangle DCQ$であり、対応する辺から"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-exercise-12-3-step-2"
           ]
@@ -24645,7 +25280,13 @@
           ],
           "purpose": "AQ:CQと前段のBQ:CQを同じCQの割合でそろえると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-362-2",
+              "type": "text",
+              "text": "AQ:CQと式 (1) のBQ:CQを同じCQの割合でそろえると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-exercise-12-3-step-3"
           ]
@@ -24681,7 +25322,7 @@
         {
           "id": "math-geo-practice-exercise-12-3-step-2",
           "stepId": "step-2",
-          "prompt": "円周角から$\\angle ABQ=\\angle DCQ$、対頂角から$\\angle AQB=\\angle DQC$。したがって$\\triangle ABQ\\sim\\triangle DCQ$であり、対応する辺から【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -24702,12 +25343,13 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$BQ:CQ=AB:DC=2:5$。"
+          "explanation": "$BQ:CQ=AB:DC=2:5$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-12-3-step-3",
           "stepId": "step-3",
-          "prompt": "AQ:CQと直前のBQ:CQを同じCQの割合でそろえると、【③】。",
+          "prompt": "【③】",
           "answerType": "single-choice",
           "options": [
             {
@@ -24728,7 +25370,8 @@
           "correctOptionIds": [
             "step-3-option-1"
           ],
-          "explanation": "△APCと直線BDにメネラウスより $\\frac{AB}{BP}\\frac{PD}{DC}\\frac{CQ}{QA}=1$。PC=3よりPD=8なので $(2/4)(8/5)(CQ/QA)=1$、AQ:CQ=4:5。 円周角から∠ABQ=∠DCQ、対頂角から∠AQB=∠DQC。よって△ABQ∽△DCQ。 AB:DC=2:5だからBQ:CQ=2:5。AQとBQを共通のCQで比べると4:2=2:1。"
+          "explanation": "△APCと直線BDにメネラウスより $\\frac{AB}{BP}\\frac{PD}{DC}\\frac{CQ}{QA}=1$。PC=3よりPD=8なので $(2/4)(8/5)(CQ/QA)=1$、AQ:CQ=4:5。 円周角から∠ABQ=∠DCQ、対頂角から∠AQB=∠DQC。よって△ABQ∽△DCQ。 AB:DC=2:5だからBQ:CQ=2:5。AQとBQを共通のCQで比べると4:2=2:1。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "△APCと直線BDにメネラウスより $\\frac{AB}{BP}\\frac{PD}{DC}\\frac{CQ}{QA}=1$。PC=3よりPD=8なので $(2/4)(8/5)(CQ/QA)=1$、AQ:CQ=4:5。\n円周角から∠ABQ=∠DCQ、対頂角から∠AQB=∠DQC。よって△ABQ∽△DCQ。\nAB:DC=2:5だからBQ:CQ=2:5。AQとBQを共通のCQで比べると4:2=2:1。",
@@ -24920,6 +25563,11 @@
               "id": "approach-364",
               "type": "text",
               "text": "中心を通る直線と、それに平行な辺に注目しよう。半径の長さは直径の半分なので、直径を使って線分の長さを表せる。"
+            },
+            {
+              "id": "relation-364-0",
+              "type": "text",
+              "text": "直線ADとBCの交点をEとする。$\\triangle BAE$でOはABの中点、$OC\\parallel AE$。中点連結定理からCはBEの中点であり、"
             }
           ],
           "blankIds": [
@@ -24936,7 +25584,13 @@
           ],
           "purpose": "前段より$BE=6$。Eからの二割線EB,EAに方べきを使うと、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-364-1",
+              "type": "text",
+              "text": "前段より$BE=6$。Eからの二割線EB,EAに方べきを使うと、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-exercise-14-main-step-2"
           ]
@@ -24967,7 +25621,7 @@
         {
           "id": "math-geo-practice-exercise-14-main-step-1",
           "stepId": "step-1",
-          "prompt": "直線ADとBCの交点をEとする。$\\triangle BAE$でOはABの中点、$OC\\parallel AE$。中点連結定理からCはBEの中点であり、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -24988,12 +25642,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$CE=3,\\ AE=9$。"
+          "explanation": "$CE=3,\\ AE=9$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-14-main-step-2",
           "stepId": "step-2",
-          "prompt": "前段より$BE=6$。Eからの二割線EB,EAに方べきを使うと、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -25014,7 +25669,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$3\\cdot6=ED\\cdot9$。"
+          "explanation": "$3\\cdot6=ED\\cdot9$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-14-main-step-3",
@@ -25278,7 +25934,7 @@
             {
               "id": "approach-366",
               "type": "text",
-              "text": "図の中で同じ方向に延びる線分を探そう。相似な三角形を使うときは、対応する頂点を同じ順にたどる。"
+              "text": "平行を示したい $KE$ と $BD$ に共通の垂線を探そう。図にある直角を使って、もう一つの三角形の垂心を見つけるのが手がかりだ。"
             }
           ],
           "blankIds": [
@@ -25422,7 +26078,12 @@
             {
               "id": "approach-367",
               "type": "text",
-              "text": "図の中で同じ方向に延びる線分を探そう。相似な三角形を使うときは、対応する頂点を同じ順にたどる。"
+              "text": "前の小問で示した $KE\\parallel BD$ を使う。二組の相似な三角形から、それぞれの比を同じ線分の比で表そう。"
+            },
+            {
+              "id": "relation-367-0",
+              "type": "text",
+              "text": "前問の$KE\\parallel BD$と、D,H,EおよびB,H,Kの一直線性から$\\triangle HDB\\sim\\triangle HEK$。対応する辺の比は"
             }
           ],
           "blankIds": [
@@ -25449,7 +26110,7 @@
         {
           "id": "math-geo-practice-exercise-16-2-step-1",
           "stepId": "step-1",
-          "prompt": "前問の$KE\\parallel BD$と、D,H,EおよびB,H,Kの一直線性から$\\triangle HDB\\sim\\triangle HEK$。対応する辺の比は【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -25470,7 +26131,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$DH:HE=BH:HK$。"
+          "explanation": "$DH:HE=BH:HK$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-16-2-step-2",
@@ -25932,6 +26594,11 @@
               "id": "approach-370",
               "type": "text",
               "text": "隣り合う面の中心を結ぶ線分に注目しよう。立体の中心を通る断面で考えると、二つの立体の辺の長さを結び付けられる。"
+            },
+            {
+              "id": "relation-370-0",
+              "type": "text",
+              "text": "前問の結果より、面の中心を頂点とする立体は一辺$5\\sqrt2/3$の立方体である。この体積を求める式は"
             }
           ],
           "blankIds": [
@@ -25979,7 +26646,7 @@
         {
           "id": "math-geo-practice-exercise-18-2-step-1",
           "stepId": "step-1",
-          "prompt": "前問の結果より、面の中心を頂点とする立体は一辺$5\\sqrt2/3$の立方体である。この体積を求める式は【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -26000,7 +26667,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$V=(5\\sqrt2/3)^3$"
+          "explanation": "$V=(5\\sqrt2/3)^3$",
+          "formulaTemplate": "□"
         },
         {
           "id": "bridge-370",
@@ -26111,6 +26779,11 @@
               "id": "approach-371",
               "type": "text",
               "text": "一つの面に辺は三本あり、一つの辺は二つの面が共有する。この二通りの数え方で、面の数と辺の数を結び付けよう。"
+            },
+            {
+              "id": "relation-371-0",
+              "type": "text",
+              "text": "三角形の各面から辺を数えると3f本になるが、一つの辺は二面に共有される。したがって"
             }
           ],
           "blankIds": [
@@ -26127,7 +26800,13 @@
           ],
           "purpose": "前段から$e=3f/2$。オイラーの式$v-e+f=2$にこれを代入してvについて整理すると、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-371-1",
+              "type": "text",
+              "text": "ここまでの結果から$e=3f/2$。オイラーの式$v-e+f=2$にこれを代入してvについて整理すると、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-exercise-19-1-step-2"
           ]
@@ -26137,7 +26816,7 @@
         {
           "id": "math-geo-practice-exercise-19-1-step-1",
           "stepId": "step-1",
-          "prompt": "三角形の各面から辺を数えると3f本になるが、一つの辺は二面に共有される。したがって【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -26158,12 +26837,13 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$3f=2e$。"
+          "explanation": "$3f=2e$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-19-1-step-2",
           "stepId": "step-2",
-          "prompt": "前段から$e=3f/2$。オイラーの式$v-e+f=2$にこれを代入してvについて整理すると、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -26184,7 +26864,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "各面に3辺あり各辺は2面に共有されるので3f=2e、したがってe=3f/2。 オイラーの式v−e+f=2へ代入するとv−3f/2+f=2、v=f/2+2。"
+          "explanation": "各面に3辺あり各辺は2面に共有されるので3f=2e、したがってe=3f/2。 オイラーの式v−e+f=2へ代入するとv−3f/2+f=2、v=f/2+2。",
+          "formulaTemplate": "□"
         }
       ],
       "fullExplanation": "各面に3辺あり各辺は2面に共有されるので3f=2e、したがってe=3f/2。\nオイラーの式v−e+f=2へ代入するとv−3f/2+f=2、v=f/2+2。",
@@ -26239,6 +26920,11 @@
               "id": "approach-372",
               "type": "text",
               "text": "一つの面に辺は三本あり、一つの辺は二つの面が共有する。この二通りの数え方で、面の数と辺の数を結び付けよう。"
+            },
+            {
+              "id": "relation-372-0",
+              "type": "text",
+              "text": "各頂点に集まる辺をn本とする。頂点ごとに数えるとnvだが、各辺の両端を二度数えるので、"
             }
           ],
           "blankIds": [
@@ -26280,7 +26966,7 @@
         {
           "id": "math-geo-practice-exercise-19-2-step-1",
           "stepId": "step-1",
-          "prompt": "各頂点に集まる辺をn本とする。頂点ごとに数えるとnvだが、各辺の両端を二度数えるので、【①】。",
+          "prompt": "【①】",
           "answerType": "single-choice",
           "options": [
             {
@@ -26301,7 +26987,8 @@
           "correctOptionIds": [
             "step-1-option-1"
           ],
-          "explanation": "$nv=2e$。"
+          "explanation": "$nv=2e$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-19-2-step-2",
@@ -26419,7 +27106,13 @@
           ],
           "purpose": "G₁はBMの内部、G₂はCMの内部なので、前段の二直線は$\\triangle MBC$の内部で交わる。従って$OA\\perp$平面MBC、特に$OA\\perp BM$。$OM=AM$とBM共通から$\\triangle OMB\\equiv\\triangle AMB$となり、必要な判断を補う。",
           "operation": "解法をつなぐ",
-          "content": [],
+          "content": [
+            {
+              "id": "relation-373-1",
+              "type": "text",
+              "text": "G₁はBMの内部、G₂はCMの内部なので、直前の二直線は$\\triangle MBC$の内部で交わる。したがって$OA\\perp$平面MBC、特に$OA\\perp BM$。$OM=AM$とBM共通から$\\triangle OMB\\equiv\\triangle AMB$となり、"
+            }
+          ],
           "blankIds": [
             "math-geo-practice-exercise-20-main-step-2"
           ]
@@ -26470,7 +27163,7 @@
         {
           "id": "math-geo-practice-exercise-20-main-step-2",
           "stepId": "step-2",
-          "prompt": "G₁はBMの内部、G₂はCMの内部なので、直前の二直線は$\\triangle MBC$の内部で交わる。したがって$OA\\perp$平面MBC、特に$OA\\perp BM$。$OM=AM$とBM共通から$\\triangle OMB\\equiv\\triangle AMB$となり、【②】。",
+          "prompt": "【②】",
           "answerType": "single-choice",
           "options": [
             {
@@ -26491,7 +27184,8 @@
           "correctOptionIds": [
             "step-2-option-1"
           ],
-          "explanation": "$OB=AB$。"
+          "explanation": "$OB=AB$。",
+          "formulaTemplate": "□"
         },
         {
           "id": "math-geo-practice-exercise-20-main-step-3",
