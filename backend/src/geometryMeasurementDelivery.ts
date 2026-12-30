@@ -50,6 +50,16 @@ export function deliverGeometryMeasurementPractice(question: PracticeQuestion): 
   const title = question.title.replace(/^4STEP\s+[^｜]+｜/u, '').replace(/^4STEP\s+/u, '練習 ')
   return {
     ...question,
+    // Exercise 243 adds three graded steps. Keep both earlier sets of answers
+    // available when addGeometryCalculations advances the delivered revision.
+    ...(question.questionId === 'math-trig-practice-practice-243-main' && {
+      revision: question.revision + 1,
+      previousVersions: [...(question.previousVersions ?? []), { questionId: question.questionId, revision: question.revision }],
+      fullExplanation: [
+        '$PQ=x$ とおくと、$AQ=x/\\tan45^\\circ=x$、$BQ=x/\\tan30^\\circ=\\sqrt{3}x$ です。',
+        '直角三角形 $AQB$ で、$x^2+(\\sqrt{3}x)^2=20^2$ より $4x^2=400$。$x>0$ なので、$x=10$ です。',
+      ].join('\n'),
+    }),
     title,
     interaction,
     stem: removePracticeCitations(question.stem),
