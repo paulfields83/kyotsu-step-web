@@ -116,3 +116,32 @@ export function groupExercises<T extends { questionId: string }>(items: T[]) {
   const available = new Set(items.map(item => item.questionId))
   return items.filter(item => exerciseParts(item.questionId).find(id => available.has(id)) === item.questionId)
 }
+
+export function chapterLabel(id: string, original: string) {
+  if (id === 'geometry-measurement') return '図形と計量'
+  if (id === 'geometric-properties') return '図形の性質'
+  return original
+}
+
+type Part = {questionId: string; subcategory: string}
+export function geometryCategories<T extends Part>(id: string, rows: T[]) {
+  const sections = id === 'geometry-measurement' ? [
+    { title: '三角比とその拡張', topics: ['acute-ratios','ratio-relations','extended-ratios'], review: [26,27,28,31,32,33] },
+    { title: '正弦定理と余弦定理', topics: ['sine-cosine-laws'], review: [29] },
+    { title: '図形の計量', topics: ['area','spatial'], review: [30,34] },
+  ] : [
+    { title: '三角形の性質', topics: ['theme-1','theme-2','theme-3','theme-4'], review: [11,13,16] },
+    { title: '円の性質と作図', topics: ['theme-5','theme-6','theme-7','theme-8'], review: [12,14,15,17] },
+    { title: '空間図形', topics: ['theme-9','theme-10'], review: [18,19,20] },
+  ]
+  const exercises = groupExercises(rows)
+  const categories = sections.map(({title, topics, review}, index) => {
+    const lessons = topics.flatMap(topic => exercises.filter(q => q.subcategory === topic))
+    const end = exercises.filter(q => review.includes(Number(q.questionId.match(/-exercise-(\d+)-/)?.[1])))
+    return { key: id + '/section-' + (index + 1), majorLabel: chapterLabel(id, id), title, questions: [...lessons, ...end] }
+  })
+  // Fall back to the complete catalog if new material has no section mapping yet.
+  const mapped = categories.flatMap(c => c.questions.map(q => q.questionId))
+  return mapped.length === exercises.length && new Set(mapped).size === mapped.length
+    ? categories.filter(c => c.questions.length > 0) : []
+}

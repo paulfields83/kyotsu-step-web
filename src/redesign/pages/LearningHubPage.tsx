@@ -1,4 +1,4 @@
-import { exerciseParts, geometryUnit, groupExercises } from '../../domain/geometryExercises'
+import { exerciseParts, geometryUnit, groupExercises, geometryCategories, chapterLabel } from '../../domain/geometryExercises'
 import { ArrowLeft, ArrowRight, Atom, BookOpen, Check, ListChecks, Sigma } from 'lucide-react'
 import { Fragment, useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -92,6 +92,10 @@ export function LearningHubPage() {
   }, [practiceQuestions])
   const practiceCategories = useMemo(() => sortedPracticeCatalogs.flatMap((catalog): PracticeCategory[] => {
     const geometry = geometryUnit(catalog.majorUnit.id)
+    if (geometry) {
+      const categories = geometryCategories(catalog.majorUnit.id, practiceQuestions.filter(q => q.majorUnit === catalog.majorUnit.id))
+      if (categories.length > 0) return categories
+    }
     const knowledge = geometry ? undefined : catalog.knowledge
     if (knowledge) {
       const byId = new Map(practiceQuestions
@@ -239,7 +243,7 @@ export function LearningHubPage() {
                     <header>
                       <div className="v2-course-card__number">{String(chapterIndex + 1).padStart(2, '0')}</div>
                       <div>
-                        <h2>{catalog.majorUnit.label}</h2>
+                        <h2>{chapterLabel(catalog.majorUnit.id, catalog.majorUnit.label)}</h2>
                         <p>{text('練習する項目を選ぶ', '选择要练习的章节')}</p>
                       </div>
                     </header>
@@ -315,7 +319,7 @@ export function LearningHubPage() {
                           className="v2-practice-topic-tile">
                           <span className="v2-practice-topic-index">{index + 1}</span>
                           <strong>{question.title}</strong>
-                          <small>{difficultyLabel(question.difficulty, language)}
+                          <small>{geometryUnit(question.majorUnit) && question.questionId.includes('-exercise-') && text('章末演習 · ', '章末练习 · ')}{difficultyLabel(question.difficulty, language)}
                             {exerciseParts(question.questionId).length > 1 && text(
                               ' · 小問 ' + exerciseParts(question.questionId).length,
                               ' · ' + exerciseParts(question.questionId).length + ' 小问',
