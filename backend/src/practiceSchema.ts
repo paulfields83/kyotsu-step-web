@@ -63,6 +63,7 @@ export const PracticeQuestionSchema = z.object({
   schemaVersion: z.literal('1.0'),
   questionId: IdSchema,
   revision: z.number().int().positive(),
+  refreshFeedbackOnUpgrade: z.enum(['steps', 'steps-and-ending']).optional(),
   previousVersions: z.array(z.object({
     questionId: IdSchema,
     revision: z.number().int().positive(),
