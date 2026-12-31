@@ -1,3 +1,4 @@
+import { RatioTables } from './TrigReview'
 import { lookupRanges, PracticeTrigTable } from './PracticeTrigTable'
 import { Fragment, type ReactNode } from 'react'
 import { InlineMath } from 'react-katex'
@@ -179,6 +180,9 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
   const parts = (q.guidedParts ?? []).map(part => ({
     ...part, start: q.solutionSteps.findIndex(step => step.id === part.firstStepId),
   }))
+  if (key === '255-complete' && blanks.length === 20 && blanks[0].id === 'unit-255-complete-1') {
+    return <RatioTables {...{question:q,current,cell,label,options,content}} />
+  }
   return <div className="tr-work">
     {!parts.length ? rows.map(renderRow) : parts.map((part, i) => {
       if (part.start > current) return null

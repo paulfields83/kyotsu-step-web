@@ -1,3 +1,4 @@
+import { AlternativeSolution } from './TrigReview'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { MathText } from '../components/learning/MathText'
@@ -43,6 +44,8 @@ function PartDiagram({question}: {question: Question}) {
 
 function Completion({question, answers}: LoadedPart) {
   const { text } = useI18n()
+  if (question.questionId === 'math-trig-practice-practice-265-2') return <AlternativeSolution part={2} />
+  if (question.questionId === 'math-trig-practice-practice-265-3') return <AlternativeSolution part={3} />
   const saved = question.solutionSteps.flatMap(s => s.blankIds.map(id => answers[id]))
   const blocks = [...new Map(saved.flatMap(a => (a?.completionContent ?? []).map(b => [b.id,b] as const))).values()]
   const assets = [...(question.assets ?? []), ...saved.flatMap(a => a?.completionAssets ?? [])]

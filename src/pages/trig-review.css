@@ -1,0 +1,20 @@
+.ratio-line { display:flex; flex-wrap:wrap; gap:.45em; align-items:center; justify-content:center; margin:.7em 0; }
+.ratio-scroll { overflow-x:auto; margin:.8em 0; }
+.ratio-values { border-collapse:collapse; width:100%; background:white; font-size:.96em; }
+.ratio-values :is(td,th) { text-align:center; padding:.65em .3em; border:1px solid #cadbe8; vertical-align:middle; }
+.ratio-values th { color:#214e74; background:#eef5fb; }
+.ratio-values td { min-width:3em; }
+.ratio-values .tr-cell { white-space:nowrap; }
+.trig-alternative { border:1px solid #c8dbea; border-radius:10px; margin:1em 0; background:#f8fbfe; padding:0 1em; }
+.trig-alternative summary { font-weight:700; color:#204f78; cursor:pointer; padding:.85em 0; line-height:1.6; }
+.trig-alternative[open] summary { border-bottom:1px solid #dbe6f0; }
+.trig-alternative p { margin:.9em 0; line-height:1.7; }
+.trig-alternative .katex-display { overflow-x:auto; overflow-y:hidden; padding:.25em 0; margin:.7em 0 1em; }
+.trig-alternative .katex-display > .katex { width:max-content; margin:auto; }
+@media(max-width:530px) {
+  .ratio-values { font-size:.83em; }
+  .ratio-values :is(td,th) { padding:.65em .16em; }
+  .ratio-values .tr-cell { font-size:.94em; }
+  .trig-alternative { padding:0 .65em; }
+  .trig-alternative .katex-display { font-size:.85em; }
+}
