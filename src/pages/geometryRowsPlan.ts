@@ -165,7 +165,10 @@ export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
   const rows: GeometryRow[] = []
   for (const row of base) {
     const start = q.blanks.findIndex(b => b.id.startsWith('calc-'+(row.start+1)+'-before-') || b.id === source[row.start].blankIds[0])
-    const end = original[row.end] + q.blanks.filter(b => b.id.startsWith('calc-'+(row.end+1)+'-after-')).length
+    // A removed prompt can leave a gap in the original numbering. Follow the
+    // adjacent calculations so their saved answer IDs can stay unchanged.
+    let end = original[row.end]
+    while (/^calc-\d+-after-/.test(q.blanks[end+1]?.id ?? '')) end++
     let terms = row.terms
     if (key === '241-2' && row.start === 9) terms = ['BD=@10','=@11','\\simeq @12\\,\\mathrm m']
     if (key === '245-4' && row.start === 1) terms = ['=(@2)\\sin\\theta']
