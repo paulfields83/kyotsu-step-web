@@ -452,12 +452,12 @@ export const reviewLessons: Record<string, Lesson> = {
     lines: {"1":"余角と補角の関係を使って、角をそろえます。","3":"","6":"","7":"点 $P$ の横座標を $x$ とし、$y$ 軸に関して対称な点を $Q$ とします。","9":"求めた値をもとの式に代入します。"},
   },
   "math-trig-practice-practice-265-2": {
-    revision: 3,
+    revision: 3, previousRevision: 4, end: "",
     count: 15,
     lines: {"1":"余角と補角の関係を使って、角をそろえます。","4":"","8":"ここで、$\\tan$ を $\\sin$ と $\\cos$ で表します。","13":"もとの式を通分します。"},
   },
   "math-trig-practice-practice-265-3": {
-    revision: 3,
+    revision: 3, previousRevision: 4, end: "",
     count: 6,
     lines: {"1":"$0^\\circ\\le\\theta\\le90^\\circ$ として、各項の角を $\\theta$ にそろえます。"},
     prompts: {"5":"\\text{与式}=□"},
@@ -526,9 +526,9 @@ export const reviewLessons: Record<string, Lesson> = {
     prompts: {"1":"(\\sin\\theta-\\cos\\theta)^2=\\sin^2\\theta+(□)+\\cos^2\\theta","2":"\\left(\\dfrac12\\right)^2=□","4":"\\sin\\theta\\cos\\theta=□"},
   },
   "math-trig-practice-practice-268-1": {
-    revision: 3,
+    revision: 3, previousRevision: 4, end: "",
     count: 2,
-    lines: {"1":"両辺を二乗して整理します。","2":""},
+    lines: {"1":"$$\\sin\\theta+\\cos\\theta=\\dfrac13|両辺を二乗すると、|$$(\\sin\\theta+\\cos\\theta)^2=\\left(\\dfrac13\\right)^2|左辺を展開し、$\\sin^2\\theta+\\cos^2\\theta=1$ を使って整理します。","2":""},
     prompts: {"2":"\\sin\\theta\\cos\\theta=□"},
     stem: "$0^\\circ\\le\\theta\\le180^\\circ$ で、$\\sin\\theta+\\cos\\theta=\\dfrac13$ とします。$\\sin\\theta\\cos\\theta$ の値を求めましょう。",
   },
