@@ -152,9 +152,31 @@ function heightRows(q: PublicPracticeQuestion): GeometryRow[] | undefined {
   return index && index === q.blanks.length ? rows : undefined
 }
 
+// These revisions omit the first identity. The remaining templates already
+// contain their operators, so group them without the old positional offsets.
+function continuationRows(q: PublicPracticeQuestion): GeometryRow[] {
+  const rows: GeometryRow[] = []
+  let number = 0
+  for (const [i, blank] of q.blanks.entries()) {
+    const term = template('', i + 1, blank.formulaTemplate ?? '')
+    const prior = rows.at(-1)
+    if (prior?.terms.length && /^(=|\\div|\\cdot)/.test(term)) {
+      prior.terms.push(term)
+      prior.end = i
+    } else {
+      rows.push({start:i, end:i, terms:term ? [term] : [], number:term ? ++number : undefined})
+    }
+  }
+  return rows
+}
+
 // Calculation steps sit on either side of their source blank. Plan the
 // original rows first so formula references and figure anchors never drift.
 export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
+  if ((q.questionId === 'math-trig-practice-practice-249-2' && q.blanks[0]?.id === 'trig-249-2-isolate-sin-square') ||
+      (q.questionId === 'math-trig-practice-practice-259-main' && q.blanks[0]?.id === 'r07-p259-1-blank-2')) {
+    return continuationRows(q)
+  }
   const height = heightRows(q)
   if (height) return height
   if (!q.blanks.some(b => b.id.startsWith('calc-'))) return originalRows(q)

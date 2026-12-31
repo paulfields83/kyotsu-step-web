@@ -70,7 +70,10 @@ function readReviewedPracticeProgress(question: PublicPracticeQuestion | undefin
       if (validSelection && validFeedback && state) {
         valid[id] = refreshFeedback ? {
           ...state, explanation: undefined,
-          completionContent: refreshFeedback === 'steps-and-ending' ? undefined : state.completionContent,
+          completionContent: refreshFeedback !== 'steps-and-ending' ? state.completionContent
+            : question.questionId === 'math-trig-practice-practice-263-2' && question.revision === 5
+              ? state.completionContent?.filter((block: { type: string; assetId?: string }) => block.type === 'image' && block.assetId === 'r07-p263-2-image-3')
+              : undefined,
         } : priorTower || priorTree ? {
           ...state, explanation: undefined, fullExplanation: undefined,
           completionContent: priorTower
