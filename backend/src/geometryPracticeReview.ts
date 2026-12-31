@@ -6,7 +6,7 @@ import { reviewLessons } from './geometryReviewLessons'
 type Step = PracticeQuestion['solutionSteps'][number]
 type Blank = PracticeQuestion['blanks'][number]
 type Blocks = PracticeQuestion['stem']
-type Calculation = [formula: string, answer: string, alternative: string, other: string, note: string]
+type Calculation = [formula: string, answer: string, alternative: string, other: string, note: string, intro?: string]
 export type Lesson = {
   revision: number
   count: number
@@ -100,21 +100,23 @@ export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
     if (line) blocks.push(...textBlocks('explain-' + n, line))
     let deps = source.dependsOn.flatMap(id => tails.get(id) ?? [id])
     const start = result.solutionSteps.length
-    function append(blank: Blank, step?: Step) {
+    function append(blank: Blank, step?: Step, intro?: string) {
       const index = result.blanks.length + 1
       const marker = '【' + ('①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕㉖㉗㉘㉙㉚'[index-1] ?? index) + '】'
+      const content = index === start + 1 ? blocks : []
+      if (intro) content.push(...textBlocks(blank.id + '-intro', intro))
       const purpose = blank.hints?.[0] ?? step?.purpose ?? source.purpose
       result.blanks.push({...blank, prompt: blank.prompt.replace(/【[^】]+】/, marker)})
       result.solutionSteps.push({
         ...(step ?? {purpose, operation: purpose, basis: []}),
-        id: blank.stepId, dependsOn: deps, content: index === start + 1 ? blocks : [], blankIds: [blank.id],
+        id: blank.stepId, dependsOn: deps, content, blankIds: [blank.id],
       })
       deps = [blank.stepId]
     }
     function extra(side: 'before' | 'after') {
       lesson[side]?.[n]?.forEach((item, j) => {
         // Keep the existing row anchors and reserve a disjoint range for these new IDs.
-        append(calculation('calc-' + original + '-' + side + '-' + (91+j), item))
+        append(calculation('calc-' + original + '-' + side + '-' + (91+j), item), undefined, item[5])
       })
     }
     extra('before')
