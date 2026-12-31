@@ -1,3 +1,4 @@
+import { RoadPractice } from './RoadPractice'
 import { GeometryExercise, type LoadedPart } from './GeometryExercise'
 import { lookupRanges } from './PracticeTrigTable'
 import { gradeGeometryChoice, pendingChoice } from './geometryAnswer'
@@ -516,6 +517,11 @@ function PracticeSession({ questionId }: { questionId: string }) {
   const lastId = parts.at(-1)?.question.questionId ?? questionId
   const nextId = geometryRoute && order.includes(lastId) ? order[order.indexOf(lastId)+1] : undefined
   if (parts.length) return <GeometryExercise parts={parts} requestedId={questionId} order={order} nextId={nextId} />
+  const sharedRoadStem = geometryFlow && question.questionId === 'math-trig-practice-exercise-28-1'
+    && question.blanks.length === 8 && question.blanks.every((blank,i) => blank.id === 'road28-' + (i+1))
+    ? question.stem.map(b => b.type === 'text' ? {...b, text:b.text.split('(1)')[0].trim()} : b)
+    : undefined
+  const PracticeFlow = sharedRoadStem ? RoadPractice : GeometryPracticeFlow
   const navigation = geometryRoute ? {geometryOrder:order} : undefined
   const formulaNumbers = new Map(orderedBlankIds.filter(id => blankById.get(id)?.formulaTemplate)
     .map((id, index) => [id, index + 1] as const))
@@ -594,12 +600,12 @@ function PracticeSession({ questionId }: { questionId: string }) {
         {isGeometryMeasurement && <div className="geo-stem-label">
           <strong>{text('問題', '题目')}</strong>
         </div>}
-        <ContentRenderer blocks={geometryFlow ? question.stem.filter(block => block.type !== 'image') : question.stem} assets={assets} mathInText={hasGuidedMath || question.majorUnit === 'sets-and-logic-zip'} />
+        <ContentRenderer blocks={sharedRoadStem ?? (geometryFlow ? question.stem.filter(block => block.type !== 'image') : question.stem)} assets={assets} mathInText={hasGuidedMath || question.majorUnit === 'sets-and-logic-zip'} />
       </article>
       {tableImages.length > 0 && !(geometryFlow && orderedBlankIds.some(id => lookupRanges[id])) && <TrigonometryReferenceTable key={question.questionId} images={tableImages} />}
 
       {geometryFlow ? (
-        <GeometryPracticeFlow key={question.questionId + ':' + attempt} question={question} answers={answers}
+        <PracticeFlow key={question.questionId + ':' + attempt} question={question} answers={answers}
           busy={busyBlankId !== null} onBusyChange={setBusyBlankId} onAnswered={handleAnswered} />
       ) : <section>
         <h2 className="solution-heading">{isGeometryMeasurement ? text('解答', '解答') : text('連続解答', '连续解答')}</h2>

@@ -81,8 +81,14 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
   function math(source: string, id: string) {
     const indices = Array.from(source.matchAll(/@(\d+)/g), match => Number(match[1])-1)
     const live = indices.includes(current)
-    const single = source.match(/^(=?)@(\d+)$/)
-    if (single) return <span key={id} className="gp-term">{single[1] && <InlineMath math="=" />}{cell(Number(single[2])-1)}</span>
+    // A trailing unit belongs outside the interactive cell.
+    const single = key === 'exercise-28-1'
+      ? source.match(/^(=?)@(\d+)\s*(\\,\\(?:mathrm|text)\{[^{}]+\})?$/)
+      : source.match(/^(=?)@(\d+)$/)
+    if (single) return <span key={id} className="gp-term">
+      {single[1] && <InlineMath math="=" />}{cell(Number(single[2])-1)}
+      {single[3] && <InlineMath math={single[3]} />}
+    </span>
     const latex = source.replace(/@(\d+)/g, (_, n) => {
       const i = Number(n)-1
       const a = answers[blanks[i].id]

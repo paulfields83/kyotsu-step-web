@@ -1,4 +1,3 @@
-import { RoadPractice } from './RoadPractice'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { InlineMath } from 'react-katex'
 import { MathText } from '../components/learning/MathText'
@@ -33,14 +32,13 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, partId, o
   const [hintCount, setHintCount] = useState(0)
   const key = exerciseKey(question.questionId)
   const triangle = (key === '238-1' || key === '238-2') && [15,17,21].includes(question.blanks.length)
-  const road = key === 'exercise-28-1' && question.blanks.length === 8 && question.blanks[0].id === 'road28-1'
   const second = key === '238-2'
   const extended = triangle && question.blanks.length > 15
   const lengthIndex = extended ? 4 : 2
   const ratioStarts = extended ? (second ? [5,10,15] : [5,9,13]) : [3,7,11]
   const figure = initialFigure(question)
   const large = question.assets?.find(asset => asset.id === zoomed)
-  const rows = triangle || road ? [] : geometryRows(question)
+  const rows = triangle ? [] : geometryRows(question)
   const blanks = question.solutionSteps.flatMap(step => step.blankIds)
     .map(id => question.blanks.find(blank => blank.id === id)!)
   const first = blanks.findIndex(blank => !saved[blank.id]?.resolved)
@@ -49,7 +47,7 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, partId, o
   const current = first < 0 ? blanks.length : first
   const submitting = useRef(false)
   const optionId = (id: string) => 'practice-options-' + (partId ? partId + '-' : '') + id
-  const reviewTitle = 'tr-review-title-' + question.questionId
+  const reviewTitle = 'tr-review-title-' + (partId ?? question.questionId)
   const previousIndex = useRef(current)
   const panel = useRef<HTMLDivElement>(null)
   useEffect(() => {
@@ -182,7 +180,7 @@ export function GeometryPracticeFlow({ question, answers: saved, busy, partId, o
         {text('誤答を確認する', '查看错答')}（{mistakes.length}）
       </button>
     </div>
-    {road ? <RoadPractice {...{question,answers,current,cell,options,label}} /> : !triangle ? <GeometryRows {...{question, rows, current, answers, blanks, label, cell, options, optionId, diagram, expanded, busy}}
+    {!triangle ? <GeometryRows {...{question, rows, current, answers, blanks, label, cell, options, optionId, diagram, expanded, busy}}
       toggle={() => setExpanded(open => !open)} /> : <div className="tr-work">
       <p><MathText value={text('図の $\\theta$ は「シータ」と読みます。直角の向かいにある辺が斜辺です。', '图中的 $\\theta$ 读作“西塔”。直角对面的边就是斜边。')} /></p>
       <p>{text('先に求める辺は ', '先求 ')}{cell(0)}{text(' です。', '。')}</p>

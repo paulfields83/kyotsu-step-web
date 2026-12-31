@@ -1,42 +1,25 @@
-import { useRef, useState, type ReactNode } from 'react'
-import { InlineMath } from 'react-katex'
+import { useEffect, useRef, useState, type ComponentProps } from 'react'
 import { MathText } from '../components/learning/MathText'
-import type { PracticeAnswerResult, PublicPracticeQuestion } from '../domain/practice'
 import { useI18n } from '../i18n/runtime'
+import { GeometryPracticeFlow } from './TriangleRatioSample'
 import { RoadFigure } from './RoadFigure'
 import './road-practice.css'
 
-type Props = {
-  question:PublicPracticeQuestion
-  answers:Record<string,PracticeAnswerResult & {selectedLabel:string}>
-  current:number
-  cell:(index:number)=>ReactNode
-  options:(index:number)=>ReactNode
-  label:(index:number)=>string
-}
+type Props = ComponentProps<typeof GeometryPracticeFlow>
 
-const views = [0,1,1,2,1,1,2,0]
-const part = (i:number) => i<4 ? 1 : i<6 ? 2 : 3
+const ranges = [[0,4], [4,6], [6,8]] as const
+const defaultViews = [0,1,1,2,1,1,2,0]
 
-export function RoadPractice({question,answers,current,cell,options,label}:Props) {
-  const {text}=useI18n()
-  const {blanks,solutionSteps}=question
-  const last=blanks.length-1
-  // A submitted step remains visible for feedback until the student continues.
-  // On a resumed attempt start at the first unresolved blank.
-  const [index,setIndex]=useState(Math.min(current,last))
-  const [view,setView]=useState(views[index])
-  const zoom=useRef<HTMLDialogElement>(null)
-  const [left,right]=blanks[index].formulaTemplate!.split('□')
-  const answer=answers[blanks[index].id]
-  const finished=current===blanks.length
-  const names=[text('立体図','立体图'),text('真上から','俯视图'),text('横から','侧视图')]
-  const titles=['',text('建物の高さ PQ','建筑物的高度 PQ'),text('C に着くまでの時間','到达 C 所需的时间'),text('角 α の余弦','角 α 的余弦')]
-  const selector=<div className="road-switch" role="group" aria-label={text('図の切り替え','切换视角')}>
-    {names.map((name,i)=><button key={i} type="button" aria-pressed={view===i} onClick={()=>setView(i)}>{name}</button>)}
+function RoadDiagram({index}: {index:number}) {
+  const {text} = useI18n()
+  const [view,setView] = useState(defaultViews[index])
+  const zoom = useRef<HTMLDialogElement>(null)
+  const names = [text('立体図','立体图'),text('真上から','俯视图'),text('横から','侧视图')]
+  const selector = <div className="road-switch" role="group" aria-label={text('図の切り替え','切换视角')}>
+    {names.map((name,i) => <button key={i} type="button" aria-pressed={view===i} onClick={()=>setView(i)}>{name}</button>)}
   </div>
-  const figure=<RoadFigure index={index} view={view} />
-  return <div className="tr-work road-practice">
+  const figure = <RoadFigure index={index} view={view} />
+  return <div className="tr-sample tr-general geo-part-diagram road-practice">
     <div className="road-scene">
       {selector}
       {figure}
@@ -47,32 +30,57 @@ export function RoadPractice({question,answers,current,cell,options,label}:Props
       {selector}
       {figure}
     </dialog>
-    <section aria-live="polite" aria-atomic="true">
-      <h3>（{part(index)}）{titles[part(index)]}</h3>
-      {solutionSteps[index].content.map(b=>b.type==='text' && <p key={b.id}><MathText value={b.text} /></p>)}
-      <div className="road-formula">
-        <InlineMath math={'\\displaystyle '+left}/>{cell(index)}{right && <InlineMath math={right}/>}
-      </div>
-      {answer?.resolved ? <div className="road-feedback">
-        <div>
-          <strong className={answer.correct?'':'road-wrong'}>{answer.correct?text('正解','正确'):text('誤答','答错')}</strong>
-          {answer.explanation && <MathText value={answer.explanation}/>}
+  </div>
+}
+
+// This exercise is stored and graded as one question. Slice only the displayed
+// steps so the original question, blank IDs and progress key all stay intact.
+export function RoadPractice({question,answers,...flow}:Props) {
+  const {text} = useI18n()
+  const prompts = [
+    text('建物の高さ $PQ$ を求めよ。','求建筑物的高度 $PQ$。'),
+    text('$B$ を通過してから、建物に最も近い道路上の点 $C$ に着くまでの時間を求めよ。',
+      '求汽车经过 $B$ 后到达道路上离建筑物最近的点 $C$ 所需的时间。'),
+    text('$\\alpha=\\angle CBQ$ とするとき、$\\cos\\alpha$ を求めよ。',
+      '设 $\\alpha=\\angle CBQ$，求 $\\cos\\alpha$。'),
+  ]
+  const first = question.blanks.findIndex(b => !answers[b.id]?.resolved)
+  const current = first < 0 ? question.blanks.length : first
+  const active = ranges.findIndex(([,end]) => current < end)
+  const target = useRef<HTMLElement>(null)
+  const previous = useRef(active)
+
+  useEffect(() => {
+    const resumed = previous.current === active
+    previous.current = active
+    if (active <= 0) return
+    const frame = requestAnimationFrame(() => {
+      const el = target.current
+      if (!el) return
+      if (resumed) el.scrollIntoView({block:'start',behavior:'instant'})
+      else {
+        const delta = el.getBoundingClientRect().top - Math.max(120,window.innerHeight*.38)
+        if (delta > 0) window.scrollBy({top:delta,behavior:'instant'})
+      }
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [active])
+
+  return <div className="geo-exercise">
+    {ranges.map(([start,end],i) => {
+      if (start > current) return null
+      const partId = question.questionId + '-part-' + (i+1)
+      const part = {...question, blanks:question.blanks.slice(start,end), solutionSteps:question.solutionSteps.slice(start,end)}
+      const diagramStep = Math.min(current,end-1)
+      return <section className="geo-part" key={partId} ref={active===i ? target : undefined}
+        aria-label={text('小問 ','小问 ')+(i+1)}>
+        <div className="geo-part-prompt">
+          <strong>({i+1})</strong>
+          <p><MathText value={prompts[i]}/></p>
         </div>
-        {!finished && <button type="button" onClick={()=>{setView(views[current]);setIndex(current)}}>
-          {part(current)===part(index)?text('次へ','下一步'):text('次の小問へ','下一小问')}
-        </button>}
-      </div> : options(index)}
-    </section>
-    {current>0 && <details className="road-history" open={finished || undefined}>
-      <summary>{text('ここまでの解答','已完成的解答')}（{current}）</summary>
-      {blanks.slice(0,current).map((b,i)=>{
-        const a=answers[b.id]
-        return <div key={b.id}>
-          <span>{String.fromCodePoint(9312+i)}</span>
-          <InlineMath math={b.formulaTemplate!.replace('□',()=>label(i).replace(/^\$|\$$/g,''))}/>
-          {!a.correct && <span className="road-wrong">{text('選んだ答え ','所选答案 ')}<MathText value={a.selectedLabel}/></span>}
-        </div>
-      })}
-    </details>}
+        <RoadDiagram key={diagramStep} index={diagramStep}/>
+        <GeometryPracticeFlow {...flow} question={part} partId={partId} answers={answers}/>
+      </section>
+    })}
   </div>
 }
