@@ -1,3 +1,4 @@
+import { reviewExercises27And28 } from './roadPractice'
 import { guideTrig } from './trigGuidance'
 import type { PracticeQuestion } from './practiceSchema'
 import { reviewLessons } from './geometryReviewLessons'
@@ -136,5 +137,5 @@ export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
   if (q.guidedParts) result.guidedParts = q.guidedParts.map(part => ({
     ...part, firstStepId: starts.get(part.firstStepId) ?? part.firstStepId,
   }))
-  return guideTrig(result)
+  return reviewExercises27And28(guideTrig(result))
 }
