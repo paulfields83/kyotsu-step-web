@@ -177,6 +177,15 @@ export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
       (q.questionId === 'math-trig-practice-practice-259-main' && q.blanks[0]?.id === 'r07-p259-1-blank-2')) {
     return continuationRows(q)
   }
+  // 272(1) now starts with substitution. Its surviving blanks keep their
+  // original IDs, which still refer to the earlier symbolic step numbering.
+  if (q.questionId === 'math-trig-practice-practice-272-1' && q.blanks[0]?.id === 'c4-272-1-equation' && q.blanks.length === 5) {
+    const terms = q.blanks.map((b,i) => template('',i+1,b.formulaTemplate!))
+    return [
+      {start:0,end:3,terms:[terms[0].replace(/@1$/, ''), '@1', ...terms.slice(1,4)],number:1},
+      {start:4,end:4,terms:terms.slice(4),number:2},
+    ]
+  }
   const height = heightRows(q)
   if (height) return height
   if (!q.blanks.some(b => b.id.startsWith('calc-'))) return originalRows(q)

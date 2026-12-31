@@ -81,6 +81,19 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
   function math(source: string, id: string) {
     const indices = Array.from(source.matchAll(/@(\d+)/g), match => Number(match[1])-1)
     const live = indices.includes(current)
+    if (/^276-[123]$/.test(key)) {
+      // Keep the comparison together and let the implication wrap on narrow screens.
+      const comparison = source.match(/^(\d+|b\^2\+c\^2)@(\d+)\s+(\d+|a\^2)(.*)$/)
+      if (comparison) {
+        return <Fragment key={id}>
+          <span className="gp-term">
+            <InlineMath math={comparison[1]} />{cell(Number(comparison[2])-1)}
+            <InlineMath math={comparison[3]} />
+          </span>
+          {comparison[4] && <span className="gp-term"><InlineMath math={comparison[4]} /></span>}
+        </Fragment>
+      }
+    }
     // A trailing unit belongs outside the interactive cell.
     const single = key === 'exercise-28-1'
       ? source.match(/^(=?)@(\d+)\s*(\\,\\(?:mathrm|text)\{[^{}]+\})?$/)
