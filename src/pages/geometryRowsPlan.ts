@@ -108,7 +108,7 @@ function originalRows(q: PublicPracticeQuestion) {
 
 // Preserve continuous equations while revealing each substitution in order.
 // Only the revised sequences use this layout. Older deliveries keep their plan.
-function heightRows(q: PublicPracticeQuestion): GeometryRow[] | undefined {
+function substitutionRows(q: PublicPracticeQuestion): GeometryRow[] | undefined {
   const raw = String.raw
   const rows: GeometryRow[] = []
   let index = 0
@@ -148,12 +148,23 @@ function heightRows(q: PublicPracticeQuestion): GeometryRow[] | undefined {
     row(raw`(\sqrt{3}-1)(□)`, '=□')
     row(raw`4\sqrt{3}(\sqrt{3}+1)=□`)
     row('x=□', '=□')
+  } else if (q.questionId === 'math-trig-practice-practice-277-main' && q.blanks[0]?.id === 'review-1') {
+    // #n reuses the graded value, without a second choice or a prefilled answer.
+    row('AC^2=□^2+□^2', raw`-2\cdot #1\cdot #2\cos □`, raw`=34-30\cdot □`, '=□')
+    row('AC=□')
+    row(raw`BD^2=#1^2+#2^2`, raw`-2\cdot #1\cdot #2\cos □`, raw`=34-30\cdot(□)`, '=□')
+    row('BD=□')
+  } else if (q.questionId === 'math-trig-practice-practice-280-2' && q.blanks[4]?.id === 'calc-3-before-91') {
+    for (const blank of q.blanks.slice(0,4)) row(blank.formulaTemplate!)
+    row(raw`b=\dfrac{□\pm\sqrt{(□)^2-4\cdot □\cdot(□)}}{2\cdot □}`,
+      raw`=\dfrac{8\pm\sqrt{□}}{2}`, '=□')
+    row('b=□')
   }
   return index && index === q.blanks.length ? rows : undefined
 }
 
-// These revisions omit the first identity. The remaining templates already
-// contain their operators, so group them without the old positional offsets.
+// These revised templates contain their own operators. Group continuations
+// without carrying over the original positional offsets.
 function continuationRows(q: PublicPracticeQuestion): GeometryRow[] {
   const rows: GeometryRow[] = []
   let number = 0
@@ -173,7 +184,8 @@ function continuationRows(q: PublicPracticeQuestion): GeometryRow[] {
 // Calculation steps sit on either side of their source blank. Plan the
 // original rows first so formula references and figure anchors never drift.
 export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
-  if ((q.questionId === 'math-trig-practice-practice-249-2' && q.blanks[0]?.id === 'trig-249-2-isolate-sin-square') ||
+  if ((q.questionId === 'math-trig-practice-practice-279-main' && q.blanks[1]?.id === 'calc-1-after-91') ||
+      (q.questionId === 'math-trig-practice-practice-249-2' && q.blanks[0]?.id === 'trig-249-2-isolate-sin-square') ||
       (q.questionId === 'math-trig-practice-practice-259-main' && q.blanks[0]?.id === 'r07-p259-1-blank-2')) {
     return continuationRows(q)
   }
@@ -186,8 +198,8 @@ export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
       {start:4,end:4,terms:terms.slice(4),number:2},
     ]
   }
-  const height = heightRows(q)
-  if (height) return height
+  const substitutions = substitutionRows(q)
+  if (substitutions) return substitutions
   if (!q.blanks.some(b => b.id.startsWith('calc-'))) return originalRows(q)
   const source = q.solutionSteps.filter(step => !step.blankIds[0].startsWith('calc-'))
   const base = originalRows({...q, solutionSteps:source})

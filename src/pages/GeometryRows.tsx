@@ -79,6 +79,11 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
     return <ContentRenderer blocks={[b]} assets={q.assets} mathInText />
   }
   function math(source: string, id: string) {
+    if (key === '277-main') {
+      // Show the side names until their lengths have been graded.
+      source = source.replace(/#([12])/g, (_, n) =>
+        label(Number(n)-1).replace(/^\$|\$$/g, '') || (n === '1' ? 'AB' : 'BC'))
+    }
     const indices = Array.from(source.matchAll(/@(\d+)/g), match => Number(match[1])-1)
     const live = indices.includes(current)
     if (/^276-[123]$/.test(key)) {
@@ -105,11 +110,18 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
     const latex = source.replace(/@(\d+)/g, (_, n) => {
       const i = Number(n)-1
       const a = answers[blanks[i].id]
+      if ((key === '280-2' || key === '277-main') && !a?.resolved) {
+        const mark = i < 9 ? '\\text{\\textcircled{' + n + '}}' : '\\text{(' + n + ')}'
+        return i === current
+          ? '\\colorbox{#245982}{\\textcolor{white}{' + mark + '}}'
+          : '\\textcolor{#9eafbc}{\\boxed{' + mark + '}}'
+      }
       const ink = a?.resolved && !a.correct ? '#ae312e' : i > current ? '#9eafbc' : '#245982'
       const value = a?.resolved ? label(i).replace(/^\$|\$$/g,'') : '\\vphantom{A}\\phantom{00}'
       return '\\textcolor{' + ink + '}{\\boxed{' + value + '}}'
     })
-    const body = <InlineMath math={'\\displaystyle ' + latex} />
+    const size = key === '280-2' && indices.length === 5 ? '\\small ' : ''
+    const body = <InlineMath math={size + '\\displaystyle ' + latex} />
     return live ? <button type="button" key={id} className="gp-term gp-active" disabled={busy}
       aria-expanded={expanded} aria-controls={expanded ? optionId(blanks[current].id) : undefined}
       aria-label={text('式の空欄を選ぶ ', '选择公式中的空格 ') + (current+1)} onClick={toggle}>{body}</button>
@@ -122,6 +134,7 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
     const last = Math.min(current, end)
     const stepIds = Array.from({length:last-start+1}, (_,offset) => offset+start)
     const visible = terms.filter(term => {
+      if (key === '277-main' && term.includes('#')) return true
       const first = term.match(/@(\d+)/)
       return !first || Number(first[1]) <= current + 1
     })
