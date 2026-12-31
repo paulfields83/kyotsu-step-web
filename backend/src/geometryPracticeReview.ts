@@ -8,6 +8,9 @@ type Calculation = [formula: string, answer: string, alternative: string, other:
 export type Lesson = {
   revision: number
   count: number
+  previousRevision?: number
+  omitBlank?: string
+  diagram?: { step: number; id: string; src: string; alt: string }
   stem?: string
   firstOnly?: boolean
   outline?: boolean
@@ -43,10 +46,12 @@ function textBlocks(id: string, line: string): Blocks {
 export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
   const lesson = reviewLessons[q.questionId]
   if (!lesson || lesson.revision !== q.revision || lesson.count !== q.blanks.length) return q
+  const previous = [...(q.previousVersions ?? []), {questionId: q.questionId, revision: q.revision}]
+  if (lesson.previousRevision) previous.push({questionId: q.questionId, revision: lesson.previousRevision})
   const result: PracticeQuestion = {
-    ...q, revision: q.revision + 1,
+    ...q, revision: (lesson.previousRevision ?? q.revision) + 1,
     refreshFeedbackOnUpgrade: lesson.keepFeedback ? undefined : lesson.end === '' ? 'steps-and-ending' : 'steps',
-    previousVersions: [...(q.previousVersions ?? []), {questionId: q.questionId, revision: q.revision}],
+    previousVersions: previous,
     blanks: [], solutionSteps: [],
   }
   if (lesson.stem) {
@@ -72,12 +77,24 @@ export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
     const n = i + 1
     const b = q.blanks[i]
     if (!b.id.startsWith('calc-')) original++
+    if (lesson.omitBlank === b.id) {
+      // Connect the next calculation to the last retained step without
+      // changing the IDs used by saved answers.
+      const parent = source.dependsOn[0]
+      tails.set(source.id, tails.get(parent) ?? parent)
+      continue
+    }
     const line = lesson.lines?.[n]
     const blocks = source.content.filter(c =>
       c.type === 'image' ? !lesson.moves?.[n] : c.type === 'table' ||
       (line === undefined && !/^(approach-|focus-)/.test(c.id)))
     for (const [from, to] of Object.entries(lesson.moves ?? {})) {
       if (to === n) blocks.unshift(...q.solutionSteps[Number(from)-1].content.filter(c => c.type === 'image'))
+    }
+    if (lesson.diagram?.step === n) {
+      const {id, src, alt} = lesson.diagram
+      result.assets = [...(result.assets ?? []), {id, src, alt, type: 'image'}]
+      blocks.unshift({id, type: 'image', assetId: id, alt})
     }
     if (line) blocks.push(...textBlocks('explain-' + n, line))
     let deps = source.dependsOn.map(id => tails.get(id) ?? id)
