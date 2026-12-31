@@ -1,0 +1,39 @@
+.road-practice .road-scene { container-type:inline-size; border:1px solid #cbdbe9; border-radius:11px; background:white; padding:.6em .4em; text-align:center; }
+.road-practice .road-switch { display:flex; justify-content:center; gap:.3em; flex-wrap:wrap; }
+.road-practice .road-switch button { padding:.3em .8em; min-height:44px; color:#4b6177; border:1px solid transparent; border-radius:8px; background:white; font-size:.91em; }
+.road-practice .road-switch button[aria-pressed=true] { color:#1f5f97; background:#e9f3fc; border-color:#cbdbe9; }
+.road-figure { width:100%; max-width:720px; margin:auto; display:block; font-size:19px; }
+.road-figure text { paint-order:stroke; stroke:white; stroke-width:3.5; stroke-linejoin:round; fill:#192d42; font-family:Georgia,serif; text-anchor:middle; }
+.road-figure text.label { font-style:italic; font-weight:600; }
+.road-figure text.angle { fill:#1f5f97; font-weight:600; }
+.road-figure text.elev { fill:#b95518; font-weight:600; }
+.road-practice dialog.road-scene { width:min(96vw,1050px); max-width:96vw; padding:1em; }
+.road-practice dialog .road-figure { max-width:none; max-height:64vh; }
+.road-practice .road-expand { padding:.35em .7em; border:0; background:none; text-decoration:underline; font-size:.91em; }
+.road-key { display:flex; flex-wrap:wrap; justify-content:center; gap:.3em 1.1em; font-size:.86em; color:#253a4e; }
+.road-key span { display:inline-flex; align-items:center; gap:.4em; }
+.road-key span::before { content:""; display:inline-block; width:1.3em; border-top:2px solid #1f5f97; }
+.road-key span:last-child::before { border-color:#b95518; }
+.road-practice h3 { color:var(--tr-blue); font-size:1.08em; margin:.8em 0 .2em; }
+.road-formula,.road-feedback,.road-history > div { display:flex; flex-wrap:wrap; align-items:center; gap:.5em; }
+.road-formula { justify-content:center; margin:.8em 0; }
+.road-feedback { padding:.7em; background:white; border:1px solid #cbdbe9; border-radius:9px; }
+.road-feedback > div { flex:1 1 210px; }
+.road-feedback strong { color:#126654; margin-right:.5em; }
+.road-practice .road-wrong { color:var(--tr-red); }
+.road-feedback button { border:0; padding:.45em 1em; min-height:44px; color:white; background:var(--tr-blue); border-radius:8px; }
+.road-history { margin:.9em 0; padding-top:.65em; border-top:1px solid #cbdbe9; }
+.road-history summary { color:var(--tr-blue); cursor:pointer; }
+.road-history > div { padding:.45em 0; }
+.road-history > div > span:first-child { color:#4b6177; }
+@container (max-width:460px) {
+  .road-figure { font-size:24px; }
+  .road-practice .road-switch button { font-size:.87em; padding:.3em .55em; }
+  .road-practice .road-key { font-size:.8em; }
+  .road-formula,.road-history > div { font-size:.9em; }
+}
+@container (max-width:340px) {
+  .road-figure { font-size:28px; }
+  .road-practice .road-switch button { padding:.25em .38em; }
+  .road-formula { font-size:.84em; gap:.3em; }
+}
