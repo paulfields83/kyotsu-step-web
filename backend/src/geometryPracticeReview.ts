@@ -71,7 +71,7 @@ export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
     result.completionContent = ending.length ? ending : undefined
   }
   const starts = new Map<string, string>()
-  const tails = new Map<string, string>()
+  const tails = new Map<string, string[]>()
   let original = 0
   for (const [i, source] of q.solutionSteps.entries()) {
     const n = i + 1
@@ -80,8 +80,7 @@ export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
     if (lesson.omitBlank === b.id) {
       // Connect the next calculation to the last retained step without
       // changing the IDs used by saved answers.
-      const parent = source.dependsOn[0]
-      tails.set(source.id, tails.get(parent) ?? parent)
+      tails.set(source.id, source.dependsOn.flatMap(id => tails.get(id) ?? [id]))
       continue
     }
     const line = lesson.lines?.[n]
@@ -97,7 +96,7 @@ export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
       blocks.unshift({id, type: 'image', assetId: id, alt})
     }
     if (line) blocks.push(...textBlocks('explain-' + n, line))
-    let deps = source.dependsOn.map(id => tails.get(id) ?? id)
+    let deps = source.dependsOn.flatMap(id => tails.get(id) ?? [id])
     const start = result.solutionSteps.length
     function append(blank: Blank, step?: Step) {
       const index = result.blanks.length + 1
@@ -131,7 +130,7 @@ export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
     }
     extra('after')
     starts.set(source.id, result.solutionSteps[start].id)
-    tails.set(source.id, deps[0])
+    tails.set(source.id, deps)
   }
   if (q.guidedParts) result.guidedParts = q.guidedParts.map(part => ({
     ...part, firstStepId: starts.get(part.firstStepId) ?? part.firstStepId,
