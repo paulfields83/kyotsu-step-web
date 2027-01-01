@@ -7,7 +7,7 @@ type Step = PracticeQuestion['solutionSteps'][number]
 // and | separates terms revealed as the student progresses.
 type Input = number | [answer:string, alt:string, other:string, hint?:string]
 type Row = [formula:string, inputs:Input[], introduction?:string, progressIds?:string[]]
-type Lesson = {revision:number; count:number; publishedRevision?:number; ending?:string; rows:Row[]}
+type Lesson = {revision:number; count:number; publishedRevision?:number; figure?:{src:string;alt:string}; ending?:string; rows:Row[]}
 
 function inputBlank(id:string, [answer,alt,other,hint]: Exclude<Input, number>): Blank {
   const options = [answer,alt,other].map((v,i) => ({
@@ -47,9 +47,16 @@ export function workedGeometry(q:PracticeQuestion):PracticeQuestion {
   const revision = lesson.publishedRevision ?? q.revision + 1
   const previousVersions = [...(q.previousVersions ?? [])]
   for (let v = q.revision; v < revision; v++) previousVersions.push({questionId:q.questionId, revision:v})
-  return {...q,blanks,solutionSteps,revision,previousVersions,
+  const result:PracticeQuestion = {...q,blanks,solutionSteps,revision,previousVersions,
     completionContent:lesson.ending === undefined ? q.completionContent : lesson.ending ? intro('worked-end',lesson.ending) : undefined,
     refreshFeedbackOnUpgrade:lesson.ending === undefined ? 'steps' : 'steps-and-ending'}
+  if (lesson.figure) {
+    const {src,alt} = lesson.figure
+    const id = 'worked-figure'
+    result.assets = [...(q.assets ?? []),{id,type:'image',src,alt}]
+    result.stem = [...q.stem,{id,type:'image',assetId:id,alt}]
+  }
+  return result
 }
 
 const lessons:Record<string,Lesson> = {
@@ -200,17 +207,19 @@ const lessons:Record<string,Lesson> = {
     ],
   },
   'math-trig-practice-practice-296-1': {
-    revision:5, count:7, rows:[
+    revision:5, count:7, publishedRevision:7, figure:{src:"assets/gm-296-1.svg", alt:"AB は 4、AC は 3。角 A の二等分線 AD が三角形 ABC を青色の三角形 ABD と橙色の三角形 ACD に分ける。"}, rows:[
       ["\\angle  BAD=\\angle  DAC=\\dfrac{120^\\circ}2=□", [["60^\\circ", "30^\\circ", "90^\\circ"]], "角の二等分線なので、二つの角は等しくなります。"],
-      ["S_{ABC}=\\dfrac12(□)AD\\sin60^\\circ", [2], "$\\triangle ABD$ と $\\triangle ACD$ の面積を足します。|$$S_{ABC}=\\dfrac12 AB\\cdot AD\\sin60^\\circ+\\dfrac12 AC\\cdot AD\\sin60^\\circ|共通因数をくくると、"],
-      ["S_{ABC}=\\dfrac12\\cdot □\\cdot □\\cdot \\sin □|=6\\cdot □|=□", [["4", "3", "7"], ["3", "4", "7"], ["120^\\circ", "60^\\circ", "30^\\circ"], ["\\dfrac{\\sqrt3}2", "-\\dfrac12", "\\dfrac12"], 5], "一方、三角形全体の面積は $S_{ABC}=\\dfrac12 AB\\cdot AC\\sin A$ です。$AB,AC,A$ の順に代入します。"],
-      ["3\\sqrt3=\\dfrac12(□+□)AD\\cdot □", [["4", "3", "7"], ["3", "4", "7"], ["\\dfrac{\\sqrt3}2", "\\dfrac12", "1"]], "二つの面積の和では半分の角を使います。$AB,AC$ の順で入れましょう。"],
-      ["3=□\\,AD", [["\\dfrac74", "\\dfrac72", "\\dfrac47"]], "両辺を $\\sqrt3$ で割り、$AD$ の係数をまとめます。"],
+      ["S_{ABD}=\\dfrac12\\,□\\cdot AD\\sin □", [["AB", "AC", "BD", "頂点 $A$ で $AD$ と交わる辺を選びます。"], ["60^\\circ", "120^\\circ", "30^\\circ", "二等分した角 $\\angle  BAD$ を使います。"]], "$AD$ で分けた二つの三角形の面積を順に求めます。まず、青色の $\\triangle ABD$ で、$AD$ ともう一辺、その間の角を使いましょう。", ["abd-side", "abd-angle"]],
+      ["S_{ACD}=\\dfrac12\\,□\\cdot AD\\sin60^\\circ", [["AC", "AB", "CD", "角 $DAC$ をはさむ二辺に注目しましょう。"]], "次に、橙色の $\\triangle ACD$ でも、角 $DAC$ をはさむ二辺を使います。$AD$ と組み合わせる辺を選びましょう。", ["acd-side"]],
+      ["S_{ABC}=S_{ABD}+S_{ACD}|=\\dfrac12(□)AD\\sin60^\\circ", [2], "二つの面積を足し、共通する $\\dfrac12 AD\\sin60^\\circ$ をくくり出します。"],
+      ["S_{ABC}=\\dfrac12\\cdot □\\cdot □\\cdot \\sin □|=6\\cdot □|=□", [["4", "3", "7"], ["3", "4", "7"], ["120^\\circ", "60^\\circ", "30^\\circ"], ["\\dfrac{\\sqrt3}2", "-\\dfrac12", "\\dfrac12"], 5], "一方、三角形全体の面積は $S_{ABC}=\\dfrac12 AB\\cdot AC\\sin A$ です。$AB,AC,A$ の順に代入します。", ["worked-3-1", "worked-3-2", "worked-3-3", "worked-3-4"]],
+      ["3\\sqrt3=\\dfrac12(□+□)AD\\cdot □", [["4", "3", "7"], ["3", "4", "7"], ["\\dfrac{\\sqrt3}2", "\\dfrac12", "1"]], "二つの面積の和では半分の角を使います。$AB,AC$ の順で入れましょう。", ["worked-4-1", "worked-4-2", "worked-4-3"]],
+      ["3=□\\,AD", [["\\dfrac74", "\\dfrac72", "\\dfrac47"]], "両辺を $\\sqrt3$ で割り、$AD$ の係数をまとめます。", ["worked-5-1"]],
       ["AD=3\\cdot \\dfrac47|=□", [7]],
     ],
   },
   'math-trig-practice-practice-296-2': {
-    revision:5, count:6, rows:[
+    revision:5, count:6, figure:{src:"assets/gm-296-2.svg", alt:"AB は 10、AC は 15。角 A の二等分線 AD が三角形 ABC を青色の三角形 ABD と橙色の三角形 ACD に分ける。"}, rows:[
       ["\\angle  BAD=\\angle  DAC=\\dfrac{60^\\circ}2=□", [["30^\\circ", "60^\\circ", "15^\\circ"]], "（1）と同じように、二等分した角を求めます。"],
       ["S_{ABC}=\\dfrac12\\cdot □\\cdot □\\cdot \\sin □|=75\\cdot □|=□", [["10", "15", "25"], ["15", "10", "5"], ["60^\\circ", "30^\\circ", "120^\\circ"], ["\\dfrac{\\sqrt3}2", "\\dfrac12", "\\dfrac{\\sqrt2}2"], 4], "三角形全体には $AB,AC,A$ を順に代入します。"],
       ["\\dfrac{75\\sqrt3}2=\\dfrac12(□+□)AD\\cdot □|=□\\,AD", [["10", "15", "5"], ["15", "10", "25"], ["\\dfrac12", "\\dfrac{\\sqrt3}2", "1"], ["\\dfrac{25}4", "\\dfrac{25}2", "\\dfrac4{25}"]], "二つの面積の和にも $AB,AC$ を入れ、半分の角の正弦を掛けます。"],
