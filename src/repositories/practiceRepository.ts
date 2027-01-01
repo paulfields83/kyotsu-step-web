@@ -27,17 +27,17 @@ class ApiPracticeRepository {
   private readonly baseUrl = apiBaseUrl()
 
   async listCatalog(params: { subject?: string; course?: string; majorUnit?: string } = {}) {
-    const response = await fetch(`${this.baseUrl}/api/practice/catalog${queryString(params)}`)
+    const response = await fetch(`${this.baseUrl}/api/practice/catalog${queryString({ ...params, nativePlane: '1' })}`)
     return readJson<PracticeCatalog[]>(response)
   }
 
   async listQuestions(params: { subject?: string; course?: string; majorUnit?: string; subcategory?: string; problemType?: string } = {}) {
-    const response = await fetch(`${this.baseUrl}/api/practice/questions${queryString(params)}`)
+    const response = await fetch(`${this.baseUrl}/api/practice/questions${queryString({ ...params, nativePlane: '1' })}`)
     return readJson<PracticeQuestionSummary[]>(response)
   }
 
   async getQuestion(questionId: string) {
-    const response = await fetch(`${this.baseUrl}/api/practice/questions/${encodeURIComponent(questionId)}`)
+    const response = await fetch(`${this.baseUrl}/api/practice/questions/${encodeURIComponent(questionId)}?nativePlane=1`)
     if (response.status === 404) return undefined
     return readJson<PublicPracticeQuestion>(response)
   }
