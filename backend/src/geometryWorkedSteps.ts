@@ -6,8 +6,8 @@ type Step = PracticeQuestion['solutionSteps'][number]
 // New inputs are independent choices. #n repeats the nth input in this row,
 // and | separates terms revealed as the student progresses.
 type Input = number | [answer:string, alt:string, other:string, hint?:string]
-type Row = [formula:string, inputs:Input[], introduction?:string]
-type Lesson = {revision:number; count:number; ending?:string; rows:Row[]}
+type Row = [formula:string, inputs:Input[], introduction?:string, progressIds?:string[]]
+type Lesson = {revision:number; count:number; publishedRevision?:number; ending?:string; rows:Row[]}
 
 function inputBlank(id:string, [answer,alt,other,hint]: Exclude<Input, number>): Blank {
   const options = [answer,alt,other].map((v,i) => ({
@@ -28,10 +28,10 @@ export function workedGeometry(q:PracticeQuestion):PracticeQuestion {
   if (!lesson || q.revision !== lesson.revision || q.blanks.length !== lesson.count) return q
   const blanks: Blank[] = []
   const solutionSteps: Step[] = []
-  for (const [r,[formula,inputs,lead='']] of lesson.rows.entries()) {
+  for (const [r,[formula,inputs,lead='',progressIds]] of lesson.rows.entries()) {
     for (const [j,input] of inputs.entries()) {
       const id = 'worked-'+(r+1)+'-'+(j+1)
-      const b = typeof input === 'number' ? q.blanks[input-1] : inputBlank(id,input)
+      const b = typeof input === 'number' ? q.blanks[input-1] : inputBlank(progressIds?.[j] ?? id,input)
       const answer = b.options.find(o=>b.correctOptionIds.includes(o.id))!
       const mark = '【'+String.fromCodePoint(9312+blanks.length)+'】'
       const inline = formula.includes('【】')
@@ -43,8 +43,11 @@ export function workedGeometry(q:PracticeQuestion):PracticeQuestion {
         basis:[], purpose:note, operation:note, content:j===0?intro(id,lead):[]})
     }
   }
-  return {...q,blanks,solutionSteps,revision:q.revision+1,
-    previousVersions:[...(q.previousVersions??[]),{questionId:q.questionId,revision:q.revision}],
+  // A new blank can precede existing ones. Retain their saved IDs across revisions.
+  const revision = lesson.publishedRevision ?? q.revision + 1
+  const previousVersions = [...(q.previousVersions ?? [])]
+  for (let v = q.revision; v < revision; v++) previousVersions.push({questionId:q.questionId, revision:v})
+  return {...q,blanks,solutionSteps,revision,previousVersions,
     completionContent:lesson.ending === undefined ? q.completionContent : lesson.ending ? intro('worked-end',lesson.ending) : undefined,
     refreshFeedbackOnUpgrade:lesson.ending === undefined ? 'steps' : 'steps-and-ending'}
 }
@@ -64,35 +67,35 @@ const lessons:Record<string,Lesson> = {
     ],
   },
   'math-trig-practice-example-42-main': {
-    revision:4, count:5, rows:[
-      ["AH=AC\\sin C|=□\\sin □|=□", [["2", "\\sqrt6", "\\sqrt3+1"], ["60^\\circ", "45^\\circ", "75^\\circ"], 1], "$A$ から $BC$ に下ろした垂線の足を $H$ とします。まず、直角三角形 $AHC$ で高さを求めます。"],
-      ["\\sin75^\\circ=\\dfrac{BC\\cdot AH}{AB\\cdot AC}|=\\dfrac{(□)\\cdot □}{□\\cdot □}|=□", [["\\sqrt3+1", "\\sqrt3", "\\sqrt6"], ["\\sqrt3", "\\sqrt6", "2"], ["\\sqrt6", "2", "\\sqrt3"], ["2", "\\sqrt6", "\\sqrt3+1"], 3], "$\\triangle ABC$ で正弦定理を使います。|$$\\dfrac{BC}{\\sin A}=\\dfrac{AC}{\\sin B}=\\dfrac{AB}{\\sin C}=2R|$\\triangle ABH$ では $\\sin B=AH/AB$ です。最初の二つの比にこれを代入し、分子は $BC,AH$、分母は $AB,AC$ の順に入れます。"],
-      ["\\cos75^\\circ=\\dfrac{(□)^2+□^2-(□)^2}{2\\cdot #1\\cdot #2}|=□", [["\\sqrt6", "\\sqrt3+1", "2"], ["2", "\\sqrt6", "\\sqrt3+1"], ["\\sqrt3+1", "\\sqrt6", "2"], 5], "角 $A$ の対辺は $BC$ です。余弦定理に $AB,AC,BC$ の順で代入します。|$$\\cos A=\\dfrac{AB^2+AC^2-BC^2}{2AB\\cdot AC}"],
+    revision:4, count:5, publishedRevision:6, rows:[
+      ["AH=AC\\sin(□)|=□\\sin □|=□", [["C", "A", "B", "直角三角形 $AHC$ で、辺 $AH$ の向かい側にある角を探しましょう。"], ["2", "\\sqrt6", "\\sqrt3+1"], ["60^\\circ", "45^\\circ", "75^\\circ"], 1], "$A$ から $BC$ に下ろした垂線の足を $H$ とします。まず、直角三角形 $AHC$ で高さを求めます。", ["height-angle", "worked-1-1", "worked-1-2"]],
+      ["\\sin75^\\circ=\\dfrac{BC\\cdot AH}{AB\\cdot AC}|=\\dfrac{(□)\\cdot □}{□\\cdot □}|=□", [["\\sqrt3+1", "\\sqrt3", "\\sqrt6"], ["\\sqrt3", "\\sqrt6", "2"], ["\\sqrt6", "2", "\\sqrt3"], ["2", "\\sqrt6", "\\sqrt3+1"], 3], "$\\triangle ABC$ に正弦定理を使います。$\\triangle ABH$ では $\\sin B=AH/AB$ なので、これを使って $\\sin A$ を表します。"],
+      ["\\cos75^\\circ=\\dfrac{(□)^2+□^2-(□)^2}{2\\cdot #1\\cdot #2}|=□", [["\\sqrt6", "\\sqrt3+1", "2"], ["2", "\\sqrt6", "\\sqrt3+1"], ["\\sqrt3+1", "\\sqrt6", "2"], 5], "角 $A$ の対辺は $BC$ です。余弦定理に $AB,AC,BC$ の順で代入します。"],
     ],
   },
   'math-trig-practice-practice-289-main': {
     revision:4, count:4, rows:[
-      ["\\sin105^\\circ=\\dfrac{BC}{AC}\\sin45^\\circ|=\\dfrac{□}{□}\\cdot □|=□", [["1+\\sqrt3", "\\sqrt2", "2"], ["2", "\\sqrt2", "1+\\sqrt3"], ["\\dfrac{\\sqrt2}2", "\\dfrac12", "\\dfrac{\\sqrt3}2"], 2], "辺とその対角を対応させて、正弦定理を使います。|$$\\dfrac{BC}{\\sin A}=\\dfrac{AC}{\\sin B}=\\dfrac{AB}{\\sin C}=2R|$BC,AC$ と $\\sin45^\\circ$ の値を使います。"],
+      ["\\sin105^\\circ=\\dfrac{BC}{AC}\\sin45^\\circ|=\\dfrac{□}{□}\\cdot □|=□", [["1+\\sqrt3", "\\sqrt2", "2"], ["2", "\\sqrt2", "1+\\sqrt3"], ["\\dfrac{\\sqrt2}2", "\\dfrac12", "\\dfrac{\\sqrt3}2"], 2], "正弦定理を使い、$BC,AC$ の長さと $\\sin45^\\circ$ の値を代入します。"],
       ["$105^\\circ$ は鈍角なので、$\\cos105^\\circ$ の符号は【】です。", [3]],
-      ["\\cos105^\\circ=\\dfrac{(□)^2+□^2-(□)^2}{2\\cdot #1\\cdot #2}|=□", [["\\sqrt2", "2", "1+\\sqrt3"], ["2", "\\sqrt2", "1+\\sqrt3"], ["1+\\sqrt3", "2", "\\sqrt2"], 4], "余弦定理に $AB,AC,BC$ の順に代入し、符号を確かめましょう。|$$\\cos A=\\dfrac{AB^2+AC^2-BC^2}{2AB\\cdot AC}"],
+      ["\\cos105^\\circ=\\dfrac{(□)^2+□^2-(□)^2}{2\\cdot #1\\cdot #2}|=□", [["\\sqrt2", "2", "1+\\sqrt3"], ["2", "\\sqrt2", "1+\\sqrt3"], ["1+\\sqrt3", "2", "\\sqrt2"], 4], "余弦定理に $AB,AC,BC$ の順に代入し、符号を確かめましょう。"],
     ],
   },
   'math-trig-practice-example-43-1': {
     revision:4, count:2, rows:[
-      ["\\sin B-\\sin C=\\dfrac{□}{2R}", [1], "正弦定理を使い、三つの正弦を辺の長さで表します。|$$\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}=2R|$\\sin A=a/(2R)$ と同様に、最初の括弧を整理します。"],
+      ["\\sin B-\\sin C=\\dfrac{□}{2R}", [1], "外接円の半径を $R$ とします。正弦定理を使って、最初の括弧の中の二つの正弦を辺の長さで表しましょう。"],
       ["\\text{左辺}=\\dfrac{a(b-c)+b(c-a)+c(a-b)}{2R}=□", [2], "$1/(2R)$ をくくり出します。分子を展開し、$ab,bc,ca$ の項をそれぞれまとめます。"],
     ],
   },
   'math-trig-practice-example-43-2': {
     revision:4, count:3, ending:"$2$ で約分すると $a^2-b^2$ となり、右辺に一致します。", rows:[
-      ["ca\\cos B=ca\\cdot \\dfrac{c^2+a^2-b^2}{2ca}=□", [1], "左辺を展開し、まず $ca\\cos B$ に余弦定理を使います。|$$\\cos B=\\dfrac{c^2+a^2-b^2}{2ca}"],
+      ["ca\\cos B=ca\\cdot \\dfrac{c^2+a^2-b^2}{2ca}=□", [1], "左辺を展開し、まず $ca\\cos B$ に余弦定理を使います。"],
       ["bc\\cos A=\\dfrac{b^2+c^2-□^2}{2}", [["a", "b", "c"]], "次は角 $A$ の対辺の長さを使います。"],
       ["\\text{左辺}=\\dfrac{□}{2}", [["2a^2-2b^2", "a^2-b^2", "2a^2+2b^2"]], "二式の差をとると $c^2$ が消えます。分子の $a^2$ と $b^2$ をまとめます。"],
     ],
   },
   'math-trig-practice-practice-291-1': {
     revision:4, count:3, ending:"整理すると $\\dfrac{c(a^2+b^2)}{4R^2}$ となり、左辺と一致します。", rows:[
-      ["\\sin^2 A=\\left(\\dfrac{a}{2R}\\right)^2=□", [1], "外接円の半径を $R$ とし、正弦定理で正弦を辺の長さに置き換えます。|$$\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}=2R"],
+      ["\\sin^2 A=\\left(\\dfrac{a}{2R}\\right)^2=□", [1], "外接円の半径を $R$ とし、正弦定理で正弦を辺の長さに置き換えます。"],
       ["\\text{左辺}=c\\left(\\dfrac{a^2}{4R^2}+\\dfrac{b^2}{4R^2}\\right)=□", [2], "$\\sin B$ も同じように置き換え、分母をそろえます。"],
       ["a\\sin A+b\\sin B=□", [3], "右辺では、まず括弧の中を整理します。"],
       ["\\text{右辺}=\\dfrac{a^2+b^2}{2R}\\cdot □", [["\\dfrac{c}{2R}", "\\dfrac{2R}c", "\\dfrac{a}{2R}"]], "残る $\\sin C$ を辺で表して掛けると、左辺と同じ形になります。"],
@@ -100,21 +103,21 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-practice-291-2': {
     revision:4, count:2, ending:"$b^2,c^2$ の係数も同じなので、左辺は $a^2+b^2+c^2$ となり、右辺に一致します。", rows:[
-      ["2bc\\cos A=□", [1], "最初の項は余弦定理 $a^2=b^2+c^2-2bc\\cos A$ を変形します。"],
-      ["-1+1+1=□", [["1", "3", "-1"]], "同様に角 $B,C$ の項を表します。|$$2ca\\cos B=c^2+a^2-b^2|$$2ab\\cos C=a^2+b^2-c^2|三式を足します。$a^2$ の係数はどうなりますか。"],
+      ["2bc\\cos A=□", [1], "余弦定理を使って、最初の項を三辺の長さで表します。"],
+      ["-1+1+1=□", [["1", "3", "-1"]], "角 $B,C$ の項も同じように書き換えます。各項で、対辺の平方だけに負の符号がつきます。三式を足すと、$a^2$ の係数はいくつになりますか。"],
     ],
   },
   'math-trig-practice-example-44-main': {
     revision:4, count:3, rows:[
-      ["\\dfrac{□}{2R}=2\\cos A\\cdot \\dfrac{□}{2R}", [["c", "b", "a"], ["b", "c", "a"]], "正弦定理で $\\sin C$ と $\\sin B$ を辺の長さで表します。|$$\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}=2R"],
+      ["\\dfrac{□}{2R}=2\\cos A\\cdot \\dfrac{□}{2R}", [["c", "b", "a"], ["b", "c", "a"]], "外接円の半径を $R$ とします。正弦定理で $\\sin C$ と $\\sin B$ を辺の長さで表します。"],
       ["c=□", [1], "両辺に $2R$ を掛けます。"],
-      ["c=2b\\cdot □", [2], "角 $A$ について余弦定理 $a^2=b^2+c^2-2bc\\cos A$ を使います。"],
+      ["c=2b\\cdot □", [2], "角 $A$ に余弦定理を使い、$\\cos A$ を三辺の長さで表します。"],
       ["a^2=□", [3], "約分して両辺に $c$ を掛けると $c^2=b^2+c^2-a^2$ です。両辺から $c^2$ を引くと、"],
     ],
   },
   'math-trig-practice-practice-292-1': {
     revision:4, count:2, rows:[
-      ["b\\cdot \\dfrac{□}{2R}=c\\cdot \\dfrac{□}{2R}", [["b", "a", "c"], ["c", "b", "a"]], "正弦定理で二つの正弦を辺の長さに置き換えます。|$$\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}=2R"],
+      ["b\\cdot \\dfrac{□}{2R}=c\\cdot \\dfrac{□}{2R}", [["b", "a", "c"], ["c", "b", "a"]], "外接円の半径を $R$ とし、正弦定理で二つの正弦を辺の長さに置き換えます。"],
       ["b^2=□", [1], "両辺に $2R$ を掛けます。"],
       ["b=□", [2], "辺の長さは正なので、"],
     ],
@@ -129,7 +132,7 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-practice-292-3': {
     revision:4, count:5, rows:[
-      ["a\\cos A=\\dfrac{a(□)}{2bc}", [1], "まず、余弦定理 $a^2=b^2+c^2-2bc\\cos A$ を使って、最初の項を表します。"],
+      ["a\\cos A=\\dfrac{a(□)}{2bc}", [1], "余弦定理で $\\cos A$ を三辺の長さで表し、最初の項に代入します。"],
       ["\\dfrac{2abc\\cdot a}{2bc}=□", [["a^2", "a", "bc"]], "分母を消すために両辺に $2abc$ を掛けます。最初の項で括弧の前に残る因数を求めます。"],
       ["a^4-2a^2b^2+b^4=□", [2], "残りの項も同様に置き換え、両辺に $2abc$ を掛けて分母を消します。|$$a^2(b^2+c^2-a^2)+b^2(c^2+a^2-b^2)=c^2(a^2+b^2-c^2)|展開して両辺の $a^2c^2$ と $b^2c^2$ を消すと、"],
       ["(a^2-b^2-c^2)(□)=0", [3], "左辺を平方の形にまとめ、右辺を移項して平方差の公式を使います。|$$(a^2-b^2)^2-c^4=0"],
@@ -165,7 +168,7 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-practice-294-1': {
     revision:6, count:15, rows:[
-      ["b^2+c^2-a^2=□^2+□^2-□^2|=□", [["6", "7", "3"], ["7", "3", "6"], ["3", "6", "7"], 2], "三辺の長さから余弦定理で $\\cos A$ を求めます。|$$\\cos A=\\dfrac{b^2+c^2-a^2}{2bc}|まず分子に $b,c,a$ の順で代入します。"],
+      ["b^2+c^2-a^2=□^2+□^2-□^2|=□", [["6", "7", "3"], ["7", "3", "6"], ["3", "6", "7"], 2], "三辺の長さから余弦定理で $\\cos A$ を求めます。まず分子に $b,c,a$ の順で代入します。"],
       ["\\cos A=\\dfrac{□}{2\\cdot □\\cdot □}|=□", [["76", "84", "94"], ["6", "7", "3"], ["7", "3", "6"], 5], "分子の結果と、角 $A$ をはさむ $b,c$ を入れます。"],
       ["\\sin^2 A=1-\\cos^2 A|=1-\\Bigl(□\\Bigr)^2|=1-□|=□", [["\\dfrac{19}{21}", "\\dfrac{21}{19}", "\\dfrac{19}{42}"], 7, 8], "面積に必要な正弦を、正弦と余弦の二乗の関係から求めます。"],
       ["角 $A$ は三角形の内角なので、$\\sin A$ の符号は【】です。", [9]],
@@ -224,7 +227,7 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-practice-297-2': {
     revision:5, count:9, rows:[
-      ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot (□)|=□", [["3", "5", "4"], ["5", "4", "3"], 1, 2], "対角線 $AC$ を引きます。$\\triangle ABC$ で余弦定理を使います。|$$AC^2=AB^2+BC^2-2AB\\cdot BC\\cos B|$AB,BC$ と $\\cos B$ を順に代入します。"],
+      ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot (□)|=□", [["3", "5", "4"], ["5", "4", "3"], 1, 2], "対角線 $AC$ を引きます。$\\triangle ABC$ で余弦定理を使います。$AB,BC$ と $\\cos B$ を順に代入します。"],
       ["AC=\\sqrt{49}=□", [3]],
       ["\\cos D=\\dfrac{□^2+□^2-□^2}{2\\cdot #1\\cdot #2}|=□", [["4", "3", "5"], ["5", "7", "4"], ["7", "5", "4"], 4], "次は $\\triangle ADC$ で角 $D$ の余弦を求めます。$AD,CD,AC$ の順に代入します。"],
       ["\\sin D=□|=□", [5, 6], "内角の正弦は正です。"],
@@ -236,7 +239,7 @@ const lessons:Record<string,Lesson> = {
   'math-trig-practice-practice-298-main': {
     revision:5, count:8, rows:[
       ["D=180^\\circ-60^\\circ=□", [1], "円に内接する四角形の向かい合う角の和は $180^\\circ$ です。"],
-      ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot □|=□", [["4", "3", "1"], ["3", "4", "1"], ["\\dfrac12", "-\\dfrac12", "\\dfrac{\\sqrt3}2"], 3], "$\\triangle ABC$ に余弦定理を使います。|$$AC^2=AB^2+BC^2-2AB\\cdot BC\\cos B|$AB,BC,\\cos B$ の順で代入します。"],
+      ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot □|=□", [["4", "3", "1"], ["3", "4", "1"], ["\\dfrac12", "-\\dfrac12", "\\dfrac{\\sqrt3}2"], 3], "$\\triangle ABC$ に余弦定理を使います。$AB,BC,\\cos B$ の順で代入します。"],
       ["13=x^2+□^2|-2x\\cdot #1\\cdot (□)|=□", [["1", "3", "4"], ["-\\dfrac12", "\\dfrac12", "\\dfrac{\\sqrt3}2"], 4], "$AD=x$ とおきます。$\\triangle ADC$ では $CD$ と $\\cos D$ を代入します。"],
       ["□=0", [5], "左辺の $13$ を移項し、因数分解します。|$$x^2+x-12=0"],
       ["AD=□", [6], "辺の長さは正なので、"],
@@ -246,7 +249,7 @@ const lessons:Record<string,Lesson> = {
   'math-trig-practice-example-45-1': {
     revision:5, count:8, rows:[
       ["\\cos D=□", [1], "対角線 $AC$ を引きます。円に内接する四角形では $B+D=180^\\circ$ なので、"],
-      ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cos B|=□", [["2", "4", "3"], ["4", "2", "3"], 2], "$\\triangle ABC$ に余弦定理を使います。|$$AC^2=AB^2+BC^2-2AB\\cdot BC\\cos B|$AB,BC$ の順に代入します。"],
+      ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cos B|=□", [["2", "4", "3"], ["4", "2", "3"], 2], "$\\triangle ABC$ に余弦定理を使います。$AB,BC$ の順に代入します。"],
       ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cos D|=□", [["3", "2", "4"], ["2", "4", "3"], 3], "$\\triangle ADC$ では $CD,DA$ の順に入れ、$\\cos D$ を $\\cos B$ で表します。"],
       ["□\\cos B=□", [["28", "4", "16"], ["7", "33", "-7"]], "右辺どうしを等しくおき、余弦を含む項をまとめます。|$$20-16\\cos B=13+12\\cos B"],
       ["\\cos B=\\dfrac7{28}=□", [4]],
@@ -263,7 +266,7 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-practice-299-1': {
     revision:5, count:7, rows:[
-      ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cos B|=□", [["4", "3", "2"], ["3", "1", "4"], 1], "対角線 $AC$ を引き、$\\triangle ABC$ に余弦定理を使います。|$$AC^2=AB^2+BC^2-2AB\\cdot BC\\cos B|$AB,BC$ の順に入れます。"],
+      ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cos B|=□", [["4", "3", "2"], ["3", "1", "4"], 1], "対角線 $AC$ を引き、$\\triangle ABC$ に余弦定理を使います。$AB,BC$ の順に入れます。"],
       ["AC^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cos D|=□", [["1", "2", "3"], ["2", "1", "4"], 2], "$\\triangle ADC$ では $D=180^\\circ-B$ なので、$\\cos D=-\\cos B$ を代入します。"],
       ["□\\cos B=□", [["28", "20", "24"], ["20", "30", "5"]], "同じ対角線なので、右辺を等しくおきます。|$$25-24\\cos B=5+4\\cos B|余弦を含む項を左辺にまとめます。"],
       ["\\cos B=\\dfrac{20}{28}=□", [3]],
@@ -309,7 +312,7 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-practice-302-1': {
     revision:6, count:17, rows:[
-      ["b^2+c^2-a^2=□^2+□^2-□^2|=□", [["5", "4", "6"], ["6", "5", "4"], ["4", "5", "6"], 2], "内接円の半径を求めるため、まず底辺と高さに必要な三角比を求めます。余弦定理より、|$$\\cos A=\\dfrac{b^2+c^2-a^2}{2bc}|分子には $b,c,a$ の順に代入します。"],
+      ["b^2+c^2-a^2=□^2+□^2-□^2|=□", [["5", "4", "6"], ["6", "5", "4"], ["4", "5", "6"], 2], "高さを求めるために、まず余弦定理で $\\cos A$ を求めます。分子には $b,c,a$ の順に代入します。"],
       ["\\cos A=\\dfrac{□}{2\\cdot □\\cdot □}|=□", [["45", "60", "77"], ["5", "6", "4"], ["6", "5", "4"], 4], "分子の結果と二辺 $b,c$ を使って約分します。"],
       ["\\sin^2 A=1-\\Bigl(□\\Bigr)^2|=□", [["\\dfrac34", "\\dfrac43", "\\dfrac9{16}"], 6], "正弦と余弦の二乗の関係を使います。"],
       ["角 $A$ は三角形の内角なので、$\\sin A$ の符号は【】です。", [7]],
@@ -345,7 +348,7 @@ const lessons:Record<string,Lesson> = {
     revision:11, count:6, ending:"分子の $c$ をまとめると、求める式が得られます。|$$S=\\dfrac{c^2\\sin A\\sin B}{2\\sin(A+B)}", rows:[
       ["C=□", [1], "（1）三角形の内角の和を使います。"],
       ["\\sin C=□", [2], "補角の正弦は等しいので、"],
-      ["a=\\dfrac{c\\sin A}{\\sin C}=□", [4], "正弦定理で $a,c$ を結びます。|$$\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}=2R|最初と最後の分数を使い、両辺に $\\sin A$ を掛けます。"],
+      ["a=\\dfrac{c\\sin A}{\\sin C}=□", [4], "正弦定理で辺 $a,c$ とそれぞれの対角を対応させ、$a$ について解きます。"],
       ["S=□", [5], "（2）角 $B$ をはさむ二辺で面積を表します。"],
       ["S=\\dfrac12 c\\cdot □\\cdot \\sin B", [["\\dfrac{c\\sin A}{\\sin(A+B)}", "\\dfrac{c\\sin B}{\\sin(A+B)}", "\\dfrac{c\\sin(A+B)}{\\sin A}"]], "（1）で求めた $a$ を代入します。"],
     ],
@@ -378,7 +381,7 @@ const lessons:Record<string,Lesson> = {
       ["CF^2=□+□|=□", [["3", "\\sqrt3", "6"], ["1", "3", "6"], 3], "平行な辺は等しいので、$BC=AD$、$BF=AE$ です。今度は $BC^2,BF^2$ を入れます。"],
       ["CF=\\sqrt4=□", [4]],
       ["FA^2=□+□|=□", [["6", "\\sqrt6", "3"], ["1", "6", "3"], 5], "最後は $AB^2,BF^2$ の順です。"],
-      ["\\cos\\angle  ACF=\\dfrac{□+□-□}{2\\cdot □\\cdot □}|=□", [["9", "3", "7"], ["4", "2", "9"], ["7", "\\sqrt7", "4"], ["3", "9", "2"], ["2", "4", "3"], 7], "$\\triangle ACF$ で角 $ACF$ の対辺は $FA$ です。余弦定理より、|$$\\cos\\angle  ACF=\\dfrac{AC^2+CF^2-FA^2}{2AC\\cdot CF}|分子には平方、分母には辺の長さを順に入れます。"],
+      ["\\cos\\angle  ACF=\\dfrac{□+□-□}{2\\cdot □\\cdot □}|=□", [["9", "3", "7"], ["4", "2", "9"], ["7", "\\sqrt7", "4"], ["3", "9", "2"], ["2", "4", "3"], 7], "$\\triangle ACF$ で角 $ACF$ の対辺は $FA$ です。余弦定理を使い、分子には辺の長さの二乗を、分母には辺の長さを入れます。"],
       ["\\angle ACF=□", [8]],
       ["\\sin60^\\circ=□", [9], "（2）二辺とその間の角を使って面積を求めます。"],
       ["S=\\dfrac12\\cdot □\\cdot □\\cdot □|=□", [["3", "9", "2"], ["2", "4", "3"], ["\\dfrac{\\sqrt3}2", "\\dfrac12", "1"], 11], "$S=\\dfrac12 AC\\cdot CF\\sin\\angle  ACF$ に順に代入します。"],
@@ -388,7 +391,7 @@ const lessons:Record<string,Lesson> = {
     revision:5, count:8, rows:[
       ["BP=□\\cdot \\dfrac{□}{#2+□}|=□", [["3", "2", "1"], ["1", "2", "3"], ["2", "1", "3"], 1], "$BP:PC=1:2$ です。$BC$ の長さに、全体に対する $BP$ の割合を掛けます。"],
       ["PC=BC-BP=□", [2]],
-      ["AP^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot □|=□", [["3", "1", "2"], ["1", "2", "3"], 3, 4], "各面は正三角形です。$\\triangle ABP$ で余弦定理を使います。|$$AP^2=AB^2+BP^2-2AB\\cdot BP\\cos\\angle  ABP|$AB,BP$ と $60^\\circ$ の余弦を入れます。"],
+      ["AP^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot □|=□", [["3", "1", "2"], ["1", "2", "3"], 3, 4], "各面は正三角形です。$\\triangle ABP$ で余弦定理を使います。$AB,BP$ と $60^\\circ$ の余弦を入れます。"],
       ["AP=AQ=□", [5], "$CQ=BP$ で $\\angle  ACQ=60^\\circ$ なので、$\\triangle ACQ$ でも同じ計算になります。"],
       ["PQ^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cos60^\\circ|=□", [["2", "1", "3"], ["1", "2", "3"], 7], "$\\triangle PCQ$ でも間の角は $60^\\circ$ です。$PC,CQ$ の順に代入します。"],
       ["PQ=□", [8]],
@@ -434,7 +437,7 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-practice-308-2': {
     revision:5, count:8, rows:[
-      ["\\cos\\angle  DBC=\\dfrac{□^2+□^2-(□)^2}{2\\cdot #1\\cdot #2}|=□", [["1", "3", "2"], ["3", "1", "2\\sqrt3"], ["2\\sqrt3", "2\\sqrt2", "3"], 2], "$AD$ は平面 $BCD$ 上で交わる $DB,DC$ の両方に垂直です。$\\triangle BCD$ を底面、$AD$ を高さとします。|底面の角 $DBC$ に余弦定理を使います。|$$\\cos\\angle  DBC=\\dfrac{BD^2+BC^2-CD^2}{2BD\\cdot BC}|$BD,BC,CD$ の順に入れます。"],
+      ["\\cos\\angle  DBC=\\dfrac{□^2+□^2-(□)^2}{2\\cdot #1\\cdot #2}|=□", [["1", "3", "2"], ["3", "1", "2\\sqrt3"], ["2\\sqrt3", "2\\sqrt2", "3"], 2], "$AD$ は平面 $BCD$ 上で交わる $DB,DC$ の両方に垂直です。$\\triangle BCD$ を底面、$AD$ を高さとします。底面の角 $DBC$ に余弦定理を使います。$BD,BC,CD$ の順に入れます。"],
       ["\\sin\\angle  DBC=\\sqrt{1-\\Bigl(□\\Bigr)^2}|=□", [["-\\dfrac13", "\\dfrac13", "-\\dfrac19"], 4], "三角形の内角なので、正弦は正です。求めた余弦を代入します。"],
       ["S_{BCD}=\\dfrac12\\cdot □\\cdot □\\cdot □|=□", [["1", "3", "2"], ["3", "1", "2\\sqrt3"], ["\\dfrac{2\\sqrt2}3", "-\\dfrac13", "\\dfrac{\\sqrt2}3"], 6], "底面積は $S_{BCD}=\\dfrac12 BD\\cdot BC\\sin\\angle  DBC$ です。順に代入します。"],
       ["V=\\dfrac13 S_{BCD}\\cdot AD|=\\dfrac13\\cdot □\\cdot □|=□", [["\\sqrt2", "2\\sqrt2", "2\\sqrt3"], ["2\\sqrt2", "\\sqrt2", "2\\sqrt3"], 8], "三角錐の体積の公式に、底面積と（1）の高さを入れます。"],
@@ -464,12 +467,12 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-practice-310-main': {
     revision:6, count:24, rows:[
-      ["\\cos A=\\dfrac{□^2+□^2-□^2}{2\\cdot #1\\cdot #2}|=□", [["2", "4", "3"], ["4", "2", "3"], ["3", "4", "2"], 2], "まず、底面 $ABC$ に余弦定理を使います。|$$\\cos A=\\dfrac{AB^2+AC^2-BC^2}{2AB\\cdot AC}|$AB,AC,BC$ の順に入れます。"],
+      ["\\cos A=\\dfrac{□^2+□^2-□^2}{2\\cdot #1\\cdot #2}|=□", [["2", "4", "3"], ["4", "2", "3"], ["3", "4", "2"], 2], "まず、底面 $ABC$ に余弦定理を使います。$AB,AC,BC$ の順に入れます。"],
       ["\\sin^2 A=1-\\Bigl(□\\Bigr)^2|=□", [["\\dfrac{11}{16}", "\\dfrac{16}{11}", "\\dfrac{11}{32}"], 4], "底面積を求めるために、余弦から正弦を求めます。"],
       ["\\sin A=\\sqrt{\\dfrac{135}{256}}=□", [7], "角 $A$ は三角形の内角なので、正の平方根をとります。"],
       ["S=\\dfrac12\\cdot □\\cdot □\\cdot □|=□", [["2", "3", "4"], ["4", "3", "2"], ["\\dfrac{3\\sqrt{15}}{16}", "\\dfrac{11}{16}", "\\dfrac{\\sqrt{15}}{16}"], 10], "底面積は $S=\\dfrac12 AB\\cdot AC\\sin A$ です。二辺と正弦を順に代入します。"],
       ["PA^2=PB^2=PC^2=□", [11], "$P$ から底面を含む平面に垂線 $PH$ を下ろします。$H$ の位置を調べるため、三つの側辺を比べます。"],
-      ["AH=\\dfrac{BC}{2\\sin A}|=\\dfrac{□}{2\\cdot □}|=□", [["3", "2", "4"], ["\\dfrac{3\\sqrt{15}}{16}", "\\dfrac{11}{16}", "\\dfrac{3\\sqrt{15}}4"], 16], "直角三角形 $PAH,PBH,PCH$ は斜辺が等しく、$PH$ が共通なので合同です。したがって $AH=BH=CH$ となり、$H$ は底面の外心です。|外接円の半径は $AH$ です。正弦定理より、|$$\\dfrac{BC}{\\sin A}=\\dfrac{CA}{\\sin B}=\\dfrac{AB}{\\sin C}=2AH|角 $A$ の対辺と、求めた正弦を使います。"],
+      ["AH=\\dfrac{BC}{2\\sin A}|=\\dfrac{□}{2\\cdot □}|=□", [["3", "2", "4"], ["\\dfrac{3\\sqrt{15}}{16}", "\\dfrac{11}{16}", "\\dfrac{3\\sqrt{15}}4"], 16], "直角三角形 $PAH,PBH,PCH$ は斜辺が等しく、$PH$ が共通なので合同です。したがって $AH=BH=CH$ となり、$H$ は底面の外心です。|正弦定理を使い、角 $A$ の対辺と先ほど求めた正弦から外接円の半径 $AH$ を求めます。"],
       ["PH^2=PA^2-AH^2|=□-\\Bigl(□\\Bigr)^2|=□", [["5", "\\sqrt5", "25"], ["\\dfrac8{\\sqrt{15}}", "\\dfrac{64}{15}", "\\dfrac{\\sqrt{15}}8"], 20], "直角三角形 $PAH$ に三平方の定理を使います。"],
       ["PH=□", [21]],
       ["V=\\dfrac13\\cdot □\\cdot □|=□", [["\\dfrac{3\\sqrt{15}}4", "\\dfrac{3\\sqrt{15}}{16}", "\\dfrac8{\\sqrt{15}}"], ["\\sqrt{\\dfrac{11}{15}}", "\\dfrac{11}{15}", "\\sqrt5"], 24], "三角錐の体積は $V=\\dfrac13 S\\cdot PH$ です。底面積と高さを順に代入します。"],
@@ -530,7 +533,7 @@ const lessons:Record<string,Lesson> = {
       ["\\tan30^\\circ=□", [4]],
       ["AH=□\\div □|=□", [["50", "30", "45"], ["\\dfrac1{\\sqrt3}", "\\sqrt3", "1"], 6], "$AH$ について解き、塔の高さと正接の値を順に入れます。"],
       ["$AH$ と $BH$ の間の角は【】です。", [7], "水平面上の三角形 $AHB$ に注目します。"],
-      ["AB^2=(□)^2+□^2|-2\\cdot #1\\cdot #2\\cos □", [["50\\sqrt3", "50", "\\dfrac{50}{\\sqrt3}"], ["50", "50\\sqrt3", "100"], ["30^\\circ", "45^\\circ", "60^\\circ"]], "水平面上の $\\triangle AHB$ に余弦定理を使います。|$$AB^2=AH^2+BH^2-2AH\\cdot BH\\cos\\angle  BHA|$AH,BH$ と地上の角を順に入れます。"],
+      ["AB^2=(□)^2+□^2|-2\\cdot #1\\cdot #2\\cos □", [["50\\sqrt3", "50", "\\dfrac{50}{\\sqrt3}"], ["50", "50\\sqrt3", "100"], ["30^\\circ", "45^\\circ", "60^\\circ"]], "水平面上の $\\triangle AHB$ に余弦定理を使います。$AH,BH$ と地上の角を順に入れます。"],
       ["AB^2=□-□|=□", [8, 9, 11], "平方の和と余弦を含む項をそれぞれ計算します。"],
       ["AB=\\sqrt{2500}=□\\,\\mathrm{m}", [13]],
     ],
@@ -539,7 +542,7 @@ const lessons:Record<string,Lesson> = {
     revision:5, count:8, rows:[
       ["AH=BH=\\dfrac{h}{\\tan45^\\circ}|=\\dfrac{h}{□}|=□", [["1", "\\sqrt3", "\\dfrac1{\\sqrt3}"], 1], "山頂 $D$ の真下を $H$、高さを $h$ とします。仰角の正接は高さを水平距離で割った値です。"],
       ["CH=\\dfrac{h}{\\tan30^\\circ}|=\\dfrac{h}{□}|=□", [["\\dfrac1{\\sqrt3}", "\\sqrt3", "1"], 2], "地点 $C$ からの仰角を使います。"],
-      ["\\cos\\angle  BAH=\\dfrac{□^2+□^2-#2^2}{2\\cdot #1\\cdot #2}|=□", [["100", "200", "50"], ["h", "\\sqrt3h", "2h"], 3], "$A$ から見て $B,C$ は同じ方向なので、$\\angle  BAH=\\angle  CAH$ です。$\\triangle ABH$ で余弦定理を使います。|$$\\cos\\angle  BAH=\\dfrac{AB^2+AH^2-BH^2}{2AB\\cdot AH}|$AB,AH,BH$ を順に入れます。"],
+      ["\\cos\\angle  BAH=\\dfrac{□^2+□^2-#2^2}{2\\cdot #1\\cdot #2}|=□", [["100", "200", "50"], ["h", "\\sqrt3h", "2h"], 3], "$A$ から見て $B,C$ は同じ方向なので、$\\angle  BAH=\\angle  CAH$ です。$\\triangle ABH$ では $AH=BH$ なので、余弦定理に $AB,AH$ の順に代入します。"],
       ["AC=AB+BC=□", [["200", "100", "300"]], "次は $\\triangle ACH$ に必要な距離と、対辺の平方を求めます。"],
       ["CH^2=(\\sqrt3h)^2=□", [["3h^2", "\\sqrt3h^2", "9h^2"]]],
       ["\\cos\\angle  CAH=\\dfrac{□^2+□^2-□}{2\\cdot #1\\cdot #2}|=□", [["200", "100", "50"], ["h", "2h", "\\sqrt3h"], ["3h^2", "9h^2", "h^2"], 4], "先ほどと同様に $AC,AH$ と $CH^2$ を用います。"],
@@ -552,7 +555,7 @@ const lessons:Record<string,Lesson> = {
     revision:5, count:6, rows:[
       ["2\\pi \\cdot □\\cdot \\dfrac{x}{360}=2\\pi \\cdot □", [["3", "1", "2"], ["1", "3", "2"]], "展開した扇形の半径は母線の長さです。中心角を $x^\\circ$ とすると、弧の長さは底面の円周に等しくなります。母線、底面の半径の順に入れます。"],
       ["x=360\\cdot \\dfrac13=□", [2], "底面の半径と母線の比を使って中心角を求めます。"],
-      ["(AA')^2=□^2+#1^2-2\\cdot #1^2\\cdot (□)|=□", [["3", "1", "6"], ["-\\dfrac12", "\\dfrac12", "\\dfrac{\\sqrt3}2"], 4], "展開図で $A$ と $A'$ を結ぶ線分が最短です。二辺がどちらも母線の長さ $l$ なので、余弦定理より、|$$(AA')^2=l^2+l^2-2l^2\\cos x^\\circ|母線の長さと中心角の余弦を入れます。"],
+      ["(AA')^2=□^2+#1^2-2\\cdot #1^2\\cdot (□)|=□", [["3", "1", "6"], ["-\\dfrac12", "\\dfrac12", "\\dfrac{\\sqrt3}2"], 4], "展開図で $A$ と $A'$ を結ぶ線分が最短です。二辺の長さはどちらも母線の長さ $l$ です。余弦定理に母線の長さと中心角の余弦を代入します。"],
       ["AA'=\\sqrt{27}=□", [6]],
     ],
   },
@@ -562,7 +565,7 @@ const lessons:Record<string,Lesson> = {
       ["OP=\\dfrac{OB}2=□", [3], "$P$ は母線 $OB$ の中点です。"],
       ["360^\\circ\\cdot \\dfrac{□}{□}|=□", [["4", "6", "3"], ["6", "4", "3"], 4], "展開した扇形の弧の長さは底面の円周です。中心角は、底面の半径と母線の長さの比を使って求めます。"],
       ["\\angle  AOP=\\dfrac{240^\\circ}2=□", [5], "$A,B$ は底面の直径の両端なので、対応する弧は扇形の弧の半分です。"],
-      ["AP^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot (□)|=36+9+□|=□", [["6", "4", "3"], ["3", "6", "4"], 6, ["18", "-18", "36"], 8], "展開図で $A$ と $P$ を結ぶ線分が最短です。余弦定理より、|$$AP^2=OA^2+OP^2-2OA\\cdot OP\\cos\\angle  AOP|$OA,OP$ と $\\angle  AOP$ の余弦を順に入れます。"],
+      ["AP^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot (□)|=36+9+□|=□", [["6", "4", "3"], ["3", "6", "4"], 6, ["18", "-18", "36"], 8], "展開図で $A$ と $P$ を結ぶ線分が最短です。余弦定理に $OA,OP$ と $\\angle  AOP$ の余弦を順に代入します。"],
       ["AP=\\sqrt{63}=□", [10]],
     ],
   },
@@ -624,7 +627,7 @@ const lessons:Record<string,Lesson> = {
   },
   'math-trig-practice-exercise-29-1': {
     revision:4, count:2, rows:[
-      ["2R=2\\cdot □|=□", [["15", "10", "30"], 1], "正弦定理で $BC$ と角 $A$ を結びます。|$$\\dfrac{BC}{\\sin A}=\\dfrac{CA}{\\sin B}=\\dfrac{AB}{\\sin C}=2R|まず、外接円の直径を求めます。"],
+      ["2R=2\\cdot □|=□", [["15", "10", "30"], 1], "正弦定理で $BC$ と角 $A$ を結びます。まず、外接円の直径を求めます。"],
       ["\\sin A=\\dfrac{BC}{2R}|=\\dfrac{□}{□}|=□", [["10", "15", "30"], ["30", "15", "10"], 2], "角 $A$ の対辺と外接円の直径を代入します。"],
     ],
   },
@@ -632,7 +635,7 @@ const lessons:Record<string,Lesson> = {
     revision:5, count:9, rows:[
       ["\\sin B=\\sqrt{1-\\Bigl(□\\Bigr)^2}|=□", [["\\dfrac35", "\\dfrac45", "\\dfrac53"], 2], "角 $B$ は三角形の内角です。与えられた余弦を使い、正の平方根をとります。"],
       ["AC=2R\\sin B|=□\\cdot □|=□", [["30", "15", "10"], ["\\dfrac45", "\\dfrac35", "\\dfrac13"], 4], "（1）と同じ正弦定理を使います。直径と $\\sin B$ を順に入れます。"],
-      ["□^2=x^2+□^2|-2x\\cdot #2\\cdot □", [["24", "30", "10"], ["10", "24", "15"], ["\\dfrac35", "\\dfrac45", "\\dfrac13"]], "$AB=x$ とおきます。角 $B$ の対辺は $AC$ なので、余弦定理より、|$$AC^2=x^2+BC^2-2x\\cdot BC\\cos B|$AC,BC,\\cos B$ の順に代入します。"],
+      ["□^2=x^2+□^2|-2x\\cdot #2\\cdot □", [["24", "30", "10"], ["10", "24", "15"], ["\\dfrac35", "\\dfrac45", "\\dfrac13"]], "$AB=x$ とおきます。角 $B$ の対辺は $AC$ です。余弦定理に $AC,BC,\\cos B$ の順に代入します。"],
       ["x^2-□x-□=0", [["12", "6", "16"], ["476", "576", "676"]], "すべての項を右辺に集めて整理します。"],
       ["(x-□)^2=476+#1^2|=□", [["6", "12", "3"], 7], "平方完成のため、一次の係数の半分を二乗して両辺に加えます。"],
       ["x=6\\pm \\sqrt{512}=□", [8]],
@@ -715,7 +718,7 @@ const lessons:Record<string,Lesson> = {
       ["BP=□\\cdot □|=□", [["6", "8", "4"], ["\\dfrac12", "2", "\\dfrac23"], 6], "対応する辺 $A_1M$ に相似比を掛けます。"],
       ["S_{ABP}=\\dfrac12\\cdot □\\cdot □\\cdot \\sin □|=□", [["4", "3", "6"], ["3", "6", "8"], ["60^\\circ", "30^\\circ", "120^\\circ"], 8], "$\\triangle ABP$ では $\\angle  ABP=60^\\circ$ です。面積の公式 $S_{ABP}=\\dfrac12 AB\\cdot BP\\sin\\angle  ABP$ を使います。"],
       ["\\angle A_2A_1M=□", [9], "次に、最短経路の長さを余弦定理で求めます。"],
-      ["A_2M^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot □|=□", [["8", "6", "4"], ["6", "8", "3"], 10, 11], "展開図で、二辺とその間の角が分かるので余弦定理を使います。|$$A_2M^2=A_2A_1^2+A_1M^2-2A_2A_1\\cdot A_1M\\cos\\angle  A_2A_1M|$A_2A_1,A_1M$ の長さと余弦の値を順に代入します。"],
+      ["A_2M^2=□^2+□^2|-2\\cdot #1\\cdot #2\\cdot □|=□", [["8", "6", "4"], ["6", "8", "3"], 10, 11], "展開図で、二辺とその間の角が分かるので余弦定理を使います。$A_2A_1,A_1M$ の長さと余弦の値を順に代入します。"],
       ["A_2M=\\sqrt{52}=□", [13]],
       ["$\\triangle A_1A_2M$ で、その角の対辺は【】です。", [14], "最後に、展開図で $\\angle  BAP$ に対応する角に注目します。"],
       ["\\cos\\angle  BAP=\\dfrac{□+□-□}{2\\cdot □\\cdot □}|=□", [["64", "8", "36"], ["52", "36", "64"], ["36", "6", "52"], ["8", "64", "6"], ["2\\sqrt{13}", "52", "6"], 16], "今度は $A_2$ の角を求めます。分子には $A_2A_1,A_2M,A_1M$ の平方を、分母には角をはさむ二辺の長さを入れます。"],
