@@ -1,0 +1,1599 @@
+[
+  {
+    "questionId": "math-plane-proto-median-relay",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "median-relay-proof-prompt",
+    "criterionIds": [
+      "median-relay-proof-c1",
+      "median-relay-proof-c2",
+      "median-relay-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-parallel-gauge",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "parallel-gauge-proof-prompt",
+    "criterionIds": [
+      "parallel-gauge-proof-c1",
+      "parallel-gauge-proof-c2",
+      "parallel-gauge-proof-c3"
+    ],
+    "finalFigureId": "parallel-gauge-gauge-mid"
+  },
+  {
+    "questionId": "math-plane-proto-secant-audit",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "secant-audit-proof-prompt",
+    "criterionIds": [
+      "secant-audit-proof-c1",
+      "secant-audit-proof-c2",
+      "secant-audit-proof-c3"
+    ],
+    "finalFigureId": "secant-audit-secant-ratio"
+  },
+  {
+    "questionId": "math-plane-proto-arc-center-search",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "arc-center-search-proof-prompt",
+    "criterionIds": [
+      "arc-center-search-proof-c1",
+      "arc-center-search-proof-c2",
+      "arc-center-search-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-fence-survey",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "fence-survey-proof-prompt",
+    "criterionIds": [
+      "fence-survey-proof-c1",
+      "fence-survey-proof-c2",
+      "fence-survey-proof-c3"
+    ],
+    "finalFigureId": "fence-survey-fence-verified"
+  },
+  {
+    "questionId": "math-plane-proto-transversal-change-frame",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "hotspots": [
+      {
+        "blankId": "transversal-change-frame-b1",
+        "assetId": "transversal-change-frame-transect",
+        "points": [
+          {
+            "optionId": "transversal-change-frame-b1-o1",
+            "x": 0.48295454545454547,
+            "y": 0.48853211009174313
+          },
+          {
+            "optionId": "transversal-change-frame-b1-o2",
+            "x": 0.5776420454545454,
+            "y": 0.37922018348623854
+          },
+          {
+            "optionId": "transversal-change-frame-b1-o3",
+            "x": 0.19886363636363635,
+            "y": 0.8165137614678899
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-exit-marker",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "relatedQuestionIds": [
+      "math-plane-proto-crossing-bearings"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-crossing-bearings",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "relatedQuestionIds": [
+      "math-plane-proto-exit-marker"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-dock-pivot",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-receiver-triad",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-cut-pair",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "cut-pair-proof-prompt",
+    "criterionIds": [
+      "cut-pair-proof-c1",
+      "cut-pair-proof-c2",
+      "cut-pair-proof-c3",
+      "cut-pair-proof-c4"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-compass-traces",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "compass-traces-proof-prompt",
+    "criterionIds": [
+      "compass-traces-proof-c1",
+      "compass-traces-proof-c2",
+      "compass-traces-proof-c3"
+    ],
+    "finalFigureId": "compass-traces-trace-circle"
+  },
+  {
+    "questionId": "math-plane-proto-fraction-jig",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "fraction-jig-proof-prompt",
+    "criterionIds": [
+      "fraction-jig-proof-c1",
+      "fraction-jig-proof-c2",
+      "fraction-jig-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-scale-extension",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "scale-extension-proof-prompt",
+    "criterionIds": [
+      "scale-extension-proof-c1",
+      "scale-extension-proof-c2",
+      "scale-extension-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-division-pair-construction",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "division-pair-construction-proof-prompt",
+    "criterionIds": [
+      "division-pair-construction-proof-c1",
+      "division-pair-construction-proof-c2",
+      "division-pair-construction-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-division-quota",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "division-quota-proof-prompt",
+    "criterionIds": [
+      "division-quota-proof-c1",
+      "division-quota-proof-c2",
+      "division-quota-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-split-gap",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "split-gap-proof-prompt",
+    "criterionIds": [
+      "split-gap-proof-c1",
+      "split-gap-proof-c2",
+      "split-gap-proof-c3"
+    ],
+    "finalFigureId": "split-gap-split-scale"
+  },
+  {
+    "questionId": "math-plane-proto-scale-ledger",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "scale-ledger-proof-prompt",
+    "criterionIds": [
+      "scale-ledger-proof-c1",
+      "scale-ledger-proof-c2",
+      "scale-ledger-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-junction-cards",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "junction-cards-proof-prompt",
+    "criterionIds": [
+      "junction-cards-proof-c1",
+      "junction-cards-proof-c2",
+      "junction-cards-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-ceva-ratio-audit",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "ceva-ratio-audit-ratio-final"
+  },
+  {
+    "questionId": "math-plane-proto-map-boundary",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "map-boundary-proof-prompt",
+    "criterionIds": [
+      "map-boundary-proof-c1",
+      "map-boundary-proof-c2",
+      "map-boundary-proof-c3"
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-area-junction-plan",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "area-junction-plan-proof-prompt",
+    "criterionIds": [
+      "area-junction-plan-proof-c1",
+      "area-junction-plan-proof-c2",
+      "area-junction-plan-proof-c3"
+    ],
+    "finalFigureId": "area-junction-plan-area-all"
+  },
+  {
+    "questionId": "math-plane-proto-junction-parameters",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "junction-parameters-proof-prompt",
+    "criterionIds": [
+      "junction-parameters-proof-c1",
+      "junction-parameters-proof-c2",
+      "junction-parameters-proof-c3"
+    ],
+    "finalFigureId": "junction-parameters-cards-reverse"
+  },
+  {
+    "questionId": "math-plane-proto-contact-budget",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "contact-budget-proof-prompt",
+    "criterionIds": [
+      "contact-budget-proof-c1",
+      "contact-budget-proof-c2",
+      "contact-budget-proof-c3"
+    ],
+    "finalFigureId": "contact-budget-contact-limits"
+  },
+  {
+    "questionId": "math-plane-proto-incircle-ledger",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-tangent-model",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "tangent-model-proof-prompt",
+    "criterionIds": [
+      "tangent-model-proof-c1",
+      "tangent-model-proof-c2",
+      "tangent-model-proof-c3"
+    ],
+    "modelCheckAfterStep": 3
+  },
+  {
+    "questionId": "math-plane-proto-extension-fork",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "extension-fork-proof-prompt",
+    "criterionIds": [
+      "extension-fork-proof-c1",
+      "extension-fork-proof-c2",
+      "extension-fork-proof-c3"
+    ],
+    "finalFigureId": "extension-fork-fork-right",
+    "views": {
+      "afterStep": 1,
+      "groupLabel": "方向と特例を比較",
+      "baseLabel": "この段階の図",
+      "options": [
+        {
+          "assetId": "extension-fork-fork-forward",
+          "label": "正方向",
+          "alt": "正方向の E で比較する配置。"
+        },
+        {
+          "assetId": "extension-fork-fork-back",
+          "label": "逆方向",
+          "alt": "この図では C–D–F。F は C から D に向かう半直線上にある。"
+        }
+      ]
+    }
+  },
+  {
+    "questionId": "math-plane-proto-unmarked-rim",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "unmarked-rim-proof-prompt",
+    "criterionIds": [
+      "unmarked-rim-proof-c1",
+      "unmarked-rim-proof-c2",
+      "unmarked-rim-proof-c3",
+      "unmarked-rim-proof-c4"
+    ],
+    "finalFigureId": "unmarked-rim-rim-hex",
+    "views": {
+      "afterStep": 2,
+      "groupLabel": "中心を復元する方法",
+      "baseLabel": "現在の作図",
+      "options": [
+        {
+          "assetId": "unmarked-rim-rim-bisectors",
+          "label": "二弦を使う",
+          "alt": "異なる二弦の垂直二等分線とその交点 O。"
+        }
+      ]
+    },
+    "regularHexagon": true
+  },
+  {
+    "questionId": "math-plane-proto-tangent-spans",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-tangent-junction",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-chord-probe",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-orthogonal-panels",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-200-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-200-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-200-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-201-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-201-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-201-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-203-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-203-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-power-203-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-circle-angle-194-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-circle-angle-194-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-circle-angle-197-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-circle-angle-197-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-circle-angle-197-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  },
+  {
+    "questionId": "math-plane-proto-converse-power-205",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "converse-power-205-converse-power-205-4"
+  },
+  {
+    "questionId": "math-plane-proto-converse-power-206",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "converse-power-206-converse-power-206-2"
+  },
+  {
+    "questionId": "math-plane-proto-right-circle-192",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "right-circle-192-right-circle-192-2"
+  },
+  {
+    "questionId": "math-plane-proto-right-circle-193",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "right-circle-193-right-circle-193-2"
+  },
+  {
+    "questionId": "math-plane-proto-inscribed-182-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "inscribed-182-1-inscribed-182-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-inscribed-182-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "inscribed-182-2-inscribed-182-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-inscribed-184-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "inscribed-184-1-inscribed-184-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-inscribed-184-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "inscribed-184-2-inscribed-184-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-inscribed-188-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "inscribed-188-1-inscribed-188-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-inscribed-189-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "inscribed-189-1-inscribed-189-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-angle-185-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "cyclic-angle-185-1-cyclic-angle-185-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-angle-185-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "cyclic-angle-185-2-cyclic-angle-185-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-angle-185-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "cyclic-angle-185-3-cyclic-angle-185-3-2"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-angle-186-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "cyclic-angle-186-1-cyclic-angle-186-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-angle-186-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "cyclic-angle-186-2-cyclic-angle-186-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-angle-186-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "cyclic-angle-186-3-cyclic-angle-186-3-2"
+  },
+  {
+    "questionId": "math-plane-proto-angle-synthesis-183-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "angle-synthesis-183-1-angle-synthesis-183-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-angle-synthesis-183-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "angle-synthesis-183-2-angle-synthesis-183-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-angle-synthesis-183-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "angle-synthesis-183-3-angle-synthesis-183-3-2"
+  },
+  {
+    "questionId": "math-plane-proto-angle-synthesis-187-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "angle-synthesis-187-1-angle-synthesis-187-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-angle-synthesis-190-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "angle-synthesis-190-1-angle-synthesis-190-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-angle-synthesis-190-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "angle-synthesis-190-2-angle-synthesis-190-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-two-circle-207-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "two-circle-207-1-two-circle-207-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-two-circle-207-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "two-circle-207-2-two-circle-207-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-two-circle-207-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "two-circle-207-3-two-circle-207-3-2"
+  },
+  {
+    "questionId": "math-plane-proto-two-circle-207-4",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "two-circle-207-4-two-circle-207-4-2"
+  },
+  {
+    "questionId": "math-plane-proto-two-circle-207-5",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "two-circle-207-5-two-circle-207-5-2"
+  },
+  {
+    "questionId": "math-plane-proto-two-circle-208",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "two-circle-208-two-circle-208-2"
+  },
+  {
+    "questionId": "math-plane-proto-circle-metric-211",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "circle-metric-211-circle-metric-211-3"
+  },
+  {
+    "questionId": "math-plane-proto-circle-metric-204",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "circle-metric-204-circle-metric-204-3"
+  },
+  {
+    "questionId": "math-plane-proto-circle-metric-14",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "circle-metric-14-circle-metric-14-3"
+  },
+  {
+    "questionId": "math-plane-proto-construction-212",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-212-construction-212-2"
+  },
+  {
+    "questionId": "math-plane-proto-construction-220",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-220-construction-220-2"
+  },
+  {
+    "questionId": "math-plane-proto-compass-213",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "compass-213-compass-213-3"
+  },
+  {
+    "questionId": "math-plane-proto-compass-218",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "compass-218-compass-218-2"
+  },
+  {
+    "questionId": "math-plane-proto-compass-221",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "compass-221-compass-221-3"
+  },
+  {
+    "questionId": "math-plane-proto-triangle-side-174",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "triangle-side-174-triangle-side-174-1"
+  },
+  {
+    "questionId": "math-plane-proto-triangle-side-179",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "triangle-side-179-triangle-side-179-2"
+  },
+  {
+    "questionId": "math-plane-proto-centers-160",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "centers-160-proof-prompt",
+    "criterionIds": [
+      "centers-160-proof-c1",
+      "centers-160-proof-c2",
+      "centers-160-proof-c3"
+    ],
+    "finalFigureId": "centers-160-centers-160-1"
+  },
+  {
+    "questionId": "math-plane-proto-centers-157",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "centers-157-centers-157-2"
+  },
+  {
+    "questionId": "math-plane-proto-centers-161",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "centers-161-centers-161-2"
+  },
+  {
+    "questionId": "math-plane-proto-triangle-ratio-166",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "triangle-ratio-166-triangle-ratio-166-4"
+  },
+  {
+    "questionId": "math-plane-proto-triangle-ratio-156",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "triangle-ratio-156-triangle-ratio-156-4"
+  },
+  {
+    "questionId": "math-plane-proto-line-ratio-151-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "line-ratio-151-1-line-ratio-151-1-3"
+  },
+  {
+    "questionId": "math-plane-proto-line-ratio-151-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "line-ratio-151-2-line-ratio-151-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-line-ratio-152",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "line-ratio-152-line-ratio-152-10"
+  },
+  {
+    "questionId": "math-plane-proto-chapter-ratio-12-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "chapter-ratio-12-1-chapter-ratio-12-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-chapter-ratio-12-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "chapter-ratio-12-2-chapter-ratio-12-2-3"
+  },
+  {
+    "questionId": "math-plane-proto-chapter-ratio-12-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "chapter-ratio-12-3-chapter-ratio-12-3-3"
+  },
+  {
+    "questionId": "math-plane-proto-center-angles-154",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "center-angles-154-center-angles-154-4"
+  },
+  {
+    "questionId": "math-plane-proto-center-angles-155",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "center-angles-155-center-angles-155-4"
+  },
+  {
+    "questionId": "math-plane-proto-chapter-proof-11",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "chapter-proof-11-proof-prompt",
+    "criterionIds": [
+      "chapter-proof-11-proof-c1",
+      "chapter-proof-11-proof-c2",
+      "chapter-proof-11-proof-c3"
+    ],
+    "finalFigureId": "chapter-proof-11-chapter-proof-11-2"
+  },
+  {
+    "questionId": "math-plane-proto-chapter-proof-16-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "chapter-proof-16-1-proof-prompt",
+    "criterionIds": [
+      "chapter-proof-16-1-proof-c1",
+      "chapter-proof-16-1-proof-c2",
+      "chapter-proof-16-1-proof-c3"
+    ],
+    "finalFigureId": "chapter-proof-16-1-chapter-proof-16-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-chapter-proof-16-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "chapter-proof-16-2-proof-prompt",
+    "criterionIds": [
+      "chapter-proof-16-2-proof-c1",
+      "chapter-proof-16-2-proof-c2",
+      "chapter-proof-16-2-proof-c3"
+    ],
+    "finalFigureId": "chapter-proof-16-2-chapter-proof-16-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-center-proof-163",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "center-proof-163-proof-prompt",
+    "criterionIds": [
+      "center-proof-163-proof-c1",
+      "center-proof-163-proof-c2",
+      "center-proof-163-proof-c3"
+    ],
+    "finalFigureId": "center-proof-163-center-proof-163-1"
+  },
+  {
+    "questionId": "math-plane-proto-center-proof-159",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "center-proof-159-proof-prompt",
+    "criterionIds": [
+      "center-proof-159-proof-c1",
+      "center-proof-159-proof-c2",
+      "center-proof-159-proof-c3"
+    ],
+    "finalFigureId": "center-proof-159-center-proof-159-1"
+  },
+  {
+    "questionId": "math-plane-proto-planar-proof-173",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "planar-proof-173-proof-prompt",
+    "criterionIds": [
+      "planar-proof-173-proof-c1",
+      "planar-proof-173-proof-c2",
+      "planar-proof-173-proof-c3"
+    ],
+    "finalFigureId": "planar-proof-173-planar-proof-173-2"
+  },
+  {
+    "questionId": "math-plane-proto-planar-proof-15",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "planar-proof-15-proof-prompt",
+    "criterionIds": [
+      "planar-proof-15-proof-c1",
+      "planar-proof-15-proof-c2",
+      "planar-proof-15-proof-c3"
+    ],
+    "finalFigureId": "planar-proof-15-planar-proof-15-3"
+  },
+  {
+    "questionId": "math-plane-proto-triangle-order-162",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "triangle-order-162-triangle-order-162-4"
+  },
+  {
+    "questionId": "math-plane-proto-triangle-order-175",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "triangle-order-175-triangle-order-175-4"
+  },
+  {
+    "questionId": "math-plane-proto-triangle-order-176",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "triangle-order-176-triangle-order-176-2"
+  },
+  {
+    "questionId": "math-plane-proto-tangent-proof-165",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "tangent-proof-165-proof-prompt",
+    "criterionIds": [
+      "tangent-proof-165-proof-c1",
+      "tangent-proof-165-proof-c2",
+      "tangent-proof-165-proof-c3"
+    ],
+    "finalFigureId": "tangent-proof-165-tangent-proof-165-2"
+  },
+  {
+    "questionId": "math-plane-proto-tangent-proof-196",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "tangent-proof-196-proof-prompt",
+    "criterionIds": [
+      "tangent-proof-196-proof-c1",
+      "tangent-proof-196-proof-c2",
+      "tangent-proof-196-proof-c3"
+    ],
+    "finalFigureId": "tangent-proof-196-tangent-proof-196-2"
+  },
+  {
+    "questionId": "math-plane-proto-tangent-proof-199",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "tangent-proof-199-proof-prompt",
+    "criterionIds": [
+      "tangent-proof-199-proof-c1",
+      "tangent-proof-199-proof-c2",
+      "tangent-proof-199-proof-c3"
+    ],
+    "finalFigureId": "tangent-proof-199-tangent-proof-199-2"
+  },
+  {
+    "questionId": "math-plane-proto-bisector-root-153",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "bisector-root-153-proof-prompt",
+    "criterionIds": [
+      "bisector-root-153-proof-c1",
+      "bisector-root-153-proof-c2",
+      "bisector-root-153-proof-c3"
+    ],
+    "finalFigureId": "bisector-root-153-bisector-root-153-5"
+  },
+  {
+    "questionId": "math-plane-proto-bisector-root-164",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "bisector-root-164-proof-prompt",
+    "criterionIds": [
+      "bisector-root-164-proof-c1",
+      "bisector-root-164-proof-c2",
+      "bisector-root-164-proof-c3"
+    ],
+    "finalFigureId": "bisector-root-164-bisector-root-164-3"
+  },
+  {
+    "questionId": "math-plane-proto-bisector-root-217-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "bisector-root-217-1-proof-prompt",
+    "criterionIds": [
+      "bisector-root-217-1-proof-c1",
+      "bisector-root-217-1-proof-c2",
+      "bisector-root-217-1-proof-c3"
+    ],
+    "finalFigureId": "bisector-root-217-1-bisector-root-217-1-3"
+  },
+  {
+    "questionId": "math-plane-proto-bisector-root-217-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "bisector-root-217-2-proof-prompt",
+    "criterionIds": [
+      "bisector-root-217-2-proof-c1",
+      "bisector-root-217-2-proof-c2",
+      "bisector-root-217-2-proof-c3"
+    ],
+    "finalFigureId": "bisector-root-217-2-bisector-root-217-2-3"
+  },
+  {
+    "questionId": "math-plane-proto-path-circle-181",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "path-circle-181-path-circle-181-3"
+  },
+  {
+    "questionId": "math-plane-proto-path-circle-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "path-circle-2-proof-prompt",
+    "criterionIds": [
+      "path-circle-2-proof-c1",
+      "path-circle-2-proof-c2",
+      "path-circle-2-proof-c3"
+    ],
+    "finalFigureId": "path-circle-2-path-circle-2-4"
+  },
+  {
+    "questionId": "math-plane-proto-path-circle-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "path-circle-3-proof-prompt",
+    "criterionIds": [
+      "path-circle-3-proof-c1",
+      "path-circle-3-proof-c2",
+      "path-circle-3-proof-c3"
+    ],
+    "finalFigureId": "path-circle-3-path-circle-3-4"
+  },
+  {
+    "questionId": "math-plane-proto-power-point-21-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "power-point-21-1-power-point-21-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-power-point-21-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "power-point-21-2-power-point-21-2-2"
+  },
+  {
+    "questionId": "math-plane-proto-power-point-23-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "power-point-23-1-power-point-23-1-2"
+  },
+  {
+    "questionId": "math-plane-proto-power-point-23-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "power-point-23-2-power-point-23-2-4"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-13-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "cyclic-13-1-cyclic-13-1-4"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-13-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "cyclic-13-2-cyclic-13-2-6"
+  },
+  {
+    "questionId": "math-plane-proto-cyclic-16",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "cyclic-16-proof-prompt",
+    "criterionIds": [
+      "cyclic-16-proof-c1",
+      "cyclic-16-proof-c2",
+      "cyclic-16-proof-c3"
+    ],
+    "finalFigureId": "cyclic-16-cyclic-16-4"
+  },
+  {
+    "questionId": "math-plane-proto-ratio-review-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "ratio-review-1-proof-prompt",
+    "criterionIds": [
+      "ratio-review-1-proof-c1",
+      "ratio-review-1-proof-c2",
+      "ratio-review-1-proof-c3"
+    ],
+    "finalFigureId": "ratio-review-1-ratio-review-1-4"
+  },
+  {
+    "questionId": "math-plane-proto-ratio-review-9",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "ratio-review-9-ratio-review-9-6"
+  },
+  {
+    "questionId": "math-plane-proto-ratio-review-s1e4",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "ratio-review-s1e4-ratio-review-s1e4-6"
+  },
+  {
+    "questionId": "math-plane-proto-ratio-review-s1e2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "ratio-review-s1e2-ratio-review-s1e2-6"
+  },
+  {
+    "questionId": "math-plane-proto-ratio-review-4",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "ratio-review-4-ratio-review-4-5"
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-150-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-150-1-3",
+    "hotspots": [
+      {
+        "blankId": "construction-and-review-150-1-b3",
+        "assetId": "construction-and-review-150-1-2",
+        "points": [
+          {
+            "optionId": "construction-and-review-150-1-b3-o2",
+            "x": 0.1388888888888889,
+            "y": 0.6111111111111112
+          },
+          {
+            "optionId": "construction-and-review-150-1-b3-o1",
+            "x": 0.42777777777777776,
+            "y": 0.6111111111111112
+          },
+          {
+            "optionId": "construction-and-review-150-1-b3-o3",
+            "x": 0.5722222222222222,
+            "y": 0.6111111111111112
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-150-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-150-2-3",
+    "hotspots": [
+      {
+        "blankId": "construction-and-review-150-2-b3",
+        "assetId": "construction-and-review-150-2-2",
+        "points": [
+          {
+            "optionId": "construction-and-review-150-2-b3-o1",
+            "x": 0.12857142857142856,
+            "y": 0.6111111111111112
+          },
+          {
+            "optionId": "construction-and-review-150-2-b3-o2",
+            "x": 0.4071428571428571,
+            "y": 0.6111111111111112
+          },
+          {
+            "optionId": "construction-and-review-150-2-b3-o3",
+            "x": 0.8714285714285714,
+            "y": 0.6111111111111112
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-150-3",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-150-3-3",
+    "hotspots": [
+      {
+        "blankId": "construction-and-review-150-3-b3",
+        "assetId": "construction-and-review-150-3-2",
+        "points": [
+          {
+            "optionId": "construction-and-review-150-3-b3-o2",
+            "x": 0.42777777777777776,
+            "y": 0.6111111111111112
+          },
+          {
+            "optionId": "construction-and-review-150-3-b3-o1",
+            "x": 0.5722222222222222,
+            "y": 0.6111111111111112
+          },
+          {
+            "optionId": "construction-and-review-150-3-b3-o3",
+            "x": 0.8611111111111112,
+            "y": 0.6111111111111112
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-150-4",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-150-4-3",
+    "hotspots": [
+      {
+        "blankId": "construction-and-review-150-4-b3",
+        "assetId": "construction-and-review-150-4-2",
+        "points": [
+          {
+            "optionId": "construction-and-review-150-4-b3-o2",
+            "x": 0.13333333333333333,
+            "y": 0.6111111111111112
+          },
+          {
+            "optionId": "construction-and-review-150-4-b3-o3",
+            "x": 0.6,
+            "y": 0.6111111111111112
+          },
+          {
+            "optionId": "construction-and-review-150-4-b3-o1",
+            "x": 0.8666666666666667,
+            "y": 0.6111111111111112
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-construction-1",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "construction-and-review-construction-1-proof-prompt",
+    "criterionIds": [
+      "construction-and-review-construction-1-proof-c1",
+      "construction-and-review-construction-1-proof-c2",
+      "construction-and-review-construction-1-proof-c3"
+    ],
+    "finalFigureId": "construction-and-review-construction-1-4"
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-construction-2",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "proofPromptId": "construction-and-review-construction-2-proof-prompt",
+    "criterionIds": [
+      "construction-and-review-construction-2-proof-c1",
+      "construction-and-review-construction-2-proof-c2",
+      "construction-and-review-construction-2-proof-c3"
+    ],
+    "finalFigureId": "construction-and-review-construction-2-4"
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-5",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-5-5"
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-end-1-a",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-end-1-a-2"
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-end-1-b",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-end-1-b-3"
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-tangent-metric",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-tangent-metric-4"
+  },
+  {
+    "questionId": "math-plane-proto-construction-and-review-tangent-positions",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct",
+    "finalFigureId": "construction-and-review-tangent-positions-5"
+  },
+  {
+    "questionId": "math-plane-proto-chapter-end-five-711",
+    "revision": 1,
+    "majorUnit": "geometric-properties",
+    "subcategory": "native-plane-prototype",
+    "visibility": "native-catalog",
+    "completionMode": "direct"
+  }
+]
