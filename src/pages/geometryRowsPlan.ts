@@ -184,6 +184,9 @@ function continuationRows(q: PublicPracticeQuestion): GeometryRow[] {
 // Calculation steps sit on either side of their source blank. Plan the
 // original rows first so formula references and figure anchors never drift.
 export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
+  // New worked solutions provide the left side once. Only explicit
+  // continuations join it, without applying the legacy per-index chains.
+  if (q.solutionSteps[0]?.id === 'substitution-step-1') return continuationRows(q)
   if ((q.questionId === 'math-trig-practice-practice-279-main' && q.blanks[1]?.id === 'calc-1-after-91') ||
       (q.questionId === 'math-trig-practice-practice-249-2' && q.blanks[0]?.id === 'trig-249-2-isolate-sin-square') ||
       (q.questionId === 'math-trig-practice-practice-259-main' && q.blanks[0]?.id === 'r07-p259-1-blank-2')) {
