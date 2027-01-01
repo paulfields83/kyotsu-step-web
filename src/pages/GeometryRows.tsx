@@ -37,8 +37,14 @@ const revisit: Record<string, number[]> = {
   '246-main':[5], '247-main':[11], '248-1':[5], '255-complete':[12], '261-2':[3], '249-1':[5], '249-2':[5], '249-3':[5], '249-4':[4],
   '249-5':[4], '249-6':[5], '259-main':[4], '272-1':[4], '272-2':[6], '274-1':[6],
   '274-2':[8], '287-am':[4], '303-main':[4], '306-1':[5], '313-main':[5],
-  'exercise-28-1':[10], 'exercise-30-main':[3], 'exercise-32-3':[3], 'exercise-34-1':[5,10],
+  'exercise-28-1':[10], 'exercise-30-main':[3], 'exercise-32-3':[3], 'exercise-34-1':[4,8],
   'geo-152-main':[4,7,9], 'geo-164-1':[2], 'geo-165-main':[2], 'geo-173-main':[2],
+}
+
+// The new sequences have different input counts from the legacy rows.
+const workedRevisit: Record<string,number[]> = {
+  '303-main':[4], '306-1':[6], '313-main':[6], 'exercise-30-main':[4],
+  'exercise-32-3':[3], 'exercise-34-1':[4,8],
 }
 
 function normalize(value: string) {
@@ -65,7 +71,8 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
   const { text } = useI18n()
   const key = exerciseKey(q.questionId)
   const given = initialFigure(q)
-  const triangleInputs = blanks[0]?.id === 'triangle-input-1'
+  const worked = !!q.solutionSteps[0]?.id.startsWith('worked-')
+  const triangleInputs = worked || blanks[0]?.id === 'triangle-input-1'
   const original = blanks.filter(b => !b.id.startsWith('calc-')).flatMap((blank,i) => blank.formulaTemplate ? [i] : [])
   function references(source: string) {
     return source.replace(/式\s*[(（](\d+)[)）]/g, (match, n) => {
@@ -124,7 +131,7 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
       const value = a?.resolved ? label(i).replace(/^\$|\$$/g,'') : '\\vphantom{A}\\phantom{00}'
       return '\\textcolor{' + ink + '}{\\boxed{' + value + '}}'
     })
-    const size = key === '280-2' && indices.length === 5 ? '\\small ' : ''
+    const size = ((worked && indices.length >= 4) || (key === '280-2' && indices.length === 5)) ? '\\small ' : ''
     const body = <InlineMath math={size + '\\displaystyle ' + latex} />
     return live ? <button type="button" key={id} className="gp-term gp-active" disabled={busy}
       aria-expanded={expanded} aria-controls={expanded ? optionId(blanks[current].id) : undefined}
@@ -138,13 +145,13 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
     const last = Math.min(current, end)
     const stepIds = Array.from({length:last-start+1}, (_,offset) => offset+start)
     const visible = terms.filter(term => {
-      if ((triangleInputs || key === '277-main') && term.includes('#')) return true
+      if ((!worked && triangleInputs || key === '277-main') && term.includes('#')) return true
       const first = term.match(/@(\d+)/)
       return !first || Number(first[1]) <= current + 1
     })
     // Carry the same annotated diagram forward, never a later construction.
-    const revisitAt = triangleInputs && key === '287-am' ? [11] : revisit[key]
-    const repeat = revisitAt?.includes((row.origins ? (row.source ?? -2) : start)+1)
+    const revisitAt = worked ? workedRevisit[key] : triangleInputs && key === '287-am' ? [11] : revisit[key]
+    const repeat = revisitAt?.includes(worked ? number ?? -1 : (row.origins ? (row.source ?? -2) : start)+1)
       ? q.solutionSteps.slice(0,start).flatMap(s => s.content)
         .filter(b => b.type === 'image').at(-1) ?? given : undefined
     const seen = new Set<string>()

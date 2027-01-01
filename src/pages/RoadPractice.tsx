@@ -7,7 +7,7 @@ import './road-practice.css'
 
 type Props = ComponentProps<typeof GeometryPracticeFlow>
 
-const ranges = [[0,4], [4,6], [6,8]] as const
+const originalRanges = [[0,4], [4,6], [6,8]] as const
 const defaultViews = [0,1,1,2,1,1,2,0]
 
 function RoadDiagram({index}: {index:number}) {
@@ -44,6 +44,11 @@ export function RoadPractice({question,answers,...flow}:Props) {
     text('$\\alpha=\\angle CBQ$ とするとき、$\\cos\\alpha$ を求めよ。',
       '设 $\\alpha=\\angle CBQ$，求 $\\cos\\alpha$。'),
   ]
+  // The eight diagram stages follow calculations, not individual inputs.
+  const worked = question.solutionSteps[0]?.id === 'worked-1-1'
+  const stage = (i:number) => worked ? Number(question.solutionSteps[i].id.split('-')[1])-1 : i
+  const boundary = (r:number) => question.solutionSteps.findIndex(step => step.id === 'worked-'+r+'-1')
+  const ranges = worked ? [[0,boundary(5)], [boundary(5),boundary(7)], [boundary(7),question.blanks.length]] : originalRanges
   const first = question.blanks.findIndex(b => !answers[b.id]?.resolved)
   const current = first < 0 ? question.blanks.length : first
   const active = ranges.findIndex(([,end]) => current < end)
@@ -71,7 +76,7 @@ export function RoadPractice({question,answers,...flow}:Props) {
       if (start > current) return null
       const partId = question.questionId + '-part-' + (i+1)
       const part = {...question, blanks:question.blanks.slice(start,end), solutionSteps:question.solutionSteps.slice(start,end)}
-      const diagramStep = Math.min(current,end-1)
+      const diagramStep = stage(Math.min(current,end-1))
       return <section className="geo-part" key={partId} ref={active===i ? target : undefined}
         aria-label={text('小問 ','小问 ')+(i+1)}>
         <div className="geo-part-prompt">

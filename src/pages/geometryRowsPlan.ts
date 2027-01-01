@@ -206,9 +206,30 @@ function continuationRows(q: PublicPracticeQuestion): GeometryRow[] {
   return rows
 }
 
+// In worked exercises each row is authored once. A square consumes one
+// input, a local #n only mirrors it. Road subquestions can therefore use
+// the same layout after their steps have been sliced for display.
+function workedRows(q: PublicPracticeQuestion): GeometryRow[] {
+  const rows: GeometryRow[] = []
+  let number = 0
+  for (let start = 0; start < q.blanks.length;) {
+    const formula = q.blanks[start].formulaTemplate
+    let next = start
+    const terms = formula ? formula.split('|').map(term => term
+      .replace(/#(\d+)/g, (_, n) => '#' + (start + Number(n)))
+      .replace(/□/g, () => '@' + (++next) + ' ').trim()) : []
+    if (!formula) next++
+    if (next <= start || next > q.blanks.length) throw new Error('Invalid geometry input count')
+    rows.push({start, end:next-1, terms, number:formula ? ++number : undefined})
+    start = next
+  }
+  return rows
+}
+
 // Calculation steps sit on either side of their source blank. Plan the
 // original rows first so formula references and figure anchors never drift.
 export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
+  if (q.solutionSteps[0]?.id.startsWith('worked-')) return workedRows(q)
   // New worked solutions provide the left side once. Only explicit
   // continuations join it, without applying the legacy per-index chains.
   if (q.solutionSteps[0]?.id === 'substitution-step-1') {

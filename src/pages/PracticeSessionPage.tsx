@@ -518,7 +518,7 @@ function PracticeSession({ questionId }: { questionId: string }) {
   const nextId = geometryRoute && order.includes(lastId) ? order[order.indexOf(lastId)+1] : undefined
   if (parts.length) return <GeometryExercise parts={parts} requestedId={questionId} order={order} nextId={nextId} />
   const sharedRoadStem = geometryFlow && question.questionId === 'math-trig-practice-exercise-28-1'
-    && question.blanks.length === 8 && question.blanks.every((blank,i) => blank.id === 'road28-' + (i+1))
+    && (question.solutionSteps[0]?.id === 'worked-1-1' || (question.blanks.length === 8 && question.blanks.every((blank,i) => blank.id === 'road28-' + (i+1))))
     ? question.stem.map(b => b.type === 'text' ? {...b, text:b.text.split('(1)')[0].trim()} : b)
     : undefined
   const PracticeFlow = sharedRoadStem ? RoadPractice : GeometryPracticeFlow
