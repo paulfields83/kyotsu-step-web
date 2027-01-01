@@ -65,6 +65,7 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
   const { text } = useI18n()
   const key = exerciseKey(q.questionId)
   const given = initialFigure(q)
+  const triangleInputs = blanks[0]?.id === 'triangle-input-1'
   const original = blanks.filter(b => !b.id.startsWith('calc-')).flatMap((blank,i) => blank.formulaTemplate ? [i] : [])
   function references(source: string) {
     return source.replace(/式\s*[(（](\d+)[)）]/g, (match, n) => {
@@ -107,10 +108,13 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
       {single[1] && <InlineMath math="=" />}{cell(Number(single[2])-1)}
       {single[3] && <InlineMath math={single[3]} />}
     </span>
+    // Mirrors show the same number and then the graded value, without
+    // creating a second active control or another answer in progress.
+    if (triangleInputs) source = source.replace(/#(\d+)/g, '@$1')
     const latex = source.replace(/@(\d+)/g, (_, n) => {
       const i = Number(n)-1
       const a = answers[blanks[i].id]
-      if ((key === '280-2' || key === '277-main') && !a?.resolved) {
+      if ((triangleInputs || key === '280-2' || key === '277-main') && !a?.resolved) {
         const mark = i < 9 ? '\\text{\\textcircled{' + n + '}}' : '\\text{(' + n + ')}'
         return i === current
           ? '\\colorbox{#245982}{\\textcolor{white}{' + mark + '}}'
@@ -134,12 +138,13 @@ export function GeometryRows({ question: q, rows, current, blanks, answers, busy
     const last = Math.min(current, end)
     const stepIds = Array.from({length:last-start+1}, (_,offset) => offset+start)
     const visible = terms.filter(term => {
-      if (key === '277-main' && term.includes('#')) return true
+      if ((triangleInputs || key === '277-main') && term.includes('#')) return true
       const first = term.match(/@(\d+)/)
       return !first || Number(first[1]) <= current + 1
     })
     // Carry the same annotated diagram forward, never a later construction.
-    const repeat = revisit[key]?.includes((row.origins ? (row.source ?? -2) : start)+1)
+    const revisitAt = triangleInputs && key === '287-am' ? [11] : revisit[key]
+    const repeat = revisitAt?.includes((row.origins ? (row.source ?? -2) : start)+1)
       ? q.solutionSteps.slice(0,start).flatMap(s => s.content)
         .filter(b => b.type === 'image').at(-1) ?? given : undefined
     const seen = new Set<string>()

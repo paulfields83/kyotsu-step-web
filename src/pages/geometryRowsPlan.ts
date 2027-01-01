@@ -118,6 +118,31 @@ function substitutionRows(q: PublicPracticeQuestion): GeometryRow[] | undefined 
     if (!terms.length) index++
     rows.push({ start, end: index - 1, terms })
   }
+  if (q.blanks[0]?.id === 'triangle-input-1') {
+    // Each square is graded once. #n mirrors that input in the product
+    // within this row. A new substitution on another row has its own ID.
+    switch (exerciseKey(q.questionId)) {
+      case 'example-41-main':
+        row(raw`\cos B=\dfrac{□^2+□^2-□^2}{2\cdot #1\cdot #2}`, raw`=\dfrac{9+7-4}{6\sqrt7}=□`)
+        row(raw`BM=\dfrac{BC}{2}=□`)
+        row(raw`AM^2=□^2+\Bigl(□\Bigr)^2`, raw`-2\cdot #6\cdot #7\cdot □`, raw`=9+\dfrac74-6=□`)
+        row('AM=□', '=□')
+        break
+      case '287-am':
+        row('c^2+a^2-b^2=□^2+□^2-□^2', '=□')
+        row(raw`\cos B=\dfrac{□}{2\cdot □\cdot □}`, '=□')
+        row(raw`BM=\dfrac{BC}{2}=\dfrac{□}{2}`, '=□')
+        row('AM^2=□^2+□^2', raw`-2\cdot #11\cdot #12\cdot □`, '=49+9-□', '=□')
+        row(raw`AM=\sqrt{28}=□`)
+        break
+      case '287-ad':
+        row(raw`BD=□\cdot\dfrac{□}{#2+□}`, '=□')
+        row('AD^2=□^2+□^2', raw`-2\cdot #5\cdot #6\cdot □`, '=49+4-□', '=□')
+        row('AD=□')
+        break
+    }
+    return index === q.blanks.length ? rows.map((r, i) => ({...r, number:i+1})) : undefined
+  }
   if (q.questionId === 'math-trig-practice-example-35-main' && q.blanks[3]?.id === 'tower-near-x') {
     row()
     row()
@@ -186,7 +211,10 @@ function continuationRows(q: PublicPracticeQuestion): GeometryRow[] {
 export function geometryRows(q: PublicPracticeQuestion): GeometryRow[] {
   // New worked solutions provide the left side once. Only explicit
   // continuations join it, without applying the legacy per-index chains.
-  if (q.solutionSteps[0]?.id === 'substitution-step-1') return continuationRows(q)
+  if (q.solutionSteps[0]?.id === 'substitution-step-1') {
+    if (q.blanks[0]?.id === 'triangle-input-1') return substitutionRows(q) ?? continuationRows(q)
+    return continuationRows(q)
+  }
   if ((q.questionId === 'math-trig-practice-practice-279-main' && q.blanks[1]?.id === 'calc-1-after-91') ||
       (q.questionId === 'math-trig-practice-practice-249-2' && q.blanks[0]?.id === 'trig-249-2-isolate-sin-square') ||
       (q.questionId === 'math-trig-practice-practice-259-main' && q.blanks[0]?.id === 'r07-p259-1-blank-2')) {
