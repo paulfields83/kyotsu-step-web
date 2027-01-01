@@ -6,7 +6,7 @@ type Step = PracticeQuestion['solutionSteps'][number]
 // supplies one answer, two distractors and a hint for one mathematical choice.
 type Choice = [answer: string, second: string, third: string, hint: string]
 type Row = [choice: number | Choice, template: string, lead?: string]
-type Plan = { revision: number; count: number; rows: Row[]; closing?: string }
+type Plan = { revision: number; count: number; priorRevision?: number; rows: Row[]; closing?: string }
 
 function blocks(id: string, lines = ''): Step['content'] {
   return lines.split('|').filter(Boolean).map((line, i) => line.startsWith('$$')
@@ -25,12 +25,13 @@ function createBlank(id: string, [answer, second, third, hint]: Choice): Blank {
 export function guideSubstitutions(q: PracticeQuestion): PracticeQuestion {
   const plan = plans[q.questionId]
   if (!plan || plan.revision !== q.revision || plan.count !== q.blanks.length) return q
+  const idPrefix = plan.priorRevision ? 'triangle-input-' : 'substitution-'
   const blanks: Blank[] = []
   const solutionSteps: Step[] = []
   for (const [i, [entry, template, lead]] of plan.rows.entries()) {
     const stepId = 'substitution-step-' + (i+1)
     const old = typeof entry === 'number' ? q.solutionSteps[entry-1] : undefined
-    const blank = typeof entry === 'number' ? q.blanks[entry-1] : createBlank('substitution-' + (i+1), entry)
+    const blank = typeof entry === 'number' ? q.blanks[entry-1] : createBlank(idPrefix + (i+1), entry)
     const marker = '【' + ('①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕㉖㉗㉘㉙㉚'[i] ?? (i+1)) + '】'
     const inline = template.includes('【】')
     const answer = blank.options.find(o => blank.correctOptionIds.includes(o.id))!
@@ -38,7 +39,7 @@ export function guideSubstitutions(q: PracticeQuestion): PracticeQuestion {
       formulaTemplate: inline ? undefined : template, explanation: answer.label})
     // In 287 the common angle is already known. Carry its construction
     // forward to the AD calculation instead of asking for the angle twice.
-    const diagram = q.questionId === 'math-trig-practice-practice-287-ad' && entry === 5
+    const diagram = q.questionId === 'math-trig-practice-practice-287-ad' && i === 4
       ? q.solutionSteps[3] : old
     const media = diagram?.content.filter(b => b.type === 'image' || b.type === 'table') ?? []
     const note = blank.hints?.[0] ?? old?.purpose ?? '式に代入して計算します。'
@@ -50,8 +51,9 @@ export function guideSubstitutions(q: PracticeQuestion): PracticeQuestion {
     ...(q.completionContent ?? []).filter(b => b.type === 'image' || b.type === 'table'),
     ...blocks('conclusion',plan.closing),
   ]
-  return {...q, blanks, solutionSteps, revision:q.revision+1,
-    previousVersions: [...(q.previousVersions ?? []), {questionId:q.questionId, revision:q.revision}],
+  const previousVersions = [...(q.previousVersions ?? []), {questionId:q.questionId, revision:q.revision}]
+  if (plan.priorRevision) previousVersions.push({questionId:q.questionId, revision:plan.priorRevision})
+  return {...q, blanks, solutionSteps, revision:(plan.priorRevision ?? q.revision)+1, previousVersions,
     refreshFeedbackOnUpgrade: plan.closing === undefined ? 'steps' : 'steps-and-ending',
     completionContent:completion?.length ? completion : undefined}
 }
@@ -119,33 +121,54 @@ const plans: Record<string, Plan> = {
     ],
   },
   'math-trig-practice-example-41-main': {
-    revision: 4, count: 6,
+    revision: 4, count: 6, priorRevision: 5,
     rows: [
-      [1, "\\cos B=\\frac{7+9-4}{2\\sqrt7\\cdot3}=□", "$\\triangle ABC$ と $\\triangle ABM$ では角 $B$ が共通です。まず $\\triangle ABC$ に余弦定理を使います。"],
-      [2, "BM=□", "$M$ は $BC$ の中点です。"],
-      [3, "AM^2=□", "次に、$\\triangle ABM$ で $AB$、$BM$ とその間の角を使います。|$$AM^2=AB^2+BM^2-2AB\\cdot BM\\cos B"],
-      [4, "=□"],
+      [["3", "\\sqrt7", "2", "$AB$ は角 $C$ の向かい側にある辺 $c$ です。"], "AB=□", "$\\triangle ABC$ と $\\triangle ABM$ では角 $B$ が共通です。まず、$\\triangle ABC$ に余弦定理を使います。|$$\\cos B=\\dfrac{AB^2+BC^2-AC^2}{2AB\\cdot BC}|$AB$、$BC$、$AC$ の順に辺の長さを代入しましょう。"],
+      [["\\sqrt7", "2", "3", "$BC$ は角 $A$ の向かい側にある辺 $a$ です。"], "BC=□"],
+      [["2", "3", "\\sqrt7", "$AC$ は角 $B$ の向かい側にある辺 $b$ です。"], "AC=□"],
+      [1, "\\cos B=\\dfrac{9+7-4}{6\\sqrt7}=□"],
+      [2, "BM=\\dfrac{BC}{2}=□", "$M$ は辺 $BC$ の中点なので、$BM$ の長さは $BC$ の半分です。"],
+      [["3", "2", "\\sqrt7", "$AB$ の長さは最初の三角形と同じです。"], "AB=□", "次に、$\\triangle ABM$ で $AM$ を求めます。余弦定理に $AB$、$BM$、$\\cos B$ の値を順に代入しましょう。"],
+      [["\\dfrac{\\sqrt7}{2}", "\\sqrt7", "\\dfrac72", "$BC$ 全体ではなく、中点 $M$ までの長さを使います。"], "BM=□"],
+      [["\\dfrac{2}{\\sqrt7}", "\\dfrac{1}{\\sqrt7}", "\\dfrac{\\sqrt7}{2}", "$\\angle ABM$ は $\\angle ABC$ と同じ角です。"], "\\cos B=□"],
+      [4, "AM^2=9+\\dfrac74-6=□"],
       [5, "AM=□"],
       [6, "=□"],
     ],
   },
   'math-trig-practice-practice-287-am': {
-    revision: 8, count: 7,
+    revision: 8, count: 7, priorRevision: 9,
     rows: [
-      [1, "c^2+a^2-b^2=7^2+6^2-5^2=□", "中線 $AM$ を求めるため、$\\triangle ABC$ と $\\triangle ABM$ に共通する角 $B$ に注目します。余弦定理の分子を計算すると、"],
-      [2, "\\cos B=\\dfrac{60}{2\\cdot 7\\cdot 6}=□"],
-      [3, "BM=\\dfrac62=□", "$M$ は $BC$ の中点です。"],
-      [5, "2\\cdot7\\cdot3\\cdot\\frac57=□", "$\\triangle ABM$ に余弦定理を使います。まず、余弦を含む項を計算しましょう。"],
-      [6, "AM^2=7^2+3^2-30=□"],
+      [["7", "6", "5", "$c$ は辺 $AB$ の長さです。"], "c=□", "中線 $AM$ を求めるため、$\\triangle ABC$ と $\\triangle ABM$ に共通する角 $B$ に注目します。まず、余弦定理で $\\cos B$ を求めます。分子に三辺の長さを代入しましょう。"],
+      [["6", "5", "7", "$a$ は辺 $BC$ の長さです。"], "a=□"],
+      [["5", "7", "6", "角 $B$ の向かい側にある辺の長さを使います。"], "b=□"],
+      [1, "c^2+a^2-b^2=□"],
+      [["60", "84", "110", "直前に求めた分子の値を使います。"], "c^2+a^2-b^2=□", "求めた値を分子に入れ、分母の $2ca$ には $c$、$a$ の順に代入します。"],
+      [["7", "6", "5", "分母の $2$ の次に $c$ を入れます。"], "c=□"],
+      [["6", "5", "7", "角 $B$ をはさむもう一方の辺は $BC$ です。"], "a=□"],
+      [2, "\\cos B=□"],
+      [["6", "7", "5", "$BC$ は辺 $a$ です。"], "BC=□", "$M$ は辺 $BC$ の中点です。"],
+      [3, "BM=□"],
+      [["7", "6", "5", "$AB$ は辺 $c$ です。"], "AB=□", "$\\triangle ABM$ に余弦定理を使います。$AB$、$BM$、$\\cos B$ の値を順に代入しましょう。"],
+      [["3", "6", "2", "中点 $M$ までの長さを使います。"], "BM=□"],
+      [["\\dfrac57", "\\dfrac67", "\\dfrac5{14}", "角 $B$ は最初の三角形と共通です。"], "\\cos B=□"],
+      [5, "2AB\\cdot BM\\cos B=□"],
+      [6, "AM^2=□"],
       [7, "AM=\\sqrt{28}=□"],
     ],
   },
   'math-trig-practice-practice-287-ad': {
-    revision: 8, count: 7,
+    revision: 8, count: 7, priorRevision: 9,
     rows: [
-      [3, "BD=6\\cdot \\dfrac1{1+2}=□", "$BD:DC=1:2$ なので、$BC$ を三等分した一つ分が $BD$ です。"],
-      [5, "2\\cdot7\\cdot2\\cdot\\frac57=□", "$D$ も $BC$ 上にあるので、（1）で求めた $\\cos B=\\dfrac57$ を使えます。|$$AD^2=AB^2+BD^2-2AB\\cdot BD\\cos B"],
-      [6, "AD^2=7^2+2^2-20=□"],
+      [["6", "7", "5", "分ける前の辺 $BC$ の長さを使います。"], "BC=□", "まず、$BD:DC=1:2$ を使って $BD$ を求めます。$BC$ の長さに、全体に対する $BD$ の割合を掛けます。"],
+      [["1", "2", "3", "分子に入るのは比のうち $BD$ に対応する数です。"], "BD:DC=□:2"],
+      [["2", "1", "3", "分母では、$BD$ と $DC$ に対応する二つの数を足します。"], "BD:DC=1:□"],
+      [3, "BD=□"],
+      [["7", "5", "6", "$AB$ は辺 $c$ です。"], "AB=□", "$D$ は辺 $BC$ 上にあるので、$\\angle ABD=\\angle ABC$ です。$\\triangle ABD$ に余弦定理を使い、$AB$、$BD$、（1）で求めた $\\cos B$ の値を順に代入しましょう。"],
+      [["2", "3", "4", "点 $B$ から点 $D$ までの長さを使います。"], "BD=□"],
+      [["\\dfrac57", "\\dfrac67", "\\dfrac5{14}", "（1）で求めた余弦の値を使います。"], "\\cos B=□"],
+      [5, "2AB\\cdot BD\\cos B=□"],
+      [6, "AD^2=□"],
       [7, "AD=□"],
     ],
   },
