@@ -1,3 +1,4 @@
+import { workedGeometry } from './geometryWorkedSteps'
 import { guideSubstitutions } from './geometrySubstitutions'
 import { reviewExercises27And28 } from './roadPractice'
 import { guideTrig } from './trigGuidance'
@@ -140,5 +141,5 @@ export function refineGeometryPractice(q: PracticeQuestion): PracticeQuestion {
   if (q.guidedParts) result.guidedParts = q.guidedParts.map(part => ({
     ...part, firstStepId: starts.get(part.firstStepId) ?? part.firstStepId,
   }))
-  return guideSubstitutions(reviewExercises27And28(guideTrig(result)))
+  return workedGeometry(guideSubstitutions(reviewExercises27And28(guideTrig(result))))
 }
